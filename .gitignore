@@ -1,0 +1,11 @@
+# never uploaded
+.env
+models/
+*.part
+.sync/
+documents/private/
+__pycache__/
+.DS_Store
+sources
+github-pages/
+public/academy/data/translate-cache.json

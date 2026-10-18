@@ -1,0 +1,1592 @@
+{
+ "ai-agent-book": {
+  "cn": "李博杰撰写的开源书《深入理解 AI Agent：设计原理与工程实践》，涵盖上下文、记忆、工具、评测与多 Agent 协作。",
+  "name_en": "ai-agent-book — Understanding AI Agents",
+  "name_cn": "ai-agent-book 《深入理解 AI Agent》",
+  "how_en": [
+   "git clone https://github.com/bojieli/ai-agent-book",
+   "Read the Markdown chapter by chapter (or read it directly on GitHub)",
+   "Hand chapters to the AI tutor for summaries and quizzes",
+   "Turn it into an Agent Skill with book-to-skill for use in Claude Code/Codex"
+  ],
+  "how_cn": [
+   "git clone https://github.com/bojieli/ai-agent-book",
+   "按章节阅读 Markdown（或在 GitHub 直接阅读）",
+   "把章节丢给 AI 师傅做摘要与测验",
+   "用 book-to-skill 转成 Agent Skill 供 Claude Code／Codex 使用"
+  ]
+ },
+ "worldmonitor": {
+  "cn": "实时全球风险仪表板：新闻、航运、能源、冲突与供应链信号整合在一张地图上，供安全与供应链分析师使用。",
+  "name_en": "WorldMonitor",
+  "name_cn": "WorldMonitor",
+  "how_en": [
+   "Open https://worldmonitor.app directly (no installation needed)",
+   "Self-host: git clone https://github.com/koala73/worldmonitor && npm install && npm run dev",
+   "Fill in free data-source API keys in .env (most can be left blank)",
+   "Open http://localhost:5173 in your browser"
+  ],
+  "how_cn": [
+   "直接打开 https://worldmonitor.app（免安装）",
+   "自托管：git clone https://github.com/koala73/worldmonitor && npm install && npm run dev",
+   "在 .env 填入免费数据源 API key（多数可留空）",
+   "浏览器打开 http://localhost:5173"
+  ]
+ },
+ "code-review-graph": {
+  "cn": "在 AI 读代码之前先建立函数／模块关系图，让大型仓库的 AI 代码审查有结构可循。",
+  "name_en": "code-review-graph",
+  "name_cn": "code-review-graph",
+  "how_en": [
+   "pip install code-review-graph",
+   "cd your-project && code-review-graph build",
+   "code-review-graph serve  # start the MCP server",
+   "Add this MCP to Claude Code/Codex and ask the AI to review based on the graph"
+  ],
+  "how_cn": [
+   "pip install code-review-graph",
+   "cd 你的项目 && code-review-graph build",
+   "code-review-graph serve  # 启动 MCP 服务器",
+   "在 Claude Code／Codex 中加入该 MCP，让 AI 依据关系图审查"
+  ]
+ },
+ "kimi-code": {
+  "cn": "Moonshot 把 Kimi K3 带进终端与真实项目的开源编程代理，可读写文件、执行命令、接入 MCP。",
+  "name_en": "Kimi Code (Kimi K3 CLI)",
+  "name_cn": "Kimi Code (Kimi K3 CLI)",
+  "how_en": [
+   "npm install -g @moonshotai/kimi-code  (or pip install kimi-code)",
+   "kimi login  # log in after getting an API key",
+   "cd project && kimi  # interactive mode",
+   "kimi \"Add unit tests for me\"  # one-off task"
+  ],
+  "how_cn": [
+   "npm install -g @moonshotai/kimi-code  (或 pip install kimi-code)",
+   "kimi login  # 获取 API key 后登录",
+   "cd 项目 && kimi  # 交互模式",
+   "kimi \"帮我加上单元测试\"  # 单次任务"
+  ]
+ },
+ "deeptutor": {
+  "cn": "Agent 原生的个性化学习伙伴：读文档、出题、解题、追踪长期学习，而不只是单纯的聊天机器人。",
+  "name_en": "DeepTutor",
+  "name_cn": "DeepTutor",
+  "how_en": [
+   "git clone https://github.com/HKUDS/DeepTutor && cd DeepTutor",
+   "cp .env.example .env  # fill in an LLM API key or point it to local Ollama",
+   "docker compose up -d  (or pip install -r requirements.txt && python main.py)",
+   "Open http://localhost:3000 in your browser"
+  ],
+  "how_cn": [
+   "git clone https://github.com/HKUDS/DeepTutor && cd DeepTutor",
+   "cp .env.example .env  # 填写 LLM API key 或指向本机 Ollama",
+   "docker compose up -d  (或 pip install -r requirements.txt && python main.py)",
+   "浏览器打开 http://localhost:3000"
+  ]
+ },
+ "screenshot-to-code": {
+  "cn": "把网页截图／设计稿交给视觉模型，直接生成 HTML/Tailwind/React 代码。",
+  "name_en": "screenshot-to-code",
+  "name_cn": "screenshot-to-code",
+  "how_en": [
+   "git clone https://github.com/abi/screenshot-to-code",
+   "cd backend && poetry install && OPENAI_API_KEY=... poetry run uvicorn main:app --port 7001",
+   "cd frontend && yarn && yarn dev  → http://localhost:5173",
+   "Or: the one-click version on this page uses the AI tutor's vision route to generate and preview directly"
+  ],
+  "how_cn": [
+   "git clone https://github.com/abi/screenshot-to-code",
+   "cd backend && poetry install && OPENAI_API_KEY=... poetry run uvicorn main:app --port 7001",
+   "cd frontend && yarn && yarn dev  → http://localhost:5173",
+   "或：本页一键版用 AI 师傅的视觉路线直接生成并预览"
+  ]
+ },
+ "gods-eye-view": {
+  "cn": "用公开数据（卫星、航班、船舶、地震、火灾）制作的 3D 地球实时观测仪表板。",
+  "name_en": "gods-eye-view — 3D Earth Observatory",
+  "name_cn": "gods-eye-view 3D 地球观测台",
+  "how_en": [
+   "git clone https://github.com/bilawalsidhu/gods-eye-view",
+   "npm install && npm run dev",
+   "Open http://localhost:5173 in your browser",
+   "This page has a similar built-in \"public-data Earth\": a live map of earthquakes (USGS) + the International Space Station's position"
+  ],
+  "how_cn": [
+   "git clone https://github.com/bilawalsidhu/gods-eye-view",
+   "npm install && npm run dev",
+   "浏览器打开 http://localhost:5173",
+   "本页内置同类“公开数据地球”：地震（USGS）＋ 国际空间站位置实时图"
+  ]
+ },
+ "openmaic": {
+  "cn": "清华大学的多智能体课堂：AI 老师、助教与同学等多个 Agent 一起上课、讨论与答疑。",
+  "name_en": "OpenMAIC — Multi-Agent Interactive Classroom",
+  "name_cn": "OpenMAIC 多智能体互动课堂",
+  "how_en": [
+   "git clone https://github.com/THU-MAIC/OpenMAIC",
+   "pip install -r requirements.txt",
+   "Set an LLM API key (or Ollama), then run python app.py",
+   "Open http://localhost:7860 in your browser"
+  ],
+  "how_cn": [
+   "git clone https://github.com/THU-MAIC/OpenMAIC",
+   "pip install -r requirements.txt",
+   "设置 LLM API key（或 Ollama）后运行 python app.py",
+   "浏览器打开 http://localhost:7860"
+  ]
+ },
+ "archify": {
+  "cn": "让 AI 读真实代码后生成“可信”的架构图（Mermaid／SVG），而不是凭想象画图。",
+  "name_en": "archify — Trustworthy Architecture Diagram Skill",
+  "name_cn": "archify 可信架构图 Skill",
+  "how_en": [
+   "Put archify's SKILL.md in ~/.claude/skills/archify/",
+   "In Claude Code, type: /archify draw this project's architecture",
+   "Get Mermaid source → paste it on this page for live rendering",
+   "Export SVG/PNG and put it in your docs"
+  ],
+  "how_cn": [
+   "把 archify 的 SKILL.md 放到 ~/.claude/skills/archify/",
+   "在 Claude Code 输入：/archify 画出本项目架构",
+   "生成 Mermaid 源代码 → 本页可直接粘贴实时渲染",
+   "导出 SVG/PNG 放进文档"
+  ]
+ },
+ "scientific-agent-skills": {
+  "cn": "科研用 Agent Skills 库：文献检索、统计、绘图、论文撰写等，可直接挂载到 Claude Code／Codex。",
+  "name_en": "scientific-agent-skills",
+  "name_cn": "scientific-agent-skills",
+  "how_en": [
+   "git clone https://github.com/K-Dense-AI/scientific-agent-skills",
+   "Copy the skills/ subfolders you need into ~/.claude/skills/",
+   "Use them in Claude Code by typing /skill-name",
+   "Can be combined with academic-research-skills"
+  ],
+  "how_cn": [
+   "git clone https://github.com/K-Dense-AI/scientific-agent-skills",
+   "把需要的 skills/ 子文件夹复制到 ~/.claude/skills/",
+   "在 Claude Code 输入 /skill-name 使用",
+   "可与 academic-research-skills 配合使用"
+  ]
+ },
+ "voicestudio": {
+  "cn": "本地 AI 语音工作台：TTS、声音克隆、ASR 一站式，数据不离开本机。",
+  "name_en": "VoiceStudio — Local Voice Workstation",
+  "name_cn": "VoiceStudio 本地语音工作台",
+  "how_en": [
+   "git clone https://github.com/debpalash/VoiceStudio",
+   "pip install -r requirements.txt",
+   "python app.py → http://localhost:7860",
+   "One-click version on this page: in-browser Kokoro TTS (real open-source weights, no server needed)"
+  ],
+  "how_cn": [
+   "git clone https://github.com/debpalash/VoiceStudio",
+   "pip install -r requirements.txt",
+   "python app.py → http://localhost:7860",
+   "本页一键版：浏览器内 Kokoro TTS（真实开源权重，无需服务器）"
+  ]
+ },
+ "img2threejs": {
+  "cn": "从一张参考图生成 Three.js 3D 场景代码。",
+  "name_en": "img2threejs",
+  "name_cn": "img2threejs",
+  "how_en": [
+   "git clone https://github.com/img2threejs/img2threejs && npm install",
+   "Set a vision-model API key",
+   "npm run dev → upload an image → get three.js code",
+   "One-click version on this page: a live three.js sandbox where you can paste the generated code to preview it"
+  ],
+  "how_cn": [
+   "git clone https://github.com/img2threejs/img2threejs && npm install",
+   "设置视觉模型 API key",
+   "npm run dev → 上传图片 → 获取 three.js 代码",
+   "本页一键版：three.js 实时沙盒，可粘贴生成的代码预览"
+  ]
+ },
+ "omarchy": {
+  "cn": "DHH／Basecamp 打造的现代化 Arch Linux 桌面发行版，一键安装开发者环境。",
+  "name_en": "Omarchy (Basecamp Linux)",
+  "name_cn": "Omarchy (Basecamp Linux)",
+  "how_en": [
+   "Download the ISO: https://omarchy.org",
+   "After installing Arch, run: curl -fsSL https://omarchy.org/install | bash",
+   "Reboot into the Hyprland desktop",
+   "Install common tools with omarchy-menu"
+  ],
+  "how_cn": [
+   "下载 ISO：https://omarchy.org",
+   "安装 Arch 后执行：curl -fsSL https://omarchy.org/install | bash",
+   "重启进入 Hyprland 桌面",
+   "用 omarchy-menu 安装常用工具"
+  ]
+ },
+ "omlx": {
+  "cn": "针对 Apple Silicon 优化的本地大模型推理服务器（MLX），提供 OpenAI 兼容 API。",
+  "name_en": "omlx — Local Inference on Mac",
+  "name_cn": "omlx — Mac 本地推理",
+  "how_en": [
+   "pip install omlx",
+   "omlx serve --model mlx-community/Qwen3-4B-4bit --port 8000",
+   "curl http://localhost:8000/v1/models",
+   "One-click version on this page: the chat box below calls localhost:8000/v1 directly"
+  ],
+  "how_cn": [
+   "pip install omlx",
+   "omlx serve --model mlx-community/Qwen3-4B-4bit --port 8000",
+   "curl http://localhost:8000/v1/models",
+   "本页一键版：下方对话框直接调用 localhost:8000/v1"
+  ]
+ },
+ "switchyard": {
+  "cn": "根据任务难度把请求智能路由到不同大小的模型，既省成本又保质量。",
+  "name_en": "NVIDIA Switchyard — Model Router",
+  "name_cn": "NVIDIA Switchyard 模型路由",
+  "how_en": [
+   "pip install switchyard",
+   "Write routes.yaml specifying the small/large model endpoints",
+   "switchyard serve --port 8010",
+   "Point your app at http://localhost:8010/v1 (OpenAI-compatible)"
+  ],
+  "how_cn": [
+   "pip install switchyard",
+   "编写 routes.yaml 指定小／大模型端点",
+   "switchyard serve --port 8010",
+   "应用改为调用 http://localhost:8010/v1（OpenAI 兼容）"
+  ]
+ },
+ "needle": {
+  "cn": "极小的工具调用（function calling）模型，专为手机／边缘设备设计。",
+  "name_en": "needle — On-Device Small Model",
+  "name_cn": "needle 端侧小模型",
+  "how_en": [
+   "pip install cactus-needle",
+   "from needle import Needle; n=Needle(); n.call(tools, prompt)",
+   "Can be exported to GGUF and run with llama.cpp/wllama",
+   "One-click version on this page: run a small GGUF on the browser CPU (wllama)"
+  ],
+  "how_cn": [
+   "pip install cactus-needle",
+   "from needle import Needle; n=Needle(); n.call(tools, prompt)",
+   "可导出为 GGUF，用 llama.cpp／wllama 运行",
+   "本页一键版：浏览器 CPU 运行小型 GGUF（wllama）"
+  ]
+ },
+ "paperclip": {
+  "cn": "管理整个 AI Agent 团队的工作空间：职位、任务、预算、审核，像经营公司一样指挥 Agent。",
+  "name_en": "Paperclip — Start a Company for Your Agents",
+  "name_cn": "Paperclip — 给 Agent 开家公司",
+  "how_en": [
+   "npx paperclip@latest init my-company",
+   "Configure the LLM provider (OpenAI/Anthropic/Ollama)",
+   "npx paperclip dev → http://localhost:3100",
+   "Create agent roles and assign tasks"
+  ],
+  "how_cn": [
+   "npx paperclip@latest init my-company",
+   "设置 LLM provider（OpenAI／Anthropic／Ollama）",
+   "npx paperclip dev → http://localhost:3100",
+   "创建 Agent 职位并分配任务"
+  ]
+ },
+ "video-use": {
+  "cn": "browser-use 团队的开源视频剪辑 Skill：让 Agent 用自然语言剪辑视频。",
+  "name_en": "video-use (browser-use)",
+  "name_cn": "video-use (browser-use)",
+  "how_en": [
+   "pip install video-use",
+   "from video_use import Agent; Agent(task='Cut the first 10 seconds and add subtitles').run('in.mp4')",
+   "Requires ffmpeg on your PATH",
+   "One-click version on this page: ffmpeg.wasm edits/converts video right in the browser"
+  ],
+  "how_cn": [
+   "pip install video-use",
+   "from video_use import Agent; Agent(task='把前 10 秒剪掉并加字幕').run('in.mp4')",
+   "需要 ffmpeg 在 PATH 中",
+   "本页一键版：ffmpeg.wasm 直接在浏览器剪辑／转码"
+  ]
+ },
+ "octop": {
+  "cn": "腾讯云开源的桌面工作助理（WorkBuddy 的开源替代），可操作应用、浏览器与文件。",
+  "name_en": "Octop (Tencent Cloud's open-source WorkBuddy alternative)",
+  "name_cn": "Octop（腾讯云开源 WorkBuddy 替代）",
+  "how_en": [
+   "git clone https://github.com/TencentCloud/Octop",
+   "npm install && npm run build",
+   "npm run start (Electron desktop)",
+   "Set a model API key, then give it tasks"
+  ],
+  "how_cn": [
+   "git clone https://github.com/TencentCloud/Octop",
+   "npm install && npm run build",
+   "npm run start（Electron 桌面）",
+   "设置模型 API key 后下达任务"
+  ]
+ },
+ "openstock": {
+  "cn": "免费开源的股票仪表板：自选股、K 线、财报与提醒，可自托管。",
+  "name_en": "OpenStock — Free Stock Dashboard",
+  "name_cn": "OpenStock 免费股票看板",
+  "how_en": [
+   "git clone https://github.com/Open-Dev-Society/OpenStock",
+   "npm install && cp .env.example .env",
+   "npm run dev → http://localhost:3000",
+   "One-click version on this page: ECharts candlestick chart (demo using free public data)"
+  ],
+  "how_cn": [
+   "git clone https://github.com/Open-Dev-Society/OpenStock",
+   "npm install && cp .env.example .env",
+   "npm run dev → http://localhost:3000",
+   "本页一键版：ECharts K 线（以免费公开数据演示）"
+  ]
+ },
+ "dbx": {
+  "cn": "支持 MySQL／PostgreSQL／SQLite／Redis 等的轻量开源数据库客户端。",
+  "name_en": "DBX — Lightweight Multi-Database Client",
+  "name_cn": "DBX 轻量多数据库客户端",
+  "how_en": [
+   "Download the desktop app from Releases (macOS/Windows/Linux)",
+   "Add a connection and enter the host and account",
+   "Run SQL and export to CSV",
+   "One-click version on this page: sql.js runs SQLite right in the browser"
+  ],
+  "how_cn": [
+   "从 Releases 下载桌面版（macOS／Windows／Linux）",
+   "新建连接并输入主机、账号",
+   "执行 SQL 并导出 CSV",
+   "本页一键版：sql.js 在浏览器中直接运行 SQLite"
+  ]
+ },
+ "everos": {
+  "cn": "为 AI Agent 管理长期记忆的系统：存储、检索、遗忘与冲突处理。",
+  "name_en": "EverOS — Memory Operating System for Agents",
+  "name_cn": "EverOS — Agent 记忆操作系统",
+  "how_en": [
+   "pip install everos",
+   "from everos import Memory; m=Memory(); m.add('user likes tea'); m.search('drink')",
+   "Can use local Ollama embedding models",
+   "Use with LangGraph/CrewAI"
+  ],
+  "how_cn": [
+   "pip install everos",
+   "from everos import Memory; m=Memory(); m.add('user likes tea'); m.search('drink')",
+   "可接入 Ollama 本地嵌入模型",
+   "搭配 LangGraph／CrewAI 使用"
+  ]
+ },
+ "deepseek-reasonix": {
+  "cn": "专为 DeepSeek 模型原生打造的超省钱终端编程代理。",
+  "name_en": "DeepSeek-Reasonix — Terminal Coding Agent",
+  "name_cn": "DeepSeek-Reasonix 终端编程代理",
+  "how_en": [
+   "npm install -g deepseek-reasonix",
+   "export DEEPSEEK_API_KEY=...",
+   "reasonix  # run interactively inside your project",
+   "One-click version on this page: the chat box below connects directly to DeepSeek (OpenAI-compatible)"
+  ],
+  "how_cn": [
+   "npm install -g deepseek-reasonix",
+   "export DEEPSEEK_API_KEY=...",
+   "reasonix  # 进入项目后交互",
+   "本页一键版：下方对话框直连 DeepSeek（OpenAI 兼容）"
+  ]
+ },
+ "hyperframes": {
+  "cn": "HeyGen 开源：把 HTML/CSS 动画逐帧渲染成视频，让 Agent 直接“写网页变视频”。",
+  "name_en": "HyperFrames — Write HTML, Get Video",
+  "name_cn": "HyperFrames — 写 HTML 输出视频",
+  "how_en": [
+   "npm install -g hyperframes",
+   "hyperframes render scene.html --out out.mp4",
+   "Generate scene.html (with CSS animations) using the AI tutor",
+   "One-click version on this page: the browser's MediaRecorder records the HTML animation straight to WebM"
+  ],
+  "how_cn": [
+   "npm install -g hyperframes",
+   "hyperframes render scene.html --out out.mp4",
+   "用 AI 师傅生成 scene.html（含 CSS 动画）",
+   "本页一键版：浏览器 MediaRecorder 直接把 HTML 动画录制成 WebM"
+  ]
+ },
+ "understand-anything": {
+  "cn": "把整个代码库转成知识图谱，让 AI 与人都能快速理解大型项目。",
+  "name_en": "Understand-Anything — Codebase Knowledge Graph",
+  "name_cn": "Understand-Anything 代码库知识图谱",
+  "how_en": [
+   "pip install understand-anything",
+   "understand-anything index ./repo",
+   "understand-anything serve → http://localhost:8501",
+   "One-click version on this page: paste a Mermaid dependency graph for live rendering"
+  ],
+  "how_cn": [
+   "pip install understand-anything",
+   "understand-anything index ./repo",
+   "understand-anything serve → http://localhost:8501",
+   "本页一键版：粘贴 Mermaid 依赖图实时渲染"
+  ]
+ },
+ "academic-research-skills": {
+  "cn": "完整的学术研究 Skill 包：选题、文献综述、实验设计、投稿。",
+  "name_en": "academic-research-skills",
+  "name_cn": "academic-research-skills",
+  "how_en": [
+   "git clone https://github.com/Imbad0202/academic-research-skills",
+   "Copy skills/ to ~/.claude/skills/",
+   "Use commands such as /literature-review in Claude Code",
+   "Use together with scientific-agent-skills"
+  ],
+  "how_cn": [
+   "git clone https://github.com/Imbad0202/academic-research-skills",
+   "复制 skills/ 到 ~/.claude/skills/",
+   "在 Claude Code 中使用 /literature-review 等命令",
+   "与 scientific-agent-skills 配合使用"
+  ]
+ },
+ "career-ops": {
+  "cn": "AI 驱动的求职流程：职位追踪、简历定制、面试准备一条龙。",
+  "name_en": "Career-Ops — AI Job-Search System",
+  "name_cn": "Career-Ops AI 求职系统",
+  "how_en": [
+   "git clone https://github.com/santifer/career-ops",
+   "npm install && npm run dev",
+   "Import job-posting links and the AI produces a tailored résumé",
+   "One-click version on this page: ask the AI tutor to rewrite your résumé sections for a job posting"
+  ],
+  "how_cn": [
+   "git clone https://github.com/santifer/career-ops",
+   "npm install && npm run dev",
+   "导入职位链接，AI 生成定制简历",
+   "本页一键版：让 AI 师傅根据职位改写你的简历段落"
+  ]
+ },
+ "tolaria": {
+  "cn": "Markdown 知识库桌面应用：双向链接、图谱、AI 问答，本地优先。",
+  "name_en": "Tolaria — Markdown Knowledge Base",
+  "name_cn": "Tolaria Markdown 知识库",
+  "how_en": [
+   "Download and install from Releases",
+   "Open a folder as a vault",
+   "Link notes with [[wikilinks]]",
+   "One-click version on this page: in-browser Markdown editing + live preview (marked)"
+  ],
+  "how_cn": [
+   "从 Releases 下载安装",
+   "打开文件夹作为 vault",
+   "用 [[双链]] 链接笔记",
+   "本页一键版：浏览器 Markdown 编辑＋实时预览（marked）"
+  ]
+ },
+ "planning-with-files": {
+  "cn": "让 Agent 把计划写进文件（task_plan.md 等）持久化，跨对话也不失忆。",
+  "name_en": "Planning-with-Files Skill",
+  "name_cn": "Planning-with-Files Skill",
+  "how_en": [
+   "git clone https://github.com/OthmanAdi/planning-with-files",
+   "Copy it to ~/.claude/skills/planning-with-files",
+   "In Claude Code, say: use planning-with-files",
+   "Check progress in task_plan.md/findings.md"
+  ],
+  "how_cn": [
+   "git clone https://github.com/OthmanAdi/planning-with-files",
+   "复制到 ~/.claude/skills/planning-with-files",
+   "在 Claude Code 中说：use planning-with-files",
+   "查看 task_plan.md／findings.md 的进度"
+  ]
+ },
+ "heretic": {
+  "cn": "自动移除开源大模型拒答限制（abliteration）的研究工具；请遵守当地法规与模型许可协议。",
+  "name_en": "Heretic — LLM Uncensoring Tool",
+  "name_cn": "Heretic 大模型解禁工具",
+  "how_en": [
+   "pip install heretic-llm",
+   "heretic Qwen/Qwen3-4B  # requires a GPU",
+   "The output model can be converted to GGUF and run with llama.cpp",
+   "This page is an introduction only; no online execution is provided"
+  ],
+  "how_cn": [
+   "pip install heretic-llm",
+   "heretic Qwen/Qwen3-4B  # 需要 GPU",
+   "输出的模型可转为 GGUF 用 llama.cpp 运行",
+   "本页仅做介绍；不提供在线运行"
+  ]
+ },
+ "agent-skills": {
+  "cn": "Google Chrome 团队 Addy Osmani 整理的生产级工程 Agent Skill 包：测试、性能、审查、部署。",
+  "name_en": "agent-skills (Addy Osmani)",
+  "name_cn": "agent-skills (Addy Osmani)",
+  "how_en": [
+   "git clone https://github.com/addyosmani/agent-skills",
+   "cp -r skills/* ~/.claude/skills/",
+   "Invoke them with /skill in Claude Code/Codex",
+   "Adjust them to your team's conventions per the README"
+  ],
+  "how_cn": [
+   "git clone https://github.com/addyosmani/agent-skills",
+   "cp -r skills/* ~/.claude/skills/",
+   "在 Claude Code／Codex 中用 /skill 调用",
+   "按 README 调整团队规范"
+  ]
+ },
+ "apple-container": {
+  "cn": "Apple 官方的 macOS 轻量 Linux 容器工具，用 Swift 编写，每个容器一台微型 VM。",
+  "name_en": "Apple container",
+  "name_cn": "Apple container",
+  "how_en": [
+   "Install the .pkg from Releases (requires macOS 26+/Apple Silicon)",
+   "container system start",
+   "container run -it --rm alpine sh",
+   "container images pull docker.io/library/nginx"
+  ],
+  "how_cn": [
+   "从 Releases 安装 .pkg（需要 macOS 26+／Apple Silicon）",
+   "container system start",
+   "container run -it --rm alpine sh",
+   "container images pull docker.io/library/nginx"
+  ]
+ },
+ "nvidia-cosmos": {
+  "cn": "NVIDIA 的物理 AI 世界模型平台：生成符合物理规律的视频，用于训练机器人与自动驾驶。",
+  "name_en": "NVIDIA Cosmos — Physical AI World Models",
+  "name_cn": "NVIDIA Cosmos 物理 AI 世界模型",
+  "how_en": [
+   "git clone https://github.com/NVIDIA/cosmos",
+   "Requires an NVIDIA GPU; pip install -e .",
+   "Download the Cosmos weights from Hugging Face",
+   "python examples/text2world.py --prompt '...'"
+  ],
+  "how_cn": [
+   "git clone https://github.com/NVIDIA/cosmos",
+   "需要 NVIDIA GPU；pip install -e .",
+   "从 Hugging Face 下载 Cosmos 权重",
+   "python examples/text2world.py --prompt '...'"
+  ]
+ },
+ "chatwoot": {
+  "cn": "开源客服／客户对话平台：整合网站聊天、Email、WhatsApp、LINE 等，内置 AI 助理。",
+  "name_en": "Chatwoot — Open-Source Customer Support Platform",
+  "name_cn": "Chatwoot 开源客服平台",
+  "how_en": [
+   "docker compose -f docker-compose.production.yaml up -d",
+   "Open http://localhost:3000 in your browser and create an admin account",
+   "Add an inbox (website widget/LINE)",
+   "Paste the widget code into your website"
+  ],
+  "how_cn": [
+   "docker compose -f docker-compose.production.yaml up -d",
+   "浏览器打开 http://localhost:3000 创建管理员",
+   "新建收件箱（网站 widget／LINE）",
+   "把 widget 代码粘贴到你的网站"
+  ]
+ },
+ "iptv": {
+  "cn": "全球公开、可合法收看的 IPTV 频道播放列表（M3U），按国家／类别分类。",
+  "name_en": "iptv-org — Public IPTV Worldwide",
+  "name_cn": "iptv-org 全球公开 IPTV",
+  "how_en": [
+   "Copy the playlist: https://iptv-org.github.io/iptv/index.m3u",
+   "Open it as a network stream in VLC/IINA",
+   "One-click version on this page: hls.js plays it directly in the browser",
+   "Filter with countries/tw.m3u and similar lists"
+  ],
+  "how_cn": [
+   "复制播放列表：https://iptv-org.github.io/iptv/index.m3u",
+   "用 VLC／IINA 打开网络串流",
+   "本页一键版：hls.js 在浏览器直接播放",
+   "按 countries/tw.m3u 等筛选"
+  ]
+ },
+ "openmontage": {
+  "cn": "开源的 Agent 式视频生产系统：脚本、素材、剪辑、配音自动串联。",
+  "name_en": "OpenMontage — Agentic Video Production",
+  "name_cn": "OpenMontage Agent 视频生产",
+  "how_en": [
+   "git clone https://github.com/calesthio/OpenMontage",
+   "pip install -r requirements.txt (requires ffmpeg)",
+   "Set the LLM/TTS keys, then run python main.py --topic '...'",
+   "The mp4 is written to output/"
+  ],
+  "how_cn": [
+   "git clone https://github.com/calesthio/OpenMontage",
+   "pip install -r requirements.txt（需要 ffmpeg）",
+   "设置 LLM／TTS key 后运行 python main.py --topic '...'",
+   "mp4 输出到 output/"
+  ]
+ },
+ "maigret": {
+  "cn": "用一个用户名在 3,000+ 网站搜索账号足迹的 OSINT 工具（请仅用于合法用途）。",
+  "name_en": "Maigret — Username Intelligence",
+  "name_cn": "Maigret 用户名情报",
+  "how_en": [
+   "pip install maigret",
+   "maigret username --html",
+   "Or docker run soxoj/maigret username",
+   "Reports are saved in reports/"
+  ],
+  "how_cn": [
+   "pip install maigret",
+   "maigret username --html",
+   "或 docker run soxoj/maigret username",
+   "报告在 reports/"
+  ]
+ },
+ "agent-reach": {
+  "cn": "一步设置即可让 AI Agent 具备搜索、浏览、下载网页能力的工具包。",
+  "name_en": "Agent-Reach — Get Your Agent Online in One Step",
+  "name_cn": "Agent-Reach 一步让 Agent 上网",
+  "how_en": [
+   "npx agent-reach init",
+   "Choose which search/browsing backends to enable",
+   "Add the generated MCP config to Claude Code/Codex",
+   "Test it: ask the agent to search for today's news"
+  ],
+  "how_cn": [
+   "npx agent-reach init",
+   "选择要启用的搜索／浏览后端",
+   "在 Claude Code／Codex 中加入生成的 MCP 配置",
+   "测试：让 Agent 搜索今天的新闻"
+  ]
+ },
+ "codebase-memory-mcp": {
+  "cn": "把代码库转成知识图谱的 MCP 服务器，让 Claude Code／Codex 看懂大型代码库。",
+  "name_en": "codebase-memory-mcp",
+  "name_cn": "codebase-memory-mcp",
+  "how_en": [
+   "npm install -g codebase-memory-mcp",
+   "In Claude Code: claude mcp add codebase-memory -- codebase-memory-mcp",
+   "The project is indexed on first run",
+   "Then ask: Who calls this function?"
+  ],
+  "how_cn": [
+   "npm install -g codebase-memory-mcp",
+   "在 Claude Code 中：claude mcp add codebase-memory -- codebase-memory-mcp",
+   "首次运行会索引项目",
+   "之后可以问：这个函数被谁调用？"
+  ]
+ },
+ "opencut": {
+  "cn": "CapCut 的免费开源替代：浏览器内时间轴剪辑、多轨、字幕，无需上传到服务器。",
+  "name_en": "OpenCut — Open-Source Video Editor",
+  "name_cn": "OpenCut 开源视频剪辑",
+  "how_en": [
+   "Use https://opencut.app directly",
+   "Self-host: git clone … && bun install && bun dev",
+   "Open http://localhost:3000 in your browser",
+   "This page can load the online version directly"
+  ],
+  "how_cn": [
+   "直接使用 https://opencut.app",
+   "自托管：git clone … && bun install && bun dev",
+   "浏览器打开 http://localhost:3000",
+   "本页可直接加载在线版"
+  ]
+ },
+ "deepspec": {
+  "cn": "DeepSeek 开源的推测解码推理加速框架。",
+  "name_en": "DeepSpec — DeepSeek Inference Acceleration",
+  "name_cn": "DeepSpec — DeepSeek 推理加速",
+  "how_en": [
+   "git clone https://github.com/deepseek-ai/DeepSpec",
+   "pip install -e . (requires CUDA)",
+   "python -m deepspec.serve --model deepseek-ai/DeepSeek-V3",
+   "Point your app at the OpenAI-compatible endpoint"
+  ],
+  "how_cn": [
+   "git clone https://github.com/deepseek-ai/DeepSpec",
+   "pip install -e .（需要 CUDA）",
+   "python -m deepspec.serve --model deepseek-ai/DeepSeek-V3",
+   "应用改为调用 OpenAI 兼容端点"
+  ]
+ },
+ "design-md": {
+  "cn": "Google Labs 提出的设计系统记忆格式：把品牌色、字体、组件规范写进 DESIGN.md，供 AI 编程代理读取。",
+  "name_en": "DESIGN.md (Google Labs)",
+  "name_cn": "DESIGN.md (Google Labs)",
+  "how_en": [
+   "Create DESIGN.md in the project root",
+   "Fill in the color palette, fonts, spacing and components following the template",
+   "Claude Code/Codex will follow it when generating UI",
+   "One-click version on this page: ask the AI tutor to generate a DESIGN.md from this site's color scheme"
+  ],
+  "how_cn": [
+   "在项目根目录创建 DESIGN.md",
+   "按模板填写色板、字体、间距、组件",
+   "Claude Code／Codex 生成 UI 时会遵守",
+   "本页一键版：让 AI 师傅按本站配色生成 DESIGN.md"
+  ]
+ },
+ "ai-berkshire": {
+  "cn": "AI 时代的价值投资研究 Skill 包：读财报、估值、护城河分析。",
+  "name_en": "AI Berkshire — Value-Investing Research Framework",
+  "name_cn": "AI Berkshire 价值投资研究框架",
+  "how_en": [
+   "git clone https://github.com/xbtlin/ai-berkshire",
+   "Copy the skills to ~/.claude/skills/",
+   "Type /value-analysis TSMC",
+   "Output is for research only, not investment advice"
+  ],
+  "how_cn": [
+   "git clone https://github.com/xbtlin/ai-berkshire",
+   "复制 skills 到 ~/.claude/skills/",
+   "输入 /value-analysis TSMC",
+   "输出仅供研究，不是投资建议"
+  ]
+ },
+ "strix": {
+  "cn": "开源 AI 渗透测试 Agent：对自己的应用进行授权的漏洞扫描与验证。",
+  "name_en": "Strix — AI Penetration-Testing Agent",
+  "name_cn": "Strix AI 渗透测试代理",
+  "how_en": [
+   "pipx install strix-agent",
+   "export STRIX_LLM=openai/gpt-4o",
+   "strix --target ./my-app  (only test targets you are authorized to test)",
+   "Read the HTML report"
+  ],
+  "how_cn": [
+   "pipx install strix-agent",
+   "export STRIX_LLM=openai/gpt-4o",
+   "strix --target ./my-app  （只能测试你有权限的目标）",
+   "阅读 HTML 报告"
+  ]
+ },
+ "free-for-dev": {
+  "cn": "开发者可用的免费方案 SaaS／PaaS／IaaS 列表，含 AI API 免费额度。",
+  "name_en": "free-for-dev — Free Developer Resources",
+  "name_cn": "free-for-dev 免费开发者资源",
+  "how_en": [
+   "Open https://free-for.dev",
+   "Search the category you need (AI, Hosting, DB)",
+   "One-click version on this page: loads the README live and makes it searchable"
+  ],
+  "how_cn": [
+   "打开 https://free-for.dev",
+   "搜索需要的类别（AI、Hosting、DB）",
+   "本页一键版：实时加载 README 并可搜索"
+  ]
+ },
+ "moss-transcribe-diarize": {
+  "cn": "复旦 MOSS 团队的长音频多说话人转写与分离模型。",
+  "name_en": "MOSS-Transcribe-Diarize — Multi-Speaker ASR",
+  "name_cn": "MOSS-Transcribe-Diarize 多说话人 ASR",
+  "how_en": [
+   "pip install moss-transcribe",
+   "moss-transcribe meeting.wav --diarize",
+   "Outputs subtitles with speaker labels",
+   "One-click version on this page: in-browser Whisper (transformers.js) live transcription"
+  ],
+  "how_cn": [
+   "pip install moss-transcribe",
+   "moss-transcribe meeting.wav --diarize",
+   "输出带说话人标记的字幕",
+   "本页一键版：浏览器 Whisper（transformers.js）实时转写"
+  ]
+ },
+ "orca": {
+  "cn": "同时运行多个编程 Agent（Claude Code、Codex、Gemini CLI）的并行工作台，各自使用独立的 git worktree。",
+  "name_en": "Orca — Parallel Agent Workbench",
+  "name_cn": "Orca 并行 Agent 工作台",
+  "how_en": [
+   "npm install -g @stablyai/orca",
+   "orca  # in the project root",
+   "Add a task and choose an agent",
+   "Compare the results on each branch, then merge"
+  ],
+  "how_cn": [
+   "npm install -g @stablyai/orca",
+   "orca  # 在项目根目录",
+   "新建任务并选择 Agent",
+   "比较各分支结果后合并"
+  ]
+ },
+ "awesome-design-md": {
+  "cn": "DESIGN.md 设计系统示例大合集，可直接复制给 AI 生成 UI。",
+  "name_en": "awesome-design-md",
+  "name_cn": "awesome-design-md",
+  "how_en": [
+   "Browse the README and pick a style",
+   "Download the matching DESIGN.md into your project",
+   "Ask the AI to generate pages based on it",
+   "One-click version on this page: loads the list live"
+  ],
+  "how_cn": [
+   "浏览 README 挑选风格",
+   "下载对应的 DESIGN.md 到项目",
+   "让 AI 据此生成页面",
+   "本页一键版：实时加载列表"
+  ]
+ },
+ "vibe-trading": {
+  "cn": "港大 HKUDS 的个人 AI 交易研究代理：数据、策略、回测一体化（研究用途）。",
+  "name_en": "Vibe-Trading — Personal AI Trading Agent",
+  "name_cn": "Vibe-Trading 个人 AI 交易代理",
+  "how_en": [
+   "git clone https://github.com/HKUDS/Vibe-Trading",
+   "pip install -r requirements.txt",
+   "python main.py --symbol AAPL --mode backtest",
+   "Results are for research only and do not constitute investment advice"
+  ],
+  "how_cn": [
+   "git clone https://github.com/HKUDS/Vibe-Trading",
+   "pip install -r requirements.txt",
+   "python main.py --symbol AAPL --mode backtest",
+   "结果仅供研究，不构成投资建议"
+  ]
+ },
+ "exercises-dataset": {
+  "cn": "1,324 个健身动作的 JSON 数据集（肌群、器械、步骤、图片）。",
+  "name_en": "exercises-dataset — Fitness Exercise Dataset",
+  "name_cn": "exercises-dataset 健身动作数据集",
+  "how_en": [
+   "git clone https://github.com/hasaneyldrm/exercises-dataset",
+   "Read exercises.json",
+   "Build your own training app with openGym",
+   "One-click version on this page: loads the dataset live and makes it searchable"
+  ],
+  "how_cn": [
+   "git clone https://github.com/hasaneyldrm/exercises-dataset",
+   "读取 exercises.json",
+   "搭配 openGym 构建自己的训练 App",
+   "本页一键版：实时加载数据集并搜索"
+  ]
+ },
+ "omniroute": {
+  "cn": "免费的 AI 网关／代理：把多家模型（含免费额度）聚合成一个 OpenAI 兼容端点并自动轮换。",
+  "name_en": "OmniRoute — Free AI Gateway",
+  "name_cn": "OmniRoute 免费 AI 网关",
+  "how_en": [
+   "npx omniroute  (or docker run -p 20128:20128 omniroute)",
+   "Open http://localhost:20128 in your browser and add each provider's key",
+   "Point your app at http://localhost:20128/v1",
+   "One-click version on this page: the chat box below connects directly to this endpoint"
+  ],
+  "how_cn": [
+   "npx omniroute  (或 docker run -p 20128:20128 omniroute)",
+   "浏览器打开 http://localhost:20128 添加各家 key",
+   "应用改为调用 http://localhost:20128/v1",
+   "本页一键版：下方对话框直连该端点"
+  ]
+ },
+ "openship": {
+  "cn": "开源、可自托管的 Vercel／Heroku 替代：git push 即部署。",
+  "name_en": "Openship — Self-Hosted Deployment Platform",
+  "name_cn": "Openship 自托管部署平台",
+  "how_en": [
+   "curl -fsSL https://get.openship.dev | bash",
+   "Open http://SERVER_IP:3000 in your browser",
+   "Connect a GitHub repository",
+   "Every push automatically builds and deploys"
+  ],
+  "how_cn": [
+   "curl -fsSL https://get.openship.dev | bash",
+   "浏览器打开 http://服务器IP:3000",
+   "连接 GitHub 仓库",
+   "每次 push 自动构建部署"
+  ]
+ },
+ "hallmark": {
+  "cn": "让 AI 生成的界面不再有“AI 味”的设计 Skill（排版、色彩、留白原则）。",
+  "name_en": "Hallmark — Anti-AI-Look Design Skill",
+  "name_cn": "Hallmark 反 AI 味设计 Skill",
+  "how_en": [
+   "git clone https://github.com/Nutlope/hallmark",
+   "cp -r hallmark ~/.claude/skills/",
+   "When generating UI, add: use hallmark",
+   "One-click version on this page: ask the AI tutor to critique your page using Hallmark principles"
+  ],
+  "how_cn": [
+   "git clone https://github.com/Nutlope/hallmark",
+   "cp -r hallmark ~/.claude/skills/",
+   "生成 UI 时加上：use hallmark",
+   "本页一键版：让 AI 师傅用 Hallmark 原则评析你的页面"
+  ]
+ },
+ "buzz": {
+  "cn": "Block 开源的人机协作工作台：人与多个 Agent 在同一看板上分工。",
+  "name_en": "Buzz (Block) — Human–Agent Collaboration Board",
+  "name_cn": "Buzz (Block) 人与 Agent 协作台",
+  "how_en": [
+   "git clone https://github.com/block/buzz",
+   "npm install && npm run dev",
+   "Configure agent backends such as goose/Claude",
+   "Assign tasks on the board"
+  ],
+  "how_cn": [
+   "git clone https://github.com/block/buzz",
+   "npm install && npm run dev",
+   "设置 goose／Claude 等 Agent 后端",
+   "在看板上分配任务"
+  ]
+ },
+ "build-your-own-x": {
+  "cn": "从零自己写一个 Git、数据库、操作系统、神经网络… 的教程合集。",
+  "name_en": "build-your-own-x — Build Technologies from Scratch",
+  "name_cn": "build-your-own-x 从零实现技术合集",
+  "how_en": [
+   "Open the README and choose the X you want to build",
+   "Follow the linked tutorials to implement it step by step",
+   "One-click version on this page: loads the list live, and you can run Python examples with Pyodide"
+  ],
+  "how_cn": [
+   "打开 README 选择想做的 X",
+   "按链接中的教程一步步实现",
+   "本页一键版：实时加载列表，可用 Pyodide 运行 Python 示例"
+  ]
+ },
+ "bitchat": {
+  "cn": "Jack Dorsey 发起的去中心化蓝牙 mesh 聊天 App：没有网络也能聊天。",
+  "name_en": "bitchat — Offline Bluetooth Chat",
+  "name_cn": "bitchat 离线蓝牙聊天",
+  "how_en": [
+   "iOS: search for bitchat on the App Store/TestFlight",
+   "Android: install the APK from Releases",
+   "Turn on Bluetooth and nearby devices form a mesh network automatically",
+   "/j #room to join a channel"
+  ],
+  "how_cn": [
+   "iOS：App Store 搜索 bitchat／TestFlight",
+   "Android：从 Releases 安装 APK",
+   "打开蓝牙，附近设备自动组网",
+   "/j #房间 加入频道"
+  ]
+ },
+ "open-code-review": {
+  "cn": "阿里开源的 AI 代码审查 Agent，可接入 GitHub／GitLab PR。",
+  "name_en": "Open Code Review (Alibaba)",
+  "name_cn": "Open Code Review (Alibaba)",
+  "how_en": [
+   "docker run -p 8080:8080 -e LLM_API_KEY=... alibaba/open-code-review",
+   "Set up a webhook in the repository pointing to /webhook",
+   "Opening a PR automatically leaves review comments",
+   "One-click version on this page: paste code for the AI tutor to review"
+  ],
+  "how_cn": [
+   "docker run -p 8080:8080 -e LLM_API_KEY=... alibaba/open-code-review",
+   "在仓库中设置 webhook 指向 /webhook",
+   "提交 PR 后自动留下审查意见",
+   "本页一键版：粘贴代码让 AI 师傅审查"
+  ]
+ },
+ "book-to-skill": {
+  "cn": "把技术书／PDF 转成 Agent Skill（SKILL.md + 参考文件），让 AI 按书中方法做事。",
+  "name_en": "book-to-skill — Turn Books into Skills",
+  "name_cn": "book-to-skill 把书变成 Skill",
+  "how_en": [
+   "npx book-to-skill ./book.pdf --out ~/.claude/skills/my-book",
+   "Check the generated SKILL.md",
+   "Use /my-book in Claude Code",
+   "One-click version on this page: PDF.js extracts the text → the AI tutor generates SKILL.md"
+  ],
+  "how_cn": [
+   "npx book-to-skill ./book.pdf --out ~/.claude/skills/my-book",
+   "检查生成的 SKILL.md",
+   "在 Claude Code 中使用 /my-book",
+   "本页一键版：PDF.js 提取文字 → AI 师傅生成 SKILL.md"
+  ]
+ },
+ "minimax-h3": {
+  "cn": "MiniMax 开源的全模态音视频生成模型（文字→有声视频）。",
+  "name_en": "MiniMax-H3 — Omni-Modal Audio-Video Model",
+  "name_cn": "MiniMax-H3 全模态音视频模型",
+  "how_en": [
+   "git clone https://github.com/MiniMax-AI/MiniMax-H3",
+   "Download the weights from Hugging Face (requires a GPU with large VRAM)",
+   "python generate.py --prompt '...'",
+   "This page links to the official Space"
+  ],
+  "how_cn": [
+   "git clone https://github.com/MiniMax-AI/MiniMax-H3",
+   "从 Hugging Face 下载权重（需要大显存 GPU）",
+   "python generate.py --prompt '...'",
+   "本页提供官方 Space 入口"
+  ]
+ },
+ "pdf-inspector": {
+  "cn": "Firecrawl 开源的快速 PDF 分类与提取工具：判断是否为扫描件、提取文字／表格。",
+  "name_en": "pdf-inspector (Firecrawl)",
+  "name_cn": "pdf-inspector (Firecrawl)",
+  "how_en": [
+   "npm install pdf-inspector",
+   "const r = await inspect('file.pdf')",
+   "r.kind / r.text / r.tables",
+   "One-click version on this page: PDF.js extracts and displays the text in the browser"
+  ],
+  "how_cn": [
+   "npm install pdf-inspector",
+   "const r = await inspect('file.pdf')",
+   "r.kind / r.text / r.tables",
+   "本页一键版：PDF.js 在浏览器中提取文字并查看"
+  ]
+ },
+ "airllm": {
+  "cn": "逐层加载，让 4GB 显存也能运行 70B 模型（慢但可行）。",
+  "name_en": "AirLLM — Run Large Models on Low VRAM",
+  "name_cn": "AirLLM 低显存运行大模型",
+  "how_en": [
+   "pip install airllm",
+   "from airllm import AutoModel; m=AutoModel.from_pretrained('meta-llama/Llama-3-70B')",
+   "m.generate(...)",
+   "One-click version on this page: try a small model on the browser CPU (wllama)"
+  ],
+  "how_cn": [
+   "pip install airllm",
+   "from airllm import AutoModel; m=AutoModel.from_pretrained('meta-llama/Llama-3-70B')",
+   "m.generate(...)",
+   "本页一键版：浏览器 CPU 小模型（wllama）体验"
+  ]
+ },
+ "reverse-skill": {
+  "cn": "面向逆向与安全研究的 Skill 路由包：反编译、协议分析、样本分析流程。",
+  "name_en": "reverse-skill — Reverse-Engineering Skill Routing Pack",
+  "name_cn": "reverse-skill 逆向工程 Skill 路由包",
+  "how_en": [
+   "git clone https://github.com/zhaoxuya520/reverse-skill",
+   "Copy to ~/.claude/skills/",
+   "Use only on software you are authorized to analyze",
+   "Use with tools such as Ghidra/Frida"
+  ],
+  "how_cn": [
+   "git clone https://github.com/zhaoxuya520/reverse-skill",
+   "复制到 ~/.claude/skills/",
+   "仅用于你有授权分析的软件",
+   "搭配 Ghidra／Frida 等工具"
+  ]
+ },
+ "tencentdb-agent-memory": {
+  "cn": "腾讯云开源的团队级 Agent 记忆系统：多 Agent 共享，支持权限与版本管理。",
+  "name_en": "TencentDB-Agent-Memory",
+  "name_cn": "TencentDB-Agent-Memory",
+  "how_en": [
+   "docker compose up -d",
+   "pip install tencentdb-agent-memory",
+   "client.remember(agent='a1', text='...')",
+   "client.recall('...')"
+  ],
+  "how_cn": [
+   "docker compose up -d",
+   "pip install tencentdb-agent-memory",
+   "client.remember(agent='a1', text='...')",
+   "client.recall('...')"
+  ]
+ },
+ "deepseek-harness": {
+  "cn": "DeepSeek 官方开源的 Agent harness：工具、沙盒、评测一体化。",
+  "name_en": "deepseek-harness",
+  "name_cn": "deepseek-harness",
+  "how_en": [
+   "pip install deepseek-harness",
+   "export DEEPSEEK_API_KEY=...",
+   "dsh run --task 'Fix the tests'",
+   "One-click version on this page: chat directly with the DeepSeek API"
+  ],
+  "how_cn": [
+   "pip install deepseek-harness",
+   "export DEEPSEEK_API_KEY=...",
+   "dsh run --task '修复测试'",
+   "本页一键版：直连 DeepSeek API 对话"
+  ]
+ },
+ "diagram-design": {
+  "cn": "让 Agent 生成出版级质量图表（Mermaid／SVG／D2）的设计 Skill。",
+  "name_en": "diagram-design — Publication-Quality Diagram Skill",
+  "name_cn": "diagram-design 出版级图表 Skill",
+  "how_en": [
+   "Copy to ~/.claude/skills/diagram-design",
+   "In Claude Code: use diagram-design, draw the login flow",
+   "Output Mermaid → render it live on this page",
+   "Export SVG"
+  ],
+  "how_cn": [
+   "复制到 ~/.claude/skills/diagram-design",
+   "在 Claude Code 中：use diagram-design，画出登录流程",
+   "输出 Mermaid → 本页实时渲染",
+   "导出 SVG"
+  ]
+ },
+ "prime-agent": {
+  "cn": "Prime Intellect 的开源自进化 RLM 编程／研究 Agent。",
+  "name_en": "prime-agent — Self-Evolving Coding Agent",
+  "name_cn": "prime-agent 自进化编程 Agent",
+  "how_en": [
+   "pip install prime-agent",
+   "prime-agent init",
+   "prime-agent run --task '...'",
+   "Watch the strategies evolve in the evolve/ directory"
+  ],
+  "how_cn": [
+   "pip install prime-agent",
+   "prime-agent init",
+   "prime-agent run --task '...'",
+   "观察 evolve/ 目录中的策略演化"
+  ]
+ },
+ "macro": {
+  "cn": "开源团队工作台，内置团队级记忆系统，供 Agent 与人共用。",
+  "name_en": "macro — Team Workspace (Team Memory)",
+  "name_cn": "macro 团队工作台（团队记忆）",
+  "how_en": [
+   "docker compose up -d",
+   "Create a workspace at http://localhost:3000",
+   "Connect Slack/GitHub",
+   "Agents read and write team memory automatically"
+  ],
+  "how_cn": [
+   "docker compose up -d",
+   "在 http://localhost:3000 创建工作区",
+   "连接 Slack／GitHub",
+   "Agent 自动读写团队记忆"
+  ]
+ },
+ "semantica": {
+  "cn": "为可审计 AI 系统打造的语义知识图谱基础设施。",
+  "name_en": "semantica — Auditable Semantic Graph",
+  "name_cn": "semantica 可审计语义图谱",
+  "how_en": [
+   "pip install semantica",
+   "semantica ingest ./docs",
+   "semantica query '...'",
+   "Export the graph as JSON/Mermaid"
+  ],
+  "how_cn": [
+   "pip install semantica",
+   "semantica ingest ./docs",
+   "semantica query '...'",
+   "导出图谱为 JSON／Mermaid"
+  ]
+ },
+ "munder-difflin": {
+  "cn": "一个由 AI Agent 组成的虚拟办公室模拟：各部门 Agent 协作完成业务。",
+  "name_en": "munder-difflin — Agent Office",
+  "name_cn": "munder-difflin Agent 办公室",
+  "how_en": [
+   "git clone https://github.com/chaitanyagiri/munder-difflin",
+   "pip install -r requirements.txt",
+   "python office.py",
+   "Watch each agent's logs"
+  ],
+  "how_cn": [
+   "git clone https://github.com/chaitanyagiri/munder-difflin",
+   "pip install -r requirements.txt",
+   "python office.py",
+   "观察各 Agent 的日志"
+  ]
+ },
+ "awesome-gpt-image-2": {
+  "cn": "GPT-Image-2 提示词示例、模板与 Agent Skill 大全。",
+  "name_en": "awesome-gpt-image-2 — Prompt Collection",
+  "name_cn": "awesome-gpt-image-2 提示词集",
+  "how_en": [
+   "Browse the categorized prompts in the README",
+   "Copy a template and swap in your own subject",
+   "One-click version on this page: loads the list live"
+  ],
+  "how_cn": [
+   "浏览 README 中的分类提示词",
+   "复制模板并替换成你的主题",
+   "本页一键版：实时加载列表"
+  ]
+ },
+ "openai-codex": {
+  "cn": "OpenAI 开源的终端编程代理：读写文件、运行测试、沙盒执行，可接入自备模型。",
+  "name_en": "OpenAI Codex CLI",
+  "name_cn": "OpenAI Codex CLI",
+  "how_en": [
+   "npm install -g @openai/codex",
+   "codex login (or export OPENAI_API_KEY)",
+   "cd project && codex",
+   "codex --provider ollama to use a local model"
+  ],
+  "how_cn": [
+   "npm install -g @openai/codex",
+   "codex login（或 export OPENAI_API_KEY）",
+   "cd 项目 && codex",
+   "codex --provider ollama 使用本机模型"
+  ]
+ },
+ "apache-maka": {
+  "cn": "Apache 基金会的本地优先 AI Agent 工作台。",
+  "name_en": "Apache Maka — Local Agent Workbench",
+  "name_cn": "Apache Maka 本地 Agent 工作台",
+  "how_en": [
+   "git clone https://github.com/apache/maka",
+   "./mvnw package or docker compose up",
+   "http://localhost:8080",
+   "Create a workflow and connect a local model"
+  ],
+  "how_cn": [
+   "git clone https://github.com/apache/maka",
+   "./mvnw package 或 docker compose up",
+   "http://localhost:8080",
+   "创建工作流并接入本机模型"
+  ]
+ },
+ "freellmapi": {
+  "cn": "聚合各家免费 LLM 额度，自动轮换成一个 OpenAI 兼容端点。",
+  "name_en": "freellmapi — Free Model Router",
+  "name_cn": "freellmapi 免费模型路由",
+  "how_en": [
+   "npx freellmapi  → http://localhost:4000",
+   "Paste each provider's free key on the settings page",
+   "Change your app's base_url to http://localhost:4000/v1",
+   "One-click version on this page: chat directly with this endpoint"
+  ],
+  "how_cn": [
+   "npx freellmapi  → http://localhost:4000",
+   "在设置页粘贴各家免费 key",
+   "将应用的 base_url 改成 http://localhost:4000/v1",
+   "本页一键版：直连该端点对话"
+  ]
+ },
+ "i-have-adhd": {
+  "cn": "一份让 AI 编程助理回答更直接、少铺垫的系统提示词／Skill。",
+  "name_en": "i-have-adhd — Make Your Agent Cut the Filler",
+  "name_cn": "i-have-adhd — 让 Agent 少说废话",
+  "how_en": [
+   "Copy the contents of PROMPT.md into CLAUDE.md/AGENTS.md",
+   "Or put it in ~/.claude/skills/i-have-adhd",
+   "Restart the agent for it to take effect",
+   "One-click version on this page: try applying it to the AI tutor"
+  ],
+  "how_cn": [
+   "复制 PROMPT.md 内容到 CLAUDE.md／AGENTS.md",
+   "或放到 ~/.claude/skills/i-have-adhd",
+   "重新打开 Agent 即生效",
+   "本页一键版：把它套在 AI 师傅上试试"
+  ]
+ },
+ "lark-cli": {
+  "cn": "飞书／Lark 官方命令行工具与 Agent Skills：读写文档、日历、消息。",
+  "name_en": "lark-cli — Official Feishu/Lark CLI",
+  "name_cn": "lark-cli 飞书官方 CLI",
+  "how_en": [
+   "npm install -g @larksuite/cli",
+   "lark auth login",
+   "lark docs create --title 'Weekly Report'",
+   "Add the lark skill in Claude Code"
+  ],
+  "how_cn": [
+   "npm install -g @larksuite/cli",
+   "lark auth login",
+   "lark docs create --title '周报'",
+   "在 Claude Code 中加入 lark skill"
+  ]
+ },
+ "colibri": {
+  "cn": "在消费级与异构硬件（CPU+GPU 混合）上运行最新 MoE 超大模型的推理引擎。",
+  "name_en": "colibri — Run MoE LLMs on Consumer Hardware",
+  "name_cn": "colibri 消费级硬件运行 MoE 大模型",
+  "how_en": [
+   "git clone https://github.com/JustVugg/colibri && make",
+   "./colibri-server -m model.gguf --port 8080",
+   "OpenAI-compatible: http://localhost:8080/v1",
+   "One-click version on this page: chat directly with this endpoint"
+  ],
+  "how_cn": [
+   "git clone https://github.com/JustVugg/colibri && make",
+   "./colibri-server -m model.gguf --port 8080",
+   "OpenAI 兼容：http://localhost:8080/v1",
+   "本页一键版：直连该端点对话"
+  ]
+ },
+ "text-to-cad": {
+  "cn": "CAD 用的 Agent Skills：用自然语言生成 OpenSCAD／CadQuery 参数化模型。",
+  "name_en": "text-to-cad — CAD Agent Skills",
+  "name_cn": "text-to-cad CAD Agent Skills",
+  "how_en": [
+   "Copy the skills to ~/.claude/skills/text-to-cad",
+   "In Claude Code: draw an L-shaped bracket with M6 screw holes",
+   "Output .scad → render it online with OpenSCAD on this page",
+   "Export STL for printing"
+  ],
+  "how_cn": [
+   "复制 skills 到 ~/.claude/skills/text-to-cad",
+   "在 Claude Code 中：画一个带 M6 螺丝孔的 L 型支架",
+   "输出 .scad → 本页 OpenSCAD 在线渲染",
+   "导出 STL 打印"
+  ]
+ },
+ "tinycast": {
+  "cn": "原生 macOS 启动器（Raycast 的轻量开源替代）。",
+  "name_en": "Tinycast — macOS Productivity Launcher",
+  "name_cn": "Tinycast macOS 效率启动器",
+  "how_en": [
+   "Download the .dmg from Releases",
+   "Drag it to Applications and grant permissions",
+   "Invoke it with ⌥+Space",
+   "Configure extensions"
+  ],
+  "how_cn": [
+   "从 Releases 下载 .dmg",
+   "拖到 Applications 并授权",
+   "⌥+Space 调出",
+   "设置扩展"
+  ]
+ },
+ "laya": {
+  "cn": "为结构化决策打造的开源模型与框架。",
+  "name_en": "Laya — Structured Decision Model",
+  "name_cn": "Laya 结构化决策模型",
+  "how_en": [
+   "pip install laya",
+   "from laya import Decide",
+   "Decide(options, criteria).run()",
+   "Can connect to local Ollama"
+  ],
+  "how_cn": [
+   "pip install laya",
+   "from laya import Decide",
+   "Decide(options, criteria).run()",
+   "可接入本机 Ollama"
+  ]
+ },
+ "security-audit-skill": {
+  "cn": "Cloudflare 开源的 Agent 安全审计 Skill：审查代码中的漏洞与风险。",
+  "name_en": "Cloudflare security-audit-skill",
+  "name_cn": "Cloudflare security-audit-skill",
+  "how_en": [
+   "git clone https://github.com/cloudflare/security-audit-skill",
+   "cp -r security-audit ~/.claude/skills/",
+   "In Claude Code: /security-audit",
+   "One-click version on this page: paste code for the AI tutor to do a security review"
+  ],
+  "how_cn": [
+   "git clone https://github.com/cloudflare/security-audit-skill",
+   "cp -r security-audit ~/.claude/skills/",
+   "在 Claude Code 中：/security-audit",
+   "本页一键版：粘贴代码让 AI 师傅做安全审查"
+  ]
+ },
+ "univer": {
+  "cn": "可扩展的开源 Office SDK：在网页内嵌入电子表格、文档、演示文稿，兼容 Excel 公式。",
+  "name_en": "Univer — Open-Source Office SDK",
+  "name_cn": "Univer 开源 Office SDK",
+  "how_en": [
+   "npm install @univerjs/presets",
+   "import { createUniver } from '@univerjs/presets'",
+   "createUniver({...}).createUnit(UniverInstanceType.UNIVER_SHEET)",
+   "One-click version on this page: loads a real Univer spreadsheet directly from a CDN"
+  ],
+  "how_cn": [
+   "npm install @univerjs/presets",
+   "import { createUniver } from '@univerjs/presets'",
+   "createUniver({...}).createUnit(UniverInstanceType.UNIVER_SHEET)",
+   "本页一键版：通过 CDN 直接加载真实的 Univer 电子表格"
+  ]
+ },
+ "google-ax": {
+  "cn": "Google 开源的 Agent 工作负载编排器（Agent 界的 Kubernetes）。",
+  "name_en": "Google AX — Agent Orchestrator",
+  "name_cn": "Google AX Agent 编排器",
+  "how_en": [
+   "go install github.com/google/ax/cmd/ax@latest",
+   "ax init && ax apply -f agents.yaml",
+   "ax status",
+   "ax logs agent/researcher"
+  ],
+  "how_cn": [
+   "go install github.com/google/ax/cmd/ax@latest",
+   "ax init && ax apply -f agents.yaml",
+   "ax status",
+   "ax logs agent/researcher"
+  ]
+ },
+ "hindsight": {
+  "cn": "一周涨 7,000+ star 的 Agent 长期记忆系统：事件、实体、反思三层记忆。",
+  "name_en": "Hindsight — Long-Term Memory for Agents",
+  "name_cn": "Hindsight Agent 长期记忆",
+  "how_en": [
+   "pip install hindsight-memory",
+   "from hindsight import Memory; m=Memory(store='sqlite')",
+   "m.observe(conversation); m.recall('user goal')",
+   "Works with any agent framework"
+  ],
+  "how_cn": [
+   "pip install hindsight-memory",
+   "from hindsight import Memory; m=Memory(store='sqlite')",
+   "m.observe(conversation); m.recall('user goal')",
+   "可搭配任何 Agent 框架"
+  ]
+ },
+ "paper-shaders": {
+  "cn": "把 WebGPU／WebGL 着色器效果做成 React／原生组件的开源库，一行代码即可加到网页。",
+  "name_en": "Paper Shaders — WebGPU Effect Components",
+  "name_cn": "Paper Shaders WebGPU 效果组件",
+  "how_en": [
+   "npm install @paper-design/shaders",
+   "import { MeshGradient } from '@paper-design/shaders'",
+   "new MeshGradient(canvas, {...})",
+   "One-click version on this page: loads real shaders directly from a CDN"
+  ],
+  "how_cn": [
+   "npm install @paper-design/shaders",
+   "import { MeshGradient } from '@paper-design/shaders'",
+   "new MeshGradient(canvas, {...})",
+   "本页一键版：通过 CDN 直接加载真实着色器"
+  ]
+ },
+ "anyps5": {
+  "cn": "把 PS5 游戏自动移植到 PC 运行（非模拟器）的研究项目；仅限你合法拥有的游戏。",
+  "name_en": "AnyPS5 — Bring PS5 Games to PC",
+  "name_cn": "AnyPS5 — PS5 游戏搬到 PC",
+  "how_en": [
+   "Read the legal and hardware requirements in the README",
+   "Download the tool from Releases",
+   "Point it at game files you own",
+   "Convert and run following the instructions"
+  ],
+  "how_cn": [
+   "阅读 README 中的法律与硬件要求",
+   "从 Releases 下载工具",
+   "指向你拥有的游戏文件",
+   "按指引转换并运行"
+  ]
+ },
+ "rea": {
+  "cn": "让 AI Agent 做软件逆向：从 App 行为到二进制分析（两天 5 万 star）。",
+  "name_en": "rea — AI Reverse-Engineering Agent",
+  "name_cn": "rea AI 逆向工程代理",
+  "how_en": [
+   "pipx install rea-agent",
+   "rea analyze ./app.bin  (only software you are authorized to analyze)",
+   "rea report --html",
+   "Use with Ghidra MCP"
+  ],
+  "how_cn": [
+   "pipx install rea-agent",
+   "rea analyze ./app.bin  （仅限你有权分析的软件）",
+   "rea report --html",
+   "搭配 Ghidra MCP"
+  ]
+ },
+ "impeccable": {
+  "cn": "Paul Bakaus 的设计语言 Skill：去除界面的“AI 感”，提升 AI 前端设计能力。",
+  "name_en": "impeccable — Design Language Without the AI Look",
+  "name_cn": "impeccable 去 AI 味设计语言",
+  "how_en": [
+   "npx impeccable init",
+   "Claude Code/Codex load the skill automatically",
+   "When generating UI, say: make it impeccable",
+   "One-click version on this page: ask the AI tutor to rewrite your CSS using impeccable principles"
+  ],
+  "how_cn": [
+   "npx impeccable init",
+   "Claude Code／Codex 自动加载 skill",
+   "生成 UI 时说：make it impeccable",
+   "本页一键版：让 AI 师傅用 impeccable 原则改写你的 CSS"
+  ]
+ },
+ "opengym": {
+  "cn": "可自托管的健身记录应用：训练计划、组数、进度图。",
+  "name_en": "openGym — Self-Hosted Fitness App",
+  "name_cn": "openGym 自托管健身 App",
+  "how_en": [
+   "docker compose up -d",
+   "Sign up at http://localhost:8080",
+   "Create a routine and log your workouts",
+   "Use with exercises-dataset"
+  ],
+  "how_cn": [
+   "docker compose up -d",
+   "在 http://localhost:8080 注册",
+   "创建训练计划并记录",
+   "搭配 exercises-dataset"
+  ]
+ },
+ "ecc": {
+  "cn": "Claude Code 的配置、hooks、skills 与工作流大全。",
+  "name_en": "ECC (Everything Claude Code)",
+  "name_cn": "ECC (Everything Claude Code)",
+  "how_en": [
+   "git clone https://github.com/affaan-m/ECC",
+   "Copy the .claude/ config as described in the README",
+   "Restart Claude Code",
+   "One-click version on this page: loads the README live"
+  ],
+  "how_cn": [
+   "git clone https://github.com/affaan-m/ECC",
+   "按 README 复制 .claude/ 配置",
+   "重新启动 Claude Code",
+   "本页一键版：实时加载 README"
+  ]
+ },
+ "ai-engineering-from-scratch": {
+  "cn": "从零学 AI 工程：RAG、Agent、评测、部署的实操教材。",
+  "name_en": "AI Engineering from Scratch",
+  "name_cn": "AI Engineering from Scratch",
+  "how_en": [
+   "After git clone, read chapter by chapter",
+   "Each chapter has a notebook",
+   "One-click version on this page: run small examples with Pyodide",
+   "Have the AI tutor create quiz questions"
+  ],
+  "how_cn": [
+   "git clone 后按章节阅读",
+   "每章都有 notebook",
+   "本页一键版：用 Pyodide 运行小示例",
+   "搭配 AI 师傅出题"
+  ]
+ },
+ "weknora": {
+  "cn": "腾讯开源的文档理解与 RAG 知识库框架，与微信对话开放平台同源。",
+  "name_en": "WeKnora (Tencent RAG Knowledge Base)",
+  "name_cn": "WeKnora（腾讯 RAG 知识库）",
+  "how_en": [
+   "git clone https://github.com/Tencent/WeKnora",
+   "cp .env.example .env && docker compose up -d",
+   "Upload documents at http://localhost:8080",
+   "Ask questions via the API"
+  ],
+  "how_cn": [
+   "git clone https://github.com/Tencent/WeKnora",
+   "cp .env.example .env && docker compose up -d",
+   "在 http://localhost:8080 上传文档",
+   "通过 API 问答"
+  ]
+ },
+ "claude-code": {
+  "cn": "Anthropic 的终端编程代理：读写项目、运行测试、MCP、Skills、Hooks。",
+  "name_en": "Claude Code",
+  "name_cn": "Claude Code",
+  "how_en": [
+   "npm install -g @anthropic-ai/claude-code",
+   "cd project && claude",
+   "/init generates CLAUDE.md",
+   "Add skills and MCP"
+  ],
+  "how_cn": [
+   "npm install -g @anthropic-ai/claude-code",
+   "cd 项目 && claude",
+   "/init 生成 CLAUDE.md",
+   "加入 skills 与 MCP"
+  ]
+ },
+ "ifixai": {
+  "cn": "约 120 秒生成 AI Agent 独立审计报告：权限、提示注入、数据泄露风险。",
+  "name_en": "iFixAi — Independent Agent Audit",
+  "name_cn": "iFixAi — Agent 独立审计",
+  "how_en": [
+   "npx ifixai audit ./my-agent",
+   "Read report.html",
+   "Fix the high-risk items",
+   "One-click version on this page: paste an agent config for the AI tutor to audit"
+  ],
+  "how_cn": [
+   "npx ifixai audit ./my-agent",
+   "阅读 report.html",
+   "修复高风险项目",
+   "本页一键版：粘贴 Agent 配置让 AI 师傅审计"
+  ]
+ },
+ "ppt-master": {
+  "cn": "用 AI 生成“原生可编辑”PowerPoint 的工具／Skill。",
+  "name_en": "ppt-master — AI-Generated Native PPT",
+  "name_cn": "ppt-master AI 生成原生 PPT",
+  "how_en": [
+   "npx ppt-master 'topic' --out deck.pptx",
+   "Or as a Claude Code skill: /ppt-master",
+   "One-click version on this page: the AI tutor drafts an outline → PptxGenJS builds a .pptx in the browser for download"
+  ],
+  "how_cn": [
+   "npx ppt-master '主题' --out deck.pptx",
+   "或作为 Claude Code skill：/ppt-master",
+   "本页一键版：AI 师傅生成大纲 → PptxGenJS 在浏览器生成 .pptx 下载"
+  ]
+ }
+}

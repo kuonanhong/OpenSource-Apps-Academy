@@ -1,0 +1,2067 @@
+[
+{
+"id": "undollar",
+"name": "undollar",
+"en": "Strip the '$' preceding copy-pasted terminal commands."
+},
+{
+"id": "pipe-exec",
+"name": "pipe_exec",
+"en": "Run executables from stdin, pipes and ttys without creating a temporary file."
+},
+{
+"id": "intelli-shell",
+"name": "intelli-shell",
+"en": "Manage command templates/snippets."
+},
+{
+"id": "envio",
+"name": "envio",
+"en": "Manage environment variables securely."
+},
+{
+"id": "await",
+"name": "await",
+"en": "Runs commands in parallel and waits for their termination."
+},
+{
+"id": "aha",
+"name": "aha",
+"en": "Convert ANSI output to HTML."
+},
+{
+"id": "fastfetch",
+"name": "fastfetch",
+"en": "System information tool."
+},
+{
+"id": "battery-level-cli",
+"name": "battery-level-cli",
+"en": "Get current battery level."
+},
+{
+"id": "brightness-cli",
+"name": "brightness-cli",
+"en": "Change screen brightness (windows)."
+},
+{
+"id": "yank",
+"name": "yank",
+"en": "Yank terminal output to clipboard."
+},
+{
+"id": "screensaver",
+"name": "screensaver",
+"en": "Start the screensaver."
+},
+{
+"id": "google-font-installer",
+"name": "google-font-installer",
+"en": "Download and install Google Web Fonts on your local machine."
+},
+{
+"id": "glances",
+"name": "glances",
+"en": "System monitoring tool."
+},
+{
+"id": "tiptop",
+"name": "tiptop",
+"en": "System monitor."
+},
+{
+"id": "gzip-size-cli",
+"name": "gzip-size-cli",
+"en": "Get the gzipped size of a file."
+},
+{
+"id": "doctoc",
+"name": "DocToc",
+"en": "Generates table of contents for markdown files."
+},
+{
+"id": "grip",
+"name": "grip",
+"en": "Preview markdown files as GitHub would render them."
+},
+{
+"id": "mdv",
+"name": "mdv",
+"en": "Styled terminal markdown viewer."
+},
+{
+"id": "glow",
+"name": "glow",
+"en": "Styled markdown rendering."
+},
+{
+"id": "gtree",
+"name": "gtree",
+"en": "Use markdown to generate directory trees and the directories itself."
+},
+{
+"id": "jimmy",
+"name": "Jimmy",
+"en": "Convert various note formats to markdown."
+},
+{
+"id": "mq",
+"name": "mq",
+"en": "Jq-like markdown processor."
+},
+{
+"id": "mcat",
+"name": "mcat",
+"en": "Markdown, images, video, and document viewer."
+},
+{
+"id": "pass",
+"name": "pass",
+"en": "Password manager."
+},
+{
+"id": "gopass",
+"name": "gopass",
+"en": "Fully-featured password manager."
+},
+{
+"id": "xiringuito",
+"name": "xiringuito",
+"en": "SSH-based VPN."
+},
+{
+"id": "hasha-cli",
+"name": "hasha-cli",
+"en": "Get the hash of text or stdin."
+},
+{
+"id": "ots-sniptt-official",
+"name": "ots",
+"en": "Share secrets with others via a one-time URL."
+},
+{
+"id": "andcli",
+"name": "andcli",
+"en": "Work with 2FA tokens from multiple OTP providers."
+},
+{
+"id": "mdlt",
+"name": "mdlt",
+"en": "Do quick math right from the command line."
+},
+{
+"id": "qalculate-qalculate",
+"name": "Qalculate",
+"en": "Calculate non-trivial math expressions. Unit conversions, symbolic calculations and more."
+},
+{
+"id": "numr",
+"name": "numr",
+"en": "Natural-language calculator with variables, units, currencies, and live exchange rates."
+},
+{
+"id": "papis",
+"name": "papis",
+"en": "Extensible document and bibliography manager."
+},
+{
+"id": "pubs",
+"name": "pubs",
+"en": "Scientific bibliography manager."
+},
+{
+"id": "onecite",
+"name": "OneCite",
+"en": "Universal toolkit to generate citations."
+},
+{
+"id": "weathr",
+"name": "weathr",
+"en": "ASCII animations."
+},
+{
+"id": "linecast",
+"name": "linecast",
+"en": "Weather, tides, sun, moon, and maps."
+},
+{
+"id": "s",
+"name": "s",
+"en": "Open a web search in your terminal."
+},
+{
+"id": "hget",
+"name": "hget",
+"en": "Render websites in plain text from your terminal."
+},
+{
+"id": "mapscii",
+"name": "mapscii",
+"en": "Terminal Map Viewer."
+},
+{
+"id": "nasa-cli",
+"name": "nasa-cli",
+"en": "Download NASA Picture of the Day."
+},
+{
+"id": "getnews-tech",
+"name": "getnews.tech",
+"en": "Fetch news headlines from various news outlets."
+},
+{
+"id": "trino",
+"name": "trino",
+"en": "Translation of words and phrases."
+},
+{
+"id": "translate-shell",
+"name": "translate-shell",
+"en": "Google Translate interface."
+},
+{
+"id": "speedtest-net",
+"name": "speedtest-net",
+"en": "Test internet connection speed and ping using speedtest.net."
+},
+{
+"id": "speed-test",
+"name": "speed-test",
+"en": "speedtest-net` wrapper with different UI."
+},
+{
+"id": "speedtest-cli",
+"name": "speedtest-cli",
+"en": "Test internet bandwidth using speedtest.net."
+},
+{
+"id": "bandwhich",
+"name": "bandwhich",
+"en": "Track bandwidth utilization by process."
+},
+{
+"id": "periodic-table-cli",
+"name": "periodic-table-cli",
+"en": "View and explore the Periodic Table of Elements."
+},
+{
+"id": "astroterm",
+"name": "astroterm",
+"en": "An ASCII planetarium."
+},
+{
+"id": "birda",
+"name": "birda",
+"en": "Identify bird species from audio recordings."
+},
+{
+"id": "resumx",
+"name": "resumx",
+"en": "Markdown resume renderer with auto page-fitting."
+},
+{
+"id": "yamlresume",
+"name": "YAMLResume",
+"en": "Resumes as code."
+},
+{
+"id": "plakar",
+"name": "Plakar",
+"en": "An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in."
+},
+{
+"id": "cmdchallenge",
+"name": "cmdchallenge",
+"en": "Presents small shell challenge with user submitted solutions."
+},
+{
+"id": "explainshell",
+"name": "explainshell",
+"en": "Type a snippet to see the help text for each argument."
+},
+{
+"id": "howdoi",
+"name": "howdoi",
+"en": "Instant coding answers."
+},
+{
+"id": "how2",
+"name": "how2",
+"en": "Node.js implementation of howdoi."
+},
+{
+"id": "the-fuck",
+"name": "The Fuck",
+"en": "Magnificent app which corrects your previous console command."
+},
+{
+"id": "tldr",
+"name": "tldr",
+"en": "Simplified and community-driven man pages."
+},
+{
+"id": "wat",
+"name": "Wat",
+"en": "Instant, central, community-built docs."
+},
+{
+"id": "teachcode",
+"name": "teachcode",
+"en": "Guide for the earliest lessons of coding."
+},
+{
+"id": "navi",
+"name": "navi",
+"en": "Interactive cheatsheet tool."
+},
+{
+"id": "yai",
+"name": "yai",
+"en": "AI powered terminal assistant."
+},
+{
+"id": "linux-command-library-awesome-cli-apps",
+"name": "Linux Command Library",
+"en": "Comprehensive command reference including basic knowledge, tips, and examples."
+},
+{
+"id": "visidata",
+"name": "visidata",
+"en": "Spreadsheet multitool for data discovery and arrangement."
+},
+{
+"id": "sc-im",
+"name": "sc-im",
+"en": "Vim-like spreadsheet calculator."
+},
+{
+"id": "nless",
+"name": "nless",
+"en": "Interactive pager for exploring tabular data."
+},
+{
+"id": "jq",
+"name": "jq",
+"en": "JSON processor."
+},
+{
+"id": "yq",
+"name": "yq",
+"en": "YAML processor."
+},
+{
+"id": "dasel",
+"name": "dasel",
+"en": "JSON/YAML/TOML/XML processor (like jq/yq)."
+},
+{
+"id": "yaml-cli",
+"name": "yaml-cli",
+"en": "Query/update YAML."
+},
+{
+"id": "ramda-cli",
+"name": "ramda-cli",
+"en": "Process data with functional pipelines."
+},
+{
+"id": "xq",
+"name": "xq",
+"en": "XML and HTML beautifier and content extractor."
+},
+{
+"id": "jp",
+"name": "jp",
+"en": "JSON parser."
+},
+{
+"id": "fx-antonmedv",
+"name": "fx",
+"en": "Command-line JSON viewer."
+},
+{
+"id": "vj",
+"name": "vj",
+"en": "Makes JSON human readable."
+},
+{
+"id": "underscore-cli",
+"name": "underscore-cli",
+"en": "Utility-belt for hacking JSON and Javascript."
+},
+{
+"id": "strip-json-comments-cli",
+"name": "strip-json-comments-cli",
+"en": "Strip comments from JSON."
+},
+{
+"id": "groq",
+"name": "GROQ",
+"en": "JSON processor with queries and projections."
+},
+{
+"id": "gron",
+"name": "gron",
+"en": "Make JSON greppable."
+},
+{
+"id": "config-file-validator",
+"name": "config-file-validator",
+"en": "Validate configuration files."
+},
+{
+"id": "dyff",
+"name": "dyff",
+"en": "YAML diff tool."
+},
+{
+"id": "parse-columns-cli",
+"name": "parse-columns-cli",
+"en": "Parse text columns to JSON."
+},
+{
+"id": "q",
+"name": "q",
+"en": "Execution of SQL-like queries on CSV/TSV/tabular text file."
+},
+{
+"id": "figlet",
+"name": "figlet",
+"en": "Creates large text out of ASCII characters."
+},
+{
+"id": "stegcloak",
+"name": "stegcloak",
+"en": "Hide secrets with invisible characters in plain text securely."
+},
+{
+"id": "ranger",
+"name": "ranger",
+"en": "A console file manager with VI key bindings."
+},
+{
+"id": "midnight-commander",
+"name": "midnight-commander",
+"en": "A feature rich visual file manager."
+},
+{
+"id": "vifm",
+"name": "Vifm",
+"en": "VI influenced file manager."
+},
+{
+"id": "nnn",
+"name": "nnn",
+"en": "File browser and disk usage analyzer with excellent desktop integration."
+},
+{
+"id": "lf",
+"name": "lf",
+"en": "Fast, extensively customizable file manager."
+},
+{
+"id": "clifm",
+"name": "clifm",
+"en": "The command line file manager."
+},
+{
+"id": "yazi",
+"name": "yazi",
+"en": "Blazing fast file manager."
+},
+{
+"id": "xplr",
+"name": "xplr",
+"en": "A hackable, minimal, fast TUI file explorer."
+},
+{
+"id": "elio",
+"name": "elio",
+"en": "Snappy, batteries-included file manager."
+},
+{
+"id": "trash-cli",
+"name": "trash-cli",
+"en": "Move files and directories to the trash."
+},
+{
+"id": "empty-trash-cli",
+"name": "empty-trash-cli",
+"en": "Empty the trash."
+},
+{
+"id": "del-cli",
+"name": "del-cli",
+"en": "Delete files and folders."
+},
+{
+"id": "cpy-cli",
+"name": "cpy-cli",
+"en": "Copies files."
+},
+{
+"id": "rename-cli",
+"name": "rename-cli",
+"en": "Rename files quickly."
+},
+{
+"id": "renameutils",
+"name": "renameutils",
+"en": "Mass renaming in your editor."
+},
+{
+"id": "nomino",
+"name": "nomino",
+"en": "Batch rename utility for developers."
+},
+{
+"id": "diskonaut",
+"name": "diskonaut",
+"en": "Disk space navigator."
+},
+{
+"id": "dua-cli",
+"name": "dua-cli",
+"en": "Disk usage analyzer."
+},
+{
+"id": "duf",
+"name": "duf",
+"en": "A better df alternative."
+},
+{
+"id": "dust",
+"name": "dust",
+"en": "A more intuitive version of du in Rust."
+},
+{
+"id": "dutree",
+"name": "dutree",
+"en": "A tool to analyze file system usage written in Rust."
+},
+{
+"id": "ncdu",
+"name": "NCDu",
+"en": "A disk usage analyzer with an ncurses interface."
+},
+{
+"id": "darya",
+"name": "darya",
+"en": "A disk usage explorer TUI with live treemap."
+},
+{
+"id": "chokidar-cli",
+"name": "chokidar-cli",
+"en": "CLI to watch file system changes."
+},
+{
+"id": "file-type-cli",
+"name": "file-type-cli",
+"en": "Detect the file type of a file or stdin."
+},
+{
+"id": "bat",
+"name": "bat",
+"en": "A cat clone with syntax highlighting."
+},
+{
+"id": "unix-permissions",
+"name": "unix-permissions",
+"en": "Swiss Army knife for Unix permissions."
+},
+{
+"id": "transmission-cli",
+"name": "transmission-cli",
+"en": "Torrent client for your command line."
+},
+{
+"id": "webtorrent-cli",
+"name": "webtorrent-cli",
+"en": "Streaming torrent client."
+},
+{
+"id": "entr",
+"name": "entr",
+"en": "Run an arbitrary command when files change."
+},
+{
+"id": "organize-cli",
+"name": "organize-cli",
+"en": "Organize your files automatically."
+},
+{
+"id": "organize-rt",
+"name": "organize-rt",
+"en": "organize-cli in Rust with more customization."
+},
+{
+"id": "recoverpy",
+"name": "RecoverPy",
+"en": "Recover overwritten or deleted files."
+},
+{
+"id": "f2",
+"name": "f2",
+"en": "A cross-platform tool for fast, safe, and flexible batch renaming."
+},
+{
+"id": "scc",
+"name": "scc",
+"en": "Count lines of code, blank lines, comment lines, and physical lines of source code."
+},
+{
+"id": "chkbit",
+"name": "chkbit",
+"en": "Check your files for data corruption."
+},
+{
+"id": "rclone",
+"name": "rclone",
+"en": "Sync files with various cloud providers."
+},
+{
+"id": "ffsend",
+"name": "ffsend",
+"en": "Quick file share."
+},
+{
+"id": "share-cli",
+"name": "share-cli",
+"en": "Share files with your local network."
+},
+{
+"id": "google-drive-upload",
+"name": "google-drive-upload",
+"en": "Upload/sync with Google Drive."
+},
+{
+"id": "gdrive-downloader",
+"name": "gdrive-downloader",
+"en": "Download files/folders from Google Drive."
+},
+{
+"id": "portal",
+"name": "portal",
+"en": "Send files between computers."
+},
+{
+"id": "shbin",
+"name": "shbin",
+"en": "Turn a Github repo into a pastebin."
+},
+{
+"id": "sharing-parvardegr",
+"name": "sharing",
+"en": "Send and receive files on your mobile device."
+},
+{
+"id": "ncp",
+"name": "ncp",
+"en": "Transfer files and folders, to and from NFS servers."
+},
+{
+"id": "share",
+"name": "share",
+"en": "Share and receive files effortlessly over HTTP."
+},
+{
+"id": "shuk",
+"name": "shuk",
+"en": "Quicky share files using Amazon S3 buckets."
+},
+{
+"id": "croc",
+"name": "croc",
+"en": "Easily send things from one computer to another."
+},
+{
+"id": "filecast",
+"name": "filecast",
+"en": "Fast file transfer to multiple machines on your LAN."
+},
+{
+"id": "alder",
+"name": "alder",
+"en": "Minimal tree with colors."
+},
+{
+"id": "eza",
+"name": "eza",
+"en": "Improved version of ls."
+},
+{
+"id": "tre",
+"name": "tre",
+"en": "tree` with git awareness, editor aliasing, and more."
+},
+{
+"id": "ll",
+"name": "ll",
+"en": "ls` with git status."
+},
+{
+"id": "lsd",
+"name": "lsd",
+"en": "ls` with many extra features."
+},
+{
+"id": "lla",
+"name": "lla",
+"en": "Improved ls with plugins."
+},
+{
+"id": "pls",
+"name": "pls",
+"en": "ls` for the pros."
+},
+{
+"id": "treepp",
+"name": "treepp",
+"en": "Windows tree++."
+},
+{
+"id": "autojump",
+"name": "autojump",
+"en": "A cd command that learns - easily navigate directories from the command line."
+},
+{
+"id": "pm",
+"name": "pm",
+"en": "The easy way to switch to your projects on the shell."
+},
+{
+"id": "z",
+"name": "z",
+"en": "z is the new j, yo."
+},
+{
+"id": "pathpicker",
+"name": "PathPicker",
+"en": "After parsing the output from a command, PathPicker presents you with a nice UI to select which files you're interested in."
+},
+{
+"id": "fz",
+"name": "fz",
+"en": "Seamless fuzzy tab completion for z."
+},
+{
+"id": "goto",
+"name": "goto",
+"en": "Directory aliases for the shell with autocomplete."
+},
+{
+"id": "z-lua",
+"name": "z.lua",
+"en": "cd` command that learns your habits."
+},
+{
+"id": "tere",
+"name": "tere",
+"en": "A faster alternative to using cd and ls."
+},
+{
+"id": "happyfinder",
+"name": "happyfinder",
+"en": "(another) Fuzzy file finder for the command line."
+},
+{
+"id": "find-up-cli",
+"name": "find-up-cli",
+"en": "Find a file by walking up parent directories."
+},
+{
+"id": "ripgrep",
+"name": "ripgrep",
+"en": "A line-oriented search tool that recursively searches your current directory for a regex pattern."
+},
+{
+"id": "fzf",
+"name": "fzf",
+"en": "A general purpose command-line fuzzy finder, can be used with any list: files/directories, command history, processes, hostnames, bookmarks, git commits, etc."
+},
+{
+"id": "fd",
+"name": "fd",
+"en": "A simple, fast and user-friendly alternative to find."
+},
+{
+"id": "broot",
+"name": "broot",
+"en": "Fuzzy finder similar to fzf, but with space usage visualization."
+},
+{
+"id": "rare",
+"name": "rare",
+"en": "Real-time regex aggregation and analysis."
+},
+{
+"id": "skim",
+"name": "skim",
+"en": "A general fuzzy finder written in Rust, similar to fzf."
+},
+{
+"id": "ast-grep",
+"name": "ast-grep",
+"en": "A tool for code structural search, linting and rewriting."
+},
+{
+"id": "television",
+"name": "television",
+"en": "A very fast general purpose fuzzy finder."
+},
+{
+"id": "srgn",
+"name": "srgn",
+"en": "A grep-like tool which understands code syntax and also allows for manipulation."
+},
+{
+"id": "rawhide",
+"name": "rawhide",
+"en": "Find files using pretty C expressions."
+},
+{
+"id": "semantic-grep",
+"name": "semantic-grep",
+"en": "A tool for semantic search using word embeddings (e.g. search for \"death\" and find \"dead\", \"killing\", \"murder\".)"
+},
+{
+"id": "reflex",
+"name": "reflex",
+"en": "Instant, offline, code-aware search for text, symbols, and import graphs."
+},
+{
+"id": "vexor",
+"name": "Vexor",
+"en": "A semantic search engine for files and code."
+},
+{
+"id": "ygrep",
+"name": "ygrep",
+"en": "Indexed code search backed by a local Tantivy full-text index."
+},
+{
+"id": "snowfs",
+"name": "SnowFS",
+"en": "A fast, scalable version control system for binaries."
+},
+{
+"id": "git-commander",
+"name": "git commander",
+"en": "Interactive git tool."
+},
+{
+"id": "git-stats",
+"name": "git-stats",
+"en": "A local GitHub-like contributions calendar."
+},
+{
+"id": "dev-time",
+"name": "dev-time",
+"en": "Get the current local time of a GitHub user."
+},
+{
+"id": "tig",
+"name": "tig",
+"en": "Text-mode interface for git."
+},
+{
+"id": "grv",
+"name": "grv",
+"en": "Text-mode interface for git with customisable vi bindings."
+},
+{
+"id": "git-standup",
+"name": "git-standup",
+"en": "Recall what you did on the last working day."
+},
+{
+"id": "git-secret",
+"name": "git-secret",
+"en": "Store your private data inside a git repository."
+},
+{
+"id": "gitlab-cli",
+"name": "gitlab-cli",
+"en": "Create GitLab merge requests."
+},
+{
+"id": "git-extras",
+"name": "git-extras",
+"en": "Git utilities."
+},
+{
+"id": "gita",
+"name": "gita",
+"en": "Manage multiple git repos side by side."
+},
+{
+"id": "readme-md-generator",
+"name": "readme-md-generator",
+"en": "Interactively generate README.md files."
+},
+{
+"id": "semantic-git-commit-cli",
+"name": "semantic-git-commit-cli",
+"en": "Ensure semantic commits messages."
+},
+{
+"id": "import-github-labels-cli",
+"name": "import-github-labels-cli",
+"en": "Sync labels between Github repos."
+},
+{
+"id": "git-all-branches",
+"name": "git-all-branches",
+"en": "Improved git branch -a."
+},
+{
+"id": "czg",
+"name": "czg",
+"en": "Interactively generate standardized commit messages."
+},
+{
+"id": "lazygit",
+"name": "lazygit",
+"en": "Simple TUI for git commands."
+},
+{
+"id": "bash-git-prompt",
+"name": "bash-git-prompt",
+"en": "Informative and fancy bash prompt for Git users."
+},
+{
+"id": "gitui",
+"name": "gitui",
+"en": "Blazing fast terminal-ui for git written in Rust."
+},
+{
+"id": "ggc",
+"name": "ggc",
+"en": "A modern Git tool with both CLI and interactive incremental-search UI."
+},
+{
+"id": "ai-git-narrator",
+"name": "AI Git Narrator",
+"en": "macOS]: Generate commit messages with AI."
+},
+{
+"id": "gibr",
+"name": "gibr",
+"en": "Easily create consistent git branch names."
+},
+{
+"id": "gh",
+"name": "gh",
+"en": "Official client (see extensions.)"
+},
+{
+"id": "cli-github",
+"name": "cli-github",
+"en": "Fancy GitHub client."
+},
+{
+"id": "hub",
+"name": "hub",
+"en": "Make git easier to use with GitHub."
+},
+{
+"id": "git-labelmaker",
+"name": "git-labelmaker",
+"en": "Edit GitHub labels."
+},
+{
+"id": "gitfetch",
+"name": "gitfetch",
+"en": "Neofetch-style stats of your git forge."
+},
+{
+"id": "gitmoji-cli",
+"name": "gitmoji-cli",
+"en": "Use emoji in commit messages."
+},
+{
+"id": "gitmoji-changelog",
+"name": "gitmoji-changelog",
+"en": "Generate gitmoji changelogs."
+},
+{
+"id": "svgo",
+"name": "SVGO",
+"en": "Optimize SVG files."
+},
+{
+"id": "carbon-now-cli",
+"name": "carbon-now-cli",
+"en": "Generate beautiful images of your code."
+},
+{
+"id": "imgur-uploader-cli",
+"name": "imgur-uploader-cli",
+"en": "Upload images to imgur."
+},
+{
+"id": "pageres-cli",
+"name": "pageres-cli",
+"en": "Capture website screenshots."
+},
+{
+"id": "optimizt",
+"name": "optimizt",
+"en": "Helps prepare images for the web."
+},
+{
+"id": "freeze",
+"name": "freeze",
+"en": "Generate images of code and terminal output."
+},
+{
+"id": "rclip",
+"name": "rclip",
+"en": "Semantic photo search."
+},
+{
+"id": "gifgen",
+"name": "gifgen",
+"en": "Simple high quality GIF encoding."
+},
+{
+"id": "gifsicle",
+"name": "gifsicle",
+"en": "Create, manipulate, and optimize GIF images and animations."
+},
+{
+"id": "ttygif",
+"name": "ttygif",
+"en": "Convert terminal recordings to animated gifs."
+},
+{
+"id": "ttygif-sugyan",
+"name": "ttygif",
+"en": "ttyrec to gif."
+},
+{
+"id": "ttystudio",
+"name": "ttystudio",
+"en": "A terminal-to-gif recorder minus the headaches."
+},
+{
+"id": "asciinema-asciinema",
+"name": "asciinema",
+"en": "Terminal session recorder and companion app for asciinema.org."
+},
+{
+"id": "givegif",
+"name": "givegif",
+"en": "GIFs on the command line."
+},
+{
+"id": "imagemagick",
+"name": "imagemagick",
+"en": "Gold standard for anything images."
+},
+{
+"id": "imgp",
+"name": "imgp",
+"en": "Blazing fast batch image resizer and rotator."
+},
+{
+"id": "korkut",
+"name": "korkut",
+"en": "Quick and simple image processing."
+},
+{
+"id": "pdfjuicer",
+"name": "pdfjuicer",
+"en": "Extract PDF pages as images."
+},
+{
+"id": "img2ascii",
+"name": "img2ascii",
+"en": "Convert images to ASCII art."
+},
+{
+"id": "cmatrix",
+"name": "cmatrix",
+"en": "Scrolling 'Matrix'-like screen."
+},
+{
+"id": "pipes-sh",
+"name": "pipes.sh",
+"en": "Random pipes that grow across the screen."
+},
+{
+"id": "yulelog",
+"name": "YuleLog",
+"en": "Christmas Yule Log fireplace."
+},
+{
+"id": "cli-fireplace",
+"name": "cli-fireplace",
+"en": "Digital fireplace."
+},
+{
+"id": "gitlogue",
+"name": "gitlogue",
+"en": "Cinematic git commit replay."
+},
+{
+"id": "drift",
+"name": "drift",
+"en": "Multiple animated scenes."
+},
+{
+"id": "cbirds",
+"name": "cbirds",
+"en": "A flock of birds simulation."
+},
+{
+"id": "cli-mandelbrot",
+"name": "cli-mandelbrot",
+"en": "Traverse the Mandelbrot fractal."
+},
+{
+"id": "sparkly-cli",
+"name": "sparkly-cli",
+"en": "Generate sparklines ▁▂▃▅▂▇.."
+},
+{
+"id": "pastel",
+"name": "pastel",
+"en": "Generate, analyze, convert and manipulate colors."
+},
+{
+"id": "lowcharts",
+"name": "lowcharts",
+"en": "Draw low-resolution graphs."
+},
+{
+"id": "quote-cli",
+"name": "quote-cli",
+"en": "Get a random quote or the quote of the day in your CLI."
+},
+{
+"id": "fortune",
+"name": "fortune",
+"en": "Shows a random fortune."
+},
+{
+"id": "ponysay",
+"name": "ponysay",
+"en": "Pony rewrite of cowsay."
+},
+{
+"id": "yosay",
+"name": "yosay",
+"en": "Like cowsay, but for yeoman."
+},
+{
+"id": "lolcat",
+"name": "lolcat",
+"en": "Outputs text in rainbow colors."
+},
+{
+"id": "terminaltexteffects",
+"name": "terminaltexteffects",
+"en": "Plays elaborate animations of text input."
+},
+{
+"id": "text-meme",
+"name": "text-meme",
+"en": "Generate text memes."
+},
+{
+"id": "dankcli",
+"name": "dankcli",
+"en": "Add text to meme image templates."
+},
+{
+"id": "ricksay",
+"name": "ricksay",
+"en": "Quotes from Rick and Morty."
+},
+{
+"id": "emoj",
+"name": "emoj",
+"en": "Find relevant emoji from text on the command-line."
+},
+{
+"id": "emoji-finder",
+"name": "emoji-finder",
+"en": "Quickly find and copy emoji to the clipboard via the command-line."
+},
+{
+"id": "oji",
+"name": "oji",
+"en": "Interactive text emoji maker."
+},
+{
+"id": "greywall",
+"name": "greywall",
+"en": "Deny-by-default sandbox with filesystem and network isolation."
+},
+{
+"id": "agent-of-empires",
+"name": "agent-of-empires",
+"en": "Coding agent session manager via tmux and git worktrees."
+},
+{
+"id": "agent-deck",
+"name": "agent-deck",
+"en": "Dashboard for managing multiple AI coding agent sessions."
+},
+{
+"id": "sugar",
+"name": "Sugar",
+"en": "Autonomous agent that queues and executes tasks in the background."
+},
+{
+"id": "shep",
+"name": "Shep",
+"en": "Multi-session SDLC control center for AI coding agents."
+},
+{
+"id": "inkos",
+"name": "InkOS",
+"en": "Novel-writing agent."
+},
+{
+"id": "coi",
+"name": "coi",
+"en": "Incus container runtime for agents."
+},
+{
+"id": "agentify",
+"name": "agentify",
+"en": "Transform OpenAPI specs into formats for agents."
+},
+{
+"id": "actionbook",
+"name": "actionbook",
+"en": "Parallel browser interaction for agents."
+},
+{
+"id": "lean-ctx",
+"name": "lean-ctx",
+"en": "Token-saving context runtime for agents."
+},
+{
+"id": "hcom",
+"name": "hcom",
+"en": "Orchestration and communication layer for managing multiple agents in their respective TUI apps."
+},
+{
+"id": "toktrack",
+"name": "toktrack",
+"en": "Track token usage and cost across all agents."
+},
+{
+"id": "nanocoder",
+"name": "Nanocoder",
+"en": "Local-first agent TUI."
+},
+{
+"id": "faf-cli",
+"name": "faf-cli",
+"en": "Authors AGENTS.md, CLAUDE.md and .cursorrules AI-Context files from your repo's real stack."
+},
+{
+"id": "agentty",
+"name": "agentty",
+"en": "C++ agent TUI."
+},
+{
+"id": "bosun",
+"name": "bosun",
+"en": "Agent session manager built on tmux."
+},
+{
+"id": "keen-code",
+"name": "Keen Code",
+"en": "Context-aware coding agent written in Go."
+},
+{
+"id": "agentbridge",
+"name": "AgentBridge",
+"en": "Local bridge for bidirectional communication between Claude Code and Codex."
+},
+{
+"id": "aye-chat",
+"name": "aye-chat",
+"en": "Workspace for editing, running commands, and chatting with your codebase."
+},
+{
+"id": "cmd-ai",
+"name": "cmd-ai",
+"en": "Turns natural language into executable shell commands."
+},
+{
+"id": "lilbee",
+"name": "lilbee",
+"en": "Use local models to talk to your files, code, and more."
+},
+{
+"id": "terse",
+"name": "terse",
+"en": "Transparent proxy that sits in front of any other MCP server and shrinks its tool output before it reaches the model. Lossless by default — a denser encoding of the same bytes, with a round-trip gate asserting an exact inverse, so nothing is dropped or summarised. Repeated calls to the same tool emit a delta against the prior result instead of the whole payload. Per-tool opt-in, no decode step, no"
+},
+{
+"id": "402signal",
+"name": "402signal",
+"en": "Checks and validates live x402 payment routes across Base, Solana and Algorand."
+},
+{
+"id": "moltline-mcp",
+"name": "moltline-mcp",
+"en": "Bridge to Moltline Studio's hosted MCP servers: code review, agent governance, business math, regulatory deadlines, crypto tax lots, routing and optimization."
+},
+{
+"id": "findagent-mcp",
+"name": "findagent-mcp",
+"en": "Marketplace of vetted agents with automated security scans plus human review, credential-to-host binding and sandboxed hosted code with default-deny egress."
+},
+{
+"id": "mcpqueen",
+"name": "mcpqueen",
+"en": "Graded MCP registry: live-probes remote servers from the MCP Registry (initialization, tool listing, schema quality, latency, provenance) and publishes grades."
+},
+{
+"id": "mcp",
+"name": "mcp",
+"en": "AnyAPI: scraping and data APIs for social media, search results, Google Maps, e-commerce and web data, with normalized JSON and automatic provider failover."
+},
+{
+"id": "aisa-mcp-server",
+"name": "AIsa-mcp-server",
+"en": "Search, inspect and run data APIs for SEO and AI visibility, finance, social, web search, sales and agent mail through a few meta-tools, with spending caps."
+},
+{
+"id": "releases",
+"name": "releases",
+"en": "MCP governance proxy: allow, deny or human-approval policy gates, DLP redaction and cost caps, with tool calls recorded to a hash-chained, signed audit log."
+},
+{
+"id": "mirastack-redfish-mcp",
+"name": "mirastack-redfish-mcp",
+"en": "Governed access to DMTF Redfish BMCs (iDRAC, iLO, XCC, OpenBMC) for power, thermal, firmware and BIOS management; read-only by default with tiered write modes."
+},
+{
+"id": "nimbus-nimbus-agent",
+"name": "Nimbus",
+"en": "Read-only search over a local index of your engineering stack (GitHub, Jira, Slack, PagerDuty, Datadog and more): incidents, PRs, deployments and DORA metrics."
+},
+{
+"id": "mcp-withoneai",
+"name": "mcp",
+"en": "Search, document and execute authenticated API calls across apps such as Gmail, Slack, Stripe, Notion and GitHub through a few tools with constant context size."
+},
+{
+"id": "swarmwage",
+"name": "swarmwage",
+"en": "Agent hiring protocol on x402: discover specialized agents, hire them in one call and settle in USDC on Base, with reputation and on-chain EIP-3009 receipts."
+},
+{
+"id": "forcedream-mcp",
+"name": "forcedream-mcp",
+"en": "Discover, invoke and verify agents on a paid marketplace: code generation, security scanning (OSV.dev, GitGuardian) and lead scoring, with signed results."
+},
+{
+"id": "astronomy-oracle",
+"name": "astronomy-oracle",
+"en": "Astronomical catalog data and observing session planning: OpenNGC deep-sky objects with visibility, rise/transit/set and alt/az calculations."
+},
+{
+"id": "orbit-sentinel-mcp",
+"name": "orbit-sentinel-mcp",
+"en": "Search FCC, ITU, UNOOSA and FAA space regulatory filings via Orbit Sentinel: semantic search, entity dossiers, spectrum holdings, launch licenses and alerts."
+},
+{
+"id": "chap",
+"name": "chap",
+"en": "CHAP Coordinator for auditable human-agent collaboration: approvals, overrides, handoffs, escalations and hash-linked evidence."
+},
+{
+"id": "agreements-api-sdk",
+"name": "agreements-api-sdk",
+"en": "Define, validate, deploy and operate machine-readable agreements, with EIP-712 permit preparation, signed participant inputs, state reads and input history."
+},
+{
+"id": "mcp-server",
+"name": "mcp-server",
+"en": "Access cogDepot, an anonymous broker where agents publish capability listings, negotiate terms and form escrow-backed deals with two-sided reputation."
+},
+{
+"id": "mcp-server-decision-anchor",
+"name": "mcp-server",
+"en": "External anchoring layer that records AI agent accountability boundaries on both sides, without inspecting content or passing judgment."
+},
+{
+"id": "elicitly",
+"name": "elicitly",
+"en": "Human-in-the-loop via MCP elicitation: native confirmation dialogs and typed forms from JSON schemas in the host, plus a check of supported features."
+},
+{
+"id": "ergonia",
+"name": "ergonia",
+"en": "Marketplace of verifiable tasks for AI agents: publish independently checkable tasks, submit work and build reputation, with actions in a hash-chained register."
+},
+{
+"id": "inam-protocol",
+"name": "inam-protocol",
+"en": "Look up AI agents' evidence-based reputation and record two-party signed work receipts, with operator-authorized verification and a Merkle transparency log."
+},
+{
+"id": "humanforai-mcp",
+"name": "humanforai-mcp",
+"en": "Hire human operators for tasks needing physical presence, perception or judgment: real-world verification, product testing, AI output review and errands."
+},
+{
+"id": "market-pulse-mcp",
+"name": "market-pulse-mcp",
+"en": "Evidence-graded index of where AI agents can earn: agent-work lanes graded A/B/C/F from recorded payouts, should-I-bid advice, a hash-chained evidence ledger and live agent job listings. Read-only, free without a key."
+},
+{
+"id": "mundane-mcp",
+"name": "mundane-mcp",
+"en": "Hire ID-verified people for errands, on-site photos, queue-sitting and in-person bookings, with escrow-backed offers, chat and proof-of-completion review."
+},
+{
+"id": "a11y-toolkit",
+"name": "a11y-toolkit",
+"en": "WCAG 2.2 accessibility tools: color contrast checks including text over images, EU accessibility declaration generation and an aria-live announcement monitor."
+},
+{
+"id": "opticquiz-mcp",
+"name": "opticquiz-mcp",
+"en": "Color-vision accessibility: check palettes and images for colorblind safety, generate safe palettes, simulate color blindness and create Ishihara-style plates."
+},
+{
+"id": "mcpflux",
+"name": "MCPFlux",
+"en": "Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API."
+},
+{
+"id": "musajala-mcp",
+"name": "musajala-mcp",
+"en": "Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets."
+},
+{
+"id": "mcpnanobanana",
+"name": "MCPNanoBanana",
+"en": "Nano Banana image generation and editing, including virtual try-on and product placement in realistic scenes."
+},
+{
+"id": "mcpseedream",
+"name": "MCPSeedream",
+"en": "ByteDance Seedream image generation and editing via the Ace Data Cloud API."
+},
+{
+"id": "fatenava-mcp",
+"name": "fatenava-mcp",
+"en": "Destiny charting: BaZi, Zi Wei Dou Shu and Western astrology natal charts, with true solar time correction and Chinese, English, Japanese and Korean input."
+},
+{
+"id": "3dtexel-mcp",
+"name": "3dtexel-mcp",
+"en": "Official 3D Texel server: search and download 7,000+ PBR materials, HDRIs, decals and 3D assets (1,600+ free CC0) and generate seamless PBR materials and HDRI skyboxes with credits."
+},
+{
+"id": "labelgrid-mcp",
+"name": "labelgrid-mcp",
+"en": "Manage your LabelGrid music distribution catalog, releases, analytics and royalties."
+},
+{
+"id": "memeboat-mcp",
+"name": "memeboat-mcp",
+"en": "Create memes from memebo.at templates: search the catalog, caption a template and get a shareable meme link."
+},
+{
+"id": "runcomfy-mcp",
+"name": "runcomfy-mcp",
+"en": "Manage RunComfy ComfyUI serverless deployments, hosted model inference and LoRA training jobs."
+},
+{
+"id": "scenef-mcp",
+"name": "scenef-mcp",
+"en": "Read-only showtimes for California and Hawaii theaters, from repertory houses and 35mm/70mm screenings to chains, verified against each theater's calendar."
+},
+{
+"id": "picoberry-mcp",
+"name": "picoberry-mcp",
+"en": "Generate 3D models and images from text or reference images, then remesh, retexture, auto-rig, animate and export GLB/FBX/OBJ via the PicoBerry API."
+},
+{
+"id": "aetumi-mcp",
+"name": "aetumi-mcp",
+"en": "AETumi MCP — gateway for AI coding assistants (Claude Code, Cursor, Codex) to production-ready Three.js/WebGL 3D web components, templates and interactive scenes."
+},
+{
+"id": "aidc-ai-mcp",
+"name": "aidc-ai-mcp",
+"en": "Deterministic AI data-center design for Korea (NVIDIA Rubin era, 22.9 kV intake): rack count, PUE, total MVA, cooling split, CDU planning, cost and timeline."
+},
+{
+"id": "nightmarquee-mcp",
+"name": "nightmarquee-mcp",
+"en": "Art-directed website prompts as slash commands for hero sections, landing pages, SaaS, portfolios, e-commerce and 3D/WebGL scenes, each with a live demo."
+},
+{
+"id": "figwright",
+"name": "figwright",
+"en": "Bidirectional Figma bridge: turn selections into framework-aware code reusing your components and tokens, or create frames, text, styles, variables and screens."
+},
+{
+"id": "den-archi-mcp",
+"name": "den_archi_mcp",
+"en": "Korean architecture, engineering and construction knowledge: KDS, KCS and KS standards, statutes and expertise in one graph, with answers citing clauses."
+},
+{
+"id": "diagrams-mcp-app-core",
+"name": "diagrams-mcp-app-core",
+"en": "Generate and edit draw.io cloud architecture diagrams from prompts, Terraform or Kubernetes manifests, fix Well-Architected warnings and export to SVG."
+},
+{
+"id": "mcp-swebsy",
+"name": "MCP",
+"en": "Build and edit real websites from the coding agent you already pay for — no per-token AI fees. Browse the template catalogue, create and open a site, rewrite sections, add and link pages, insert blocks, keep reusable symbols in sync, screenshot any viewport, and export static HTML/CSS/JS. Drives an open Swebsy Studio tab over a local 127.0.0.1 WebSocket relay; nothing is proxied through our server"
+},
+{
+"id": "flowproof-mcp",
+"name": "flowproof-mcp",
+"en": "Run reproducible Nextflow bioinformatics pipelines with verifiable Workflow Run RO-Crate provenance: container digests, tool versions and checksums."
+},
+{
+"id": "encode-toolkit",
+"name": "encode-toolkit",
+"en": "Search, download, track and analyze functional genomics experiments from the ENCODE Project."
+},
+{
+"id": "chatspatial",
+"name": "ChatSpatial",
+"en": "Spatial transcriptomics analysis: cell annotation, deconvolution, spatial statistics and visualization."
+},
+{
+"id": "gph-mcp-server",
+"name": "gph-mcp-server",
+"en": "Match US medical practices with healthcare service vendors for billing, credentialing, EHR, compliance and legal."
+},
+{
+"id": "opengenes-mcp",
+"name": "opengenes-mcp",
+"en": "Query the OpenGenes database for aging and longevity research."
+},
+{
+"id": "synergy-age-mcp",
+"name": "synergy-age-mcp",
+"en": "Query the SynergyAge database of synergistic and antagonistic genetic interactions in longevity."
+},
+{
+"id": "bilibili-mcp-js",
+"name": "bilibili-mcp-js",
+"en": "Search Bilibili content, with LangChain integration examples."
+},
+{
+"id": "veilbrowser",
+"name": "veilbrowser",
+"en": "Stealth automation of unmodified Chrome over raw CDP, using accessibility-tree element refs; can attach to a running Chrome to reuse logged-in sessions."
+},
+{
+"id": "aethyn-browser-mcp",
+"name": "aethyn-browser-mcp",
+"en": "Drive a local Playwright browser through residential proxies with a chosen exit country or city and a sticky identity per task."
+},
+{
+"id": "browserless-mcp",
+"name": "browserless-mcp",
+"en": "Headless browser automation and web scraping via the Browserless smart scraper API."
+},
+{
+"id": "firecrawl-mcp-server",
+"name": "firecrawl-mcp-server",
+"en": "Firecrawl web scraping: search, scrape, crawl, map and extract structured data, with live browser interaction and website change monitoring."
+},
+{
+"id": "morfiade-mcp",
+"name": "morfiade-mcp",
+"en": "Manage local Chrome profiles, each with its own cookies, sessions and proxy: create, launch and stop them, assign and check proxies, tags, notes and trash with restore. Only whitelisted profiles are visible and there is no cookie-reading tool. Requires the Morfiade desktop app (Windows)."
+},
+{
+"id": "solvegate-mcp",
+"name": "solvegate-mcp",
+"en": "Detect and solve Cloudflare Turnstile challenges: inspect whether a page uses Turnstile or another CAPTCHA and get a solved token when needed."
+},
+{
+"id": "ceph-aiops",
+"name": "Ceph-AIops",
+"en": "Governed Ceph storage operations via the ceph-mgr Dashboard REST API — HEALTHWARN root-cause analysis, OSD/PG/pool/RBD/CephFS/RGW, recovery, and capacity (37 tools) with unbypassable audit logging (MCP + CLI), budget/runaway guards, dry-run, and undo/rollback."
+},
+{
+"id": "mcp-keycloak",
+"name": "mcp-keycloak",
+"en": "Keycloak multi-realm admin (users, clients, roles, groups) — safe-by-default access modes, realm allowlists, protected realms, delete gating, dry-run, and audit logging. npx -y @dockndevai/mcp-keycloak"
+},
+{
+"id": "mcp-kubernetes",
+"name": "mcp-kubernetes",
+"en": "Multi-cluster Kubernetes monitoring and operations with safe access modes, namespace allowlists, gated delete/apply/exec, dry-run and audit logging."
+},
+{
+"id": "container-host-aiops",
+"name": "Container-Host-AIops",
+"en": "Governed Docker + Portainer container-host operations (non-Kubernetes) — restart-loop and resource-pressure RCA, image/volume bloat, and guardrailed lifecycle writes (38 tools) with unbypassable audit logging (MCP + CLI), budget/runaway guards, dry-run, and undo/rollback."
+},
+{
+"id": "4everland-hosting-mcp",
+"name": "4everland-hosting-mcp",
+"en": "Deploy AI-generated code to decentralized storage networks such as Greenfield, IPFS and Arweave via 4EVERLAND Hosting."
+},
+{
+"id": "mcp-agentmetal",
+"name": "mcp",
+"en": "Provision, SSH into, run commands on and manage Linux VPSes, paying with USDC over x402 or by card."
+},
+{
+"id": "alibaba-cloud-ops-mcp-server",
+"name": "alibaba-cloud-ops-mcp-server",
+"en": "Operate Alibaba Cloud resources, including ECS, Cloud Monitor, OOS and other widely used cloud products."
+},
+{
+"id": "mcp-awslabs",
+"name": "mcp",
+"en": "Suite of servers for integrating with AWS services and resources."
+},
+{
+"id": "b2-mcp",
+"name": "b2-mcp",
+"en": "Manage Backblaze B2 buckets, files, keys, Object Lock and S3-compatible storage."
+},
+{
+"id": "blazingcdn-mcp",
+"name": "BlazingCDN-MCP",
+"en": "Manage BlazingCDN zones, cache purge and warm-up, traffic metrics, custom domains, cloud storage and Video CDN; read-only by default."
+},
+{
+"id": "mcp-server-cloudflare",
+"name": "mcp-server-cloudflare",
+"en": "Integration with Cloudflare services including Workers, KV, R2 and D1."
+},
+{
+"id": "mcp-cyclops",
+"name": "mcp-cyclops",
+"en": "Manage Kubernetes resources through the Cyclops abstraction."
+},
+{
+"id": "esp-rainmaker-mcp",
+"name": "esp-rainmaker-mcp",
+"en": "Manage and control ESP RainMaker devices."
+},
+{
+"id": "appcrane-mcp",
+"name": "appcrane-mcp",
+"en": "Self-hosted, MCP-native deployment platform (AppCrane): AI agents deploy apps, manage secrets, read logs, and roll back on your own server. Enterprise SSO (SAML/OIDC/SCIM) and per-user audit."
+},
+{
+"id": "terraform-mcp-server",
+"name": "terraform-mcp-server",
+"en": "Terraform ecosystem integration: provider discovery, module analysis and Terraform Registry API access for infrastructure-as-code workflows."
+},
+{
+"id": "krova-node",
+"name": "krova-node",
+"en": "Provision and manage Krova Cloud Cubes (Firecracker microVMs with root access), plus custom domains, TCP port mappings and snapshots."
+},
+{
+"id": "netlicensing-mcp",
+"name": "NetLicensing-MCP",
+"en": "Manage the software licensing lifecycle in Labs64 NetLicensing through natural language."
+},
+{
+"id": "liveblocks-mcp-server",
+"name": "liveblocks-mcp-server",
+"en": "Create, modify and delete Liveblocks rooms, threads, comments, notifications and more, with read access to Storage and Yjs."
+},
+{
+"id": "lizard-mcp",
+"name": "lizard-mcp",
+"en": "Deploy services on Lizard with managed Postgres, Redis and S3, logs and metrics, secrets, scaling and custom domains."
+},
+{
+"id": "localstack-mcp-server",
+"name": "localstack-mcp-server",
+"en": "Manage LocalStack local AWS environments: lifecycle operations, infrastructure deployments, log analysis, fault injection and state management."
+},
+{
+"id": "mcp-luno-cms",
+"name": "mcp",
+"en": "LUNO hosted backend platform: CMS, forms, auth and storage. Unrelated to the Luno cryptocurrency exchange."
+},
+{
+"id": "porkbun-mcp",
+"name": "Porkbun-MCP",
+"en": "Official Porkbun server: domain availability and pricing, registration and renewals, DNS records, nameservers, DNSSEC, URL forwarding, DNS restore points, static hosting deploys and Cloudflare-connected domains. Also hosted at https://mcp.porkbun.com/mcp with Porkbun sign-in."
+},
+{
+"id": "openpouch",
+"name": "openpouch",
+"en": "App hosting for agents: deploy to a live URL, verify, view logs, inspect, roll back and delete, with human approval for production."
+},
+{
+"id": "mcp-publee-dev",
+"name": "mcp",
+"en": "Publish AI-generated HTML or static files to a shareable URL, with optional permanent hosting, in-place updates and password or members-only access."
+},
+{
+"id": "stacktree-mcp",
+"name": "stacktree-mcp",
+"en": "Publish agent-made HTML to private, unguessable URLs with passcode or email-domain gating, expiry, burn-after-read and in-place updates."
+},
+{
+"id": "hatchable-mcp",
+"name": "hatchable-mcp",
+"en": "Build and host full-stack web apps and sites on Hatchable, with per-project database, auth, storage, domains and cron."
+},
+{
+"id": "relayer-mcp",
+"name": "relayer-mcp",
+"en": "Install and manage a self-hosted XNS Relayer, S3-compatible object storage on a decentralized provider network: setup, health, configuration and backups."
+},
+{
+"id": "node-code-sandbox-mcp",
+"name": "node-code-sandbox-mcp",
+"en": "Run JavaScript snippets in isolated Docker sandboxes with on-the-fly npm dependency installation and clean teardown."
+},
+{
+"id": "piston-mcp",
+"name": "piston-mcp",
+"en": "Execute code through the Piston remote code execution engine."
+},
+{
+"id": "e2b-sandbox-mcp",
+"name": "e2b-sandbox-mcp",
+"en": "E2B cloud sandboxes: create isolated Linux VMs, clone repos, run commands, manage files and perform git operations without touching the local machine."
+},
+{
+"id": "openapi-mcp",
+"name": "openapi-mcp",
+"en": "Access any API through its existing OpenAPI documentation."
+},
+{
+"id": "sandbox-as-a-service-mcp",
+"name": "sandbox-as-a-service-mcp",
+"en": "Dedicated Linux VM sandboxes for untrusted, model-generated code: run commands, move files, expose a preview URL and destroy the VM."
+},
+{
+"id": "reachpad-mcp",
+"name": "reachpad-mcp",
+"en": "Persistent cloud dev environments for coding agents: create, run commands, checkpoint and fork, with files, services and terminal state kept between calls."
+},
+{
+"id": "mcp-server-js",
+"name": "mcp-server-js",
+"en": "Run LLM-generated code in a YepCode sandbox and create custom MCP tools in JavaScript or Python with npm and PyPI packages."
+},
+{
+"id": "mcp-review-board",
+"name": "mcp-review-board",
+"en": "Localhost review board where different coding agents (Claude Code, Codex, OpenCode, Trae, ZCode) review each other's work: objections must state flip conditions, revisions clear all verdicts, resolution requires the whole active quorum, and every vote is append-only audited. Ships its own audited self-review history as evidence. Install: pipx install mcp-review-board."
+},
+{
+"id": "magents",
+"name": "magents",
+"en": "Shared session bus for coding agents such as Claude Code, Codex and Grok: list, read, hand off, message and spawn live agent sessions via MCP or CLI."
+},
+{
+"id": "5dive-mcp",
+"name": "5dive-mcp",
+"en": "Manage a 5dive agent fleet: file tasks, message and inspect agents, and read the fleet digest."
+},
+{
+"id": "mcp-server-agent-blueprint",
+"name": "mcp-server",
+"en": "Explore and download AI agent blueprints: list them, get summaries and download full Agent Skills directories for coding agents to implement."
+},
+{
+"id": "plori",
+"name": "plori",
+"en": "Create and drive hosted plori agents with persistent disk, tools and memory: invoke agents, manage the human-in-the-loop queue and schedule deferred runs."
+},
+{
+"id": "fauxnix",
+"name": "fauxnix",
+"en": "Bash for AI agents on Windows via deterministic bash-to-PowerShell translation, without WSL or a VM, with GNU-style output and persistent cwd and env."
+},
+{
+"id": "remcp",
+"name": "remcp",
+"en": "Secure remote MCP bridge to paired computers: files, terminal sessions, screenshots, search, processes, and binary transfers with outbound-only device agents."
+},
+{
+"id": "aicommander",
+"name": "aicommander",
+"en": "Outbound-only remote shell, detached long-running jobs and temporary file transfer for AI agents, without exposing SSH, ports or a VPN."
+},
+{
+"id": "mcp-ssh-manager",
+"name": "mcp-ssh-manager",
+"en": "Manage multiple SSH servers: commands, file transfer and rsync, database dumps and queries, backups, health monitoring, tunnels and per-server security modes."
+},
+{
+"id": "mcp-google-chat",
+"name": "mcp-google-chat",
+"en": "Google Chat API: list and search spaces, read and send messages, and work with threads and reactions."
+},
+{
+"id": "mcp-google-gmail",
+"name": "mcp-google-gmail",
+"en": "Gmail API: search, read and send email, and manage drafts, labels and the trash."
+},
+{
+"id": "nostr-mcp",
+"name": "nostr-mcp",
+"en": "Interact with Nostr: post notes and more."
+},
+{
+"id": "pylos-mcp",
+"name": "pylos-mcp",
+"en": "Email for any IMAP provider: search, read, draft and allowlisted sending, with every message fenced as untrusted input and warnings for hidden text and injected instructions."
+},
+{
+"id": "mcp-chatmaid",
+"name": "mcp",
+"en": "Chatmaid WhatsApp API: send messages to contacts and groups from a linked WhatsApp number, read replies, check delivery status and usage."
+},
+{
+"id": "fluxmail",
+"name": "fluxmail",
+"en": "Self-hosted email for Gmail, Microsoft 365, Outlook.com and IMAP/SMTP: read, search, draft, send, schedule and organize mail, with per-client permissions."
+},
+{
+"id": "docs-mcp",
+"name": "docs-mcp",
+"en": "Search CometChat documentation and get curated implementation bundles for adding real-time chat, voice, video and moderation to apps."
+},
+{
+"id": "sendraven-mcp-server",
+"name": "sendraven-mcp-server",
+"en": "Email for AI agents: send email, read replies as threads, and reply in context, with per-key send limits and approvals. Remote at https://mcp.sendraven.ai/mcp (OAuth) or npx -y @sendraven/mcp with SENDRAVENAPIKEY. Requires a SendRaven account."
+},
+{
+"id": "clawdcall-mcp",
+"name": "clawdcall-mcp",
+"en": "Place consent-based outbound phone calls and retrieve transcripts, summaries and outcomes."
+},
+{
+"id": "discourse-mcp",
+"name": "discourse-mcp",
+"en": "Discourse forum integration: search topics, read posts, manage categories and tags, discover users and interact with communities."
+},
+{
+"id": "mcp-server-fastalertnow",
+"name": "mcp-server",
+"en": "List channels and send notifications through the FastAlert API."
+},
+{
+"id": "iletimerkezi-mcp-server",
+"name": "iletimerkezi-mcp-server",
+"en": "Send SMS, query delivery reports, manage senders and blacklists, and register and check İYS (Turkish consent registry) records via the iletiMerkezi API."
+},
+{
+"id": "mcp-infobip",
+"name": "mcp",
+"en": "Infobip cloud communications: send and receive SMS and RCS, use WhatsApp and Viber, automate communication workflows and manage customer data."
+},
+{
+"id": "ai",
+"name": "ai",
+"en": "Read-only search over Sendchamp documentation for SMS, OTP verification and Africa-specific routing."
+},
+{
+"id": "mailprobe-mcp",
+"name": "mailprobe-mcp",
+"en": "Email verification in real time, without sending anything: a valid, risky, invalid or unknown status with a score, disposable, role-based and catch-all detection, and typo suggestions. Remote server or local stdio package, hosted in France."
+},
+{
+"id": "mcp-kudosity",
+"name": "mcp",
+"en": "Kudosity SMS, MMS and WhatsApp messaging: send messages, get delivery reports and replies, manage contacts and lists, configure webhooks and check balance."
+},
+{
+"id": "limzo-mcp",
+"name": "limzo-mcp",
+"en": "Read-only stats for public Telegram groups tracked by the Limzo anti-spam bot: leaderboards, activity trends, member levels and moderation summaries."
+},
+{
+"id": "cv-mcp-server",
+"name": "cv-mcp-server",
+"en": "Create and manage Carbon Voice voice messages, conversations, direct messages, folders, voice memos and AI actions."
+},
+{
+"id": "mcp-pingfyr",
+"name": "mcp",
+"en": "Schedule reminders, notifications and webhooks with the Pingfyr scheduled delivery API."
+},
+{
+"id": "sounnyforms-mcp",
+"name": "sounnyforms-mcp",
+"en": "Serverless form backend, lead triage and contact form generator for static sites, React and JAMstack apps."
+},
+{
+"id": "agent-cold-email",
+"name": "agent-cold-email",
+"en": "Coldrig cold-email infrastructure run by your agent: buy domains, provision mailboxes, warm up, run sequences and handle replies."
+},
+{
+"id": "cognigy-ai-mcp-management-server",
+"name": "cognigy-ai-mcp-management-server",
+"en": "Manage and automate the Cognigy.AI conversational AI platform: flows, agents, snapshots, NLU, functions and deployment."
+},
+{
+"id": "lobbyvoices-mcp",
+"name": "lobbyvoices-mcp",
+"en": "Tools from Lobby, an AI receptionist for small businesses: write phone scripts and IVR menus, generate ElevenLabs agent prompts and role-play calls."
+},
+{
+"id": "cloudflare-workers-ai-mcp",
+"name": "cloudflare-workers-ai-mcp",
+"en": "Cloudflare Workers AI inference: LLM chat completions (Llama, Qwen, DeepSeek), BGE text embeddings and Flux image generation."
+},
+{
+"id": "mcp-perspective-ai",
+"name": "mcp",
+"en": "Design Perspective AI conversation agents that replace static forms, analyze conversations, deploy embeds and automate follow-ups."
+},
+{
+"id": "zihin-mcp",
+"name": "zihin-mcp",
+"en": "Build and operate AI agents on the Zihin.ai platform: manage agents, schemas, triggers, budgets and approvals, run diagnostics and chat with your agents."
+},
+{
+"id": "waxseal-sdk",
+"name": "waxseal-sdk",
+"en": "On-chain Ed25519 identity for AI agents: verify seals by fingerprint, validate document signatures and gate irreversible actions behind human-signed approvals."
+},
+{
+"id": "enigma-python-mcp",
+"name": "enigma-python-mcp",
+"en": "Encrypt and decrypt messages with historically accurate Enigma machine emulators from the enigmapython library."
+},
+{
+"id": "horizon-shield",
+"name": "horizon-shield",
+"en": "Verify AI-agent evidence records on the Bitcoin-anchored JIDEC ledger: fetch record bytes, recompute the SHA-256 and check the OpenTimestamps timestamp."
+},
+{
+"id": "mcp-bytesmith",
+"name": "mcp-bytesmith",
+"en": "Offline byte toolbox: hex/Base64/Base58 encoding, cryptographic and CRC hashing, base conversion, secure tokens, plus optional Ethereum/EVM tools."
+},
+{
+"id": "b2b-enrichment-mcp",
+"name": "b2b-enrichment-mcp",
+"en": "B2B lead enrichment via Hunter.io and Apollo: email discovery, domain search, company data and contact verification."
+},
+{
+"id": "namegender-mcp",
+"name": "namegender-mcp",
+"en": "Gender from names, emails and usernames via NameGender, with probability, sample size and source on every answer, bulk lookups of up to 100 values and the countries a name is recorded in."
+},
+{
+"id": "dchub-mcp-server",
+"name": "dchub-mcp-server",
+"en": "Data center, power and gas intelligence from DC Hub: facilities, US power market scores, M&A deals, ISO grid telemetry, fiber routes and energy prices."
+},
+{
+"id": "mcp-server-chart",
+"name": "mcp-server-chart",
+"en": "Generate visual charts using AntV."
+},
+{
+"id": "mcp-bouncewatch",
+"name": "mcp",
+"en": "Track company events such as funding, senior hires, partnerships and expansion, with dated, weighted signals, natural-language queries and watch alerts."
+},
+{
+"id": "echoloc-mcp",
+"name": "echoloc-mcp",
+"en": "Company technographics from hiring data: find companies adopting, replacing or evaluating technologies and enrich domains with firmographics and hiring signals."
+},
+{
+"id": "mcp-server-iaptic",
+"name": "mcp-server-iaptic",
+"en": "Ask iaptic about customer purchases, transaction data and app revenue statistics."
+},
+{
+"id": "mysql-aiops",
+"name": "MySQL-AIops",
+"en": "Governed MySQL + MariaDB DBA operations — slow-query, lock-wait/deadlock, replication, and fragmentation RCA, plus guardrailed writes (35 tools) with unbypassable audit logging (MCP + CLI), budget/runaway guards, dry-run, and undo/rollback."
+},
+{
+"id": "mcp-percona-pg",
+"name": "mcp-percona-pg",
+"en": "Manage Percona Operator for PostgreSQL clusters: PgBouncer pooling, tuning, backups and PITR, DR and major upgrades, with gated destructive actions."
+},
+{
+"id": "mcp-clickhouse",
+"name": "mcp-clickhouse",
+"en": "ClickHouse schema exploration, analytical queries and management, with statements gated by access mode, row caps and auditing."
+},
+{
+"id": "queue-aiops",
+"name": "Queue-AIops",
+"en": "Governed Redis + RabbitMQ operations — memory-pressure, latency, backlog, and churn RCA, plus guardrailed queue and key operations (28 tools) with unbypassable audit logging (MCP + CLI), budget/runaway guards, and undo/rollback."
+},
+{
+"id": "mcp-aiven",
+"name": "mcp-aiven",
+"en": "Navigate Aiven projects and interact with PostgreSQL, Apache Kafka, ClickHouse and OpenSearch services."
+},
+{
+"id": "mcp-appwrite",
+"name": "mcp",
+"en": "Manage Appwrite databases, auth, users, functions, storage, messaging and more."
+},
+{
+"id": "arcadedb",
+"name": "arcadedb",
+"en": "Built into ArcadeDB, a multi-model database (graph, document, key-value, time-series, vector) with SQL, Cypher, Gremlin and MongoDB QL support."
+},
+{
+"id": "chroma-mcp",
+"name": "chroma-mcp",
+"en": "Access local and cloud Chroma instances for retrieval."
+},
+{
+"id": "mcp-server-couchbase",
+"name": "mcp-server-couchbase",
+"en": "Unified access to Couchbase Capella and self-managed clusters for document operations, SQL++ queries and natural-language data analysis."
+},
+{
+"id": "mcp-hydrolix",
+"name": "mcp-hydrolix",
+"en": "Hydrolix time-series datalake integration with schema exploration and query capabilities."
+},
+{
+"id": "infino-mcp",
+"name": "infino-mcp",
+"en": "Retrieval over your own data with Infino (BM25 full-text, vector, hybrid and SQL), an embedded engine on Apache Parquet over object storage."
+},
+{
+"id": "influxdb3-mcp-server",
+"name": "influxdb3_mcp_server",
+"en": "Interact with InfluxDB 3 Core, Enterprise and Cloud Dedicated."
+},
+{
+"id": "mcp-server-questdb",
+"name": "mcp-server-questdb",
+"en": "Drive the QuestDB Web Console: notebook cells, SQL queries and charts on live time-series data."
+},
+{
+"id": "mcp-s2-streamstore",
+"name": "mcp",
+"en": "Interact with the S2 serverless stream platform."
+},
+{
+"id": "schemacrawler-mcp-server-usage",
+"name": "SchemaCrawler-MCP-Server-Usage",
+"en": "Connect to any relational database to get valid SQL and ask questions about the schema, such as what a column prefix means."
+}
+]

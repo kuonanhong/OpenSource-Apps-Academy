@@ -1,0 +1,16 @@
+{
+ "name": "開源應用學院 · Open-Source Apps Academy",
+ "short_name": "OSS Academy",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f5f6f2",
+ "theme_color": "#153c35",
+ "icons": [
+  {
+   "src": "assets/brand/logo.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}

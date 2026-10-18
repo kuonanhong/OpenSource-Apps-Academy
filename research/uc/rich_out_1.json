@@ -1,0 +1,3908 @@
+{
+ "awesome-design-md": [
+  [
+   "前端工程師統一風格",
+   "獨立接案的前端工程師每個專案 UI 風格都不一樣，很難交給 AI 一致生成；他可從合集挑一份 DESIGN.md 放進專案，讓 AI 依同一份設計系統產出頁面。",
+   "Freelance front-end style guide",
+   "A freelance front-end developer whose projects all look different picks a DESIGN.md from the collection, drops it into the repo, and has the AI generate pages against one consistent design system.",
+   "前端工程师统一风格",
+   "独立接单的前端工程师每个项目 UI 风格都不一样，很难交给 AI 一致生成；他可从合集挑一份 DESIGN.md 放进项目，让 AI 依同一份设计系统产出页面。"
+  ],
+  [
+   "學生做作品集網站",
+   "設計系學生要在期末交出個人作品集，但不懂 CSS 細節；他挑一份喜歡的 DESIGN.md，交給 AI 生成版型，專心放作品。",
+   "Student builds a portfolio",
+   "A design student who must submit an online portfolio but doesn't know CSS details picks a DESIGN.md they like and lets the AI build the layout so they focus on showcasing work.",
+   "学生做作品集网站",
+   "设计系学生要在期末交出个人作品集，但不懂 CSS 细节；他挑一份喜欢的 DESIGN.md，交给 AI 生成版式，专心放作品。"
+  ],
+  [
+   "小店老闆做促銷頁",
+   "手搖飲小店老闆想做一頁新品促銷頁，沒有設計師；他從合集選一個清爽風格的 DESIGN.md，請 AI 照此生成，風格立刻到位。",
+   "Shop owner's promo page",
+   "A bubble-tea shop owner with no designer wants a one-page product promo; they grab a clean DESIGN.md from the collection and ask the AI to generate the page, getting a polished look instantly.",
+   "小店老板做促销页",
+   "手摇饮小店老板想做一页新品促销页，没有设计师；他从合集选一个清爽风格的 DESIGN.md，请 AI 照此生成，风格立刻到位。"
+  ],
+  [
+   "團隊建立設計規範",
+   "新創團隊沒有設計規範，每人寫出的介面都不同調；他們以合集為起點挑一份 DESIGN.md 當基準，再微調成團隊共用標準。",
+   "Team design-system baseline",
+   "A startup team with no design guidelines, each shipping mismatched UI, uses a DESIGN.md from the collection as a starting baseline then tweaks it into a shared team standard.",
+   "团队建立设计规范",
+   "创业团队没有设计规范，每人写出的界面都不同调；他们以合集为起点挑一份 DESIGN.md 当基准，再微调成团队共用标准。"
+  ],
+  [
+   "快速比較多種風格",
+   "內容創作者想為教學網站選定視覺調性，但想先看幾種可能；他在本頁一鍵面板即時載入清單，逐一瀏覽各種 DESIGN.md 風格再決定。",
+   "Compare styles at a glance",
+   "A content creator choosing a visual tone for a tutorial site wants to preview options first; they load the list right in this page's one-click panel and browse the different DESIGN.md styles before deciding.",
+   "快速比较多种风格",
+   "内容创作者想为教学网站选定视觉调性，但想先看几种可能；他在本页一键面板即时载入列表，逐一浏览各种 DESIGN.md 风格再决定。"
+  ]
+ ],
+ "diagram-design": [
+  [
+   "論文投稿畫架構圖",
+   "研究生投稿會議需要出版級的系統架構圖，手畫太醜；他在 Claude Code 用 diagram-design，輸入流程說明即產生乾淨的 Mermaid/SVG 圖。",
+   "Publication-ready paper figures",
+   "A grad student submitting to a conference needs publication-quality architecture diagrams; in Claude Code they invoke diagram-design, describe the flow, and get clean Mermaid/SVG figures.",
+   "论文投稿画架构图",
+   "研究生投稿会议需要出版级的系统架构图，手画太丑；他在 Claude Code 用 diagram-design，输入流程说明即产生干净的 Mermaid/SVG 图。"
+  ],
+  [
+   "工程師畫登入流程",
+   "後端工程師要在設計文件裡說明登入驗證流程；他請 diagram-design 畫出登入流程圖，輸出的 Mermaid 可在本頁一鍵面板即時渲染檢視。",
+   "Developer diagrams a login flow",
+   "A backend developer documenting an auth flow asks diagram-design to draw the login sequence; the Mermaid output renders instantly in this page's one-click panel to review.",
+   "工程师画登录流程",
+   "后端工程师要在设计文档里说明登录验证流程；他请 diagram-design 画出登录流程图，输出的 Mermaid 可在本页一键面板即时渲染查看。"
+  ],
+  [
+   "老師製作教學圖解",
+   "資訊課老師想把演算法步驟做成清楚的流程圖給學生；他用這個 Skill 生成圖表，再匯出 SVG 放進講義與投影片。",
+   "Teacher makes lesson diagrams",
+   "A computer-science teacher wanting a clear flowchart of an algorithm for students uses this skill to generate the diagram, then exports SVG into handouts and slides.",
+   "老师制作教学图解",
+   "信息课老师想把算法步骤做成清楚的流程图给学生；他用这个 Skill 生成图表，再导出 SVG 放进讲义与幻灯片。"
+  ],
+  [
+   "PM 畫產品時序圖",
+   "產品經理要向工程團隊說明一個跨系統的時序；他描述需求讓 diagram-design 產出時序圖，省去手工對齊箭頭的時間。",
+   "PM draws a sequence diagram",
+   "A product manager explaining a cross-system interaction to engineers describes the requirement and lets diagram-design produce the sequence diagram, skipping hours of manually aligning arrows.",
+   "PM 画产品时序图",
+   "产品经理要向工程团队说明一个跨系统的时序；他描述需求让 diagram-design 产出时序图，省去手工对齐箭头的时间。"
+  ],
+  [
+   "技術部落客配圖",
+   "技術部落客每篇文章都想配一張解釋原理的圖，但沒時間學繪圖工具；他把文字段落交給 diagram-design，自動生成對應圖表再嵌入文章。",
+   "Tech blogger illustrates posts",
+   "A tech blogger who wants an explanatory diagram in every article but has no time to learn drawing tools hands a paragraph to diagram-design and gets a matching figure to embed.",
+   "技术博主配图",
+   "技术博主每篇文章都想配一张解释原理的图，但没时间学绘图工具；他把文字段落交给 diagram-design，自动生成对应图表再嵌入文章。"
+  ]
+ ],
+ "excalidraw": [
+  [
+   "老師線上帶討論",
+   "遠距教學的老師想和學生一起在白板上畫概念圖；他在本頁一鍵面板直接開官方版 Excalidraw，分享連結即可多人同畫。",
+   "Teacher runs a live brainstorm",
+   "A teacher in a remote class wanting to sketch concept maps with students opens the official Excalidraw right in this page's one-click panel and shares a link for everyone to draw together.",
+   "老师线上带讨论",
+   "远程教学的老师想和学生一起在白板上画概念图；他在本页一键面板直接开官方版 Excalidraw，分享链接即可多人同画。"
+  ],
+  [
+   "工程師畫系統草圖",
+   "軟體工程師在設計評審前想快速畫出手繪風的系統草圖；他直接開 excalidraw.com 拖拉方塊與箭頭，匯出 PNG 貼進文件。",
+   "Developer sketches a system",
+   "A software engineer wanting a quick hand-drawn system sketch before a design review opens excalidraw.com, drags boxes and arrows, and exports a PNG into the doc.",
+   "工程师画系统草图",
+   "软件工程师在设计评审前想快速画出手绘风的系统草图；他直接开 excalidraw.com 拖拉方块与箭头，导出 PNG 贴进文档。"
+  ],
+  [
+   "前端嵌入白板功能",
+   "前端工程師要在自家 React 專案裡加入白板功能；他 npm 安裝 @excalidraw/excalidraw，放進 <Excalidraw /> 元件即完成嵌入。",
+   "Front-end embeds a whiteboard",
+   "A front-end developer adding a whiteboard to their own React app installs @excalidraw/excalidraw via npm and drops in the <Excalidraw /> component to embed it.",
+   "前端嵌入白板功能",
+   "前端工程师要在自家 React 项目里加入白板功能；他 npm 安装 @excalidraw/excalidraw，放进 <Excalidraw /> 组件即完成嵌入。"
+  ],
+  [
+   "新創團隊做流程圖",
+   "新創團隊開會想邊討論邊畫使用者旅程；他們用 Excalidraw 的手繪風降低「太正式」的壓力，隨手畫、隨手改。",
+   "Startup maps a user journey",
+   "A startup team wanting to sketch a user journey while they discuss uses Excalidraw's hand-drawn style to keep it informal, drawing and revising on the fly.",
+   "创业团队做流程图",
+   "创业团队开会想边讨论边画用户旅程；他们用 Excalidraw 的手绘风降低「太正式」的压力，随手画、随手改。"
+  ],
+  [
+   "學生整理讀書筆記",
+   "大學生複習時想把章節關係畫成視覺筆記；他用 Excalidraw 自由排版文字方塊與連線，匯出圖檔存進雲端隨時複習。",
+   "Student makes visual notes",
+   "A university student reviewing for exams wants chapter relationships as visual notes; they freely arrange text boxes and connectors in Excalidraw and export an image to the cloud.",
+   "学生整理读书笔记",
+   "大学生复习时想把章节关系画成视觉笔记；他用 Excalidraw 自由排版文字方块与连线，导出图文件存进云端随时复习。"
+  ]
+ ],
+ "hallmark": [
+  [
+   "設計師去除 AI 味",
+   "獨立設計師接到客戶抱怨 AI 生成的頁面「太制式」；他套用 Hallmark 的排版、色彩與留白原則重做，讓介面更有設計感。",
+   "Designer removes the generic look",
+   "An independent designer whose client complained an AI-generated page looked too templated applies Hallmark's layout, colour and whitespace rules to rework it into something more intentional.",
+   "设计师去除 AI 味",
+   "独立设计师接到客户抱怨 AI 生成的页面「太制式」；他套用 Hallmark 的排版、色彩与留白原则重做，让界面更有设计感。"
+  ],
+  [
+   "工程師評析自家頁面",
+   "沒有設計背景的工程師做完側專案的首頁，想知道哪裡看起來廉價；他在本頁一鍵面板請 AI 師傅用 Hallmark 原則評析並給出改法。",
+   "Developer critiques their page",
+   "A developer with no design background who built a side-project landing page wants to know why it looks cheap; they ask the AI tutor in this page's one-click panel to critique it with Hallmark's principles.",
+   "工程师评析自家页面",
+   "没有设计背景的工程师做完侧项目的首页，想知道哪里看起来廉价；他在本页一键面板请 AI 师傅用 Hallmark 原则评析并给出改法。"
+  ],
+  [
+   "小商家做品牌官網",
+   "手作工作室老闆想自己做一個有質感的品牌官網；他在生成 UI 時加上 use hallmark，讓配色與間距看起來不像隨手套的範本。",
+   "Small brand's website",
+   "A handmade-goods studio owner building their own brand site adds 'use hallmark' when generating the UI so the colours and spacing don't look like a slapped-on template.",
+   "小商家做品牌官网",
+   "手作工作室老板想自己做一个有质感的品牌官网；他在生成 UI 时加上 use hallmark，让配色与间距看起来不像随手套的范本。"
+  ],
+  [
+   "團隊統一設計水準",
+   "小型團隊成員設計功力參差，產出的頁面美感不一；他們把 Hallmark 當成共用設計原則，讓 AI 生成時都遵循同一套標準。",
+   "Team raises its design bar",
+   "A small team whose members have uneven design skill and ship inconsistent pages adopts Hallmark as a shared set of principles so AI-generated UI always follows one standard.",
+   "团队统一设计水准",
+   "小型团队成员设计功力参差，产出的页面美感不一；他们把 Hallmark 当成共用设计原则，让 AI 生成时都遵循同一套标准。"
+  ],
+  [
+   "行銷做活動登陸頁",
+   "行銷人員要趕出一頁活動報名頁，又不想看起來像陽春模板；他用 Hallmark 原則請 AI 調整版面層次與留白，提升專業觀感。",
+   "Marketer's campaign landing page",
+   "A marketer rushing out an event sign-up page that shouldn't look like a bare template uses Hallmark's principles to have the AI adjust hierarchy and whitespace for a more professional feel.",
+   "营销做活动落地页",
+   "营销人员要赶出一页活动报名页，又不想看起来像简陋模板；他用 Hallmark 原则请 AI 调整版面层次与留白，提升专业观感。"
+  ]
+ ],
+ "open-pencil": [
+  [
+   "設計師試用開源編輯器",
+   "對訂閱制設計軟體成本有顧慮的設計師想試開源替代；他 clone Open Pencil 跑本機開發伺服器，開啟 Figma 相容檔案初步評估；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "Designer trials an open editor",
+   "A designer wary of subscription design-tool costs trialling an open alternative clones Open Pencil, runs the local dev server, and opens a Figma-compatible file to evaluate it. You can also try the embedded official version in this page's one-click panel.",
+   "设计师试用开源编辑器",
+   "对订阅制设计软件成本有顾虑的设计师想试开源替代；他 clone Open Pencil 跑本地开发服务器，打开 Figma 兼容文件初步评估；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "學生學介面設計",
+   "設計系學生買不起商業軟體授權，想找免費工具練習；他在本機跑 Open Pencil，用 WebGPU 渲染的畫布練習排版與元件設計。",
+   "Student learns UI design",
+   "A design student who can't afford a commercial license looking for free practice tools runs Open Pencil locally and practises layout and component design on its WebGPU-rendered canvas.",
+   "学生学界面设计",
+   "设计系学生买不起商业软件授权，想找免费工具练习；他在本地跑 Open Pencil，用 WebGPU 渲染的画布练习排版与组件设计。"
+  ],
+  [
+   "開發者研究架構",
+   "想了解 AI 原生設計工具怎麼做的開發者，把 Open Pencil 當學習對象；他 clone 原始碼跑起開發環境，研究 Figma 相容檔的解析方式。",
+   "Developer studies the codebase",
+   "A developer curious how an AI-native design tool is built treats Open Pencil as a study subject, cloning the source, running the dev environment, and studying how it parses Figma-compatible files.",
+   "开发者研究架构",
+   "想了解 AI 原生设计工具怎么做的开发者，把 Open Pencil 当学习对象；他 clone 源代码跑起开发环境，研究 Figma 兼容文件的解析方式。"
+  ],
+  [
+   "小團隊評估遷移",
+   "擔心商業工具漲價的小型設計團隊想評估遷移可行性；他們先在內部用 Open Pencil 開啟現有 Figma 檔，確認相容程度（README 註明尚未正式版）。",
+   "Small team weighs a migration",
+   "A small design team worried about commercial-tool price hikes evaluating a migration first opens their existing Figma files in Open Pencil internally to check compatibility (README notes it's not yet production-ready).",
+   "小团队评估迁移",
+   "担心商业工具涨价的小型设计团队想评估迁移可行性；他们先在内部用 Open Pencil 打开现有 Figma 文件，确认兼容程度（README 注明尚未正式版）。"
+  ],
+  [
+   "自由接案者省成本",
+   "自由接案的 UI 設計師案量不穩，想降低固定軟體支出；他在自己電腦跑開源的 Open Pencil 處理日常設計，不用月月付訂閱費。",
+   "Freelancer cuts tool costs",
+   "A freelance UI designer with uneven workload wanting to cut fixed software spend runs open-source Open Pencil on their own machine for everyday design instead of paying a monthly subscription.",
+   "自由接单者省成本",
+   "自由接单的 UI 设计师案量不稳，想降低固定软件支出；他在自己电脑跑开源的 Open Pencil 处理日常设计，不用月月付订阅费。"
+  ]
+ ],
+ "paper-shaders": [
+  [
+   "前端加動態背景",
+   "前端工程師想幫產品首頁加一個流動的漸層背景，又不想寫複雜的 WebGL；他 import MeshGradient 元件，一行就把著色器效果放上網頁。",
+   "Front-end adds a live background",
+   "A front-end developer wanting a flowing gradient background on a product homepage without writing raw WebGL imports the MeshGradient component and adds the shader effect to the page in one line.",
+   "前端加动态背景",
+   "前端工程师想帮产品首页加一个流动的渐变背景，又不想写复杂的 WebGL；他 import MeshGradient 组件，一行就把着色器效果放上网页。"
+  ],
+  [
+   "設計師做視覺提案",
+   "數位設計師要向客戶展示有質感的動態視覺；他在本頁一鍵面板透過 CDN 直接載入真實著色器，當場調參數看效果再決定。",
+   "Designer pitches live visuals",
+   "A digital designer showing a client a premium motion visual loads the real shaders via CDN right in this page's one-click panel and tweaks parameters live before deciding.",
+   "设计师做视觉提案",
+   "数字设计师要向客户展示有质感的动态视觉；他在本页一键面板通过 CDN 直接载入真实着色器，当场调参数看效果再决定。"
+  ],
+  [
+   "獨立開發做作品集",
+   "獨立開發者想讓作品集網站更吸睛；他用 paper-shaders 的元件加上互動光影效果，不必自己從頭學著色器語言。",
+   "Indie dev's standout portfolio",
+   "An indie developer wanting a more eye-catching portfolio site uses paper-shaders components to add interactive light effects without learning shader languages from scratch.",
+   "独立开发做作品集",
+   "独立开发者想让作品集网站更吸睛；他用 paper-shaders 的组件加上互动光影效果，不必自己从头学着色器语言。"
+  ],
+  [
+   "行銷做活動首屏",
+   "行銷團隊要為新品發表做一個有衝擊力的首屏動畫；他們把 paper-shaders 元件放進 React 頁面，快速得到品牌級的視覺效果。",
+   "Marketing's hero animation",
+   "A marketing team wanting an impactful hero section for a product launch drops paper-shaders components into a React page and quickly gets a brand-grade visual effect.",
+   "营销做活动首屏",
+   "营销团队要为新品发布做一个有冲击力的首屏动画；他们把 paper-shaders 组件放进 React 页面，快速得到品牌级的视觉效果。"
+  ],
+  [
+   "教學示範著色器",
+   "教圖形程式的講師想讓學生直觀看到著色器效果；他用 paper-shaders 現成元件當教材，讓學生改參數觀察畫面變化。",
+   "Teaching shaders visually",
+   "An instructor teaching graphics programming who wants students to see shader effects directly uses paper-shaders components as teaching material and has students tweak parameters to observe changes.",
+   "教学示范着色器",
+   "教图形编程的讲师想让学生直观看到着色器效果；他用 paper-shaders 现成组件当教材，让学生改参数观察画面变化。"
+  ]
+ ],
+ "penpot": [
+  [
+   "設計團隊協作原型",
+   "重視資料自主的設計團隊不想把檔案放在第三方雲端；他們自架 Penpot，在上面協作設計與原型，並用 Design Tokens 統一樣式。",
+   "Team collaborates on prototypes",
+   "A design team valuing data ownership and unwilling to keep files on a third-party cloud self-hosts Penpot to collaborate on design and prototyping, using design tokens to unify styles.",
+   "设计团队协作原型",
+   "重视数据自主的设计团队不想把文件放在第三方云端；他们自建 Penpot，在上面协作设计与原型，并用 Design Tokens 统一样式。"
+  ],
+  [
+   "學生免費做設計",
+   "設計系學生想要免費又專業的設計工具交作業；他直接用免費的 design.penpot.app 畫介面原型，不必安裝也不用付費。",
+   "Student designs for free",
+   "A design student wanting a free yet professional tool for assignments uses the free design.penpot.app directly to draw UI prototypes, with nothing to install and no cost.",
+   "学生免费做设计",
+   "设计系学生想要免费又专业的设计工具交作业；他直接用免费的 design.penpot.app 画界面原型，不必安装也不用付费。"
+  ],
+  [
+   "IT 自架內部工具",
+   "企業 IT 管理員要為設計部門提供合規的內部設計平台；他用 docker compose 自架 Penpot，資料全留在公司伺服器內；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "IT self-hosts for the design dept",
+   "An IT admin providing a compliant internal design platform for the design team self-hosts Penpot with docker compose so all data stays on company servers. You can also try the embedded official version in this page's one-click panel.",
+   "IT 自建内部工具",
+   "企业 IT 管理员要为设计部门提供合规的内部设计平台；他用 docker compose 自建 Penpot，数据全留在公司服务器内；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "工程師對接 Tokens",
+   "前端工程師想讓實作樣式與設計稿一致；他從 Penpot 匯出 Design Tokens，接進程式碼，減少手動抄色碼與間距的落差。",
+   "Developer syncs design tokens",
+   "A front-end developer wanting implemented styles to match the design exports design tokens from Penpot into code, reducing the gap from manually copying colour codes and spacing.",
+   "工程师对接 Tokens",
+   "前端工程师想让实现样式与设计稿一致；他从 Penpot 导出 Design Tokens，接进代码，减少手动抄色值与间距的落差。"
+  ],
+  [
+   "新創共用設計系統",
+   "預算有限的新創想建立可共用的設計系統又不想付授權費；他們在 Penpot 上建元件庫與 Tokens，全團隊免費協作。",
+   "Startup's shared design system",
+   "A budget-limited startup wanting a shared design system without license fees builds its component library and tokens in Penpot for the whole team to collaborate for free.",
+   "创业共用设计系统",
+   "预算有限的创业团队想建立可共用的设计系统又不想付授权费；他们在 Penpot 上建组件库与 Tokens，全团队免费协作。"
+  ]
+ ],
+ "screenshot-to-code": [
+  [
+   "工程師還原舊頁面",
+   "工程師接手一個只剩截圖、沒有原始碼的舊頁面；他把截圖丟給 screenshot-to-code，直接生成 HTML/Tailwind 當重建起點。",
+   "Developer rebuilds from a screenshot",
+   "A developer inheriting an old page that only exists as a screenshot with no source drops the image into screenshot-to-code and gets HTML/Tailwind as a starting point to rebuild.",
+   "工程师还原旧页面",
+   "工程师接手一个只剩截图、没有源代码的旧页面；他把截图丢给 screenshot-to-code，直接生成 HTML/Tailwind 当重建起点。"
+  ],
+  [
+   "設計師交付可用碼",
+   "設計師畫好了設計稿但不會寫前端；他在本頁一鍵面板走 AI 師傅的視覺路線，把設計稿直接生成程式碼並即時預覽。",
+   "Designer hands off real code",
+   "A designer who has a mockup but can't write front-end uses the AI tutor's vision route in this page's one-click panel to turn the mockup into code and preview it instantly.",
+   "设计师交付可用码",
+   "设计师画好了设计稿但不会写前端；他在本页一键面板走 AI 师傅的视觉路线，把设计稿直接生成代码并即时预览。"
+  ],
+  [
+   "小商家複製喜歡的版型",
+   "小商家看到喜歡的網頁版型想做類似的自家頁；他截圖後讓工具生成 Tailwind 程式碼當基礎，再換成自己的文案與圖片（僅供學習參考）。",
+   "Shop owner adapts a layout",
+   "A small-business owner who saw a web layout they like wanting a similar page of their own screenshots it, has the tool generate Tailwind code as a base, then swaps in their own copy and images (for learning reference).",
+   "小商家复制喜欢的版式",
+   "小商家看到喜欢的网页版式想做类似的自家页；他截图后让工具生成 Tailwind 代码当基础，再换成自己的文案与图片（仅供学习参考）。"
+  ],
+  [
+   "學生學 HTML 結構",
+   "剛學網頁的學生看不懂複雜頁面怎麼拼出來；他丟一張截圖讓工具生成程式碼，對照學習版面是如何用 HTML 與 CSS 組成。",
+   "Student learns HTML structure",
+   "A beginner web student who can't tell how a complex page is assembled drops a screenshot to generate code and studies how the layout is built from HTML and CSS.",
+   "学生学 HTML 结构",
+   "刚学网页的学生看不懂复杂页面怎么拼出来；他丢一张截图让工具生成代码，对照学习版面是如何用 HTML 与 CSS 组成。"
+  ],
+  [
+   "產品原型快速成形",
+   "產品經理想把手繪 wireframe 快速變成可點的網頁原型；他拍下草圖交給工具生成 React 程式碼，當天就能做可互動的展示。",
+   "Fast interactive prototype",
+   "A product manager wanting to turn a hand-drawn wireframe into a clickable web prototype photographs the sketch, has the tool generate React code, and demos something interactive the same day.",
+   "产品原型快速成形",
+   "产品经理想把手绘 wireframe 快速变成可点的网页原型；他拍下草图交给工具生成 React 代码，当天就能做可互动的展示。"
+  ]
+ ],
+ "shaders": [
+  [
+   "跨框架加視覺效果",
+   "同時維護 Vue 與 Svelte 專案的工程師想共用同一套視覺效果；他用 shaders 函式庫在各框架 import 對應元件，省去重寫。",
+   "One effect across frameworks",
+   "A developer maintaining both Vue and Svelte projects wanting to reuse one set of visual effects imports the matching component from the shaders library in each framework, avoiding rewrites.",
+   "跨框架加视觉效果",
+   "同时维护 Vue 与 Svelte 项目的工程师想共用同一套视觉效果；他用 shaders 库在各框架 import 对应组件，省去重写。"
+  ],
+  [
+   "設計師做概念展示",
+   "設計師要向團隊展示一個未來感的介面概念；他在支援 WebGPU 的瀏覽器用 shaders 元件做出動態視覺，快速傳達想法。",
+   "Designer shows a concept",
+   "A designer presenting a futuristic UI concept to the team uses shaders components in a WebGPU-capable browser to produce motion visuals and convey the idea quickly.",
+   "设计师做概念展示",
+   "设计师要向团队展示一个未来感的界面概念；他在支持 WebGPU 的浏览器用 shaders 组件做出动态视觉，快速传达想法。"
+  ],
+  [
+   "Framer 使用者加特效",
+   "用 Framer 做網站的創作者想加入進階視覺效果但不會寫程式；他用 shaders 提供的 Framer 元件，拖進畫面即可套用。",
+   "Framer user adds effects",
+   "A creator building sites in Framer who wants advanced visuals but can't code uses the Framer components from shaders, dragging them onto the canvas to apply effects.",
+   "Framer 用户加特效",
+   "用 Framer 做网站的创作者想加入进阶视觉效果但不会写程序；他用 shaders 提供的 Framer 组件，拖进画面即可套用。"
+  ],
+  [
+   "獨立開發統一元件",
+   "維護多個產品線的獨立開發者想用同一套效果元件；他引入 shaders，讓 React、Solid 專案共享一致的視覺語言；也可在本頁一鍵面板載入真實著色器效果。",
+   "Indie dev unifies components",
+   "An indie developer maintaining several product lines wanting one effect-component set adopts shaders so React and Solid projects share a consistent visual language. You can also load the real shader effects in this page's one-click panel.",
+   "独立开发统一组件",
+   "维护多个产品线的独立开发者想用同一套效果组件；他引入 shaders，让 React、Solid 项目共享一致的视觉语言；也可在本页一键面板载入真实着色器效果。"
+  ],
+  [
+   "教學示範 WebGPU",
+   "教前端的講師想讓學生理解 WebGPU 能做什麼；他用 shaders 現成元件在課堂示範各種視覺效果，再讓學生改程式觀察差異。",
+   "Teaching WebGPU capabilities",
+   "An instructor teaching front-end who wants students to grasp what WebGPU can do demos various effects in class with shaders components, then has students modify code to observe differences.",
+   "教学示范 WebGPU",
+   "教前端的讲师想让学生理解 WebGPU 能做什么；他用 shaders 现成组件在课堂示范各种视觉效果，再让学生改代码观察差异。"
+  ]
+ ],
+ "tldraw": [
+  [
+   "工程師嵌白板到 App",
+   "SaaS 工程師想在產品裡加一個協作白板功能；他 npm 安裝 tldraw，放進一個 <Tldraw /> 元件就得到無限畫布。",
+   "Developer embeds a canvas",
+   "A SaaS developer adding a collaborative whiteboard to their product installs tldraw via npm and drops in a single <Tldraw /> component to get an infinite canvas.",
+   "工程师嵌白板到 App",
+   "SaaS 工程师想在产品里加一个协作白板功能；他 npm 安装 tldraw，放进一个 <Tldraw /> 组件就得到无限画布。"
+  ],
+  [
+   "老師帶學生畫概念",
+   "老師上課想在無限畫布上拉圖、寫字、貼便利貼帶討論；他直接開 tldraw.com，不用安裝就能和學生即時共畫。",
+   "Teacher sketches with a class",
+   "A teacher who wants to drag shapes, write and post sticky notes on an infinite canvas during class opens tldraw.com and co-draws with students in real time, no install needed.",
+   "老师带学生画概念",
+   "老师上课想在无限画布上拉图、写字、贴便利贴带讨论；他直接开 tldraw.com，不用安装就能和学生即时共画。"
+  ],
+  [
+   "PM 畫產品流程",
+   "產品經理開會時想邊講邊畫產品流程與畫面關係；他用 tldraw 的無限畫布自由排版，之後直接分享畫面給團隊。",
+   "PM diagrams a product flow",
+   "A product manager who wants to draw product flows and screen relationships while presenting uses tldraw's infinite canvas to arrange freely and then shares the board with the team.",
+   "PM 画产品流程",
+   "产品经理开会时想边讲边画产品流程与画面关系；他用 tldraw 的无限画布自由排版，之后直接分享画面给团队。"
+  ],
+  [
+   "開發做互動教材",
+   "線上課程開發者想做可互動的拖拉教材；他基於 tldraw SDK 自訂圖形與行為，做出符合課程需求的白板體驗。",
+   "Building interactive courseware",
+   "An online-course developer wanting draggable interactive materials builds custom shapes and behaviours on the tldraw SDK to create a whiteboard experience tailored to the course.",
+   "开发做互动教材",
+   "在线课程开发者想做可互动的拖拉教材；他基于 tldraw SDK 自定义图形与行为，做出符合课程需求的白板体验。"
+  ],
+  [
+   "遠距團隊腦力激盪",
+   "分散各地的團隊要一起做腦力激盪；他們在 tldraw 的共享畫布上同時貼想法、分群、連線，像在同一面白板前討論；也可在本頁一鍵面板直接開 tldraw 畫布。",
+   "Remote team brainstorm",
+   "A distributed team brainstorming together posts ideas, groups and connects them on tldraw's shared canvas simultaneously, as if standing at the same whiteboard. You can also open the tldraw canvas right in this page's one-click panel.",
+   "远程团队头脑风暴",
+   "分散各地的团队要一起做头脑风暴；他们在 tldraw 的共享画布上同时贴想法、分组、连线，像在同一面白板前讨论；也可在本页一键面板直接开 tldraw 画布。"
+  ]
+ ],
+ "ai-berkshire": [
+  [
+   "散戶做功課",
+   "想自己研究個股的散戶投資人不知從何讀財報；他複製 skills 後輸入 /value-analysis TSMC，讓 Skill 帶著讀財報、估值與護城河（僅供研究，非投資建議）。",
+   "Retail investor does homework",
+   "A retail investor wanting to research a stock but unsure how to read financials copies the skills, runs /value-analysis TSMC, and lets the skill walk through statements, valuation and moat (research only, not investment advice).",
+   "散户做功课",
+   "想自己研究个股的散户投资人不知从何读财报；他复制 skills 后输入 /value-analysis TSMC，让 Skill 带着读财报、估值与护城河（仅供研究，非投资建议）。"
+  ],
+  [
+   "財經學生練估值",
+   "財經系學生想練習價值投資的估值方法；他用這個 Skill 包對一家公司做完整分析，對照課本理解護城河與現金流概念。",
+   "Finance student practises valuation",
+   "A finance student practising value-investing valuation uses this skill pack to run a full analysis of a company, cross-checking textbook concepts of moat and cash flow.",
+   "财经学生练估值",
+   "财经系学生想练习价值投资的估值方法；他用这个 Skill 包对一家公司做完整分析，对照课本理解护城河与现金流概念。"
+  ],
+  [
+   "投資社群做教學",
+   "投資學習社群的主持人想示範一套可複製的研究流程；他用 ai-berkshire 帶成員一步步分析財報，統一大家的研究框架。",
+   "Investment club teaching aid",
+   "A host of an investing study group wanting to demo a repeatable research process uses ai-berkshire to walk members through analysing financials step by step, aligning everyone's framework.",
+   "投资社群做教学",
+   "投资学习社群的主持人想示范一套可复制的研究流程；他用 ai-berkshire 带成员一步步分析财报，统一大家的研究框架。"
+  ],
+  [
+   "內容創作者寫個股分析",
+   "財經內容創作者要定期產出個股研究文章；他用這個 Skill 快速整理財務面與護城河重點，再補上自己的觀點（文章需標註非投資建議）。",
+   "Creator writes stock research",
+   "A finance content creator producing regular stock-research posts uses this skill to quickly organise financials and moat points, then adds their own view (posts must note it isn't investment advice).",
+   "内容创作者写个股分析",
+   "财经内容创作者要定期产出个股研究文章；他用这个 Skill 快速整理财务面与护城河重点，再补上自己的观点（文章需标注非投资建议）。"
+  ],
+  [
+   "個人長期追蹤",
+   "長期持有的個人投資者想定期複檢手上公司的基本面；他用 ai-berkshire 每季重跑分析，記錄護城河與估值變化的脈絡；也可在本頁一鍵面板複製安裝此 Skill 的指令。",
+   "Personal long-term tracking",
+   "A buy-and-hold personal investor wanting to periodically recheck holdings' fundamentals re-runs the ai-berkshire analysis each quarter, logging how moat and valuation evolve over time. You can also copy the skill-install commands from this page's one-click panel.",
+   "个人长期追踪",
+   "长期持有的个人投资者想定期复检手上公司的基本面；他用 ai-berkshire 每季重跑分析，记录护城河与估值变化的脉络；也可在本页一键面板复制安装此 Skill 的命令。"
+  ]
+ ],
+ "dbx": [
+  [
+   "工程師多庫管理",
+   "同時管 MySQL 與 Redis 的後端工程師懶得裝好幾個客戶端；他用 DBX 一個軟體連上各種資料庫，統一執行 SQL 與檢查資料。",
+   "Developer manages many databases",
+   "A backend developer juggling MySQL and Redis who's tired of installing separate clients uses DBX, one app connecting to many databases, to run SQL and inspect data in one place.",
+   "工程师多库管理",
+   "同时管 MySQL 与 Redis 的后端工程师懒得装好几个客户端；他用 DBX 一个软件连上各种数据库，统一执行 SQL 与检查数据。"
+  ],
+  [
+   "學生練 SQL",
+   "剛學資料庫的學生想練 SQL 又不想安裝一堆東西；他在本頁一鍵面板用 sql.js 在瀏覽器直接跑 SQLite，建表、查詢立刻看到結果。",
+   "Student practises SQL",
+   "A student new to databases wanting to practise SQL without installing much runs SQLite right in the browser with sql.js in this page's one-click panel, creating tables and querying with instant results.",
+   "学生练 SQL",
+   "刚学数据库的学生想练 SQL 又不想安装一堆东西；他在本页一键面板用 sql.js 在浏览器直接跑 SQLite，建表、查询立刻看到结果。"
+  ],
+  [
+   "分析師匯出資料",
+   "資料分析師需要從正式庫撈一份資料給報表；他用 DBX 連上 PostgreSQL 執行查詢，直接把結果匯出成 CSV 交給團隊。",
+   "Analyst exports data",
+   "A data analyst needing a data pull from production for a report uses DBX to connect to PostgreSQL, run the query, and export results straight to CSV for the team.",
+   "分析师导出数据",
+   "数据分析师需要从正式库捞一份数据给报表；他用 DBX 连上 PostgreSQL 执行查询，直接把结果导出成 CSV 交给团队。"
+  ],
+  [
+   "小團隊共用輕量工具",
+   "預算有限的新創團隊想要一個免費又跨平台的資料庫客戶端；他們從 Releases 下載桌面版，Mac 與 Windows 成員都用同一套。",
+   "Small team's shared client",
+   "A budget-limited startup wanting a free cross-platform database client downloads the desktop build from Releases so both Mac and Windows members use the same tool.",
+   "小团队共用轻量工具",
+   "预算有限的创业团队想要一个免费又跨平台的数据库客户端；他们从 Releases 下载桌面版，Mac 与 Windows 成员都用同一套。"
+  ],
+  [
+   "IT 稽核連線設定",
+   "IT 管理員要替多個資料庫維護連線與帳號；他用 DBX 統一新增各主機連線設定，快速驗證帳號是否可連與權限範圍。",
+   "IT checks connections",
+   "An IT admin maintaining connections and accounts across several databases uses DBX to add each host's connection settings in one place and quickly verify accounts and access scope.",
+   "IT 稽核连接设置",
+   "IT 管理员要替多个数据库维护连接与账号；他用 DBX 统一新增各主机连接设置，快速验证账号是否可连与权限范围。"
+  ]
+ ],
+ "glance": [
+  [
+   "個人資訊牆",
+   "每天要看 RSS、股價與天氣的個人使用者厭倦開十幾個分頁；他用 docker 自架 Glance，一個 YAML 把常看的 widget 併成一面儀表板。",
+   "Personal info wall",
+   "A personal user tired of opening a dozen tabs to check RSS, stocks and weather self-hosts Glance with docker, using one YAML to combine favourite widgets into a single dashboard.",
+   "个人信息墙",
+   "每天要看 RSS、股价与天气的个人用户厌倦开十几个标签页；他用 docker 自建 Glance，一个 YAML 把常看的 widget 并成一面仪表板。"
+  ],
+  [
+   "工程師開發起始頁",
+   "開發者想要一個顯示 GitHub 動態與技術新聞的瀏覽器首頁；他在本頁一鍵面板複製 docker 指令並偵測本機服務，架好後把 Glance 設成起始頁。",
+   "Developer's start page",
+   "A developer wanting a browser start page showing GitHub activity and tech news copies the docker command and detects the local service in this page's one-click panel, then sets Glance as the start page.",
+   "工程师开发起始页",
+   "开发者想要一个显示 GitHub 动态与技术新闻的浏览器首页；他在本页一键面板复制 docker 命令并检测本机服务，架好后把 Glance 设成起始页。"
+  ],
+  [
+   "小團隊共用看板",
+   "遠端小團隊想要一面共用的資訊看板放公司新聞與監控連結；他們在內網機器跑 Glance，用 YAML 設定大家都看得到的 widget。",
+   "Team's shared board",
+   "A small remote team wanting a shared info board for company news and monitoring links runs Glance on an intranet machine and configures widgets everyone can see via YAML.",
+   "小团队共用看板",
+   "远程小团队想要一面共用的信息看板放公司新闻与监控链接；他们在内网机器跑 Glance，用 YAML 设置大家都看得到的 widget。"
+  ],
+  [
+   "家庭資訊中心",
+   "家裡想要一台平板當資訊站顯示天氣、行事曆與新聞；家人自架 Glance，把 widget 排成一頁，掛在廚房平板上全家共看。",
+   "Family info hub",
+   "A household wanting a tablet as an info station for weather, calendar and news self-hosts Glance, arranges widgets on one page, and mounts it on the kitchen tablet for everyone.",
+   "家庭信息中心",
+   "家里想要一台平板当信息站显示天气、日历与新闻；家人自建 Glance，把 widget 排成一页，挂在厨房平板上全家共看。"
+  ],
+  [
+   "投資人盯盤起始頁",
+   "關注幾檔股票的個人投資者想一打開瀏覽器就看到行情；他在 Glance 設定股價 widget 搭配財經 RSS，開機就是一面盯盤牆。",
+   "Investor's market start page",
+   "A personal investor following a few stocks wanting prices the moment the browser opens configures a stock widget with finance RSS in Glance so startup shows a market wall.",
+   "投资人盯盘起始页",
+   "关注几只股票的个人投资者想一打开浏览器就看到行情；他在 Glance 设置股价 widget 搭配财经 RSS，开机就是一面盯盘墙。"
+  ]
+ ],
+ "gods-eye-view": [
+  [
+   "老師上地理課",
+   "地理老師想讓學生看地球上正在發生什麼；他架起 gods-eye-view，在課堂展示衛星、航班與地震的即時 3D 地球，提高互動。",
+   "Teacher's live geography class",
+   "A geography teacher wanting students to see what's happening on Earth runs gods-eye-view and shows a live 3D globe of satellites, flights and earthquakes to boost engagement.",
+   "老师上地理课",
+   "地理老师想让学生看地球上正在发生什么；他架起 gods-eye-view，在课堂展示卫星、航班与地震的即时 3D 地球，提高互动。"
+  ],
+  [
+   "個人看即時動態",
+   "喜歡太空與地球科學的人想隨時看頭上有哪些衛星；他在本頁內建的「公開資料地球」直接看 USGS 地震與國際太空站的即時位置。",
+   "Personal live Earth view",
+   "A space-and-Earth-science enthusiast wanting to see what's overhead opens the built-in public-data globe on this page to view live USGS earthquakes and the ISS position.",
+   "个人看即时动态",
+   "喜欢太空与地球科学的人想随时看头上有哪些卫星；他在本页内置的「公开数据地球」直接看 USGS 地震与国际空间站的即时位置。"
+  ],
+  [
+   "開發者學資料整合",
+   "想學怎麼整合多個公開資料源的開發者，把這個專案當範例；他 clone 後跑本機開發伺服器，研究衛星、船舶、火災等 feed 如何畫到 3D 地球。",
+   "Developer studies data integration",
+   "A developer wanting to learn to combine multiple public feeds treats this project as a reference, cloning it, running the dev server, and studying how satellite, ship and fire feeds render onto a 3D globe.",
+   "开发者学数据整合",
+   "想学怎么整合多个公开数据源的开发者，把这个项目当范例；他 clone 后跑本地开发服务器，研究卫星、船舶、火灾等 feed 如何画到 3D 地球。"
+  ],
+  [
+   "記者找新聞素材",
+   "報導天災的記者想要一個直觀的即時地球畫面當素材；他用 gods-eye-view 查看最近地震與火災分布，截圖搭配報導說明情勢。",
+   "Journalist's visual material",
+   "A journalist covering natural disasters wanting an intuitive live-Earth visual uses gods-eye-view to view recent earthquake and fire distribution and captures screenshots to illustrate the story.",
+   "记者找新闻素材",
+   "报道天灾的记者想要一个直观的即时地球画面当素材；他用 gods-eye-view 查看最近地震与火灾分布，截图搭配报道说明情势。"
+  ],
+  [
+   "科普創作者做內容",
+   "科普 YouTuber 想做一支關於地球即時監測的影片；他用這個儀表板展示多種公開資料疊在同一顆地球上，當作視覺化的開場。",
+   "Science creator's content",
+   "A science YouTuber making a video on live Earth monitoring uses this dashboard to show multiple public feeds layered on one globe as a visual opening.",
+   "科普创作者做内容",
+   "科普 YouTuber 想做一支关于地球即时监测的视频；他用这个仪表板展示多种公开数据叠在同一颗地球上，当作可视化的开场。"
+  ]
+ ],
+ "grafana": [
+  [
+   "IT 監控伺服器",
+   "運維工程師要盯住一排伺服器的 CPU 與記憶體；他用 docker 跑 Grafana 接上 Prometheus，建好面板隨時掌握系統健康。",
+   "IT monitors servers",
+   "An ops engineer watching CPU and memory across a fleet runs Grafana in docker, connects Prometheus, and builds panels to keep an eye on system health.",
+   "IT 监控服务器",
+   "运维工程师要盯住一排服务器的 CPU 与内存；他用 docker 跑 Grafana 接上 Prometheus，建好面板随时掌握系统健康。"
+  ],
+  [
+   "工程師嵌面板到後台",
+   "工程師想把監控圖表放進公司內部後台；他在 Grafana 設定 allow_embedding，用 Panel 的 Embed 功能把面板 iframe 進自家網頁。",
+   "Developer embeds panels",
+   "A developer wanting monitoring charts inside the company's internal admin enables allow_embedding in Grafana and iframes a panel into their own page via the Embed option.",
+   "工程师嵌面板到后台",
+   "工程师想把监控图表放进公司内部后台；他在 Grafana 设置 allow_embedding，用 Panel 的 Embed 功能把面板 iframe 进自家网页。"
+  ],
+  [
+   "資料分析做儀表板",
+   "分析師要把 SQL 資料庫的業務指標做成視覺化儀表板；他在 Grafana 連 SQL 資料源，拖拉出每日營收與趨勢圖供主管查看。",
+   "Analyst builds a dashboard",
+   "A data analyst turning business metrics from a SQL database into visual dashboards connects the SQL source in Grafana and builds daily-revenue and trend charts for managers.",
+   "数据分析做仪表板",
+   "分析师要把 SQL 数据库的业务指标做成可视化仪表板；他在 Grafana 连 SQL 数据源，拖拉出每日营收与趋势图供主管查看。"
+  ],
+  [
+   "學生學可觀測性",
+   "想了解可觀測性的學生，用 Grafana 當練習平台；他在本機跑起容器，接自己造的資料源，動手做出第一個監控面板。",
+   "Student learns observability",
+   "A student wanting to understand observability uses Grafana as a practice platform, running the container locally, connecting a data source they created, and building their first monitoring panel.",
+   "学生学可观测性",
+   "想了解可观测性的学生，用 Grafana 当练习平台；他在本地跑起容器，接自己造的数据源，动手做出第一个监控面板。"
+  ],
+  [
+   "小團隊共用狀態頁",
+   "小型 SaaS 團隊想要一面共用的系統狀態看板；他們用 Grafana 建統一面板，把關鍵服務的延遲與錯誤率集中呈現給全隊；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Team's shared status board",
+   "A small SaaS team wanting a shared system-status board builds a unified Grafana dashboard that centralises key services' latency and error rates for everyone. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小团队共用状态页",
+   "小型 SaaS 团队想要一面共用的系统状态看板；他们用 Grafana 建统一面板，把关键服务的延迟与错误率集中呈现给全队；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "metabase": [
+  [
+   "小商家看營收",
+   "不懂 SQL 的網拍店主想知道每天賣了多少；他用 docker 架 Metabase 連上訂單資料庫，拖拉就做出營收與熱賣商品圖表。",
+   "Shop owner sees revenue",
+   "An online-shop owner who doesn't know SQL but wants daily sales self-hosts Metabase with docker, connects the orders database, and drag-and-drops revenue and best-seller charts.",
+   "小商家看营收",
+   "不懂 SQL 的网店店主想知道每天卖了多少；他用 docker 架 Metabase 连上订单数据库，拖拉就做出营收与热卖商品图表。"
+  ],
+  [
+   "營運做公開報表",
+   "營運人員要把部分指標分享給外部夥伴；他在 Metabase 啟用 Public sharing，取得 iframe 嵌入碼，把儀表板放進合作頁面。",
+   "Ops shares public reports",
+   "An operations staffer sharing some metrics with external partners enables public sharing in Metabase, grabs the iframe embed code, and drops the dashboard into a partner page.",
+   "运营做公开报表",
+   "运营人员要把部分指标分享给外部伙伴；他在 Metabase 启用 Public sharing，取得 iframe 嵌入码，把仪表板放进合作页面。"
+  ],
+  [
+   "非技術主管自助查詢",
+   "部門主管想自己回答「上週新客多少」而不必每次找工程師；他用 Metabase 的問題建構器點選條件，不寫程式就得到答案。",
+   "Non-technical manager self-serves",
+   "A department manager wanting to answer 'how many new customers last week' without always asking engineers uses Metabase's question builder to click conditions and get the answer without code.",
+   "非技术主管自助查询",
+   "部门主管想自己回答「上周新客多少」而不必每次找工程师；他用 Metabase 的问题构建器点选条件，不写程序就得到答案。"
+  ],
+  [
+   "新創建 BI 平台",
+   "預算有限的新創想要一套開源 BI；他們用 docker 架 Metabase 連上產品資料庫，建立團隊共用的指標儀表板取代付費工具；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Startup's BI platform",
+   "A budget-limited startup wanting open-source BI self-hosts Metabase with docker, connects the product database, and builds shared metric dashboards to replace a paid tool. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "创业建 BI 平台",
+   "预算有限的创业团队想要一套开源 BI；他们用 docker 架 Metabase 连上产品数据库，建立团队共用的指标仪表板取代付费工具；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "非營利呈現成效",
+   "非營利組織要向捐款人展示專案成效；他們在 Metabase 連上活動資料，做成易懂的儀表板並用公開連結分享給支持者。",
+   "Non-profit shows impact",
+   "A non-profit demonstrating programme impact to donors connects its activity data in Metabase and builds an easy-to-read dashboard shared with supporters via a public link.",
+   "非营利呈现成效",
+   "非营利组织要向捐款人展示项目成效；他们在 Metabase 连上活动数据，做成易懂的仪表板并用公开链接分享给支持者。"
+  ]
+ ],
+ "nocodb": [
+  [
+   "小商家管庫存",
+   "小店老闆用試算表管庫存越來越亂；他用 docker 架 NocoDB，把資料變成智慧試算表，還能自動產生 REST API 接自家網站。",
+   "Shop owner tracks inventory",
+   "A small-shop owner whose spreadsheet inventory is getting messy self-hosts NocoDB with docker, turning data into a smart spreadsheet with auto REST APIs to connect their site.",
+   "小商家管库存",
+   "小店老板用电子表格管库存越来越乱；他用 docker 架 NocoDB，把数据变成智能电子表格，还能自动产生 REST API 接自家网站。"
+  ],
+  [
+   "團隊做內部工具",
+   "新創團隊需要一個輕量的內部資料管理工具；他們在 NocoDB 建 Base 與 Table，當作免費的 Airtable 替代共同維護資料。",
+   "Team's internal tool",
+   "A startup needing a lightweight internal data tool builds Bases and Tables in NocoDB, using it as a free Airtable alternative to maintain data together.",
+   "团队做内部工具",
+   "创业团队需要一个轻量的内部数据管理工具；他们在 NocoDB 建 Base 与 Table，当作免费的 Airtable 替代共同维护数据。"
+  ],
+  [
+   "工程師省後端工",
+   "獨立開發者想幫小專案快速有個後端 API；他把資料放進 NocoDB，用自動產生的 /api/v2 端點直接存取，省去自己寫 CRUD。",
+   "Developer skips backend work",
+   "An indie developer wanting a quick backend API for a small project puts data in NocoDB and uses the auto-generated /api/v2 endpoints directly, skipping hand-written CRUD.",
+   "工程师省后端工",
+   "独立开发者想帮小项目快速有个后端 API；他把数据放进 NocoDB，用自动产生的 /api/v2 端点直接存取，省去自己写 CRUD。"
+  ],
+  [
+   "社團收集報名",
+   "學生社團要收活動報名又想自己管資料；他們用 NocoDB 的可嵌入表單收集報名，資料即時進到試算表視圖方便整理。",
+   "Club collects sign-ups",
+   "A student club collecting event sign-ups while owning its data uses NocoDB's embeddable forms to gather entries that land instantly in a spreadsheet view.",
+   "社团收集报名",
+   "学生社团要收活动报名又想自己管数据；他们用 NocoDB 的可嵌入表单收集报名，数据即时进到电子表格视图方便整理。"
+  ],
+  [
+   "IT 把舊庫變試算表",
+   "IT 管理員想讓非技術同事直接查看一個現有 MySQL 庫；他用 NocoDB 連上該資料庫，立刻變成可拖拉操作的試算表介面；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "IT exposes a legacy DB",
+   "An IT admin letting non-technical colleagues browse an existing MySQL database connects it in NocoDB, instantly turning it into a drag-and-drop spreadsheet interface. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "IT 把旧库变电子表格",
+   "IT 管理员想让非技术同事直接查看一个现有 MySQL 库；他用 NocoDB 连上该数据库，立刻变成可拖拉操作的电子表格界面；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "openstock": [
+  [
+   "散戶做自選股",
+   "關注幾檔股票的散戶想要一個免費的看盤儀表板；他自架 OpenStock 建自選股清單，看 K 線、財報與價格警示集中管理。",
+   "Retail investor's watchlist",
+   "A retail investor following a few stocks wanting a free market dashboard self-hosts OpenStock to build a watchlist and manage candlesticks, financials and price alerts in one place.",
+   "散户做自选股",
+   "关注几只股票的散户想要一个免费的看盘仪表板；他自建 OpenStock 建自选股清单，看 K 线、财报与价格警示集中管理。"
+  ],
+  [
+   "學生看 K 線",
+   "想學技術分析的學生想看看 K 線怎麼呈現；他在本頁一鍵面板看 ECharts K 線（以免費公開資料示範），直接觀察走勢型態。",
+   "Student reads candlesticks",
+   "A student learning technical analysis wanting to see how candlesticks look views the ECharts candlestick chart (demoed with free public data) right in this page's one-click panel to observe patterns.",
+   "学生看 K 线",
+   "想学技术分析的学生想看看 K 线怎么呈现；他在本页一键面板看 ECharts K 线（以免费公开数据示范），直接观察走势形态。"
+  ],
+  [
+   "開發者學金融圖表",
+   "想做金融類網站的開發者，把 OpenStock 當學習範例；他 clone 原始碼跑起開發伺服器，研究自選股與警示功能如何實作。",
+   "Developer studies finance charts",
+   "A developer building a finance site treating OpenStock as a reference clones the source, runs the dev server, and studies how watchlists and alerts are implemented.",
+   "开发者学金融图表",
+   "想做金融类网站的开发者，把 OpenStock 当学习范例；他 clone 源代码跑起开发服务器，研究自选股与警示功能如何实现。"
+  ],
+  [
+   "投資社群共用看板",
+   "投資學習社群想要一個可自架的共用看盤頁；他們架起 OpenStock，建立社群關注清單，成員都能看到同一組追蹤標的。",
+   "Investment group's board",
+   "An investing study group wanting a self-hostable shared market page runs OpenStock, builds a group watchlist, and lets members see the same tracked symbols.",
+   "投资社群共用看板",
+   "投资学习社群想要一个可自建的共用看盘页；他们架起 OpenStock，建立社群关注清单，成员都能看到同一组追踪标的。"
+  ],
+  [
+   "個人設價格警示",
+   "忙碌的上班族想在股價到價時被提醒而不必一直盯盤；他在 OpenStock 設定價格警示，到點就通知，平時不用開著看。",
+   "Personal price alerts",
+   "A busy office worker wanting to be notified when a price hits a target rather than watching all day sets price alerts in OpenStock that notify on trigger, so they needn't keep it open.",
+   "个人设价格警示",
+   "忙碌的上班族想在股价到价时被提醒而不必一直盯盘；他在 OpenStock 设置价格警示，到点就通知，平时不用开着看。"
+  ]
+ ],
+ "vibe-trading": [
+  [
+   "研究者做回測",
+   "量化研究者想驗證一個交易想法；他 clone Vibe-Trading，用 python main.py --mode backtest 對某標的跑回測，檢視策略表現（結果僅供研究）。",
+   "Researcher runs a backtest",
+   "A quant researcher validating a trading idea clones Vibe-Trading and runs a backtest on a symbol with python main.py --mode backtest to inspect strategy performance (research only).",
+   "研究者做回测",
+   "量化研究者想验证一个交易想法；他 clone Vibe-Trading，用 python main.py --mode backtest 对某标的跑回测，查看策略表现（结果仅供研究）。"
+  ],
+  [
+   "學生學量化流程",
+   "想入門量化的學生不知道資料、策略、回測怎麼串起來；他用 Vibe-Trading 當教材，照著跑一遍完整流程理解各環節。",
+   "Student learns the quant pipeline",
+   "A student entering quant finance who doesn't know how data, strategy and backtesting connect uses Vibe-Trading as a learning tool, running the full pipeline once to understand each stage.",
+   "学生学量化流程",
+   "想入门量化的学生不知道数据、策略、回测怎么串起来；他用 Vibe-Trading 当教材，照着跑一遍完整流程理解各环节。"
+  ],
+  [
+   "開發者研究代理架構",
+   "對 AI 交易代理架構好奇的開發者，把這個研究專案當參考；他讀原始碼理解資料、策略與回測如何被一個代理整合起來。",
+   "Developer studies agent design",
+   "A developer curious about AI trading-agent architecture uses this research project as a reference, reading the source to understand how one agent integrates data, strategy and backtesting.",
+   "开发者研究代理架构",
+   "对 AI 交易代理架构好奇的开发者，把这个研究项目当参考；他读源代码理解数据、策略与回测如何被一个代理整合起来。"
+  ],
+  [
+   "內容創作者講策略",
+   "財經教育創作者想示範一個交易策略的回測過程；他用 Vibe-Trading 跑出回測結果當作影片素材，解說策略假設與限制（非投資建議）；也可在本頁一鍵面板看 ECharts 圖表示範。",
+   "Creator explains a strategy",
+   "A finance-education creator demonstrating a strategy's backtest runs Vibe-Trading to produce results as video material, explaining the strategy's assumptions and limits (not investment advice). You can also view the ECharts demo in this page's one-click panel.",
+   "内容创作者讲策略",
+   "财经教育创作者想示范一个交易策略的回测过程；他用 Vibe-Trading 跑出回测结果当作视频素材，解说策略假设与限制（非投资建议）；也可在本页一键面板看 ECharts 图表示范。"
+  ],
+  [
+   "個人實驗想法",
+   "喜歡研究市場的個人想在真金白銀之前先驗證直覺；他在本機用 Vibe-Trading 把想法寫成策略跑回測，看看歷史上是否成立（僅供研究）。",
+   "Personal idea testing",
+   "A market-curious individual wanting to test a hunch before risking real money writes the idea as a strategy and backtests it locally with Vibe-Trading to see if it held historically (research only).",
+   "个人实验想法",
+   "喜欢研究市场的个人想在真金白银之前先验证直觉；他在本地用 Vibe-Trading 把想法写成策略跑回测，看看历史上是否成立（仅供研究）。"
+  ]
+ ],
+ "worldmonitor": [
+  [
+   "供應鏈分析看風險",
+   "製造業的供應鏈分析師要掌握全球航運與能源波動；他直接開 worldmonitor.app，在一張地圖上看新聞、航運與衝突訊號評估風險。",
+   "Supply-chain risk view",
+   "A manufacturing supply-chain analyst tracking global shipping and energy swings opens worldmonitor.app and reads news, shipping and conflict signals on one map to assess risk.",
+   "供应链分析看风险",
+   "制造业的供应链分析师要掌握全球航运与能源波动；他直接开 worldmonitor.app，在一张地图上看新闻、航运与冲突信号评估风险。"
+  ],
+  [
+   "安全分析師盯情勢",
+   "企業的安全分析師要隨時掌握地緣政治動態；他用 WorldMonitor 把衝突、新聞與能源訊號整合在一張地圖，快速判斷是否影響據點。",
+   "Security analyst tracks events",
+   "A corporate security analyst staying on top of geopolitics uses WorldMonitor to combine conflict, news and energy signals on one map and quickly judge impact on sites.",
+   "安全分析师盯情势",
+   "企业的安全分析师要随时掌握地缘政治动态；他用 WorldMonitor 把冲突、新闻与能源信号整合在一张地图，快速判断是否影响据点。"
+  ],
+  [
+   "記者找全球線索",
+   "國際新聞記者想一眼看到全球正在發生的大事；他用 WorldMonitor 的整合地圖掃描各類訊號，找出值得深入追蹤的線索；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "Journalist scans the globe",
+   "An international reporter wanting a one-glance view of global events uses WorldMonitor's combined map to scan signal types and spot leads worth chasing. You can also try the embedded official version in this page's one-click panel.",
+   "记者找全球线索",
+   "国际新闻记者想一眼看到全球正在发生的大事；他用 WorldMonitor 的整合地图扫描各类信号，找出值得深入追踪的线索；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "開發者自架客製",
+   "想加入自有資料源的分析團隊，自架 WorldMonitor；他們 clone 後 npm run dev，在 .env 填入免費資料來源 key，調整成符合自家關注的版本。",
+   "Developer self-hosts a custom build",
+   "An analysis team wanting to add its own feeds self-hosts WorldMonitor, cloning it, running npm run dev, and filling free data-source keys in .env to tailor it to their focus.",
+   "开发者自建定制",
+   "想加入自有数据源的分析团队，自建 WorldMonitor；他们 clone 后 npm run dev，在 .env 填入免费数据来源 key，调整成符合自家关注的版本。"
+  ],
+  [
+   "老師教全球議題",
+   "教國際關係的老師想讓學生看到抽象議題的即時樣貌；他在課堂開 WorldMonitor，用整合地圖帶學生討論供應鏈與衝突如何相互牽動。",
+   "Teacher covers global issues",
+   "A teacher of international relations wanting students to see abstract issues come alive opens WorldMonitor in class and uses the map to discuss how supply chains and conflict interact.",
+   "老师教全球议题",
+   "教国际关系的老师想让学生看到抽象议题的即时样貌；他在课堂开 WorldMonitor，用整合地图带学生讨论供应链与冲突如何相互牵动。"
+  ]
+ ],
+ "agent-reach": [
+  [
+   "開發者讓 Agent 上網",
+   "做 AI 助手的開發者想讓 Agent 能搜尋與讀網頁；他執行 npx agent-reach init 選好後端，把產生的 MCP 設定加進 Claude Code 即可。",
+   "Developer gives an agent web access",
+   "A developer building an AI assistant wanting it to search and read web pages runs npx agent-reach init, picks a backend, and adds the generated MCP config to Claude Code.",
+   "开发者让 Agent 上网",
+   "做 AI 助手的开发者想让 Agent 能搜索与读网页；他执行 npx agent-reach init 选好后端，把产生的 MCP 设置加进 Claude Code 即可。"
+  ],
+  [
+   "研究者自動查資料",
+   "需要大量查證的研究者想讓 AI 幫忙搜尋與下載資料；他在本頁一鍵面板複製 agent-reach 的設定指令，接上後請 Agent 搜今天的新聞測試。",
+   "Researcher automates lookups",
+   "A researcher who does heavy fact-checking wanting the AI to search and download copies the agent-reach setup commands from this page's one-click panel, wires it up, and has the agent fetch today's news to test.",
+   "研究者自动查资料",
+   "需要大量查证的研究者想让 AI 帮忙搜索与下载数据；他在本页一键面板复制 agent-reach 的设置命令，接上后请 Agent 搜今天的新闻测试。"
+  ],
+  [
+   "內容創作者蒐集素材",
+   "內容創作者寫文章前要蒐集大量參考；他用 agent-reach 讓助手自動搜尋並抓取相關網頁，省去自己一頁頁開來看。",
+   "Creator gathers material",
+   "A content creator who gathers lots of references before writing uses agent-reach so the assistant automatically searches and fetches relevant pages, saving opening each one by hand.",
+   "内容创作者搜集素材",
+   "内容创作者写文章前要搜集大量参考；他用 agent-reach 让助手自动搜索并抓取相关网页，省去自己一页页开来看。"
+  ],
+  [
+   "小團隊建研究助手",
+   "小型顧問團隊想要一個會查資料的內部 AI 助手；他們用 agent-reach 一步設好搜尋與瀏覽後端，讓 Agent 幫忙做初步市場調查。",
+   "Team builds a research helper",
+   "A small consulting team wanting an internal AI assistant that can research uses agent-reach's one-step setup for search and browsing so the agent does preliminary market scans.",
+   "小团队建研究助手",
+   "小型咨询团队想要一个会查资料的内部 AI 助手；他们用 agent-reach 一步设好搜索与浏览后端，让 Agent 帮忙做初步市场调查。"
+  ],
+  [
+   "學生做專題查證",
+   "寫專題報告的學生需要 AI 幫忙找並整理資料來源；他設定好 agent-reach 後，讓 Agent 搜尋主題並列出可查證的連結供自己核對。",
+   "Student researches a project",
+   "A student writing a term project needing the AI to find and organise sources sets up agent-reach, then has the agent search the topic and list verifiable links to check.",
+   "学生做专题查证",
+   "写专题报告的学生需要 AI 帮忙找并整理数据来源；他设置好 agent-reach 后，让 Agent 搜索主题并列出可查证的链接供自己核对。"
+  ]
+ ],
+ "browser-use": [
+  [
+   "工程師自動化重複操作",
+   "工程師每天要在一個沒有 API 的後台重複點選；他用 browser-use 寫個 Agent 任務，讓 AI 代理自動登入並完成例行操作；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Developer automates clicks",
+   "A developer doing daily repetitive clicks in an API-less admin writes a browser-use agent task so the AI agent logs in and completes the routine automatically. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "工程师自动化重复操作",
+   "工程师每天要在一个没有 API 的后台重复点选；他用 browser-use 写个 Agent 任务，让 AI 代理自动登录并完成例行操作；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "營運批次抓公開資料",
+   "營運人員要定期從公開網站整理一份清單；他用 browser-use 讓代理照指示瀏覽並擷取資料，省去手動複製貼上（限公開且允許抓取的頁面）。",
+   "Ops batch-collects public data",
+   "An operations staffer regularly compiling a list from public sites uses browser-use so the agent browses and extracts as instructed, skipping manual copy-paste (public, scraping-allowed pages only).",
+   "运营批次抓公开数据",
+   "运营人员要定期从公开网站整理一份清单；他用 browser-use 让代理照指示浏览并提取数据，省去手动复制粘贴（限公开且允许抓取的页面）。"
+  ],
+  [
+   "非技術者用介面操作",
+   "不會寫程式的使用者想用自然語言指揮瀏覽器；他用 docker 跑 web-ui 的 Gradio 介面，在瀏覽器輸入任務讓代理執行。",
+   "Non-coder uses the UI",
+   "A user who can't code wanting to command the browser in natural language runs the web-ui Gradio interface via docker and types tasks in the browser for the agent to run.",
+   "非技术者用界面操作",
+   "不会写程序的用户想用自然语言指挥浏览器；他用 docker 跑 web-ui 的 Gradio 界面，在浏览器输入任务让代理执行。"
+  ],
+  [
+   "QA 自動跑流程",
+   "測試人員想讓 AI 幫忙走過產品的關鍵使用流程；他用 browser-use 描述任務，讓代理自動操作頁面並回報每一步結果。",
+   "QA runs flows automatically",
+   "A QA tester wanting the AI to walk key product flows describes the task with browser-use so the agent drives the pages and reports each step's result.",
+   "QA 自动跑流程",
+   "测试人员想让 AI 帮忙走过产品的关键使用流程；他用 browser-use 描述任务，让代理自动操作页面并回报每一步结果。"
+  ],
+  [
+   "開發者接本地模型",
+   "注重成本與隱私的開發者想用本機模型驅動瀏覽代理；他把 browser-use 的 LLM 換成本地端點，在自己電腦上跑自動化而不外送資料。",
+   "Developer uses a local model",
+   "A cost- and privacy-conscious developer wanting a local model to drive the browsing agent points browser-use's LLM at a local endpoint, running automation on their own machine without sending data out.",
+   "开发者接本地模型",
+   "注重成本与隐私的开发者想用本机模型驱动浏览代理；他把 browser-use 的 LLM 换成本地端点，在自己电脑上跑自动化而不外送数据。"
+  ]
+ ],
+ "lark-cli": [
+  [
+   "工程師自動發週報",
+   "每週要手動更新飛書文件的工程師想自動化；他用 lark-cli 登入後 lark docs create 建立週報，寫腳本定期把內容推上去。",
+   "Developer automates weekly reports",
+   "A developer manually updating a Feishu doc each week automates it with lark-cli: after login, lark docs create makes the report and a script pushes content on schedule.",
+   "工程师自动发周报",
+   "每周要手动更新飞书文档的工程师想自动化；他用 lark-cli 登录后 lark docs create 建立周报，写脚本定期把内容推上去。"
+  ],
+  [
+   "團隊接 AI 到飛書",
+   "用飛書協作的團隊想讓 AI 幫忙整理文件與訊息；他們在 Claude Code 加入 lark skill，讓 Agent 直接讀寫飛書文件與日曆。",
+   "Team wires AI into Feishu",
+   "A team collaborating in Feishu wanting AI to organise docs and messages adds the lark skill in Claude Code so the agent reads and writes Feishu docs and calendar directly.",
+   "团队接 AI 到飞书",
+   "用飞书协作的团队想让 AI 帮忙整理文档与消息；他们在 Claude Code 加入 lark skill，让 Agent 直接读写飞书文档与日历。"
+  ],
+  [
+   "營運批次建日曆",
+   "營運人員要在飛書上批次建立一系列會議；他用 lark-cli 寫腳本一次建好所有日曆事件，不必在介面上一筆筆點。",
+   "Ops batch-creates calendar",
+   "An operations staffer creating a series of Feishu meetings in bulk scripts lark-cli to create all calendar events at once instead of clicking them one by one.",
+   "运营批次建日历",
+   "运营人员要在飞书上批次建立一系列会议；他用 lark-cli 写脚本一次建好所有日历事件，不必在界面上一笔笔点。"
+  ],
+  [
+   "IT 整合通知流程",
+   "IT 管理員想把系統告警自動送進飛書群；他用 lark-cli 的訊息功能寫成腳本，讓監控事件自動發到對應群組；也可在本頁一鍵面板複製安裝指令。",
+   "IT integrates notifications",
+   "An IT admin wanting system alerts pushed into Feishu groups scripts lark-cli's messaging so monitoring events post automatically to the right group. You can also copy the setup commands from this page's one-click panel.",
+   "IT 整合通知流程",
+   "IT 管理员想把系统告警自动送进飞书群；他用 lark-cli 的消息功能写成脚本，让监控事件自动发到对应群组；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "開發者做自動化腳本",
+   "習慣命令列的開發者想把飛書操作納入既有工作流；他用官方 lark-cli 把文件、日曆、訊息操作寫進 shell 腳本統一管理。",
+   "Developer scripts Feishu",
+   "A CLI-oriented developer folding Feishu into an existing workflow uses the official lark-cli to script docs, calendar and messaging into one shell workflow.",
+   "开发者做自动化脚本",
+   "习惯命令行的开发者想把飞书操作纳入既有工作流；他用官方 lark-cli 把文档、日历、消息操作写进 shell 脚本统一管理。"
+  ]
+ ],
+ "n8n": [
+  [
+   "小商家串接訂單通知",
+   "網拍小商家想在有新訂單時自動通知與建單；他自架 n8n，用節點把表單、通知與試算表串成一條自動化流程。",
+   "Shop owner wires order alerts",
+   "An online shop owner wanting auto-notify and record-creation on new orders self-hosts n8n and uses nodes to chain a form, notifications and a spreadsheet into one automation.",
+   "小商家串接订单通知",
+   "网店小商家想在有新订单时自动通知与建单；他自建 n8n，用节点把表单、通知与电子表格串成一条自动化流程。"
+  ],
+  [
+   "團隊建 AI 工作流",
+   "團隊想做一個會自動分類郵件的 AI 流程；他們在 n8n 新增 AI Agent 節點並連到本機 Ollama，讓流程自動讀信、分類並回覆草稿。",
+   "Team builds an AI workflow",
+   "A team wanting an AI flow that auto-sorts email adds an AI Agent node in n8n connected to local Ollama so the flow reads, classifies and drafts replies automatically.",
+   "团队建 AI 工作流",
+   "团队想做一个会自动分类邮件的 AI 流程；他们在 n8n 新增 AI Agent 节点并连到本机 Ollama，让流程自动读信、分类并回复草稿。"
+  ],
+  [
+   "IT 自架整合中樞",
+   "IT 管理員想要一個可自架、不把資料外送的整合平台；他用 docker 跑 n8n，靠 400+ 整合把內部系統串起來，資料全留在公司。",
+   "IT's self-hosted integration hub",
+   "An IT admin wanting a self-hostable integration platform that keeps data in-house runs n8n in docker and chains internal systems via its 400+ integrations, with all data staying on-premise.",
+   "IT 自建整合中枢",
+   "IT 管理员想要一个可自建、不把数据外送的整合平台；他用 docker 跑 n8n，靠 400+ 整合把内部系统串起来，数据全留在公司。"
+  ],
+  [
+   "行銷自動化貼文",
+   "行銷人員想在部落格發新文時自動同步到各社群；他在 n8n 設定 webhook 觸發，一篇新文自動產生各平台的貼文草稿；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Marketer automates posting",
+   "A marketer wanting new blog posts auto-synced to social sets a webhook trigger in n8n so one new article auto-generates post drafts for each platform. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "营销自动化发帖",
+   "营销人员想在博客发新文时自动同步到各社群；他在 n8n 设置 webhook 触发，一篇新文自动产生各平台的帖子草稿；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "個人自動整理生活",
+   "喜歡自動化的個人想把生活瑣事串起來；他用 n8n 把天氣、行事曆與提醒做成一條流程，每天早上自動整理出當日摘要。",
+   "Personal life automation",
+   "An automation enthusiast wanting to connect life chores uses n8n to chain weather, calendar and reminders into a flow that compiles a daily morning summary automatically.",
+   "个人自动整理生活",
+   "喜欢自动化的个人想把生活琐事串起来；他用 n8n 把天气、日历与提醒做成一条流程，每天早上自动整理出当日摘要。"
+  ]
+ ],
+ "nanobrowser": [
+  [
+   "個人用自己的 key 自動化",
+   "想免費自動化網頁又在意成本的個人，裝 Nanobrowser 擴充；他在側欄用自己的 API key（可接 Ollama）下任務，當作 Operator 的免費替代。",
+   "Personal automation, own key",
+   "An individual wanting free web automation while watching costs installs the Nanobrowser extension and tasks it from the sidebar with their own API key (Ollama supported) as a free Operator alternative.",
+   "个人用自己的 key 自动化",
+   "想免费自动化网页又在意成本的个人，装 Nanobrowser 扩展；他在侧栏用自己的 API key（可接 Ollama）下任务，当作 Operator 的免费替代。"
+  ],
+  [
+   "研究者多代理抓資料",
+   "研究者想讓多個代理分工瀏覽不同頁面蒐集資料；他用 Nanobrowser 的多代理能力在瀏覽器裡分派任務（限公開且允許的頁面）；也可在本頁一鍵面板開啟官方頁面。",
+   "Researcher's multi-agent crawl",
+   "A researcher wanting several agents to divide browsing and gather data uses Nanobrowser's multi-agent capability to dispatch tasks in the browser (public, permitted pages only). You can also open the official page from this page's one-click panel.",
+   "研究者多代理抓数据",
+   "研究者想让多个代理分工浏览不同页面搜集数据；他用 Nanobrowser 的多代理能力在浏览器里分派任务（限公开且允许的页面）；也可在本页一键面板打开官方页面。"
+  ],
+  [
+   "隱私優先接本地模型",
+   "注重隱私、不想把瀏覽內容送到雲端的使用者，把 Nanobrowser 的 provider 設成 Ollama；他讓本機模型驅動自動化，資料不出電腦。",
+   "Privacy-first local model",
+   "A privacy-conscious user unwilling to send browsing to the cloud sets Nanobrowser's provider to Ollama so a local model drives automation and data never leaves the machine.",
+   "隐私优先接本地模型",
+   "注重隐私、不想把浏览内容送到云端的用户，把 Nanobrowser 的 provider 设成 Ollama；他让本机模型驱动自动化，数据不出电脑。"
+  ],
+  [
+   "上班族省重複工",
+   "每天要在幾個網站做固定查詢的上班族想省時間；他用 Nanobrowser 在側欄輸入任務，讓代理自動走完一連串例行操作。",
+   "Office worker cuts busywork",
+   "An office worker doing fixed daily lookups across sites wanting to save time types a task into Nanobrowser's sidebar and lets the agent run the routine sequence.",
+   "上班族省重复工",
+   "每天要在几个网站做固定查询的上班族想省时间；他用 Nanobrowser 在侧栏输入任务，让代理自动走完一连串例行操作。"
+  ],
+  [
+   "開發者比較模型",
+   "開發者想比較不同 LLM 操作網頁的表現；他在 Nanobrowser 切換 OpenAI、Anthropic、Gemini 等 provider，用同一任務觀察差異。",
+   "Developer compares models",
+   "A developer comparing how different LLMs drive the browser switches among OpenAI, Anthropic and Gemini providers in Nanobrowser and observes differences on the same task.",
+   "开发者比较模型",
+   "开发者想比较不同 LLM 操作网页的表现；他在 Nanobrowser 切换 OpenAI、Anthropic、Gemini 等 provider，用同一任务观察差异。"
+  ]
+ ],
+ "octop": [
+  [
+   "上班族自動處理雜務",
+   "每天要在多個桌面軟體間搬資料的上班族想自動化；他用 Octop 這個桌面助理，下達自然語言任務讓它操作應用、瀏覽器與檔案。",
+   "Office worker automates chores",
+   "An office worker shuttling data between desktop apps wanting automation uses Octop, the desktop assistant, giving natural-language tasks to drive apps, browser and files.",
+   "上班族自动处理杂务",
+   "每天要在多个桌面软件间搬数据的上班族想自动化；他用 Octop 这个桌面助理，下达自然语言任务让它操作应用、浏览器与文件。"
+  ],
+  [
+   "開發者研究桌面代理",
+   "想了解桌面自動化怎麼做的開發者，把 Octop 當開源範例；他 clone 原始碼 npm run build，研究它如何驅動應用與檔案操作。",
+   "Developer studies a desktop agent",
+   "A developer wanting to understand desktop automation treats Octop as an open reference, cloning the source, running npm run build, and studying how it drives apps and file operations.",
+   "开发者研究桌面代理",
+   "想了解桌面自动化怎么做的开发者，把 Octop 当开源范例；他 clone 源代码 npm run build，研究它如何驱动应用与文件操作。"
+  ],
+  [
+   "個人整理檔案",
+   "電腦桌面亂成一團的個人想讓 AI 幫忙整理；他設好模型 key 後請 Octop 依規則把檔案分類歸檔，省去手動拖拉。",
+   "Personal file tidying",
+   "An individual with a messy desktop wanting AI help sets a model key and asks Octop to sort and file documents by rule, skipping manual dragging.",
+   "个人整理文件",
+   "电脑桌面乱成一团的个人想让 AI 帮忙整理；他设好模型 key 后请 Octop 依规则把文件分类归档，省去手动拖拉。"
+  ],
+  [
+   "小團隊省重複桌面工",
+   "小團隊有大量固定的桌面例行操作；他們部署 Octop 當開源的 WorkBuddy 替代，把重複的跨應用流程交給它執行；也可在本頁一鍵面板複製安裝指令。",
+   "Team offloads desktop routines",
+   "A small team with many fixed desktop routines deploys Octop as an open WorkBuddy alternative to hand off repetitive cross-app workflows. You can also copy the setup commands from this page's one-click panel.",
+   "小团队省重复桌面工",
+   "小团队有大量固定的桌面例行操作；他们部署 Octop 当开源的 WorkBuddy 替代，把重复的跨应用流程交给它执行；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "研究者自動彙整報告",
+   "研究者每週要從多個桌面程式彙整資料成報告；他讓 Octop 依指示開啟程式、擷取數據並整理成文件，減少手動切換。",
+   "Researcher auto-compiles reports",
+   "A researcher weekly compiling data from several desktop programs into a report has Octop open the programs, pull data and assemble a document as instructed, cutting manual switching.",
+   "研究者自动汇整报告",
+   "研究者每周要从多个桌面程序汇整数据成报告；他让 Octop 依指示打开程序、提取数据并整理成文档，减少手动切换。"
+  ]
+ ],
+ "page-agent": [
+  [
+   "產品讓用戶語音操作",
+   "產品經理想讓自家網頁支援自然語言操作；他在頁面加一段 page-agent 的 <script>，使用者打字就能讓 AI 操控該頁 UI。",
+   "Product adds NL control",
+   "A product manager wanting their web app to support natural-language control adds the page-agent <script> to the page so users type and the AI drives that page's UI.",
+   "产品让用户语音操作",
+   "产品经理想让自家网页支持自然语言操作；他在页面加一段 page-agent 的 <script>，用户打字就能让 AI 操控该页 UI。"
+  ],
+  [
+   "客服做引導功能",
+   "SaaS 客服想幫新用戶自動完成設定；他用 page-agent 讓 AI 依指令幫使用者填好表單並送出，降低上手門檻。",
+   "Support builds guided flows",
+   "A SaaS support team helping new users finish setup uses page-agent so the AI fills and submits forms on the user's behalf, lowering the onboarding barrier.",
+   "客服做引导功能",
+   "SaaS 客服想帮新用户自动完成设置；他用 page-agent 让 AI 依指令帮用户填好表单并送出，降低上手门槛。"
+  ],
+  [
+   "開發者快速加 AI 助手",
+   "前端開發者想在現有頁面快速加一個會操作 UI 的助手；他不改架構，只注入一段 script 並設定模型，就讓頁面有了 GUI 代理。",
+   "Developer adds an AI helper fast",
+   "A front-end developer wanting a UI-driving helper on an existing page injects one script and sets the model, giving the page a GUI agent without changing its architecture.",
+   "开发者快速加 AI 助手",
+   "前端开发者想在现有页面快速加一个会操作 UI 的助手；他不改架构，只注入一段 script 并设置模型，就让页面有了 GUI 代理。"
+  ],
+  [
+   "無障礙輔助操作",
+   "想提升網站無障礙體驗的團隊，用 page-agent 讓行動不便的使用者以自然語言完成頁面操作，而不必精準點擊小按鈕；也可在本頁一鍵面板複製安裝指令。",
+   "Accessibility assistance",
+   "A team improving site accessibility uses page-agent so users with limited mobility complete page actions by natural language instead of precisely clicking tiny buttons. You can also copy the setup commands from this page's one-click panel.",
+   "无障碍辅助操作",
+   "想提升网站无障碍体验的团队，用 page-agent 让行动不便的用户以自然语言完成页面操作，而不必精准点击小按钮；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "內部後台降低訓練成本",
+   "企業後台功能繁雜、新人要學很久；IT 在後台注入 page-agent，讓員工用自然語言操作，減少教育訓練時間。",
+   "Internal admin lowers training",
+   "An enterprise admin panel so complex new staff take long to learn gets page-agent injected so employees operate it by natural language, cutting training time.",
+   "内部后台降低训练成本",
+   "企业后台功能繁杂、新人要学很久；IT 在后台注入 page-agent，让员工用自然语言操作，减少培训时间。"
+  ]
+ ],
+ "playwright": [
+  [
+   "工程師寫自動化測試",
+   "前端工程師要替網站加上跨瀏覽器的自動化測試；他 npm init playwright 建好專案，用 codegen 錄製操作後跑 npx playwright test；也可在本頁一鍵面板複製安裝指令。",
+   "Developer writes E2E tests",
+   "A front-end developer adding cross-browser automated tests runs npm init playwright, records actions with codegen, and runs npx playwright test. You can also copy the setup commands from this page's one-click panel.",
+   "工程师写自动化测试",
+   "前端工程师要替网站加上跨浏览器的自动化测试；他 npm init playwright 建好项目，用 codegen 录制操作后跑 npx playwright test；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "QA 錄製回歸腳本",
+   "不太寫程式的 QA 想快速建立回歸測試；他用 npx playwright codegen 錄下操作流程，自動產生測試腳本再微調。",
+   "QA records regression scripts",
+   "A QA tester who codes little wanting quick regression tests uses npx playwright codegen to record a flow, auto-generate the script, and tweak it.",
+   "QA 录制回归脚本",
+   "不太写程序的 QA 想快速建立回归测试；他用 npx playwright codegen 录下操作流程，自动产生测试脚本再微调。"
+  ],
+  [
+   "讓 AI 代理操作瀏覽器",
+   "做 AI 助手的開發者想讓代理可靠地操作瀏覽器；他用 playwright-mcp（npx @playwright/mcp）把瀏覽器能力接給 Agent 使用。",
+   "Give an AI agent the browser",
+   "A developer building an AI assistant wanting reliable browser control uses playwright-mcp (npx @playwright/mcp) to expose browser capabilities to the agent.",
+   "让 AI 代理操作浏览器",
+   "做 AI 助手的开发者想让代理可靠地操作浏览器；他用 playwright-mcp（npx @playwright/mcp）把浏览器能力接给 Agent 使用。"
+  ],
+  [
+   "營運定時擷取資料",
+   "營運人員要定時從內部系統擷取報表；他用 Playwright 寫腳本模擬登入與匯出，排程每天自動跑一次（限自家授權系統）。",
+   "Ops scrapes on schedule",
+   "An operations staffer regularly pulling reports from an internal system writes a Playwright script to simulate login and export, scheduled daily (own authorised systems only).",
+   "运营定时提取数据",
+   "运营人员要定时从内部系统提取报表；他用 Playwright 写脚本模拟登录与导出，排程每天自动跑一次（限自家授权系统）。"
+  ],
+  [
+   "跨團隊多語言共用",
+   "團隊成員各用不同語言開發，想共用一套測試框架；他們選 Playwright，因為 Node、Python、.NET、Java 都能寫同樣的自動化。",
+   "Multi-language shared framework",
+   "A team whose members code in different languages wanting one shared test framework picks Playwright because Node, Python, .NET and Java can all write the same automation.",
+   "跨团队多语言共用",
+   "团队成员各用不同语言开发，想共用一套测试框架；他们选 Playwright，因为 Node、Python、.NET、Java 都能写同样的自动化。"
+  ]
+ ],
+ "skyvern": [
+  [
+   "營運自動填表",
+   "營運人員每天要在多個網站填同一批表單；他用 Skyvern 以 LLM＋視覺自動辨識欄位並填寫，省去重複手工（限自家授權流程）。",
+   "Ops auto-fills forms",
+   "An operations staffer filling the same forms across sites daily uses Skyvern's LLM-plus-vision approach to recognise fields and fill them, ending the repetitive manual work (own authorised flows only).",
+   "运营自动填表",
+   "运营人员每天要在多个网站填同一批表单；他用 Skyvern 以 LLM＋视觉自动识别字段并填写，省去重复手工（限自家授权流程）。"
+  ],
+  [
+   "開發者接 REST API",
+   "開發者想把網頁自動化包成服務給其他系統呼叫；他用 docker compose 跑 Skyvern，透過 POST /v1/run/tasks 的 REST API 觸發任務。",
+   "Developer calls the REST API",
+   "A developer wrapping web automation as a service for other systems runs Skyvern via docker compose and triggers tasks through the POST /v1/run/tasks REST API.",
+   "开发者接 REST API",
+   "开发者想把网页自动化包成服务给其他系统调用；他用 docker compose 跑 Skyvern，通过 POST /v1/run/tasks 的 REST API 触发任务。"
+  ],
+  [
+   "非技術者用 UI 跑任務",
+   "不會寫程式的業務想自動蒐集公開資料；他開 Skyvern 的 UI 描述任務，讓系統用視覺理解頁面並擷取結果（限公開且允許的頁面）。",
+   "Non-coder runs via UI",
+   "A salesperson who can't code wanting to auto-collect public data opens Skyvern's UI, describes the task, and lets it visually understand pages and extract results (public, permitted pages only).",
+   "非技术者用 UI 跑任务",
+   "不会写程序的业务想自动搜集公开数据；他开 Skyvern 的 UI 描述任务，让系统用视觉理解页面并提取结果（限公开且允许的页面）。"
+  ],
+  [
+   "應對會變的頁面",
+   "網頁常改版導致傳統腳本常壞；工程師改用 Skyvern，靠視覺理解而非固定選擇器，頁面微調也不易失效。",
+   "Resilient to layout changes",
+   "An engineer whose scripts keep breaking when pages get redesigned switches to Skyvern, which understands pages visually rather than via fixed selectors, so minor tweaks don't break it.",
+   "应对会变的页面",
+   "网页常改版导致传统脚本常坏；工程师改用 Skyvern，靠视觉理解而非固定选择器，页面微调也不易失效。"
+  ],
+  [
+   "小團隊自架抓單",
+   "小團隊想要一個可自架的網頁流程自動化工具；他們在自己伺服器跑 Skyvern，把填表與抓資料的流程集中在內部管理；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Team self-hosts workflows",
+   "A small team wanting self-hostable web-workflow automation runs Skyvern on their own server, centralising form-filling and extraction flows in-house. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小团队自建抓单",
+   "小团队想要一个可自建的网页流程自动化工具；他们在自己服务器跑 Skyvern，把填表与抓数据的流程集中在内部管理；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "stagehand": [
+  [
+   "工程師用自然語言寫腳本",
+   "工程師覺得傳統選擇器難維護；他用 Stagehand 的 act/extract/observe 三個原語，直接用自然語言寫出穩健的瀏覽器自動化；也可在本頁一鍵面板複製安裝指令。",
+   "Developer scripts in plain English",
+   "A developer frustrated with brittle selectors uses Stagehand's act/extract/observe primitives to write robust browser automation in natural language. You can also copy the setup commands from this page's one-click panel.",
+   "工程师用自然语言写脚本",
+   "工程师觉得传统选择器难维护；他用 Stagehand 的 act/extract/observe 三个原语，直接用自然语言写出稳健的浏览器自动化；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "快速擷取結構化資料",
+   "開發者要從頁面抽出結構化資料；他用 page.extract 搭配 schema 描述想要的欄位，讓 Stagehand 回傳乾淨的物件。",
+   "Extract structured data fast",
+   "A developer pulling structured data from a page uses page.extract with a schema describing the fields so Stagehand returns a clean object.",
+   "快速提取结构化数据",
+   "开发者要从页面抽出结构化数据；他用 page.extract 搭配 schema 描述想要的字段，让 Stagehand 回传干净的对象。"
+  ],
+  [
+   "隱私優先接本地模型",
+   "在意資料外送的開發者想用本機 LLM 驅動自動化；他把 MODEL_API_KEY 指向本地模型，讓 Stagehand 的操作都在自己環境完成。",
+   "Privacy-first local model",
+   "A privacy-conscious developer wanting a local LLM to drive automation points MODEL_API_KEY at a local model so Stagehand runs entirely in their own environment.",
+   "隐私优先接本地模型",
+   "在意数据外送的开发者想用本机 LLM 驱动自动化；他把 MODEL_API_KEY 指向本地模型，让 Stagehand 的操作都在自己环境完成。"
+  ],
+  [
+   "快速起一個專案",
+   "開發者想快速搭起一個瀏覽器自動化專案；他跑 npx create-browser-app 一鍵生成骨架，馬上就能寫 act('click sign in')。",
+   "Scaffold a project quickly",
+   "A developer wanting to spin up a browser-automation project fast runs npx create-browser-app to scaffold it and immediately writes act('click sign in').",
+   "快速起一个项目",
+   "开发者想快速搭起一个浏览器自动化项目；他跑 npx create-browser-app 一键生成骨架，马上就能写 act('click sign in')。"
+  ],
+  [
+   "QA 寫易讀測試",
+   "QA 想寫出其他人也看得懂的測試腳本；他用 Stagehand 的自然語言原語描述操作與驗證，讓非工程師也能讀懂測試意圖。",
+   "QA writes readable tests",
+   "A QA engineer wanting tests others can read uses Stagehand's natural-language primitives to describe actions and checks so non-engineers can follow the intent.",
+   "QA 写易读测试",
+   "QA 想写出其他人也看得懂的测试脚本；他用 Stagehand 的自然语言原语描述操作与验证，让非工程师也能读懂测试意图。"
+  ]
+ ],
+ "ai-agent-book": [
+  [
+   "工程師入門 Agent",
+   "想轉做 AI Agent 的後端工程師缺一本有系統的教材；他 clone ai-agent-book 依章節讀上下文、記憶、工具與評測，建立完整觀念。",
+   "Developer learns agents",
+   "A backend developer moving into AI agents lacking a structured text clones ai-agent-book and reads chapters on context, memory, tools and evaluation to build a full foundation.",
+   "工程师入门 Agent",
+   "想转做 AI Agent 的后端工程师缺一本有系统的教材；他 clone ai-agent-book 依章节读上下文、记忆、工具与评测，建立完整观念。"
+  ],
+  [
+   "讀者做章節測驗",
+   "自學者讀完一章想檢驗吸收程度；他在本頁一鍵面板載入章節後，把內容丟給 AI 師傅做摘要與出測驗，立刻自我檢測。",
+   "Reader quizzes each chapter",
+   "A self-learner wanting to check retention after a chapter loads it in this page's one-click panel, hands it to the AI tutor for a summary and quiz, and self-tests immediately.",
+   "读者做章节测验",
+   "自学者读完一章想检验吸收程度；他在本页一键面板载入章节后，把内容丢给 AI 师傅做摘要与出测验，立刻自我检测。"
+  ],
+  [
+   "老師備課用教材",
+   "教 AI 課的老師想要一份涵蓋多 Agent 協作的中文教材；他以 ai-agent-book 為課本素材，挑章節搭配自己的作業設計課程。",
+   "Teacher sources course material",
+   "A teacher of an AI course wanting Chinese material covering multi-agent collaboration uses ai-agent-book as a textbook source, picking chapters and pairing them with assignments.",
+   "老师备课用教材",
+   "教 AI 课的老师想要一份涵盖多 Agent 协作的中文教材；他以 ai-agent-book 为课本素材，挑章节搭配自己的作业设计课程。"
+  ],
+  [
+   "把書變成 Skill",
+   "想讓助手照書中方法做事的開發者，用 book-to-skill 把章節轉成 Agent Skill；他接到 Claude Code，讓 Agent 依書中工程實踐執行任務。",
+   "Turn the book into a skill",
+   "A developer wanting the assistant to work by the book's methods uses book-to-skill to convert chapters into an agent skill wired into Claude Code so the agent follows the book's practices.",
+   "把书变成 Skill",
+   "想让助手照书中方法做事的开发者，用 book-to-skill 把章节转成 Agent Skill；他接到 Claude Code，让 Agent 依书中工程实践执行任务。"
+  ],
+  [
+   "讀書會共學",
+   "AI 讀書會想一起啃這本開源書；成員各讀一章，用 AI 師傅整理重點做導讀，再在聚會時交流工程實作心得。",
+   "Study-group co-learning",
+   "An AI study group tackling this open-source book together has each member read a chapter, use the AI tutor to distil key points for a walkthrough, and share engineering notes when they meet.",
+   "读书会共学",
+   "AI 读书会想一起啃这本开源书；成员各读一章，用 AI 师傅整理重点做导读，再在聚会时交流工程实现心得。"
+  ]
+ ],
+ "academic-research-skills": [
+  [
+   "研究生做文獻綜述",
+   "研究生面對龐大文獻不知如何下手；他複製 skills 後在 Claude Code 用 /literature-review，讓 Skill 帶著檢索、歸類並整理成綜述。",
+   "Grad student's literature review",
+   "A grad student overwhelmed by the literature copies the skills and runs /literature-review in Claude Code, letting the skill guide searching, grouping and writing the review.",
+   "研究生做文献综述",
+   "研究生面对庞大文献不知如何下手；他复制 skills 后在 Claude Code 用 /literature-review，让 Skill 带着检索、归类并整理成综述。"
+  ],
+  [
+   "新手設計實驗",
+   "第一次做研究的碩一生不確定實驗怎麼設計；他用這個 Skill 包的實驗設計流程，一步步釐清變項、對照組與樣本考量。",
+   "Novice designs an experiment",
+   "A first-year master's student unsure how to design an experiment uses the pack's experiment-design flow to clarify variables, controls and sampling step by step.",
+   "新手设计实验",
+   "第一次做研究的硕一生不确定实验怎么设计；他用这个 Skill 包的实验设计流程，一步步理清变量、对照组与样本考量。"
+  ],
+  [
+   "博士生準備投稿",
+   "博士生要把論文投到期刊但不熟投稿流程；他用 Skill 包的投稿模組檢查格式、回應審稿意見，讓送件更有條理。",
+   "PhD prepares a submission",
+   "A PhD student submitting to a journal but unfamiliar with the process uses the pack's submission module to check formatting and address reviews, making the submission more organised.",
+   "博士生准备投稿",
+   "博士生要把论文投到期刊但不熟投稿流程；他用 Skill 包的投稿模块检查格式、回应审稿意见，让送件更有条理。"
+  ],
+  [
+   "跨領域學者選題",
+   "想跨到新領域的學者需要快速找到可切入的題目；他用選題模組盤點該領域的研究缺口，縮小到可行的研究方向。",
+   "Scholar picks a cross-field topic",
+   "A scholar entering a new field needing a workable angle uses the topic-selection module to map research gaps and narrow to a feasible direction.",
+   "跨领域学者选题",
+   "想跨到新领域的学者需要快速找到可切入的题目；他用选题模块盘点该领域的研究缺口，缩小到可行的研究方向。"
+  ],
+  [
+   "搭配科研 Skill 併用",
+   "需要統計與繪圖的研究者想要更完整的工具鏈；他把 academic-research-skills 與 scientific-agent-skills 併用，從選題到製圖一條龍；也可在本頁一鍵面板複製安裝此 Skill 的指令。",
+   "Combine with science skills",
+   "A researcher needing stats and plotting wanting a fuller toolchain uses academic-research-skills together with scientific-agent-skills for an end-to-end flow from topic to figures. You can also copy the skill-install commands from this page's one-click panel.",
+   "搭配科研 Skill 并用",
+   "需要统计与绘图的研究者想要更完整的工具链；他把 academic-research-skills 与 scientific-agent-skills 并用，从选题到制图一条龙；也可在本页一键面板复制安装此 Skill 的命令。"
+  ]
+ ],
+ "ai-engineering-from-scratch": [
+  [
+   "工程師自學 AI 工程",
+   "想從後端轉 AI 工程的開發者缺實作路線；他 clone 這份教材依章節學 RAG、Agent 與部署，每章都有可跑的 notebook。",
+   "Developer self-teaches AI eng",
+   "A backend developer moving into AI engineering lacking a hands-on path clones this course, learning RAG, agents and deployment chapter by chapter, each with a runnable notebook.",
+   "工程师自学 AI 工程",
+   "想从后端转 AI 工程的开发者缺实现路线；他 clone 这份教材依章节学 RAG、Agent 与部署，每章都有可跑的 notebook。"
+  ],
+  [
+   "學生跑小範例",
+   "剛接觸 AI 的學生想先跑跑看概念；他在本頁一鍵面板用 Pyodide 直接跑書裡的小範例，不必先裝好整套環境。",
+   "Student runs small examples",
+   "A student new to AI wanting to try concepts first runs the book's small examples right in the browser with Pyodide in this page's one-click panel, without setting up a full environment.",
+   "学生跑小范例",
+   "刚接触 AI 的学生想先跑跑看概念；他在本页一键面板用 Pyodide 直接跑书里的小范例，不必先装好整套环境。"
+  ],
+  [
+   "老師帶實作課",
+   "教 AI 工程的老師想要有 notebook 的教材；他用這份教材的章節當上機內容，讓學生實際動手做 RAG 與評測。",
+   "Teacher runs a lab course",
+   "A teacher of AI engineering wanting notebook-based material uses this course's chapters as lab content so students actually build RAG and evals.",
+   "老师带实操课",
+   "教 AI 工程的老师想要有 notebook 的教材；他用这份教材的章节当上机内容，让学生实际动手做 RAG 与评测。"
+  ],
+  [
+   "轉職者建作品",
+   "想轉職做 AI 的人需要可展示的專案；他照教材一步步做完 RAG 與 Agent 範例，整理成作品集展示給面試官。",
+   "Career-changer builds a portfolio",
+   "A career-changer into AI needing showable projects follows the course to complete RAG and agent examples, then packages them as a portfolio for interviews.",
+   "转职者建作品",
+   "想转职做 AI 的人需要可展示的项目；他照教材一步步做完 RAG 与 Agent 范例，整理成作品集展示给面试官。"
+  ],
+  [
+   "讀者搭 AI 師傅出題",
+   "自學者讀完想確認懂了；他搭配 AI 師傅就章節內容出題考自己，找出還沒掌握的 RAG 與部署概念。",
+   "Reader self-tests with the tutor",
+   "A self-learner wanting to confirm understanding pairs with the AI tutor to generate questions from a chapter and surface gaps in RAG and deployment concepts.",
+   "读者搭 AI 师傅出题",
+   "自学者读完想确认懂了；他搭配 AI 师傅就章节内容出题考自己，找出还没掌握的 RAG 与部署概念。"
+  ]
+ ],
+ "book-to-skill": [
+  [
+   "顧問把方法論變 Skill",
+   "顧問有一本自己常用的方法論書，想讓 AI 照著做；他用 book-to-skill 把 PDF 轉成 SKILL.md，之後在 Claude Code 用 /my-book 套用。",
+   "Consultant turns a method into a skill",
+   "A consultant with a go-to methodology book wanting the AI to follow it uses book-to-skill to convert the PDF into SKILL.md, then applies it in Claude Code with /my-book.",
+   "顾问把方法论变 Skill",
+   "顾问有一本自己常用的方法论书，想让 AI 照着做；他用 book-to-skill 把 PDF 转成 SKILL.md，之后在 Claude Code 用 /my-book 套用。"
+  ],
+  [
+   "讀者線上轉技術書",
+   "讀者想把一本技術 PDF 變成可用的 Skill 但懶得裝工具；他在本頁一鍵面板用 PDF.js 抽文字，讓 AI 師傅直接生成 SKILL.md。",
+   "Reader converts a book online",
+   "A reader wanting to turn a technical PDF into a usable skill without installing tools uses PDF.js to extract text in this page's one-click panel and has the AI tutor generate the SKILL.md.",
+   "读者在线转技术书",
+   "读者想把一本技术 PDF 变成可用的 Skill 但懒得装工具；他在本页一键面板用 PDF.js 抽文字，让 AI 师傅直接生成 SKILL.md。"
+  ],
+  [
+   "老師把講義變助教",
+   "老師有一份教學講義 PDF，想讓 AI 依講義風格回答學生；他用 book-to-skill 轉成 Skill，讓助手按自己的教法解題。",
+   "Teacher turns notes into a TA",
+   "A teacher with a lecture-notes PDF wanting the AI to answer in their style uses book-to-skill to make a skill so the assistant solves problems the teacher's way.",
+   "老师把讲义变助教",
+   "老师有一份教学讲义 PDF，想让 AI 依讲义风格回答学生；他用 book-to-skill 转成 Skill，让助手按自己的教法解题。"
+  ],
+  [
+   "團隊沉澱內部手冊",
+   "團隊有一份內部作業手冊想讓 AI 遵循；他們把手冊 PDF 用 book-to-skill 轉成 SKILL.md＋參考檔，讓 Agent 依公司流程辦事。",
+   "Team captures a handbook",
+   "A team wanting the AI to follow an internal operations handbook converts the PDF with book-to-skill into SKILL.md plus references so the agent works by company procedure.",
+   "团队沉淀内部手册",
+   "团队有一份内部作业手册想让 AI 遵循；他们把手册 PDF 用 book-to-skill 转成 SKILL.md＋参考文件，让 Agent 依公司流程办事。"
+  ],
+  [
+   "自學者打造專屬助手",
+   "自學者想要一個懂某本書的專屬助手；他把書轉成 Skill 後檢查生成的 SKILL.md，微調引用重點，打造貼近原書的學習夥伴。",
+   "Learner builds a tailored helper",
+   "A self-learner wanting an assistant that knows a specific book converts it to a skill, reviews the generated SKILL.md, and tweaks the cited points to build a study companion faithful to the source.",
+   "自学者打造专属助手",
+   "自学者想要一个懂某本书的专属助手；他把书转成 Skill 后检查生成的 SKILL.md，微调引用重点，打造贴近原书的学习伙伴。"
+  ]
+ ],
+ "build-your-own-x": [
+  [
+   "工程師練底層功力",
+   "想補強底層知識的工程師，挑一個「自己寫一個資料庫」的教學；他照 build-your-own-x 的連結一步步實作，真正搞懂內部原理。",
+   "Developer drills fundamentals",
+   "A developer strengthening low-level knowledge picks a 'write your own database' tutorial and follows the build-your-own-x link step by step to truly grasp the internals.",
+   "工程师练底层功力",
+   "想补强底层知识的工程师，挑一个「自己写一个数据库」的教学；他照 build-your-own-x 的链接一步步实现，真正搞懂内部原理。"
+  ],
+  [
+   "學生跑 Python 範例",
+   "學生想邊讀邊動手但不想裝環境；他在本頁一鍵面板載入清單，用 Pyodide 直接跑其中的 Python 範例立刻看結果。",
+   "Student runs Python examples",
+   "A student wanting hands-on practice without setup loads the list in this page's one-click panel and runs its Python examples directly with Pyodide to see results immediately.",
+   "学生跑 Python 范例",
+   "学生想边读边动手但不想装环境；他在本页一键面板载入清单，用 Pyodide 直接跑其中的 Python 范例立刻看结果。"
+  ],
+  [
+   "老師出專題作業",
+   "老師想給學生有挑戰性的專題；他從 build-your-own-x 挑「自己寫一個神經網路」當學期專案，附上教學連結讓學生自學實作。",
+   "Teacher assigns a project",
+   "A teacher wanting a challenging project picks 'build your own neural network' from build-your-own-x as a term project, pointing students to the tutorial to self-learn.",
+   "老师出专题作业",
+   "老师想给学生有挑战性的专题；他从 build-your-own-x 挑「自己写一个神经网络」当学期项目，附上教学链接让学生自学实现。"
+  ],
+  [
+   "轉職者補基礎",
+   "自學轉職的人想補足科班沒學到的系統知識；他挑「自己寫一個作業系統」的教學逐步實作，面試時能講清楚原理。",
+   "Career-changer fills gaps",
+   "A self-taught career-changer wanting the systems knowledge a degree would give picks 'write your own OS' and works through it so they can explain the principles in interviews.",
+   "转职者补基础",
+   "自学转职的人想补足科班没学到的系统知识；他挑「自己写一个操作系统」的教学逐步实现，面试时能讲清楚原理。"
+  ],
+  [
+   "讀書會挑主題共做",
+   "技術讀書會想一起做一個有成就感的專案；他們從清單挑「自己寫一個 Git」，分工照教學實作，每週對進度。",
+   "Study group builds together",
+   "A tech study group wanting a rewarding joint project picks 'build your own Git' from the list, splits the work along the tutorial, and reviews progress weekly.",
+   "读书会挑主题共做",
+   "技术读书会想一起做一个有成就感的项目；他们从清单挑「自己写一个 Git」，分工照教学实现，每周对进度。"
+  ]
+ ],
+ "deeptutor": [
+  [
+   "學生長期學習夥伴",
+   "想要有人盯進度的自學學生，用 DeepTutor 當學習伴侶；它讀教材、出題、解題並追蹤他的長期學習，不只是聊天。",
+   "Student's long-term companion",
+   "A self-learning student wanting someone to track their progress uses DeepTutor as a companion that reads materials, generates questions, solves them and tracks long-term learning, not just chats.",
+   "学生长期学习伙伴",
+   "想要有人盯进度的自学学生，用 DeepTutor 当学习伙伴；它读教材、出题、解题并追踪他的长期学习，不只是聊天。"
+  ],
+  [
+   "家長陪孩子複習",
+   "忙碌家長想幫孩子複習功課但自己不一定懂；他們自架 DeepTutor，讓它讀課本出題陪孩子練習並記錄弱點。",
+   "Parent supports a child",
+   "Busy parents wanting to help a child review but unsure of the content self-host DeepTutor so it reads the textbook, generates practice and logs weak spots.",
+   "家长陪孩子复习",
+   "忙碌家长想帮孩子复习功课但自己不一定懂；他们自建 DeepTutor，让它读课本出题陪孩子练习并记录弱点。"
+  ],
+  [
+   "老師做個別化輔導",
+   "班上程度不一的老師想給每個學生個別化練習；他用 DeepTutor 依各自進度出題與追蹤，等於多了許多對一的助教；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Teacher personalises tutoring",
+   "A teacher with a mixed-level class wanting individualised practice uses DeepTutor to generate questions and track each student's progress, effectively adding many one-on-one TAs. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "老师做个别化辅导",
+   "班上程度不一的老师想给每个学生个别化练习；他用 DeepTutor 依各自进度出题与追踪，等于多了许多一对一的助教；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "接本地模型保隱私",
+   "在意學習資料隱私的家庭，把 DeepTutor 指向本機 Ollama；孩子的學習紀錄留在家裡的伺服器，不外送雲端。",
+   "Local model for privacy",
+   "A privacy-minded family points DeepTutor at local Ollama in .env so a child's learning records stay on the home server and never go to the cloud.",
+   "接本地模型保隐私",
+   "在意学习数据隐私的家庭，把 DeepTutor 指向本机 Ollama；孩子的学习记录留在家里的服务器，不外送云端。"
+  ],
+  [
+   "考生做弱點複習",
+   "準備考試的考生想針對弱點加強；他把講義丟給 DeepTutor，讓它持續出題並追蹤哪些章節常錯，集中火力複習。",
+   "Exam-taker drills weak areas",
+   "An exam candidate wanting to target weaknesses feeds notes to DeepTutor, which keeps generating questions and tracks which chapters they miss so they can focus review.",
+   "考生做弱点复习",
+   "准备考试的考生想针对弱点加强；他把讲义丢给 DeepTutor，让它持续出题并追踪哪些章节常错，集中火力复习。"
+  ]
+ ],
+ "generative-ai-for-beginners": [
+  [
+   "新手入門生成式 AI",
+   "完全沒基礎的新手想系統學生成式 AI；他照微軟這 21 課從頭學起，每課有影片、文字與程式範例循序漸進。",
+   "Beginner starts with gen AI",
+   "A total beginner wanting a structured intro to generative AI follows Microsoft's 21 lessons, each with video, text and code samples, building up step by step.",
+   "新手入门生成式 AI",
+   "完全没基础的新手想系统学生成式 AI；他照微软这 21 课从头学起，每课有视频、文字与代码范例循序渐进。"
+  ],
+  [
+   "老師直接用現成課程",
+   "想開生成式 AI 課的老師不想從零備課；他直接採用這套含中文翻譯的 21 課，搭配內附練習當課堂教材。",
+   "Teacher adopts a ready course",
+   "A teacher launching a gen-AI class not wanting to build from scratch adopts these 21 lessons with translations and uses the included exercises as classroom material.",
+   "老师直接用现成课程",
+   "想开生成式 AI 课的老师不想从零备课；他直接采用这套含中文翻译的 21 课，搭配内附练习当课堂教材。"
+  ],
+  [
+   "非工程背景者自學",
+   "行銷或企劃背景的人想懂生成式 AI 的概念；他讀課程網站的圖文版，不碰程式也能理解核心觀念。",
+   "Non-engineer self-study",
+   "Someone from a marketing or planning background wanting to grasp gen-AI concepts reads the course site's text version and understands the core ideas without touching code.",
+   "非工程背景者自学",
+   "营销或策划背景的人想懂生成式 AI 的概念；他读课程网站的图文版，不碰程序也能理解核心观念。"
+  ],
+  [
+   "讀書會跟課共學",
+   "AI 讀書會想要一套權威又免費的共學課程；他們每週跟一課，clone 後一起開 notebook 做練習並討論；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "Study group follows along",
+   "An AI study group wanting an authoritative free curriculum follows one lesson a week, cloning the repo to open notebooks and do exercises together. You can also try the embedded official version in this page's one-click panel.",
+   "读书会跟课共学",
+   "AI 读书会想要一套权威又免费的共学课程；他们每周跟一课，clone 后一起开 notebook 做练习并讨论；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "開發者補齊觀念",
+   "會寫程式但沒系統學過生成式 AI 的開發者，用這套課補齊缺口；他直接跳到感興趣的課開 notebook 動手驗證理解。",
+   "Developer rounds out concepts",
+   "A developer who codes but never studied gen AI systematically uses this course to fill gaps, jumping to lessons of interest and running notebooks to verify understanding.",
+   "开发者补齐观念",
+   "会写程序但没系统学过生成式 AI 的开发者，用这套课补齐缺口；他直接跳到感兴趣的课开 notebook 动手验证理解。"
+  ]
+ ],
+ "hello-agents": [
+  [
+   "中文讀者從零學 Agent",
+   "偏好中文教材的學習者想從零建 Agent；他照 Datawhale 的 Hello-Agents 線上閱讀，從原理一路學到框架與實戰；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "Chinese reader learns agents",
+   "A learner preferring Chinese material wanting to build agents from scratch reads Datawhale's Hello-Agents online, going from principles to frameworks and practice. You can also try the embedded official version in this page's one-click panel.",
+   "中文读者从零学 Agent",
+   "偏好中文教材的学习者想从零建 Agent；他照 Datawhale 的 Hello-Agents 在线阅读，从原理一路学到框架与实战；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "學生跑各章 notebook",
+   "學生想邊讀邊動手實作；他 clone 後逐章執行 notebook，親手把教程裡的 Agent 範例跑起來理解流程。",
+   "Student runs chapter notebooks",
+   "A student wanting hands-on practice clones the repo and runs each chapter's notebook, getting the tutorial's agent examples running to understand the flow.",
+   "学生跑各章 notebook",
+   "学生想边读边动手实现；他 clone 后逐章执行 notebook，亲手把教程里的 Agent 范例跑起来理解流程。"
+  ],
+  [
+   "老師帶組隊學習",
+   "想帶讀書會的老師想要有社群支持的教材；他用 Hello-Agents 參與 Datawhale 的組隊學習，帶學生照章節共學。",
+   "Teacher leads group study",
+   "A teacher running a study circle wanting community-backed material uses Hello-Agents to join Datawhale's team learning and guides students chapter by chapter.",
+   "老师带组队学习",
+   "想带读书会的老师想要有社群支持的教材；他用 Hello-Agents 参与 Datawhale 的组队学习，带学生照章节共学。"
+  ],
+  [
+   "轉職者建 Agent 作品",
+   "想轉職 AI 的人要有 Agent 作品；他照 Hello-Agents 的實戰章節做出一個完整 Agent，整理成可展示的專案。",
+   "Career-changer builds an agent",
+   "Someone changing careers into AI needing an agent project follows Hello-Agents' practice chapters to build a complete agent and packages it as a showable project.",
+   "转职者建 Agent 作品",
+   "想转职 AI 的人要有 Agent 作品；他照 Hello-Agents 的实战章节做出一个完整 Agent，整理成可展示的项目。"
+  ],
+  [
+   "開發者查框架用法",
+   "已有基礎的開發者想快速查某個 Agent 框架怎麼用；他直接翻 Hello-Agents 對應章節，對照程式範例套用到自己專案。",
+   "Developer looks up a framework",
+   "An experienced developer wanting a quick reference on an agent framework jumps to the relevant Hello-Agents chapter and adapts the code examples to their own project.",
+   "开发者查框架用法",
+   "已有基础的开发者想快速查某个 Agent 框架怎么用；他直接翻 Hello-Agents 对应章节，对照代码范例套用到自己项目。"
+  ]
+ ],
+ "openmaic": [
+  [
+   "學生體驗多智能體課堂",
+   "想要互動式學習的學生，用 OpenMAIC 體驗有 AI 老師、助教與同學的課堂；多個 Agent 一起上課、討論與答疑，比單純問答更有臨場感。",
+   "Student joins a multi-agent class",
+   "A student wanting interactive learning uses OpenMAIC to experience a classroom with an AI teacher, TA and classmate agents holding lessons, discussion and Q&A together, more immersive than plain Q&A.",
+   "学生体验多智能体课堂",
+   "想要互动式学习的学生，用 OpenMAIC 体验有 AI 老师、助教与同学的课堂；多个 Agent 一起上课、讨论与答疑，比单纯问答更有临场感。"
+  ],
+  [
+   "老師模擬教學情境",
+   "師培生想練習帶討論卻缺真實課堂；他自架 OpenMAIC，用多 Agent 模擬各種學生反應，演練教學應對。",
+   "Teacher simulates a classroom",
+   "A teacher-in-training wanting to practise leading discussion without a real class self-hosts OpenMAIC to simulate varied student reactions with multiple agents and rehearse their responses.",
+   "老师模拟教学情境",
+   "师培生想练习带讨论却缺真实课堂；他自建 OpenMAIC，用多 Agent 模拟各种学生反应，演练教学应对。"
+  ],
+  [
+   "研究者研究多代理",
+   "研究多智能體協作的學者想要可操作的範例；他 clone OpenMAIC 研究 AI 老師、助教與同學如何分工互動，當作實驗平台。",
+   "Researcher studies multi-agent",
+   "A scholar researching multi-agent collaboration wanting a working example clones OpenMAIC to study how teacher, TA and classmate agents divide roles and interact, using it as an experiment platform.",
+   "研究者研究多代理",
+   "研究多智能体协作的学者想要可操作的范例；他 clone OpenMAIC 研究 AI 老师、助教与同学如何分工互动，当作实验平台。"
+  ],
+  [
+   "接本地模型省成本",
+   "想長期用但在意 API 成本的教育者，把 OpenMAIC 指向本機 Ollama；課堂模擬都在本地跑，不必每次呼叫雲端。",
+   "Local model to cut cost",
+   "An educator wanting long-term use but wary of API cost points OpenMAIC at local Ollama so classroom simulations run locally without cloud calls each time.",
+   "接本地模型省成本",
+   "想长期用但在意 API 成本的教育者，把 OpenMAIC 指向本机 Ollama；课堂模拟都在本地跑，不必每次调用云端。"
+  ],
+  [
+   "自學者找討論夥伴",
+   "獨自讀書缺討論對象的自學者，用 OpenMAIC 的同學 Agent 一起討論；在互相提問與答疑中釐清自己沒想通的地方；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Self-learner finds a peer",
+   "A self-learner studying alone without discussion partners uses OpenMAIC's classmate agent to discuss, clarifying stuck points through mutual questions and answers. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "自学者找讨论伙伴",
+   "独自读书缺讨论对象的自学者，用 OpenMAIC 的同学 Agent 一起讨论；在互相提问与答疑中理清自己没想通的地方；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "scientific-agent-skills": [
+  [
+   "研究者一站做科研",
+   "需要文獻、統計與繪圖的研究者想要齊全工具；他把 scientific-agent-skills 掛到 Claude Code，用 /skill-name 完成檢索、統計到製圖；也可在本頁一鍵面板複製安裝此 Skill 的指令。",
+   "Researcher's one-stop science kit",
+   "A researcher needing literature, stats and plotting wanting a complete toolkit mounts scientific-agent-skills in Claude Code and runs /skill-name for search, statistics and figures. You can also copy the skill-install commands from this page's one-click panel.",
+   "研究者一站做科研",
+   "需要文献、统计与绘图的研究者想要齐全工具；他把 scientific-agent-skills 挂到 Claude Code，用 /skill-name 完成检索、统计到制图；也可在本页一键面板复制安装此 Skill 的命令。"
+  ],
+  [
+   "研究生畫論文圖",
+   "研究生要把實驗數據畫成論文等級的圖；他用繪圖 Skill 讓 AI 產出符合期刊規範的圖表，省去反覆調整版面。",
+   "Grad student plots paper figures",
+   "A grad student turning experiment data into publication-grade figures uses the plotting skill to have the AI produce journal-compliant charts, avoiding endless layout tweaks.",
+   "研究生画论文图",
+   "研究生要把实验数据画成论文等级的图；他用绘图 Skill 让 AI 产出符合期刊规范的图表，省去反复调整版面。"
+  ],
+  [
+   "跨領域學者做統計",
+   "非統計背景的學者卡在資料分析；他用統計 Skill 讓 AI 建議合適的檢定方法並產出分析步驟，降低統計門檻。",
+   "Scholar runs statistics",
+   "A scholar from a non-statistics field stuck on analysis uses the statistics skill to have the AI suggest appropriate tests and produce the analysis steps, lowering the barrier.",
+   "跨领域学者做统计",
+   "非统计背景的学者卡在数据分析；他用统计 Skill 让 AI 建议合适的检定方法并产出分析步骤，降低统计门槛。"
+  ],
+  [
+   "論文寫作加速",
+   "母語非英文的研究者寫論文吃力；他用論文撰寫 Skill 協助組織段落與潤飾，再自行確認內容正確，加速成稿。",
+   "Faster paper writing",
+   "A non-native-English researcher struggling to write uses the paper-writing skill to help organise and polish sections, then verifies the content themselves, speeding up drafting.",
+   "论文写作加速",
+   "母语非英文的研究者写论文吃力；他用论文撰写 Skill 协助组织段落与润色，再自行确认内容正确，加速成稿。"
+  ],
+  [
+   "與學術 Skill 併用",
+   "想要從選題到製圖全流程的研究者，把它與 academic-research-skills 併用；兩套 Skill 互補，覆蓋完整的科研工作流。",
+   "Pair with academic skills",
+   "A researcher wanting the whole flow from topic to figures uses this alongside academic-research-skills so the two packs complement each other across the full research workflow.",
+   "与学术 Skill 并用",
+   "想要从选题到制图全流程的研究者，把它与 academic-research-skills 并用；两套 Skill 互补，覆盖完整的科研工作流。"
+  ]
+ ],
+ "dive-into-llms": [
+  [
+   "工程師學微調",
+   "想學大模型微調的工程師缺中文實作教材；他 clone dive-into-llms 依章節開 notebook，動手跑微調、RAG 與 Agent 範例。",
+   "Developer learns fine-tuning",
+   "A developer wanting to learn LLM fine-tuning but lacking Chinese hands-on material clones dive-into-llms and opens chapter notebooks to run fine-tuning, RAG and agent examples.",
+   "工程师学微调",
+   "想学大模型微调的工程师缺中文实现教材；他 clone dive-into-llms 依章节开 notebook，动手跑微调、RAG 与 Agent 范例。"
+  ],
+  [
+   "學生跑純 Python 範例",
+   "學生想先理解概念再碰環境；他在本頁一鍵面板用 Pyodide 跑教程裡的純 Python 範例，不必先裝 GPU 環境。",
+   "Student runs pure-Python examples",
+   "A student wanting to grasp concepts before setup runs the tutorial's pure-Python examples with Pyodide in this page's one-click panel, without a GPU environment.",
+   "学生跑纯 Python 范例",
+   "学生想先理解概念再碰环境；他在本页一键面板用 Pyodide 跑教程里的纯 Python 范例，不必先装 GPU 环境。"
+  ],
+  [
+   "老師備大模型課",
+   "想開大模型課的老師要一套有程式的中文教材；他用上交大這套教程的章節當上機內容，涵蓋提示、RAG 到安全。",
+   "Teacher preps an LLM course",
+   "A teacher launching an LLM course wanting Chinese material with code uses SJTU's tutorial chapters as lab content, covering prompting, RAG and safety.",
+   "老师备大模型课",
+   "想开大模型课的老师要一套有代码的中文教材；他用上交大这套教程的章节当上机内容，涵盖提示、RAG 到安全。"
+  ],
+  [
+   "讀者搭師傅做測驗",
+   "自學者讀完想檢驗理解；他用 AI 師傅就章節內容出測驗，找出微調與安全章節還不熟的地方再回頭複習。",
+   "Reader tests with the tutor",
+   "A self-learner wanting to check understanding uses the AI tutor to quiz on chapter content, finding weak spots in the fine-tuning and safety chapters to review.",
+   "读者搭师傅做测验",
+   "自学者读完想检验理解；他用 AI 师傅就章节内容出测验，找出微调与安全章节还不熟的地方再回头复习。"
+  ],
+  [
+   "研究者快速上手技術",
+   "研究者想快速掌握某個大模型技術的做法；他直接翻 dive-into-llms 對應章節，照 notebook 跑一遍建立操作直覺。",
+   "Researcher ramps up fast",
+   "A researcher wanting to quickly grasp a specific LLM technique jumps to the matching dive-into-llms chapter and runs the notebook once to build operational intuition.",
+   "研究者快速上手技术",
+   "研究者想快速掌握某个大模型技术的做法；他直接翻 dive-into-llms 对应章节，照 notebook 跑一遍建立操作直觉。"
+  ]
+ ],
+ "text-to-cad": [
+  [
+   "Maker 用講的畫零件",
+   "3D 列印玩家想要一個客製支架但不會 CAD；他在 Claude Code 說「畫一個 M6 螺絲孔的 L 型支架」，輸出 .scad 在本頁 OpenSCAD 線上渲染。",
+   "Maker describes a part",
+   "A 3D-printing hobbyist wanting a custom bracket but no CAD skills types 'draw an L-bracket with an M6 screw hole' in Claude Code; the .scad output renders online in this page's OpenSCAD view.",
+   "Maker 用讲的画零件",
+   "3D 打印玩家想要一个定制支架但不会 CAD；他在 Claude Code 说「画一个 M6 螺丝孔的 L 型支架」，输出 .scad 在本页 OpenSCAD 在线渲染。"
+  ],
+  [
+   "工程師做參數化模型",
+   "機構工程師要一個可調尺寸的參數化零件；他用 text-to-cad 生成 CadQuery 程式碼，改幾個變數就能產出不同規格。",
+   "Engineer builds parametric parts",
+   "A mechanical engineer wanting a size-adjustable parametric part uses text-to-cad to generate CadQuery code, changing a few variables to produce different specs.",
+   "工程师做参数化模型",
+   "机构工程师要一个可调尺寸的参数化零件；他用 text-to-cad 生成 CadQuery 代码，改几个变量就能产出不同规格。"
+  ],
+  [
+   "老師教程式化建模",
+   "想教學生用程式畫 3D 的老師，用 text-to-cad 當入門橋樑；學生用自然語言生成 OpenSCAD，再對照程式碼理解建模邏輯。",
+   "Teacher introduces code CAD",
+   "A teacher introducing code-based 3D modelling uses text-to-cad as a bridge: students generate OpenSCAD from natural language then study the code to understand the modelling logic.",
+   "老师教程序化建模",
+   "想教学生用程序画 3D 的老师，用 text-to-cad 当入门桥梁；学生用自然语言生成 OpenSCAD，再对照代码理解建模逻辑。"
+  ],
+  [
+   "小工作室快速打樣",
+   "接客製小物的工作室想快速出模型檔；他用 text-to-cad 依客戶描述生成 .scad，渲染確認後匯出 STL 直接列印打樣。",
+   "Studio prototypes fast",
+   "A studio taking custom-item orders wanting quick model files uses text-to-cad to generate .scad from the client's description, then exports STL to 3D-print a prototype.",
+   "小工作室快速打样",
+   "接定制小物的工作室想快速出模型文件；他用 text-to-cad 依客户描述生成 .scad，渲染确认后导出 STL 直接打印打样。"
+  ],
+  [
+   "個人修改現成模型",
+   "想微調網路上現成模型的個人看不懂 CAD；他描述想改的尺寸，讓 text-to-cad 產生參數化程式碼，自己調數值即可。",
+   "Personal model tweaks",
+   "An individual wanting to tweak an online model but unable to read CAD describes the dimensions to change and has text-to-cad produce parametric code they can adjust by number.",
+   "个人修改现成模型",
+   "想微调网上现成模型的个人看不懂 CAD；他描述想改的尺寸，让 text-to-cad 产生参数化代码，自己调数值即可。"
+  ]
+ ],
+ "blender": [
+  [
+   "3D 創作者做作品",
+   "獨立 3D 創作者想要免費又完整的創作工具；他用 Blender 完成建模、雕刻、動畫到渲染，整條流程都在一套開源軟體裡。",
+   "3D creator makes art",
+   "An indie 3D artist wanting a free yet complete tool uses Blender for modeling, sculpting, animation and rendering, with the whole pipeline in one open-source suite.",
+   "3D 创作者做作品",
+   "独立 3D 创作者想要免费又完整的创作工具；他用 Blender 完成建模、雕刻、动画到渲染，整条流程都在一套开源软件里。"
+  ],
+  [
+   "工程師批次渲染",
+   "需要產出大量渲染圖的工程師想自動化；他用 blender -b file.blend -P script.py 在無介面模式批次執行，交給伺服器跑整晚；也可在本頁一鍵面板用 three.js 即時預覽 3D。",
+   "Engineer batch-renders",
+   "An engineer producing many renders wanting automation runs blender -b file.blend -P script.py in headless mode to batch on a server overnight. You can also preview 3D live with three.js in this page's one-click panel.",
+   "工程师批次渲染",
+   "需要产出大量渲染图的工程师想自动化；他用 blender -b file.blend -P script.py 在无界面模式批次执行，交给服务器跑整晚；也可在本页一键面板用 three.js 即时预览 3D。"
+  ],
+  [
+   "老師教 3D 建模",
+   "想開 3D 課的老師不想讓學生買昂貴軟體；他用免費的 Blender 當教學工具，從建模帶到動畫，學生在家也能練。",
+   "Teacher teaches 3D modeling",
+   "A teacher launching a 3D course not wanting students to buy pricey software uses free Blender as the teaching tool, from modeling to animation, so students can practise at home.",
+   "老师教 3D 建模",
+   "想开 3D 课的老师不想让学生买昂贵软件；他用免费的 Blender 当教学工具，从建模带到动画，学生在家也能练。"
+  ],
+  [
+   "開發者腳本化流程",
+   "技術美術想把重複的場景設定自動化；他在 Scripting 工作區用 Python API（bpy）寫腳本，一鍵完成燈光與相機配置。",
+   "Developer scripts the pipeline",
+   "A technical artist automating repetitive scene setup uses the Python API (bpy) in the Scripting workspace to script lighting and camera placement in one click.",
+   "开发者脚本化流程",
+   "技术美术想把重复的场景设置自动化；他在 Scripting 工作区用 Python API（bpy）写脚本，一键完成灯光与相机配置。"
+  ],
+  [
+   "產品做視覺化",
+   "小型產品團隊想自己做產品的 3D 展示圖；他們用 Blender 建模並渲染，不必外包就能產出行銷用的高品質產品視覺。",
+   "Product makes visuals",
+   "A small product team wanting to make its own 3D product shots models and renders in Blender, producing high-quality marketing visuals without outsourcing.",
+   "产品做可视化",
+   "小型产品团队想自己做产品的 3D 展示图；他们用 Blender 建模并渲染，不必外包就能产出营销用的高质量产品视觉。"
+  ]
+ ],
+ "cadquery": [
+  [
+   "工程師用程式建模",
+   "習慣寫程式的機構工程師想用程式碼管理模型；他用 CadQuery 流暢 API 建參數化模型，像寫程式一樣版本控管設計。",
+   "Engineer models in code",
+   "A mechanical engineer who likes coding wanting to manage models as code uses CadQuery's fluent API to build parametric models and version-control the design like software.",
+   "工程师用程序建模",
+   "习惯写程序的机构工程师想用代码管理模型；他用 CadQuery 流畅 API 建参数化模型，像写程序一样版本控管设计。"
+  ],
+  [
+   "讓 AI 生成模型",
+   "想讓 AI 幫忙出 3D 模型的開發者，用 CadQuery 當輸出格式；他在本頁一鍵面板請 AI 師傅生成 CadQuery 程式碼，再執行匯出 STEP。",
+   "Let AI generate models",
+   "A developer wanting AI to help produce 3D models uses CadQuery as the output format, asking the AI tutor in this page's one-click panel to generate CadQuery code and then exporting STEP.",
+   "让 AI 生成模型",
+   "想让 AI 帮忙出 3D 模型的开发者，用 CadQuery 当输出格式；他在本页一键面板请 AI 师傅生成 CadQuery 代码，再执行导出 STEP。"
+  ],
+  [
+   "批次產生零件族",
+   "需要一系列相似規格零件的工程師想一次產好；他用 CadQuery 把尺寸寫成變數迴圈，批次匯出整個零件族的 STEP 檔。",
+   "Batch-generate a part family",
+   "An engineer needing a series of similar parts wanting them all at once writes dimensions as a loop in CadQuery and batch-exports STEP files for the whole family.",
+   "批次产生零件族",
+   "需要一系列相似规格零件的工程师想一次产好；他用 CadQuery 把尺寸写成变量循环，批次导出整个零件族的 STEP 文件。"
+  ],
+  [
+   "老師教參數化設計",
+   "教機械設計的老師想讓學生理解參數化概念；他用 CadQuery 示範改一個變數整個模型跟著變，直觀講解設計意圖。",
+   "Teacher teaches parametric design",
+   "A teacher of mechanical design wanting students to grasp parametrics demos in CadQuery how changing one variable updates the whole model, illustrating design intent.",
+   "老师教参数化设计",
+   "教机械设计的老师想让学生理解参数化概念；他用 CadQuery 示范改一个变量整个模型跟着变，直观讲解设计意图。"
+  ],
+  [
+   "Maker 自動化出圖",
+   "3D 列印愛好者想從一份設計自動產出多種尺寸；他用 CadQuery 把參數寫成腳本，依需要產生不同版本直接拿去列印。",
+   "Maker automates output",
+   "A 3D-printing enthusiast wanting multiple sizes from one design scripts the parameters in CadQuery to generate versions on demand and print them directly.",
+   "Maker 自动化出图",
+   "3D 打印爱好者想从一份设计自动产出多种尺寸；他用 CadQuery 把参数写成脚本，依需要产生不同版本直接拿去打印。"
+  ]
+ ],
+ "chili3d": [
+  [
+   "學生免安裝學 CAD",
+   "想學 3D CAD 又不想裝軟體的學生，直接開 chili3d.com；他在瀏覽器裡畫草圖、拉伸、做布林運算，零安裝完成建模練習。",
+   "Student learns CAD, no install",
+   "A student wanting to learn 3D CAD without installing software opens chili3d.com and sketches, extrudes and does boolean operations in the browser with zero install.",
+   "学生免安装学 CAD",
+   "想学 3D CAD 又不想装软件的学生，直接开 chili3d.com；他在浏览器里画草图、拉伸、做布尔运算，零安装完成建模练习。"
+  ],
+  [
+   "工程師快速看 STEP",
+   "工程師收到一個 STEP 檔但手邊沒裝 CAD；他直接在瀏覽器開 Chili3D 匯入檢視，快速確認模型內容再回覆。",
+   "Engineer previews a STEP file",
+   "An engineer who got a STEP file but has no CAD installed opens Chili3D in the browser, imports it to inspect, and quickly confirms the model before replying.",
+   "工程师快速看 STEP",
+   "工程师收到一个 STEP 文件但手边没装 CAD；他直接在浏览器开 Chili3D 导入查看，快速确认模型内容再回复。"
+  ],
+  [
+   "老師課堂演示建模",
+   "老師想在課堂即時演示 CAD 操作又不想每台電腦都裝軟體；他用瀏覽器開 Chili3D，投影出來邊講邊畫給全班看。",
+   "Teacher demos CAD in class",
+   "A teacher wanting to demo CAD live without installing on every machine opens Chili3D in a browser, projects it, and models while explaining to the class.",
+   "老师课堂演示建模",
+   "老师想在课堂即时演示 CAD 操作又不想每台电脑都装软件；他用浏览器开 Chili3D，投影出来边讲边画给全班看。"
+  ],
+  [
+   "團隊輕量協作看圖",
+   "小團隊想要一個誰都能打開的看圖工具；他們自架 Chili3D，成員用瀏覽器就能開啟與匯出 STEP，不受作業系統限制；也可在本頁一鍵面板直接嵌入官方版試用。",
+   "Team's lightweight viewer",
+   "A small team wanting a model viewer anyone can open self-hosts Chili3D so members open and export STEP in the browser regardless of OS. You can also try the embedded official version in this page's one-click panel.",
+   "团队轻量协作看图",
+   "小团队想要一个谁都能打开的看图工具；他们自建 Chili3D，成员用浏览器就能打开与导出 STEP，不受操作系统限制；也可在本页一键面板直接嵌入官方版试用。"
+  ],
+  [
+   "Maker 隨手改設計",
+   "Maker 在外想臨時改一下模型；他用筆電瀏覽器開 Chili3D 匯入 STEP，微調後匯出，不必帶著重型 CAD 軟體。",
+   "Maker edits on the go",
+   "A maker wanting to tweak a model while out opens Chili3D in a laptop browser, imports the STEP, adjusts and re-exports, without carrying heavy CAD software.",
+   "Maker 随手改设计",
+   "Maker 在外想临时改一下模型；他用笔记本浏览器开 Chili3D 导入 STEP，微调后导出，不必带着重型 CAD 软件。"
+  ]
+ ],
+ "freecad": [
+  [
+   "工程師做完整設計",
+   "需要完整參數化 CAD 又不想付授權費的工程師，用 FreeCAD；他在 Part Design 工作台建模，再用 FEM 做基本結構分析。",
+   "Engineer's full design",
+   "An engineer needing full parametric CAD without license fees uses FreeCAD, modeling in the Part Design workbench and running basic structural analysis with FEM.",
+   "工程师做完整设计",
+   "需要完整参数化 CAD 又不想付授权费的工程师，用 FreeCAD；他在 Part Design 工作台建模，再用 FEM 做基本结构分析。"
+  ],
+  [
+   "Maker 自動化建模",
+   "3D 列印玩家想把重複的設計自動化；他用 FreeCAD 的 Python 主控台寫腳本批次產生零件，再匯出 STL 列印；也可在本頁一鍵面板開啟官方頁面。",
+   "Maker automates modeling",
+   "A 3D-printing hobbyist automating repetitive designs uses FreeCAD's Python console to script batch part generation, then exports STL to print. You can also open the official page from this page's one-click panel.",
+   "Maker 自动化建模",
+   "3D 打印玩家想把重复的设计自动化；他用 FreeCAD 的 Python 控制台写脚本批次产生零件，再导出 STL 打印；也可在本页一键面板打开官方页面。"
+  ],
+  [
+   "學生學開源 CAD",
+   "設計系學生買不起商業 CAD 授權；他下載免費的 FreeCAD 練習參數化建模，作業成果可匯出 STEP／STL 繳交。",
+   "Student learns open CAD",
+   "A design student unable to afford a commercial CAD license downloads free FreeCAD to practise parametric modeling and exports STEP/STL for assignments.",
+   "学生学开源 CAD",
+   "设计系学生买不起商业 CAD 授权；他下载免费的 FreeCAD 练习参数化建模，作业成果可导出 STEP／STL 缴交。"
+  ],
+  [
+   "小廠做夾治具",
+   "小型工廠要自己設計產線用的夾治具；他們用 FreeCAD 建模並匯出圖檔，省下外包設計的費用。",
+   "Small factory makes fixtures",
+   "A small factory designing its own production fixtures models them in FreeCAD and exports the files, saving on outsourced design.",
+   "小厂做夹治具",
+   "小型工厂要自己设计产线用的夹治具；他们用 FreeCAD 建模并导出图文件，省下外包设计的费用。"
+  ],
+  [
+   "老師教結構分析",
+   "教機械的老師想讓學生做簡單結構分析；他用 FreeCAD 的 FEM 模組示範受力變形，不必額外買分析軟體。",
+   "Teacher teaches FEM basics",
+   "A mechanical teacher wanting students to try basic structural analysis uses FreeCAD's FEM module to demo stress and deformation without buying separate analysis software.",
+   "老师教结构分析",
+   "教机械的老师想让学生做简单结构分析；他用 FreeCAD 的 FEM 模块示范受力变形，不必额外买分析软件。"
+  ]
+ ],
+ "cad-1000-hours": [
+  [
+   "研究者訓練 GUI 代理",
+   "做 GUI Agent 的研究者缺真實 CAD 操作資料；他用 datasets 載入 cad-1000-hours，拿螢幕、鍵鼠與評分資料訓練會操作 CAD 的代理。",
+   "Researcher trains a GUI agent",
+   "A researcher building GUI agents lacking real CAD-operation data loads cad-1000-hours via the datasets library, using screen, input and rubric data to train an agent that operates CAD.",
+   "研究者训练 GUI 代理",
+   "做 GUI Agent 的研究者缺真实 CAD 操作数据；他用 datasets 载入 cad-1000-hours，拿屏幕、键鼠与评分数据训练会操作 CAD 的代理。"
+  ],
+  [
+   "資料科學家先探索",
+   "資料科學家想先看看資料長怎樣再決定用不用；他在本頁一鍵面板透過 Hugging Face datasets-server API 即時預覽資料列。",
+   "Data scientist explores first",
+   "A data scientist wanting to see the data before committing previews rows live via the Hugging Face datasets-server API in this page's one-click panel.",
+   "数据科学家先探索",
+   "数据科学家想先看看数据长怎样再决定用不用；他在本页一键面板通过 Hugging Face datasets-server API 即时预览数据行。"
+  ],
+  [
+   "ML 工程師串流大資料",
+   "資料集上千小時太大無法全下載；ML 工程師用 streaming=True 邊讀邊訓練，不必先把整份資料集塞進硬碟。",
+   "ML engineer streams big data",
+   "With 1,000+ hours too large to download, an ML engineer loads it with streaming=True to train on the fly without fitting the whole dataset on disk.",
+   "ML 工程师流式大数据",
+   "数据集上千小时太大无法全下载；ML 工程师用 streaming=True 边读边训练，不必先把整份数据集塞进硬盘。"
+  ],
+  [
+   "產品研究理解工作流",
+   "想做 CAD 自動化產品的團隊，用這份資料理解專業使用者怎麼操作；他們瀏覽 task_overview.pdf 與錄影，掌握真實工作流再設計功能。",
+   "Product team studies workflows",
+   "A team building CAD-automation products uses this data to understand how professionals operate, browsing task_overview.pdf and recordings to grasp real workflows before designing features.",
+   "产品研究理解工作流",
+   "想做 CAD 自动化产品的团队，用这份数据理解专业用户怎么操作；他们浏览 task_overview.pdf 与录像，掌握真实工作流再设计功能。"
+  ],
+  [
+   "老師做案例教學",
+   "教 CAD 的老師想用真實操作當教材；他挑選資料集裡的錄影與旁白，帶學生看專業人員怎麼一步步完成設計。",
+   "Teacher uses real cases",
+   "A CAD teacher wanting real operations as material selects recordings and narration from the dataset to show students how professionals complete a design step by step.",
+   "老师做案例教学",
+   "教 CAD 的老师想用真实操作当教材；他挑选数据集里的录像与旁白，带学生看专业人员怎么一步步完成设计。"
+  ]
+ ],
+ "openscad": [
+  [
+   "Maker 寫程式畫模型",
+   "喜歡用程式思考的 Maker 想精準控制尺寸；他在 OpenSCAD 寫 cube([20,10,5]);，F6 渲染後匯出 STL 直接列印。",
+   "Maker codes a model",
+   "A maker who likes thinking in code wanting precise control writes cube([20,10,5]); in OpenSCAD, renders with F6, and exports STL to print.",
+   "Maker 写程序画模型",
+   "喜欢用程序思考的 Maker 想精准控制尺寸；他在 OpenSCAD 写 cube([20,10,5]);，F6 渲染后导出 STL 直接打印。"
+  ],
+  [
+   "線上玩程式化 CAD",
+   "想試試程式化建模但不想安裝的人，在本頁一鍵面板用 OpenSCAD WASM 線上 playground；他直接改程式碼看 3D 結果。",
+   "Try code CAD online",
+   "Someone curious about code-based modeling without installing uses the OpenSCAD WASM playground in this page's one-click panel, editing code and seeing the 3D result live.",
+   "在线玩程序化 CAD",
+   "想试试程序化建模但不想安装的人，在本页一键面板用 OpenSCAD WASM 在线 playground；他直接改代码看 3D 结果。"
+  ],
+  [
+   "AI 輸出目標格式",
+   "想讓 AI 生成 3D 模型的開發者，用 OpenSCAD 當輸出目標；AI 產出 .scad 後他在 OpenSCAD 渲染確認，再匯出列印。",
+   "AI output target",
+   "A developer wanting AI-generated 3D models uses OpenSCAD as the output target: the AI produces .scad, which he renders in OpenSCAD to confirm before exporting to print.",
+   "AI 输出目标格式",
+   "想让 AI 生成 3D 模型的开发者，用 OpenSCAD 当输出目标；AI 产出 .scad 后他在 OpenSCAD 渲染确认，再导出打印。"
+  ],
+  [
+   "老師教程式化思維",
+   "想結合程式與設計的老師，用 OpenSCAD 教學；學生寫幾行程式就看到 3D 形狀，理解參數如何影響模型。",
+   "Teacher teaches code thinking",
+   "A teacher combining code and design teaches with OpenSCAD: students write a few lines and see a 3D shape, grasping how parameters shape the model.",
+   "老师教程序化思维",
+   "想结合程序与设计的老师，用 OpenSCAD 教学；学生写几行代码就看到 3D 形状，理解参数如何影响模型。"
+  ],
+  [
+   "工程師參數化出圖",
+   "需要一系列規格零件的工程師，用 OpenSCAD 把尺寸設成變數；改幾個數值就重新渲染出不同版本，批次匯出 STL。",
+   "Engineer parametric output",
+   "An engineer needing a series of spec parts sets dimensions as variables in OpenSCAD, re-renders different versions by changing numbers, and batch-exports STL.",
+   "工程师参数化出图",
+   "需要一系列规格零件的工程师，用 OpenSCAD 把尺寸设成变量；改几个数值就重新渲染出不同版本，批次导出 STL。"
+  ]
+ ],
+ "three-js": [
+  [
+   "前端做 3D 展示",
+   "前端工程師想在產品頁放一個可轉動的 3D 模型；他用 three.js 建 Scene、Camera 與 Renderer，讓使用者在網頁直接互動檢視。",
+   "Front-end builds 3D showcases",
+   "A front-end developer wanting a rotatable 3D model on a product page uses three.js to set up Scene, Camera and Renderer so users inspect it interactively in the browser.",
+   "前端做 3D 展示",
+   "前端工程师想在产品页放一个可转动的 3D 模型；他用 three.js 建 Scene、Camera 与 Renderer，让用户在网页直接互动查看。"
+  ],
+  [
+   "設計師用線上編輯器",
+   "不想寫太多程式的設計師想快速試 3D 場景；他直接用 threejs.org/editor 線上編輯器拖拉物件與燈光，匯出成果。",
+   "Designer uses the online editor",
+   "A designer not wanting to code much but wanting to try 3D scenes uses the threejs.org/editor to drag objects and lights and export the result.",
+   "设计师用在线编辑器",
+   "不想写太多程序的设计师想快速试 3D 场景；他直接用 threejs.org/editor 在线编辑器拖拉物件与灯光，导出成果。"
+  ],
+  [
+   "老師教 WebGL",
+   "教圖學的老師想讓學生動手做 3D；他用 three.js 當教材，從建立場景到動畫一步步帶，學生在瀏覽器就能看到成果。",
+   "Teacher teaches WebGL",
+   "A graphics teacher wanting hands-on 3D for students uses three.js as material, guiding from scene setup to animation, with results visible right in the browser.",
+   "老师教 WebGL",
+   "教图学的老师想让学生动手做 3D；他用 three.js 当教材，从建立场景到动画一步步带，学生在浏览器就能看到成果。"
+  ],
+  [
+   "創作者做互動作品",
+   "數位藝術創作者想做一個可互動的網頁藝術；他用 three.js 的 WebGL/WebGPU 渲染打造沉浸式視覺，發佈成網頁作品；也可在本頁一鍵面板用 three.js 即時預覽 3D。",
+   "Creator makes interactive art",
+   "A digital artist wanting interactive web art uses three.js's WebGL/WebGPU rendering to craft immersive visuals and publishes them as a web piece. You can also preview 3D live with three.js in this page's one-click panel.",
+   "创作者做互动作品",
+   "数字艺术创作者想做一个可互动的网页艺术；他用 three.js 的 WebGL/WebGPU 渲染打造沉浸式视觉，发布成网页作品；也可在本页一键面板用 three.js 即时预览 3D。"
+  ],
+  [
+   "產品做 3D 設定器",
+   "電商想讓顧客自訂產品外觀；他們用 three.js 做一個 3D 設定器，顧客換顏色、材質都即時在頁面上看到。",
+   "Product builds a 3D configurator",
+   "An e-commerce team letting customers customise a product builds a 3D configurator with three.js so colour and material changes show instantly on the page.",
+   "产品做 3D 配置器",
+   "电商想让顾客自定义产品外观；他们用 three.js 做一个 3D 配置器，顾客换颜色、材质都即时在页面上看到。"
+  ]
+ ],
+ "security-audit-skill": [
+  [
+   "工程師審自家程式",
+   "注重安全的工程師想在送審前先自查漏洞；他複製 security-audit 到 skills，在 Claude Code 用 /security-audit 掃出風險點。",
+   "Developer audits own code",
+   "A security-conscious developer wanting to self-check for vulnerabilities before review copies security-audit into skills and runs /security-audit in Claude Code to surface risks.",
+   "工程师审自家程序",
+   "注重安全的工程师想在送审前先自查漏洞；他复制 security-audit 到 skills，在 Claude Code 用 /security-audit 扫出风险点。"
+  ],
+  [
+   "新手貼碼學安全",
+   "剛學後端的新手想知道自己程式有什麼風險；他在本頁一鍵面板貼上程式碼讓 AI 師傅做安全審查，邊修邊學常見漏洞。",
+   "Beginner learns security",
+   "A backend beginner wanting to know their code's risks pastes it into this page's one-click panel for the AI tutor to audit, learning common vulnerabilities as they fix.",
+   "新手贴码学安全",
+   "刚学后端的新手想知道自己程序有什么风险；他在本页一键面板贴上代码让 AI 师傅做安全审查，边修边学常见漏洞。"
+  ],
+  [
+   "團隊加進審查流程",
+   "小團隊沒有專職資安人員；他們把 security-audit Skill 納入程式審查流程，讓每次 PR 前都先跑一次自動安全檢查。",
+   "Team adds it to review",
+   "A small team without a dedicated security engineer folds the security-audit skill into code review so every PR gets an automated security pass first.",
+   "团队加进审查流程",
+   "小团队没有专职安全人员；他们把 security-audit Skill 纳入代码审查流程，让每次 PR 前都先跑一次自动安全检查。"
+  ],
+  [
+   "接案者交付前自查",
+   "獨立接案的工程師要交付前確認沒留明顯漏洞；他用這個 Skill 審一遍自己寫的程式，提升交付品質與信任。",
+   "Freelancer's pre-delivery check",
+   "A freelance developer wanting to ensure no obvious holes before delivery runs this skill over their code to raise delivery quality and client trust.",
+   "接单者交付前自查",
+   "独立接单的工程师要交付前确认没留明显漏洞；他用这个 Skill 审一遍自己写的程序，提升交付质量与信任。"
+  ],
+  [
+   "學生理解漏洞成因",
+   "資安課學生想理解漏洞為什麼會發生；他用 security-audit 掃練習專案，對照它指出的風險學習成因與修法。",
+   "Student learns root causes",
+   "A security-course student wanting to understand why vulnerabilities arise runs security-audit on a practice project and studies the flagged risks' causes and fixes.",
+   "学生理解漏洞成因",
+   "安全课学生想理解漏洞为什么会发生；他用 security-audit 扫练习项目，对照它指出的风险学习成因与修法。"
+  ]
+ ],
+ "open-code-review": [
+  [
+   "團隊自動審 PR",
+   "團隊 code review 人手不足常拖延；他們用 docker 跑 open-code-review，在倉庫設 webhook，開 PR 就自動留下審查意見。",
+   "Team auto-reviews PRs",
+   "A team short on reviewers and often delayed runs open-code-review in docker, sets a repo webhook, and gets automatic review comments on every PR.",
+   "团队自动审 PR",
+   "团队 code review 人手不足常拖延；他们用 docker 跑 open-code-review，在仓库设 webhook，开 PR 就自动留下审查意见。"
+  ],
+  [
+   "新手貼碼求建議",
+   "剛入行的工程師想在送審前先聽聽建議；他在本頁一鍵面板貼上程式碼讓 AI 師傅審查，學習更好的寫法。",
+   "Beginner seeks feedback",
+   "A junior engineer wanting input before review pastes code into this page's one-click panel for the AI tutor to review and learns better patterns.",
+   "新手贴码求建议",
+   "刚入行的工程师想在送审前先听听建议；他在本页一键面板贴上代码让 AI 师傅审查，学习更好的写法。"
+  ],
+  [
+   "開源維護者省力",
+   "開源專案維護者被大量 PR 淹沒；他接上 open-code-review 先讓 AI 做初審，自己只需確認關鍵改動。",
+   "Maintainer saves effort",
+   "An open-source maintainer drowning in PRs wires up open-code-review for a first-pass AI review, then only checks the key changes.",
+   "开源维护者省力",
+   "开源项目维护者被大量 PR 淹没；他接上 open-code-review 先让 AI 做初审，自己只需确认关键改动。"
+  ],
+  [
+   "接 GitLab 內部用",
+   "用自架 GitLab 的公司想要內部的自動審查；IT 把 open-code-review 接到 GitLab PR，讓 AI 對內部專案提供一致的審查標準。",
+   "Internal GitLab integration",
+   "A company on self-hosted GitLab wanting internal automated review has IT wire open-code-review into GitLab PRs for a consistent AI review standard across internal projects.",
+   "接 GitLab 内部用",
+   "用自建 GitLab 的公司想要内部的自动审查；IT 把 open-code-review 接到 GitLab PR，让 AI 对内部项目提供一致的审查标准。"
+  ],
+  [
+   "學生理解審查重點",
+   "想知道 reviewer 都看什麼的學生，用這個工具審自己的作業；他照 AI 給的意見改進，培養可讀性與安全意識。",
+   "Student learns review focus",
+   "A student curious what reviewers look for runs this tool on their own assignment and improves per the AI's comments, building readability and security sense.",
+   "学生理解审查重点",
+   "想知道 reviewer 都看什么的学生，用这个工具审自己的作业；他照 AI 给的意见改进，培养可读性与安全意识。"
+  ]
+ ],
+ "rea": [
+  [
+   "研究者分析自有樣本",
+   "資安研究者要分析自己有權處理的樣本；他用 rea analyze 讓 AI 代理從 App 行為到二進位逐層拆解，產出 HTML 報告（僅限授權對象）。",
+   "Researcher analyses own samples",
+   "A security researcher analysing samples they're authorised to handle runs rea analyze so the AI agent breaks down app behaviour to binaries and outputs an HTML report (authorised targets only).",
+   "研究者分析自有样本",
+   "安全研究者要分析自己有权处理的样本；他用 rea analyze 让 AI 代理从 App 行为到二进制逐层拆解，产出 HTML 报告（仅限授权对象）。"
+  ],
+  [
+   "開發者查自家二進位",
+   "開發者想確認自己編出的執行檔沒夾帶問題；他用 rea 分析自家二進位，理解打包後的實際行為（限自有軟體）。",
+   "Developer inspects own binary",
+   "A developer wanting to confirm their compiled executable has no surprises uses rea to analyse their own binary and understand its packaged behaviour (own software only).",
+   "开发者查自家二进制",
+   "开发者想确认自己编出的可执行文件没夹带问题；他用 rea 分析自家二进制，理解打包后的实际行为（限自有软件）。"
+  ],
+  [
+   "教學示範逆向流程",
+   "資安課老師想示範逆向工程的流程；他用 rea 搭配 Ghidra MCP 對教學用樣本做分析，帶學生理解合法逆向的步驟。",
+   "Teaching the RE process",
+   "A security teacher demonstrating reverse engineering uses rea with Ghidra MCP on a teaching sample to walk students through the steps of lawful reversing.",
+   "教学示范逆向流程",
+   "安全课老师想示范逆向工程的流程；他用 rea 搭配 Ghidra MCP 对教学用样本做分析，带学生理解合法逆向的步骤。"
+  ],
+  [
+   "相容性除錯",
+   "工程師要搞懂一個自家舊程式為何在新系統出錯；他在有授權的前提下用 rea 分析行為，找出相容性問題根源。",
+   "Compatibility debugging",
+   "An engineer figuring out why an in-house legacy program fails on a new system uses rea, with authorisation, to analyse behaviour and find the compatibility root cause.",
+   "兼容性除错",
+   "工程师要搞懂一个自家旧程序为何在新系统出错；他在有授权的前提下用 rea 分析行为，找出兼容性问题根源。"
+  ],
+  [
+   "產報告給團隊",
+   "資安團隊要把分析結果整理成文件；他用 rea report --html 產出結構化報告，方便和同事討論後續修補；也可在本頁一鍵面板複製安裝指令。",
+   "Report for the team",
+   "A security team compiling analysis into a document uses rea report --html to produce a structured report for discussing remediation with colleagues. You can also copy the setup commands from this page's one-click panel.",
+   "产报告给团队",
+   "安全团队要把分析结果整理成文件；他用 rea report --html 产出结构化报告，方便和同事讨论后续修补；也可在本页一键面板复制安装命令。"
+  ]
+ ],
+ "code-review-graph": [
+  [
+   "AI 審大型倉庫",
+   "工程師想讓 AI 審一個龐大的倉庫但常失焦；他先用 code-review-graph build 建函式關係圖，讓 AI 依圖有結構地審查。",
+   "AI reviews a huge repo",
+   "A developer wanting AI to review a huge repo but finding it loses focus first runs code-review-graph build to create a function graph so the AI reviews with structure.",
+   "AI 审大型仓库",
+   "工程师想让 AI 审一个庞大的仓库但常失焦；他先用 code-review-graph build 建函数关系图，让 AI 依图有结构地审查。"
+  ],
+  [
+   "新人快速理解專案",
+   "新加入的工程師面對龐大程式庫無從下手；他用 code-review-graph 建關係圖，快速看出模組如何相依，縮短熟悉時間。",
+   "New hire grasps the project",
+   "A new engineer facing a large codebase uses code-review-graph to build a relationship graph, quickly seeing how modules depend on each other and ramping up faster.",
+   "新人快速理解项目",
+   "新加入的工程师面对庞大代码库无从下手；他用 code-review-graph 建关系图，快速看出模块如何相依，缩短熟悉时间。"
+  ],
+  [
+   "接 MCP 讓 AI 看圖",
+   "想讓 AI 審查更可靠的開發者，用 code-review-graph serve 啟動 MCP server；他在 Claude Code 加入後請 AI 依關係圖審查，不漏關鍵相依。",
+   "Wire MCP for grounded review",
+   "A developer wanting more reliable AI review runs code-review-graph serve to start an MCP server, adds it in Claude Code, and has the AI review along the graph without missing key dependencies.",
+   "接 MCP 让 AI 看图",
+   "想让 AI 审查更可靠的开发者，用 code-review-graph serve 启动 MCP server；他在 Claude Code 加入后请 AI 依关系图审查，不漏关键相依。"
+  ],
+  [
+   "重構前盤點影響",
+   "工程師要重構一個核心模組但怕牽一髮動全身；他先建關係圖盤點誰依賴這個模組，評估改動的影響範圍。",
+   "Map impact before refactor",
+   "An engineer refactoring a core module afraid of ripple effects first builds the graph to see what depends on it and assess the change's blast radius.",
+   "重构前盘点影响",
+   "工程师要重构一个核心模块但怕牵一发动全身；他先建关系图盘点谁依赖这个模块，评估改动的影响范围。"
+  ],
+  [
+   "維護者做架構文件",
+   "開源維護者想產出一份專案架構概覽；他用 code-review-graph 建出模組關係，當作新貢獻者的入門地圖；也可在本頁一鍵面板複製安裝指令。",
+   "Maintainer documents architecture",
+   "An open-source maintainer wanting an architecture overview uses code-review-graph to build the module graph as an onboarding map for new contributors. You can also copy the setup commands from this page's one-click panel.",
+   "维护者做架构文件",
+   "开源维护者想产出一份项目架构概览；他用 code-review-graph 建出模块关系，当作新贡献者的入门地图；也可在本页一键面板复制安装命令。"
+  ]
+ ],
+ "ghidra": [
+  [
+   "資安分析惡意樣本",
+   "資安分析師要拆解一個惡意程式樣本；他用 Ghidra 反組譯與反編譯，追出樣本的行為與 C2 連線邏輯（限授權分析）。",
+   "Analyst dissects malware",
+   "A security analyst taking apart a malware sample uses Ghidra's disassembly and decompilation to trace its behaviour and C2 logic (authorised analysis only).",
+   "安全分析恶意样本",
+   "安全分析师要拆解一个恶意程序样本；他用 Ghidra 反汇编与反编译，追出样本的行为与 C2 连接逻辑（限授权分析）。"
+  ],
+  [
+   "學生學逆向工程",
+   "資安系學生想學反編譯；他下載 Ghidra 匯入練習用的二進位檔，對照原始碼學習組合語言與反編譯結果的關係。",
+   "Student learns reverse eng",
+   "A security student learning decompilation downloads Ghidra, imports a practice binary, and studies how assembly maps to decompiled output against known source.",
+   "学生学逆向工程",
+   "安全系学生想学反编译；他下载 Ghidra 导入练习用的二进制文件，对照源代码学习汇编与反编译结果的关系。"
+  ],
+  [
+   "工程師查無原始碼程式",
+   "工程師要維護一個只剩執行檔、沒原始碼的老程式；他用 Ghidra 反編譯理解邏輯，才能安全地修補問題（限自有授權軟體）。",
+   "Engineer reads a source-less binary",
+   "An engineer maintaining a legacy program with only the executable uses Ghidra to decompile and understand the logic before safely patching it (own licensed software only).",
+   "工程师查无源码程序",
+   "工程师要维护一个只剩可执行文件、没源码的老程序；他用 Ghidra 反编译理解逻辑，才能安全地修补问题（限自有授权软件）。"
+  ],
+  [
+   "研究者腳本化分析",
+   "研究者要對大量樣本做一致的分析；他用 Ghidra 的腳本功能自動化反編譯與標註，批次處理節省時間；也可在本頁一鍵面板複製安裝指令。",
+   "Researcher scripts analysis",
+   "A researcher running consistent analysis over many samples uses Ghidra's scripting to automate decompilation and annotation, batch-processing to save time. You can also copy the setup commands from this page's one-click panel.",
+   "研究者脚本化分析",
+   "研究者要对大量样本做一致的分析；他用 Ghidra 的脚本功能自动化反编译与标注，批次处理节省时间；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "CTF 選手解題",
+   "資安競賽選手在 CTF 遇到逆向題；他用 Ghidra 反編譯題目二進位，找出驗證邏輯破解旗標。",
+   "CTF player solves challenges",
+   "A security-competition player facing a reversing challenge uses Ghidra to decompile the binary and find the validation logic to crack the flag.",
+   "CTF 选手解题",
+   "安全竞赛选手在 CTF 遇到逆向题；他用 Ghidra 反编译题目二进制，找出验证逻辑破解旗标。"
+  ]
+ ],
+ "ifixai": [
+  [
+   "開發者稽核自家 Agent",
+   "做 AI Agent 的開發者擔心權限與提示注入風險；他用 npx ifixai audit 對自家 Agent 跑一次，約兩分鐘拿到獨立稽核報告。",
+   "Developer audits own agent",
+   "A developer worried about their AI agent's permissions and prompt-injection risk runs npx ifixai audit on it and gets an independent audit report in about two minutes.",
+   "开发者稽核自家 Agent",
+   "做 AI Agent 的开发者担心权限与提示注入风险；他用 npx ifixai audit 对自家 Agent 跑一次，约两分钟拿到独立稽核报告。"
+  ],
+  [
+   "貼設定快速檢查",
+   "想快速評估一個 Agent 設定安不安全的人，在本頁一鍵面板貼上 Agent 設定讓 AI 師傅稽核，立刻看到風險點。",
+   "Quick config check",
+   "Someone wanting a fast safety read on an agent config pastes it into this page's one-click panel for the AI tutor to audit and sees the risks immediately.",
+   "贴配置快速检查",
+   "想快速评估一个 Agent 配置安不安全的人，在本页一键面板贴上 Agent 配置让 AI 师傅稽核，立刻看到风险点。"
+  ],
+  [
+   "團隊上線前把關",
+   "團隊要把一個 Agent 推上線但怕有資料外洩風險；他們先用 iFixAi 跑稽核報告，修完高風險項再部署。",
+   "Team's pre-launch gate",
+   "A team about to ship an agent but wary of data-leak risk runs an iFixAi audit first and fixes high-risk items before deploying.",
+   "团队上线前把关",
+   "团队要把一个 Agent 推上线但怕有数据外泄风险；他们先用 iFixAi 跑稽核报告，修完高风险项再部署。"
+  ],
+  [
+   "顧問做安全評估",
+   "資安顧問要替客戶的 AI 應用做快速體檢；他用 iFixAi 產出權限、提示注入與資料外洩的評估，當作初步報告基礎。",
+   "Consultant's security review",
+   "A security consultant doing a quick checkup of a client's AI app uses iFixAi to produce a permissions, prompt-injection and data-leak assessment as a basis for the initial report.",
+   "顾问做安全评估",
+   "安全顾问要替客户的 AI 应用做快速体检；他用 iFixAi 产出权限、提示注入与数据外泄的评估，当作初步报告基础。"
+  ],
+  [
+   "學生理解 Agent 風險",
+   "學 AI 安全的學生想知道 Agent 有哪些常見風險；他對練習用的 Agent 跑 iFixAi，照報告逐項理解權限與注入問題。",
+   "Student learns agent risks",
+   "A student of AI safety wanting to know common agent risks runs iFixAi on a practice agent and studies the report's permission and injection findings item by item.",
+   "学生理解 Agent 风险",
+   "学 AI 安全的学生想知道 Agent 有哪些常见风险；他对练习用的 Agent 跑 iFixAi，照报告逐项理解权限与注入问题。"
+  ]
+ ],
+ "maigret": [
+  [
+   "個資稽核自我檢查",
+   "注重隱私的個人想知道自己的使用者名稱在哪些網站有足跡；他用 maigret 查自己的帳號（僅限自己），評估要不要清理公開資料。",
+   "Personal footprint check",
+   "A privacy-minded person wanting to know where their username appears runs maigret on their own account (self only) to decide what public data to clean up.",
+   "个人隐私自我检查",
+   "注重隐私的个人想知道自己的用户名在哪些网站有足迹；他用 maigret 查自己的账号（仅限自己），评估要不要清理公开数据。"
+  ],
+  [
+   "資安團隊做 OSINT",
+   "企業資安團隊在授權的事件調查中要蒐集公開情報；他們用 maigret 跨網站查詢關聯帳號，整理成報告（限合法調查）。",
+   "Security team does OSINT",
+   "A corporate security team gathering open intelligence in an authorised investigation uses maigret to search linked accounts across sites and compile a report (lawful investigations only).",
+   "安全团队做 OSINT",
+   "企业安全团队在授权的事件调查中要搜集公开情报；他们用 maigret 跨网站查询关联账号，整理成报告（限合法调查）。"
+  ],
+  [
+   "記者查證公開身分",
+   "調查記者要查證一個公開人物在各平台的帳號一致性；他用 maigret 以合法方式比對公開資料，佐證報導（限公開資訊）；也可在本頁一鍵面板複製安裝指令。",
+   "Journalist verifies public identity",
+   "An investigative journalist verifying a public figure's account consistency across platforms uses maigret lawfully to cross-reference public data for a story (public info only). You can also copy the setup commands from this page's one-click panel.",
+   "记者查证公开身分",
+   "调查记者要查证一个公开人物在各平台的账号一致性；他用 maigret 以合法方式比对公开数据，佐证报道（限公开信息）；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "產報告留存",
+   "需要留存查核紀錄的分析師，用 maigret --html 產出報告；結果存在 reports/ 方便日後審閱與交接（限合法用途）。",
+   "Generate a report to keep",
+   "An analyst needing a record of checks uses maigret --html to produce a report saved under reports/ for later review and handover (lawful use only).",
+   "产报告留存",
+   "需要留存查核记录的分析师，用 maigret --html 产出报告；结果存在 reports/ 方便日后审阅与交接（限合法用途）。"
+  ],
+  [
+   "教學示範 OSINT",
+   "資安課老師想示範 OSINT 概念與倫理；他用 maigret 查自己的帳號當範例，帶學生討論公開足跡與隱私界線。",
+   "Teaching OSINT ethically",
+   "A security teacher demonstrating OSINT concepts and ethics runs maigret on their own account as an example and leads a discussion on public footprint and privacy boundaries.",
+   "教学示范 OSINT",
+   "安全课老师想示范 OSINT 概念与伦理；他用 maigret 查自己的账号当范例，带学生讨论公开足迹与隐私界线。"
+  ]
+ ],
+ "reverse-skill": [
+  [
+   "研究者路由逆向流程",
+   "資安研究者想要有條理的逆向工作流；他把 reverse-skill 複製到 skills，讓它路由反編譯、協議與樣本分析的步驟（限授權對象）；也可在本頁一鍵面板複製安裝此 Skill 的指令。",
+   "Researcher routes RE workflow",
+   "A security researcher wanting an organised reverse-engineering workflow copies reverse-skill into skills to route decompiling, protocol and sample-analysis steps (authorised targets only). You can also copy the skill-install commands from this page's one-click panel.",
+   "研究者路由逆向流程",
+   "安全研究者想要有条理的逆向工作流；他把 reverse-skill 复制到 skills，让它路由反编译、协议与样本分析的步骤（限授权对象）；也可在本页一键面板复制安装此 Skill 的命令。"
+  ],
+  [
+   "搭配工具一起用",
+   "習慣用 Ghidra 與 Frida 的工程師想要統一入口；他用 reverse-skill 當路由，依任務叫出對應工具流程，分析自己有權的軟體。",
+   "Pair with existing tools",
+   "An engineer used to Ghidra and Frida wanting one entry point uses reverse-skill as a router that invokes the right tool flow per task on software they're authorised to analyse.",
+   "搭配工具一起用",
+   "习惯用 Ghidra 与 Frida 的工程师想要统一入口；他用 reverse-skill 当路由，依任务叫出对应工具流程，分析自己有权的软件。"
+  ],
+  [
+   "學生學分析步驟",
+   "想入門安全研究的學生不知分析該怎麼排；他用 reverse-skill 的路由理解一個樣本該依序做哪些分析（限教學樣本）。",
+   "Student learns the steps",
+   "A student entering security research unsure how to sequence analysis uses reverse-skill's routing to understand which analyses to run in order on a sample (teaching samples only).",
+   "学生学分析步骤",
+   "想入门安全研究的学生不知分析该怎么排；他用 reverse-skill 的路由理解一个样本该依序做哪些分析（限教学样本）。"
+  ],
+  [
+   "協議分析除錯",
+   "工程師要搞懂自家裝置的通訊協議以便除錯；他在有授權下用 reverse-skill 的協議分析流程，釐清封包格式（限自有裝置）。",
+   "Protocol analysis for debugging",
+   "An engineer needing to understand their own device's protocol for debugging uses reverse-skill's protocol-analysis flow, with authorisation, to work out the packet format (own devices only).",
+   "协议分析除错",
+   "工程师要搞懂自家设备的通信协议以便除错；他在有授权下用 reverse-skill 的协议分析流程，理清封包格式（限自有设备）。"
+  ],
+  [
+   "團隊統一分析方法",
+   "資安團隊想讓成員的逆向分析有一致方法；他們導入 reverse-skill 當共用路由，讓不同人處理樣本時步驟一致（限授權）。",
+   "Team standardises method",
+   "A security team wanting consistent reverse-analysis method adopts reverse-skill as a shared router so different members follow the same steps on samples (authorised only).",
+   "团队统一分析方法",
+   "安全团队想让成员的逆向分析有一致方法；他们导入 reverse-skill 当共用路由，让不同人处理样本时步骤一致（限授权）。"
+  ]
+ ],
+ "strix": [
+  [
+   "開發者掃自家應用",
+   "開發者想在上線前對自己的應用做授權滲透測試；他用 pipx 裝 strix，設好 LLM 後對自家目標掃描並讀 HTML 報告（限自有授權）。",
+   "Developer scans own app",
+   "A developer wanting an authorised pen-test before launch installs strix via pipx, sets the LLM, scans their own target, and reads the HTML report (own authorised targets only).",
+   "开发者扫自家应用",
+   "开发者想在上线前对自己的应用做授权渗透测试；他用 pipx 装 strix，设好 LLM 后对自家目标扫描并读 HTML 报告（限自有授权）。"
+  ],
+  [
+   "資安團隊做定期掃描",
+   "內部資安團隊要定期驗證自家系統；他們把 strix 排程對授權範圍內的應用做漏洞發現與驗證，持續追蹤修補狀況；也可在本頁一鍵面板複製安裝指令。",
+   "Security team scans regularly",
+   "An internal security team routinely validating their systems schedules strix to discover and verify vulnerabilities within authorised scope and track remediation. You can also copy the setup commands from this page's one-click panel.",
+   "安全团队做定期扫描",
+   "内部安全团队要定期验证自家系统；他们把 strix 排程对授权范围内的应用做漏洞发现与验证，持续追踪修补状况；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "新創無資安人力",
+   "沒有專職資安的新創想在發佈前自查；他們用 strix 對自家測試環境跑一次授權掃描，先補上明顯的漏洞。",
+   "Startup without security staff",
+   "A startup without dedicated security wanting a pre-release self-check runs an authorised strix scan on their own test environment to fix obvious holes first.",
+   "创业无安全人力",
+   "没有专职安全的创业团队想在发布前自查；他们用 strix 对自家测试环境跑一次授权扫描，先补上明显的漏洞。"
+  ],
+  [
+   "學生學滲透概念",
+   "學滲透測試的學生想在合法環境練習；他在自己架設的靶機上用 strix，觀察 AI 代理如何發現並驗證漏洞（限自有靶機）。",
+   "Student learns pen-testing",
+   "A pen-testing student wanting lawful practice runs strix against a lab target they set up, watching how the AI agent finds and verifies vulnerabilities (own lab only).",
+   "学生学渗透概念",
+   "学渗透测试的学生想在合法环境练习；他在自己架设的靶机上用 strix，观察 AI 代理如何发现并验证漏洞（限自有靶机）。"
+  ],
+  [
+   "產出修補報告",
+   "工程師要把掃描結果交給團隊修補；他用 strix 產出 HTML 報告，列出授權範圍內發現的風險與驗證結果供排程修補。",
+   "Produce a remediation report",
+   "An engineer handing scan results to the team for fixing uses strix to generate an HTML report listing in-scope findings and verification for planned remediation.",
+   "产出修补报告",
+   "工程师要把扫描结果交给团队修补；他用 strix 产出 HTML 报告，列出授权范围内发现的风险与验证结果供排程修补。"
+  ]
+ ],
+ "understand-anything": [
+  [
+   "新人理解大專案",
+   "新加入的工程師想快速搞懂一個龐大程式庫；他用 understand-anything index 建知識圖譜，再 serve 起來瀏覽模組關係。",
+   "New hire understands a big project",
+   "A new engineer wanting to grasp a large codebase runs understand-anything index to build a knowledge graph, then serve to browse module relationships.",
+   "新人理解大项目",
+   "新加入的工程师想快速搞懂一个庞大代码库；他用 understand-anything index 建知识图谱，再 serve 起来浏览模块关系。"
+  ],
+  [
+   "貼圖即時看依賴",
+   "想快速看懂某段依賴關係的人，在本頁一鍵面板貼上 Mermaid 依賴圖即時渲染；他一眼看出模組如何互相牽動。",
+   "Paste a graph to see deps",
+   "Someone wanting to quickly read a dependency relationship pastes a Mermaid dependency graph into this page's one-click panel to render instantly and see how modules connect.",
+   "贴图即时看依赖",
+   "想快速看懂某段依赖关系的人，在本页一键面板贴上 Mermaid 依赖图即时渲染；他一眼看出模块如何互相牵动。"
+  ],
+  [
+   "讓 AI 掌握全貌",
+   "工程師想讓 AI 在改程式前先理解整體架構；他用 understand-anything 把倉庫轉成知識圖譜餵給 AI，減少改壞相依的風險。",
+   "Give AI the big picture",
+   "A developer wanting AI to understand the whole architecture before editing uses understand-anything to turn the repo into a knowledge graph for the AI, reducing the risk of breaking dependencies.",
+   "让 AI 掌握全貌",
+   "工程师想让 AI 在改程序前先理解整体架构；他用 understand-anything 把仓库转成知识图谱喂给 AI，减少改坏相依的风险。"
+  ],
+  [
+   "維護者做架構導覽",
+   "開源維護者想給貢獻者一份視覺化架構導覽；他用 understand-anything 產出知識圖譜，當作專案的入門地圖。",
+   "Maintainer's architecture tour",
+   "An open-source maintainer wanting a visual architecture tour for contributors uses understand-anything to produce a knowledge graph as the project's onboarding map.",
+   "维护者做架构导览",
+   "开源维护者想给贡献者一份可视化架构导览；他用 understand-anything 产出知识图谱，当作项目的入门地图。"
+  ],
+  [
+   "稽核盤點影響範圍",
+   "要評估重構或資安修補影響的工程師，用知識圖譜盤點相關模組；他先看清牽連範圍，再規劃安全的改動順序。",
+   "Audit the blast radius",
+   "An engineer assessing the impact of a refactor or security fix uses the knowledge graph to map affected modules, seeing the reach before planning a safe change order.",
+   "稽核盘点影响范围",
+   "要评估重构或安全修补影响的工程师，用知识图谱盘点相关模块；他先看清牵连范围，再规划安全的改动顺序。"
+  ]
+ ],
+ "anyps5": [
+  [
+   "玩家搬自有遊戲",
+   "擁有正版 PS5 遊戲的玩家想在 PC 上玩；他先讀 README 的法律與硬體需求，從 Releases 下載工具指向自己擁有的遊戲檔轉換（僅限合法擁有）。",
+   "Player ports owned games",
+   "A player who legally owns a PS5 game wanting to run it on PC first reads the README's legal and hardware requirements, then downloads the tool from Releases and points it at their own game files (legally owned only).",
+   "玩家搬自有游戏",
+   "拥有正版 PS5 游戏的玩家想在 PC 上玩；他先读 README 的法律与硬件需求，从 Releases 下载工具指向自己拥有的游戏文件转换（仅限合法拥有）。"
+  ],
+  [
+   "研究者看移植技術",
+   "對遊戲移植技術好奇的研究者，把 AnyPS5 當研究專案；他閱讀其做法理解非模擬方式如何運作（僅研究，不散布遊戲內容）。",
+   "Researcher studies porting",
+   "A researcher curious about game-porting treats AnyPS5 as a research project, reading its approach to understand how non-emulation porting works (research only, no distributing game content).",
+   "研究者看移植技术",
+   "对游戏移植技术好奇的研究者，把 AnyPS5 当研究项目；他阅读其做法理解非模拟方式如何运作（仅研究，不散布游戏内容）。"
+  ],
+  [
+   "保存自有收藏",
+   "想在新硬體保存自己正版收藏的玩家，依指引把擁有的遊戲轉到 PC 執行；他確認符合法律與硬體需求後自用（限合法擁有的遊戲）。",
+   "Preserve an owned library",
+   "A player wanting to preserve their legally owned collection on new hardware follows the guide to port owned games to PC for personal use after checking legal and hardware requirements (legally owned games only).",
+   "保存自有收藏",
+   "想在新硬件保存自己正版收藏的玩家，依指引把拥有的游戏转到 PC 运行；他确认符合法律与硬件需求后自用（限合法拥有的游戏）。"
+  ],
+  [
+   "開發者看相容層",
+   "想了解系統相容層的開發者，研究 AnyPS5 如何讓遊戲在不同硬體執行；他把它當作學習跨平台執行技術的案例；也可在本頁一鍵面板開啟官方頁面。",
+   "Developer studies compatibility",
+   "A developer wanting to learn about compatibility layers studies how AnyPS5 runs games on different hardware, treating it as a case study in cross-platform execution. You can also open the official page from this page's one-click panel.",
+   "开发者看兼容层",
+   "想了解系统兼容层的开发者，研究 AnyPS5 如何让游戏在不同硬件运行；他把它当作学习跨平台运行技术的案例；也可在本页一键面板打开官方页面。"
+  ],
+  [
+   "評估硬體需求",
+   "考慮嘗試的玩家想先確認自己的 PC 能不能跑；他照 README 盤點硬體需求，評估可行性後再決定要不要轉換自有遊戲。",
+   "Check hardware needs",
+   "A player considering a try wanting to confirm their PC can handle it reads the README's hardware requirements to assess feasibility before porting any owned game.",
+   "评估硬件需求",
+   "考虑尝试的玩家想先确认自己的 PC 能不能跑；他照 README 盘点硬件需求，评估可行性后再决定要不要转换自有游戏。"
+  ]
+ ],
+ "apple-container": [
+  [
+   "Mac 開發者跑 Linux",
+   "用 Apple Silicon 的開發者想在 macOS 上輕量跑 Linux 容器；他裝 Apple container，用 container run 開一個 alpine 容器做測試。",
+   "Mac dev runs Linux",
+   "A developer on Apple Silicon wanting lightweight Linux containers on macOS installs Apple container and spins up an alpine container with container run for testing.",
+   "Mac 开发者跑 Linux",
+   "用 Apple Silicon 的开发者想在 macOS 上轻量跑 Linux 容器；他装 Apple container，用 container run 开一个 alpine 容器做测试。"
+  ],
+  [
+   "隔離測試環境",
+   "工程師想要每個專案獨立乾淨的環境；他用 Apple container 一個容器一台微型 VM 的特性，把各專案的相依隔離開來；也可在本頁一鍵面板複製安裝指令。",
+   "Isolated test environments",
+   "An engineer wanting clean per-project environments uses Apple container's one-micro-VM-per-container design to isolate each project's dependencies. You can also copy the setup commands from this page's one-click panel.",
+   "隔离测试环境",
+   "工程师想要每个项目独立干净的环境；他用 Apple container 一个容器一台微型 VM 的特性，把各项目的相依隔离开来；也可在本页一键面板复制安装命令。"
+  ],
+  [
+   "跑官方映像檔",
+   "開發者要快速起一個 nginx 來本機測試；他用 container images pull 拉官方映像，再 run 起來，不必裝完整的 Docker Desktop。",
+   "Pull official images",
+   "A developer wanting a quick local nginx uses container images pull to fetch the official image and runs it, without installing full Docker Desktop.",
+   "跑官方镜像",
+   "开发者要快速起一个 nginx 来本机测试；他用 container images pull 拉官方镜像，再 run 起来，不必装完整的 Docker Desktop。"
+  ],
+  [
+   "學生學容器概念",
+   "想學容器的 Mac 學生，用 Apple 官方工具入門；他 container system start 後跑幾個容器，理解隔離與映像的基本概念。",
+   "Student learns containers",
+   "A Mac student learning containers uses Apple's official tool to start out, running a few containers after container system start to grasp isolation and images.",
+   "学生学容器概念",
+   "想学容器的 Mac 学生，用 Apple 官方工具入门；他 container system start 后跑几个容器，理解隔离与镜像的基本概念。"
+  ],
+  [
+   "團隊統一 Mac 環境",
+   "全隊用 Mac 的團隊想要一致的本機容器方案；他們改用 Apple container 當標準，省去各自安裝不同工具的麻煩。",
+   "Team standardises on Mac",
+   "An all-Mac team wanting a consistent local-container approach adopts Apple container as the standard, avoiding everyone installing different tools.",
+   "团队统一 Mac 环境",
+   "全队用 Mac 的团队想要一致的本机容器方案；他们改用 Apple container 当标准，省去各自安装不同工具的麻烦。"
+  ]
+ ],
+ "bitchat": [
+  [
+   "活動現場免網聊天",
+   "大型活動現場網路塞爆，一群朋友想保持聯絡；他們裝 bitchat，開藍牙讓附近裝置自動組 mesh，沒網路也能互傳訊息。",
+   "Offline chat at events",
+   "Friends at a packed event where the network is jammed install bitchat, turn on Bluetooth so nearby devices auto-form a mesh, and message each other without internet.",
+   "活动现场免网聊天",
+   "大型活动现场网络塞爆，一群朋友想保持联系；他们装 bitchat，开蓝牙让附近设备自动组 mesh，没网络也能互传消息。"
+  ],
+  [
+   "登山隊保持聯繫",
+   "收不到訊號的登山隊想在隊員間傳訊息；他們用 bitchat 的藍牙 mesh，在一定距離內保持聯繫不靠行動網路。",
+   "Hikers stay in touch",
+   "A hiking group out of signal range wanting to message each other uses bitchat's Bluetooth mesh to stay connected within range without cellular.",
+   "登山队保持联系",
+   "收不到信号的登山队想在队员间传消息；他们用 bitchat 的蓝牙 mesh，在一定距离内保持联系不靠移动网络。"
+  ],
+  [
+   "教室分組討論",
+   "老師想讓學生在沒有 Wi-Fi 的教室分組傳訊；他們用 bitchat 的 /j 加入房間功能，依組別開不同頻道討論。",
+   "Classroom group chat",
+   "A teacher wanting students to message in groups in a Wi-Fi-less classroom uses bitchat's /j room feature to open a channel per group for discussion.",
+   "教室分组讨论",
+   "老师想让学生在没有 Wi-Fi 的教室分组传消息；他们用 bitchat 的 /j 加入房间功能，依组别开不同频道讨论。"
+  ],
+  [
+   "社區災備通訊",
+   "關心防災的社區想準備斷網時的通訊方式；他們平時先裝好 bitchat 練習，萬一網路中斷仍能靠藍牙 mesh 聯絡。",
+   "Community disaster prep",
+   "A disaster-aware community preparing for network outages installs bitchat ahead of time to practise, so they can still communicate over Bluetooth mesh if the network goes down.",
+   "社区灾备通信",
+   "关心防灾的社区想准备断网时的通信方式；他们平时先装好 bitchat 练习，万一网络中断仍能靠蓝牙 mesh 联络。"
+  ],
+  [
+   "隱私優先聊天",
+   "不想讓訊息經過伺服器的使用者，用去中心化的 bitchat；訊息在附近裝置間直接傳遞，不經中央伺服器；也可在本頁一鍵面板開啟官方頁面。",
+   "Privacy-first chat",
+   "Users unwilling to route messages through a server use decentralised bitchat, where messages pass directly between nearby devices with no central server. You can also open the official page from this page's one-click panel.",
+   "隐私优先聊天",
+   "不想让消息经过服务器的用户，用去中心化的 bitchat；消息在附近设备间直接传递，不经中央服务器；也可在本页一键面板打开官方页面。"
+  ]
+ ],
+ "career-ops": [
+  [
+   "求職者客製履歷",
+   "海投卻一直沒回音的求職者想針對職缺調履歷；他在本頁一鍵面板請 AI 師傅依職缺改寫履歷段落，讓每份申請更對口。",
+   "Job seeker tailors a résumé",
+   "A job seeker getting no replies from mass applications wanting to match each posting asks the AI tutor in this page's one-click panel to rewrite résumé sections per the job, making each application fit better.",
+   "求职者定制简历",
+   "海投却一直没回音的求职者想针对职缺调简历；他在本页一键面板请 AI 师傅依职缺改写简历段落，让每份申请更对口。"
+  ],
+  [
+   "應屆生一條龍準備",
+   "剛畢業的新鮮人要同時追蹤很多職缺又要準備面試；他自架 career-ops 把職缺追蹤、履歷客製與面試準備集中管理。",
+   "New grad's end-to-end prep",
+   "A fresh graduate tracking many postings while prepping interviews self-hosts career-ops to centralise tracking, résumé tailoring and interview prep.",
+   "应届生一条龙准备",
+   "刚毕业的新鲜人要同时追踪很多职缺又要准备面试；他自建 career-ops 把职缺追踪、简历定制与面试准备集中管理。"
+  ],
+  [
+   "轉職者管理申請",
+   "在職想轉職的人同時進行多個申請容易混亂；他用 career-ops 匯入職缺連結，讓系統依職缺產生客製履歷並追蹤進度。",
+   "Career-changer manages applications",
+   "Someone job-hunting while employed and juggling many applications uses career-ops to import job links, generate tailored résumés per posting, and track progress.",
+   "转职者管理申请",
+   "在职想转职的人同时进行多个申请容易混乱；他用 career-ops 导入职缺链接，让系统依职缺产生定制简历并追踪进度。"
+  ],
+  [
+   "面試前重點準備",
+   "要面試的人想針對該公司職缺做準備；他用 career-ops 的面試準備功能整理可能問題與自己的對應案例，臨場更有底。",
+   "Targeted interview prep",
+   "Someone with an interview wanting to prepare for that specific role uses career-ops's interview-prep feature to organise likely questions and matching examples, feeling more ready.",
+   "面试前重点准备",
+   "要面试的人想针对该公司职缺做准备；他用 career-ops 的面试准备功能整理可能问题与自己的对应案例，临场更有底。"
+  ],
+  [
+   "職涯顧問輔導學員",
+   "職涯顧問要幫多位學員管理求職進度；他用 career-ops 的追蹤與客製功能，系統化地協助每位學員對口投遞。",
+   "Career coach guides clients",
+   "A career coach managing several clients' job searches uses career-ops's tracking and tailoring features to systematically help each one apply with a good fit.",
+   "职业顾问辅导学员",
+   "职业顾问要帮多位学员管理求职进度；他用 career-ops 的追踪与定制功能，系统化地协助每位学员对口投递。"
+  ]
+ ],
+ "chatwoot": [
+  [
+   "小商家整合客服",
+   "網拍小商家的客人散在 LINE、Email 與網站聊天；他自架 Chatwoot 把各管道收進一個收件匣，不再漏接訊息。",
+   "Shop owner unifies support",
+   "An online shop owner whose customers are scattered across LINE, email and website chat self-hosts Chatwoot to pull all channels into one inbox and stop missing messages.",
+   "小商家整合客服",
+   "网店小商家的客人散在 LINE、Email 与网站聊天；他自建 Chatwoot 把各渠道收进一个收件箱，不再漏接消息。"
+  ],
+  [
+   "客服團隊分工處理",
+   "成長中的客服團隊需要分派與協作；他們用 Chatwoot 把對話指派給不同客服，搭配內建 AI 助理草擬回覆加速處理。",
+   "Support team divides work",
+   "A growing support team needing assignment and collaboration uses Chatwoot to route conversations to agents and drafts replies with the built-in AI assist to speed things up.",
+   "客服团队分工处理",
+   "成长中的客服团队需要分派与协作；他们用 Chatwoot 把对话指派给不同客服，搭配内置 AI 助理草拟回复加速处理。"
+  ],
+  [
+   "網站加聊天 widget",
+   "想在官網加即時客服的團隊，用 Chatwoot 新增網站 widget；他們把產生的程式碼貼到網站，訪客就能即時發問。",
+   "Add a website chat widget",
+   "A team wanting live support on their site adds a Chatwoot website widget and pastes the generated code into the site so visitors can ask questions in real time.",
+   "网站加聊天 widget",
+   "想在官网加即时客服的团队，用 Chatwoot 新增网站 widget；他们把产生的代码贴到网站，访客就能即时发问。"
+  ],
+  [
+   "非營利接民眾諮詢",
+   "非營利組織要接各管道來的民眾諮詢又預算有限；他們自架 Chatwoot，免授權費地統一處理 Email 與社群訊息；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Non-profit handles inquiries",
+   "A non-profit fielding inquiries from many channels on a tight budget self-hosts Chatwoot to handle email and social messages in one place without license fees. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "非营利接民众咨询",
+   "非营利组织要接各渠道来的民众咨询又预算有限；他们自建 Chatwoot，免授权费地统一处理 Email 与社群消息；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "資料自主不外送",
+   "重視客戶資料隱私的公司不想把對話放第三方雲端；他們用 docker compose 自架 Chatwoot，客服對話全留在自家伺服器。",
+   "Data stays in-house",
+   "A company protective of customer data unwilling to use a third-party cloud self-hosts Chatwoot with docker compose so support conversations stay on their own servers.",
+   "数据自主不外送",
+   "重视客户数据隐私的公司不想把对话放第三方云端；他们用 docker compose 自建 Chatwoot，客服对话全留在自家服务器。"
+  ]
+ ],
+ "exercises-dataset": [
+  [
+   "開發者做健身 App",
+   "想做健身 App 的獨立開發者缺動作資料；他 clone exercises-dataset 讀 exercises.json，用 1,324 個動作的肌群與步驟建自己的課表功能。",
+   "Developer builds a fitness app",
+   "An indie developer building a fitness app lacking exercise data clones exercises-dataset, reads exercises.json, and uses 1,324 exercises' muscles and steps to build a routine feature.",
+   "开发者做健身 App",
+   "想做健身 App 的独立开发者缺动作数据；他 clone exercises-dataset 读 exercises.json，用 1,324 个动作的肌群与步骤建自己的课表功能。"
+  ],
+  [
+   "教練查動作庫",
+   "健身教練想要一個可搜尋的動作資料庫幫學員排課；他在本頁一鍵面板即時載入資料集並搜尋，依肌群與器材挑動作。",
+   "Trainer browses the library",
+   "A fitness trainer wanting a searchable exercise library to plan client routines loads the dataset in this page's one-click panel and searches by muscle group and equipment.",
+   "教练查动作库",
+   "健身教练想要一个可搜索的动作数据库帮学员排课；他在本页一键面板即时载入数据集并搜索，依肌群与器材挑动作。"
+  ],
+  [
+   "個人自組訓練",
+   "想自己排訓練的健身愛好者，用這份資料了解各動作練哪些肌群；他依資料集的步驟與圖片在家正確地練。",
+   "Personal workout planning",
+   "A fitness enthusiast planning their own training uses this data to learn which muscles each move targets and follows the dataset's steps and images to train correctly at home.",
+   "个人自组训练",
+   "想自己排训练的健身爱好者，用这份数据了解各动作练哪些肌群；他依数据集的步骤与图片在家正确地练。"
+  ],
+  [
+   "搭 openGym 建系統",
+   "想要完整健身系統的開發者，把資料集接到 openGym；他用 exercises-dataset 當動作庫，讓自架的訓練 App 一開始就有豐富內容。",
+   "Pair with openGym",
+   "A developer wanting a complete fitness system connects the dataset to openGym, using exercises-dataset as the exercise library so their self-hosted app has rich content from day one.",
+   "搭 openGym 建系统",
+   "想要完整健身系统的开发者，把数据集接到 openGym；他用 exercises-dataset 当动作库，让自建的训练 App 一开始就有丰富内容。"
+  ],
+  [
+   "老師做體育教材",
+   "體育老師想要有圖有步驟的動作教材；他從資料集挑合適動作，整理成課堂講義教學生正確姿勢。",
+   "Teacher makes PE material",
+   "A PE teacher wanting exercise material with images and steps picks suitable moves from the dataset and compiles handouts to teach students correct form.",
+   "老师做体育教材",
+   "体育老师想要有图有步骤的动作教材；他从数据集挑合适动作，整理成课堂讲义教学生正确姿势。"
+  ]
+ ],
+ "home-assistant": [
+  [
+   "家庭自動化中樞",
+   "想整合各家智慧裝置的家庭，用 Home Assistant 當中樞；他們用 docker 架起來，把不同品牌的燈、插座與感測器集中控制。",
+   "Home automation hub",
+   "A household wanting to unify smart devices uses Home Assistant as the hub, running it in docker to control lights, plugs and sensors from different brands in one place.",
+   "家庭自动化中枢",
+   "想整合各家智能设备的家庭，用 Home Assistant 当中枢；他们用 docker 架起来，把不同品牌的灯、插座与传感器集中控制。"
+  ],
+  [
+   "隱私優先不上雲",
+   "不想讓居家資料上雲的使用者，選本機優先的 Home Assistant；他在自家伺服器執行，裝置控制與資料都留在家裡。",
+   "Local-first privacy",
+   "A user unwilling to send home data to the cloud chooses local-first Home Assistant, running it on their own server so device control and data stay at home.",
+   "隐私优先不上云",
+   "不想让居家数据上云的用户，选本机优先的 Home Assistant；他在自家服务器运行，设备控制与数据都留在家里。"
+  ],
+  [
+   "開發者做自訂儀表板",
+   "想做專屬居家儀表板的開發者，用 Home Assistant 的 API；他建長期存取權杖，用 GET /api/states 把裝置狀態拉進自製網頁。",
+   "Developer's custom dashboard",
+   "A developer wanting a bespoke home dashboard uses Home Assistant's API, creating a long-lived token and pulling device states via GET /api/states into a custom web page.",
+   "开发者做自定义仪表板",
+   "想做专属居家仪表板的开发者，用 Home Assistant 的 API；他建长期访问令牌，用 GET /api/states 把设备状态拉进自制网页。"
+  ],
+  [
+   "長輩居家照護",
+   "想遠端關心長輩的家人，用 Home Assistant 接感測器；門窗、活動感測的狀態能即時掌握，異常時收到通知；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Elderly home care",
+   "Family wanting to check on an elderly relative remotely connects sensors to Home Assistant, tracking door and motion states live and getting notified on anomalies. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "长辈居家照护",
+   "想远程关心长辈的家人，用 Home Assistant 接传感器；门窗、活动感测的状态能即时掌握，异常时收到通知；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "自動化省電",
+   "想省電費的住戶，用 Home Assistant 設自動化規則；沒人時自動關燈與空調，依感測狀態智慧調整家電。",
+   "Automate to save energy",
+   "A resident wanting to cut electricity bills sets Home Assistant automations that turn off lights and AC when no one's home and adjust appliances by sensor state.",
+   "自动化省电",
+   "想省电费的住户，用 Home Assistant 设自动化规则；没人时自动关灯与空调，依传感状态智能调整家电。"
+  ]
+ ],
+ "immich": [
+  [
+   "家庭自架相簿",
+   "想擺脫雲端相簿訂閱的家庭，自架 Immich；手機自動備份照片影片到自家伺服器，還能用 AI 搜尋與人臉辨識找照片。",
+   "Family's self-hosted photos",
+   "A family wanting to drop a cloud-photo subscription self-hosts Immich: phones auto-back up photos and videos to their own server, with AI search and face recognition to find shots.",
+   "家庭自建相册",
+   "想摆脱云端相册订阅的家庭，自建 Immich；手机自动备份照片视频到自家服务器，还能用 AI 搜索与人脸识别找照片。"
+  ],
+  [
+   "攝影師管大量素材",
+   "累積大量作品的攝影師想要自主管理；他用 docker 架 Immich 備份原始檔，靠 AI 搜尋快速從海量照片找出需要的素材。",
+   "Photographer manages archives",
+   "A photographer with a huge archive wanting self-managed storage runs Immich in docker to back up originals and uses AI search to quickly find shots among thousands.",
+   "摄影师管大量素材",
+   "累积大量作品的摄影师想要自主管理；他用 docker 架 Immich 备份原始文件，靠 AI 搜索快速从海量照片找出需要的素材。"
+  ],
+  [
+   "隱私優先存照片",
+   "在意照片隱私、不想放大廠雲端的使用者，自架 Immich；所有照片影片都留在自己的伺服器，備份也不外送。",
+   "Privacy-first photo storage",
+   "A user protective of photo privacy unwilling to use big-tech clouds self-hosts Immich so all photos and videos stay on their own server, with backups never leaving home.",
+   "隐私优先存照片",
+   "在意照片隐私、不想放大厂云端的用户，自建 Immich；所有照片视频都留在自己的服务器，备份也不外送。"
+  ],
+  [
+   "家人共用空間",
+   "想讓全家共用一個相片庫的使用者，用 Immich 建多個帳號；家人各自手機備份，重要的家庭照片集中在同一台伺服器。",
+   "Shared family library",
+   "Someone wanting a shared family photo library creates multiple accounts in Immich so each member's phone backs up and important family photos live on one server.",
+   "家人共用空间",
+   "想让全家共用一个相片库的用户，用 Immich 建多个账号；家人各自手机备份，重要的家庭照片集中在同一台服务器。"
+  ],
+  [
+   "小團隊存專案影像",
+   "小型團隊要集中管理專案拍攝的大量影像；他們自架 Immich 當內部影像庫，用時間與 AI 搜尋快速調閱素材；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Team stores project media",
+   "A small team centralising lots of project footage self-hosts Immich as an internal media library and uses date and AI search to quickly pull material. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小团队存项目影像",
+   "小型团队要集中管理项目拍摄的大量影像；他们自建 Immich 当内部影像库，用时间与 AI 搜索快速调阅素材；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "iptv": [
+  [
+   "個人看國際頻道",
+   "想看各國公開頻道的使用者，用 iptv-org 的播放清單；他在本頁一鍵面板用 hls.js 直接在瀏覽器播放，免裝軟體就能看。",
+   "Personal international TV",
+   "A viewer wanting public channels from around the world uses iptv-org's playlists, playing them right in the browser with hls.js in this page's one-click panel, no software needed.",
+   "个人看国际频道",
+   "想看各国公开频道的用户，用 iptv-org 的播放清单；他在本页一键面板用 hls.js 直接在浏览器播放，免装软件就能看。"
+  ],
+  [
+   "用 VLC 看串流",
+   "習慣用播放器的使用者想看公開電視頻道；他複製 index.m3u 清單到 VLC 或 IINA 開啟網路串流，直接收看。",
+   "Watch streams in VLC",
+   "A viewer who prefers a media player wanting public TV copies the index.m3u playlist into VLC or IINA to open the network stream and watch directly.",
+   "用 VLC 看串流",
+   "习惯用播放器的用户想看公开电视频道；他复制 index.m3u 清单到 VLC 或 IINA 打开网络串流，直接收看。"
+  ],
+  [
+   "開發者做電視 App",
+   "想做一個頻道瀏覽 App 的開發者，用 iptv-org 的清單當資料源；他依國家分類的 M3U 清單建立可搜尋的頻道列表。",
+   "Developer builds a TV app",
+   "A developer building a channel-browsing app uses iptv-org's playlists as the data source, building a searchable channel list from the country-categorised M3U files.",
+   "开发者做电视 App",
+   "想做一个频道浏览 App 的开发者，用 iptv-org 的清单当数据源；他依国家分类的 M3U 清单建立可搜索的频道列表。"
+  ],
+  [
+   "依國家篩選頻道",
+   "想看特定國家頻道的使用者，用分類清單精準挑選；他取 countries/tw.m3u 等清單，只載入感興趣地區的頻道。",
+   "Filter channels by country",
+   "A viewer wanting a specific country's channels uses the categorised playlists to pick precisely, loading only the region they care about via files like countries/tw.m3u.",
+   "依国家筛选频道",
+   "想看特定国家频道的用户，用分类清单精准挑选；他取 countries/tw.m3u 等清单，只载入感兴趣地区的频道。"
+  ],
+  [
+   "語言老師找素材",
+   "語言老師想用真實電視內容當聽力教材；他從 iptv-org 挑該語言的公開頻道，在課堂播放當作沉浸式素材。",
+   "Language teacher finds material",
+   "A language teacher wanting real TV as listening material picks public channels in that language from iptv-org and plays them in class as immersive content.",
+   "语言老师找素材",
+   "语言老师想用真实电视内容当听力教材；他从 iptv-org 挑该语言的公开频道，在课堂播放当作沉浸式素材。"
+  ]
+ ],
+ "memos": [
+  [
+   "個人隨手筆記",
+   "想要一個隱私優先的隨手筆記的人，自架 Memos；他用 docker 跑起單一 Go 二進位，隨時用 Markdown 記下靈感，資料留在自己手上。",
+   "Personal quick notes",
+   "Someone wanting privacy-first quick notes self-hosts Memos, running the single Go binary in docker to jot ideas in Markdown anytime, with data staying in their hands.",
+   "个人随手笔记",
+   "想要一个隐私优先的随手笔记的人，自建 Memos；他用 docker 跑起单一 Go 二进制，随时用 Markdown 记下灵感，数据留在自己手上。"
+  ],
+  [
+   "開發者接 API 自動記",
+   "想把筆記自動化的開發者，用 Memos 的 REST API；他建 Access Token，用 POST /api/v1/memos 把其他工具的內容自動存成筆記。",
+   "Developer auto-logs via API",
+   "A developer automating notes uses Memos's REST API, creating an access token and using POST /api/v1/memos to auto-save content from other tools as notes.",
+   "开发者接 API 自动记",
+   "想把笔记自动化的开发者，用 Memos 的 REST API；他建 Access Token，用 POST /api/v1/memos 把其他工具的内容自动存成笔记。"
+  ],
+  [
+   "flomo 使用者自架替代",
+   "習慣 flomo 卡片筆記但想自主掌握資料的人，改用 Memos；他自架一個類似體驗的筆記服務，不再依賴第三方。",
+   "flomo user self-hosts",
+   "Someone used to flomo-style card notes but wanting to own their data switches to Memos, self-hosting a similar experience instead of relying on a third party.",
+   "flomo 用户自建替代",
+   "习惯 flomo 卡片笔记但想自主掌握数据的人，改用 Memos；他自建一个类似体验的笔记服务，不再依赖第三方。"
+  ],
+  [
+   "團隊共用知識庫",
+   "小團隊想要一個輕量的內部知識碎片庫；他們自架 Memos，成員隨手記下心得與連結，累積成可搜尋的團隊記憶；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Team's shared knowledge base",
+   "A small team wanting a lightweight internal snippet library self-hosts Memos so members jot notes and links that accumulate into searchable team memory. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "团队共用知识库",
+   "小团队想要一个轻量的内部知识碎片库；他们自建 Memos，成员随手记下心得与链接，累积成可搜索的团队记忆；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "學生做學習日誌",
+   "想持續記錄學習進度的學生，用 Memos 寫每日學習日誌；Markdown 格式方便回顧，資料也完全由自己掌控。",
+   "Student's learning journal",
+   "A student wanting to log learning progress uses Memos for a daily study journal, with Markdown making review easy and full control over the data.",
+   "学生做学习日志",
+   "想持续记录学习进度的学生，用 Memos 写每日学习日志；Markdown 格式方便回顾，数据也完全由自己掌控。"
+  ]
+ ],
+ "nextcloud": [
+  [
+   "個人自架雲端硬碟",
+   "想擺脫雲端空間月費的人，自架 Nextcloud；他用 docker 跑起來，裝桌面與手機客戶端同步檔案，等於自己的 Drive。",
+   "Personal self-hosted drive",
+   "Someone wanting to drop cloud-storage fees self-hosts Nextcloud, running it in docker and installing desktop and mobile clients to sync files like their own Drive.",
+   "个人自建云盘",
+   "想摆脱云端空间月费的人，自建 Nextcloud；他用 docker 跑起来，装桌面与手机客户端同步文件，等于自己的 Drive。"
+  ],
+  [
+   "小團隊協作辦公",
+   "小團隊想要自主的協作平台；他們用 Nextcloud 的檔案、Office、日曆與通話功能，把辦公協作集中在自家伺服器；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Small team collaboration",
+   "A small team wanting a self-owned collaboration platform uses Nextcloud's files, office, calendar and talk to centralise teamwork on their own server. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小团队协作办公",
+   "小团队想要自主的协作平台；他们用 Nextcloud 的文件、Office、日历与通话功能，把办公协作集中在自家服务器；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "開發者接 WebDAV",
+   "想把 Nextcloud 當儲存後端的開發者，用 WebDAV 介面；他透過 remote.php/dav 路徑讓程式自動上傳與讀取檔案。",
+   "Developer uses WebDAV",
+   "A developer using Nextcloud as a storage backend uses the WebDAV interface, having programs upload and read files via the remote.php/dav path.",
+   "开发者接 WebDAV",
+   "想把 Nextcloud 当存储后端的开发者，用 WebDAV 接口；他通过 remote.php/dav 路径让程序自动上传与读取文件。"
+  ],
+  [
+   "公司資料不外送",
+   "重視機密的公司不想把檔案放公有雲；他們自架 Nextcloud 當內部檔案平台，敏感資料全留在公司伺服器並可控管權限。",
+   "Company keeps data on-premise",
+   "A security-conscious company unwilling to use public cloud self-hosts Nextcloud as an internal file platform so sensitive data stays on company servers with access control.",
+   "公司数据不外送",
+   "重视机密的公司不想把文件放公有云；他们自建 Nextcloud 当内部文件平台，敏感数据全留在公司服务器并可管控权限。"
+  ],
+  [
+   "家庭共享行事曆",
+   "想讓全家共用行事曆與檔案的家庭，用 Nextcloud；大家同步同一份日曆與相簿，活動安排與回憶都集中保存。",
+   "Family shared calendar",
+   "A family wanting a shared calendar and files uses Nextcloud so everyone syncs the same calendar and album, keeping plans and memories together.",
+   "家庭共享日历",
+   "想让全家共用日历与文件的家庭，用 Nextcloud；大家同步同一份日历与相册，活动安排与回忆都集中保存。"
+  ]
+ ],
+ "omarchy": [
+  [
+   "開發者一鍵裝環境",
+   "想要現成開發環境又不想慢慢設定的開發者，用 Omarchy；他裝好後執行一行安裝指令，重開機就進入配好的 Hyprland 桌面。",
+   "Developer's one-shot setup",
+   "A developer wanting a ready dev environment without slow configuration uses Omarchy: after install they run one command and reboot into a pre-configured Hyprland desktop.",
+   "开发者一键装环境",
+   "想要现成开发环境又不想慢慢设置的开发者，用 Omarchy；他装好后执行一行安装命令，重开机就进入配好的 Hyprland 桌面。"
+  ],
+  [
+   "Linux 新手快速上手",
+   "想試 Arch 但怕設定繁瑣的新手，用 Omarchy 的 ISO；他照指引安裝，省去自己一項項配置，直接得到能用的開發桌面。",
+   "Linux newcomer ramps up",
+   "A newcomer wanting to try Arch but fearing fiddly setup uses Omarchy's ISO, following the guide to skip piece-by-piece configuration and land a working dev desktop.",
+   "Linux 新手快速上手",
+   "想试 Arch 但怕设置繁琐的新手，用 Omarchy 的 ISO；他照指引安装，省去自己一项项配置，直接得到能用的开发桌面。"
+  ],
+  [
+   "裝常用工具",
+   "裝好 Omarchy 的開發者想補齊日常工具；他用 omarchy-menu 選單快速安裝常用軟體，不必記一堆套件管理指令；也可在本頁一鍵面板開啟官方頁面。",
+   "Install common tools",
+   "A developer on fresh Omarchy wanting daily tools uses the omarchy-menu to quickly install common software without memorising package-manager commands. You can also open the official page from this page's one-click panel.",
+   "装常用工具",
+   "装好 Omarchy 的开发者想补齐日常工具；他用 omarchy-menu 菜单快速安装常用软件，不必记一堆包管理命令；也可在本页一键面板打开官方页面。"
+  ],
+  [
+   "團隊統一開發機",
+   "想讓新成員開發環境一致的團隊，用 Omarchy 當標準；新人照同一套流程裝機，省去各自調設定的落差。",
+   "Team standardises machines",
+   "A team wanting consistent dev environments for new members adopts Omarchy as the standard so newcomers set up the same way, avoiding config drift.",
+   "团队统一开发机",
+   "想让新成员开发环境一致的团队，用 Omarchy 当标准；新人照同一套流程装机，省去各自调设置的落差。"
+  ],
+  [
+   "重灌快速還原",
+   "常重灌系統的開發者厭倦每次重配環境；他用 Omarchy 的一鍵安裝，重灌後很快回到熟悉的桌面與工具配置。",
+   "Fast reinstall recovery",
+   "A developer who often reinstalls, tired of reconfiguring each time, uses Omarchy's one-shot install to quickly get back to a familiar desktop and tool setup after a wipe.",
+   "重装快速还原",
+   "常重装系统的开发者厌倦每次重配环境；他用 Omarchy 的一键安装，重装后很快回到熟悉的桌面与工具配置。"
+  ]
+ ],
+ "opengym": [
+  [
+   "健身者記錄進度",
+   "想追蹤自己訓練的健身者，自架 openGym；他建立課表、記錄每次組數，用進度圖看自己是否持續進步。",
+   "Lifter tracks progress",
+   "A lifter wanting to track their training self-hosts openGym, building routines, logging each set, and using progress charts to see steady improvement.",
+   "健身者记录进度",
+   "想追踪自己训练的健身者，自建 openGym；他建立课表、记录每次组数，用进度图看自己是否持续进步。"
+  ],
+  [
+   "教練管學員課表",
+   "健身教練想集中管理多位學員的課表；他用 docker 架 openGym，替每位學員建課表並追蹤完成與進步狀況。",
+   "Trainer manages clients",
+   "A fitness trainer wanting to manage several clients' routines runs openGym in docker, building a routine per client and tracking completion and progress.",
+   "教练管学员课表",
+   "健身教练想集中管理多位学员的课表；他用 docker 架 openGym，替每位学员建课表并追踪完成与进步状况。"
+  ],
+  [
+   "隱私優先不上雲",
+   "不想把健身紀錄交給商業 App 的人，自架 openGym；所有訓練資料留在自己的伺服器，不被拿去分析或廣告。",
+   "Privacy-first fitness log",
+   "Someone unwilling to hand fitness data to a commercial app self-hosts openGym so all training data stays on their own server, not mined for ads.",
+   "隐私优先不上云",
+   "不想把健身记录交给商业 App 的人，自建 openGym；所有训练数据留在自己的服务器，不被拿去分析或广告。"
+  ],
+  [
+   "搭動作資料集",
+   "想要豐富動作庫的使用者，把 openGym 搭 exercises-dataset；他匯入上千個動作資料，排課表時直接選現成動作。",
+   "Pair with the exercise dataset",
+   "A user wanting a rich exercise library pairs openGym with exercises-dataset, importing thousands of moves to pick from when building routines.",
+   "搭动作数据集",
+   "想要丰富动作库的用户，把 openGym 搭 exercises-dataset；他导入上千个动作数据，排课表时直接选现成动作。"
+  ],
+  [
+   "小型健身房自用",
+   "小型工作室想要免費的會員訓練紀錄工具；他們自架 openGym，讓會員登記課表與進度，取代手寫紀錄本；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Small gym's own tool",
+   "A small studio wanting a free member-training log self-hosts openGym so members record routines and progress, replacing paper logbooks. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小型健身房自用",
+   "小型工作室想要免费的会员训练记录工具；他们自建 openGym，让会员登记课表与进度，取代手写记录本；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "openship": [
+  [
+   "獨立開發者自架部署",
+   "想要 Vercel 體驗又不想被鎖定的獨立開發者，自架 Openship；他一行指令裝好後連 GitHub，之後 git push 就自動建置部署。",
+   "Indie dev self-hosts deploys",
+   "An indie developer wanting a Vercel-like experience without lock-in self-hosts Openship, installing with one command, connecting GitHub, and getting auto build-and-deploy on git push.",
+   "独立开发者自建部署",
+   "想要 Vercel 体验又不想被锁定的独立开发者，自建 Openship；他一行命令装好后连 GitHub，之后 git push 就自动构建部署。"
+  ],
+  [
+   "小團隊省部署費",
+   "對託管平台費用敏感的小團隊，自架 Openship 在自己伺服器；他們把多個專案的部署集中管理，省下平台訂閱費；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Team cuts hosting cost",
+   "A small team sensitive to hosting fees self-hosts Openship on their own server, centralising deployment of several projects and saving platform subscription costs. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "小团队省部署费",
+   "对托管平台费用敏感的小团队，自建 Openship 在自己服务器；他们把多个项目的部署集中管理，省下平台订阅费；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ],
+  [
+   "學生練 CI/CD",
+   "想理解自動部署怎麼運作的學生，自架 Openship 當學習平台；他連上自己的倉庫，觀察 push 後如何自動建置與上線。",
+   "Student learns CI/CD",
+   "A student wanting to understand auto-deploy self-hosts Openship as a learning platform, connecting their own repo and watching how a push triggers build and release.",
+   "学生练 CI/CD",
+   "想理解自动部署怎么运作的学生，自建 Openship 当学习平台；他连上自己的仓库，观察 push 后如何自动构建与上线。"
+  ],
+  [
+   "資料自主的公司",
+   "不想把程式部署在公有雲的公司，用 Openship 自架；他們在內部伺服器建立 git push 即部署的流程，程式與資料都自主掌控。",
+   "Self-sovereign company",
+   "A company unwilling to deploy on public cloud self-hosts Openship, building a git-push-to-deploy flow on internal servers with full control over code and data.",
+   "数据自主的公司",
+   "不想把程序部署在公有云的公司，用 Openship 自建；他们在内部服务器建立 git push 即部署的流程，程序与数据都自主掌控。"
+  ],
+  [
+   "接案者快速上線",
+   "接案的開發者想快速把客戶專案上線又不綁特定平台；他用自架的 Openship，連上倉庫就能一路 push 到部署。",
+   "Freelancer ships fast",
+   "A freelancer wanting to get client projects live quickly without a specific platform uses self-hosted Openship, connecting the repo to go from push to deploy.",
+   "接单者快速上线",
+   "接单的开发者想快速把客户项目上线又不绑特定平台；他用自建的 Openship，连上仓库就能一路 push 到部署。"
+  ]
+ ],
+ "tinycast": [
+  [
+   "Mac 使用者快速啟動",
+   "想要輕量啟動器的 Mac 使用者，裝 Tinycast；他用 ⌥+Space 呼叫，快速開啟 App 與執行動作，當作 Raycast 的開源替代。",
+   "Mac user's quick launcher",
+   "A Mac user wanting a lightweight launcher installs Tinycast, calling it with ⌥+Space to quickly open apps and run actions as an open-source Raycast alternative.",
+   "Mac 用户快速启动",
+   "想要轻量启动器的 Mac 用户，装 Tinycast；他用 ⌥+Space 唤出，快速打开 App 与执行动作，当作 Raycast 的开源替代。"
+  ],
+  [
+   "開發者裝擴充",
+   "想自訂啟動器功能的開發者，用 Tinycast 的擴充；他依需求加上常用的指令與動作，打造貼合自己工作流的啟動器；也可在本頁一鍵面板開啟官方頁面。",
+   "Developer adds extensions",
+   "A developer wanting to customise the launcher uses Tinycast's extensions, adding frequently used commands and actions to fit their own workflow. You can also open the official page from this page's one-click panel.",
+   "开发者装扩展",
+   "想自定义启动器功能的开发者，用 Tinycast 的扩展；他依需求加上常用的命令与动作，打造贴合自己工作流的启动器；也可在本页一键面板打开官方页面。"
+  ],
+  [
+   "重視隱私選開源",
+   "不想用閉源啟動器的使用者，選開源的 Tinycast；他下載原生 .dmg 安裝，享受輕量又透明的啟動體驗。",
+   "Privacy-minded open choice",
+   "A user unwilling to use a closed-source launcher chooses open-source Tinycast, installing the native .dmg for a lightweight and transparent launch experience.",
+   "重视隐私选开源",
+   "不想用闭源启动器的用户，选开源的 Tinycast；他下载原生 .dmg 安装，享受轻量又透明的启动体验。"
+  ],
+  [
+   "效率族取代滑鼠",
+   "想少用滑鼠的效率工作者，用 Tinycast 以鍵盤為主；他記住常用指令，幾乎所有操作都用快捷啟動完成。",
+   "Keyboard-first productivity",
+   "A productivity user wanting to use the mouse less relies on Tinycast's keyboard-first flow, memorising commands to do almost everything via quick launch.",
+   "效率族取代鼠标",
+   "想少用鼠标的效率工作者，用 Tinycast 以键盘为主；他记住常用命令，几乎所有操作都用快捷启动完成。"
+  ],
+  [
+   "輕量不佔資源",
+   "覺得其他啟動器太肥的使用者，改用原生輕量的 Tinycast；它佔用資源少，在舊 Mac 上也順暢。",
+   "Light on resources",
+   "A user who finds other launchers bloated switches to the native, lightweight Tinycast, which uses few resources and runs smoothly even on older Macs.",
+   "轻量不占资源",
+   "觉得其他启动器太肥的用户，改用原生轻量的 Tinycast；它占用资源少，在旧 Mac 上也顺畅。"
+  ]
+ ],
+ "uptime-kuma": [
+  [
+   "個人監控自架服務",
+   "自架一堆服務的個人想知道哪個掛了；他用 docker 跑 Uptime Kuma 新增監控項目，服務一出問題就收到通知。",
+   "Personal service monitoring",
+   "Someone self-hosting many services wanting to know when one goes down runs Uptime Kuma in docker, adds monitors, and gets notified the moment a service fails.",
+   "个人监控自建服务",
+   "自建一堆服务的个人想知道哪个挂了；他用 docker 跑 Uptime Kuma 新增监控项目，服务一出问题就收到通知。"
+  ],
+  [
+   "小團隊做公開狀態頁",
+   "想讓用戶知道服務狀態的小團隊，用 Uptime Kuma 的狀態頁；他們建一個漂亮的公開頁分享或嵌入官網，提升透明度。",
+   "Team's public status page",
+   "A small team wanting users to see service status uses Uptime Kuma's status pages, building a clean public page to share or embed on their site for transparency.",
+   "小团队做公开状态页",
+   "想让用户知道服务状态的小团队，用 Uptime Kuma 的状态页；他们建一个漂亮的公开页分享或嵌入官网，提升透明度。"
+  ],
+  [
+   "IT 監控內部系統",
+   "IT 管理員要盯住一排內部網站與 API；他在 Uptime Kuma 加入各監控項目，集中看健康狀況並在異常時即時告警。",
+   "IT monitors internal systems",
+   "An IT admin watching a set of internal sites and APIs adds monitors in Uptime Kuma to view health centrally and get alerted immediately on anomalies.",
+   "IT 监控内部系统",
+   "IT 管理员要盯住一排内部网站与 API；他在 Uptime Kuma 加入各监控项目，集中看健康状况并在异常时即时告警。"
+  ],
+  [
+   "接案者顧客戶網站",
+   "替客戶維運網站的接案者想在客戶發現前先知道出問題；他用 Uptime Kuma 監控客戶網站，一掉線就通知自己處理。",
+   "Freelancer watches client sites",
+   "A freelancer maintaining client sites wanting to know about issues before the client does uses Uptime Kuma to monitor them and get alerted the moment one goes offline.",
+   "接单者顾客户网站",
+   "替客户运维网站的接单者想在客户发现前先知道出问题；他用 Uptime Kuma 监控客户网站，一掉线就通知自己处理。"
+  ],
+  [
+   "非營利顧服務穩定",
+   "資源有限的非營利想確保線上服務不中斷；他們自架 Uptime Kuma 監控關鍵服務，免費又能在出事時即時知道；也可在本頁一鍵面板複製 docker 指令並偵測本機服務。",
+   "Non-profit ensures uptime",
+   "A resource-limited non-profit wanting to keep online services running self-hosts Uptime Kuma to monitor key services for free and learn of outages immediately. You can also copy the docker command and detect the local service in this page's one-click panel.",
+   "非营利顾服务稳定",
+   "资源有限的非营利想确保在线服务不中断；他们自建 Uptime Kuma 监控关键服务，免费又能在出事时即时知道；也可在本页一键面板复制 docker 命令并检测本机服务。"
+  ]
+ ],
+ "ffmpeg-wasm": [
+  [
+   "內容創作者瀏覽器轉檔",
+   "創作者想把影片轉成 GIF 又不想上傳到不明網站；他在本頁一鍵面板用 ffmpeg.wasm 直接在瀏覽器轉檔，檔案不離開自己電腦。",
+   "Creator transcodes in-browser",
+   "A creator wanting to turn a video into a GIF without uploading to an unknown site uses ffmpeg.wasm right in this page's one-click panel to transcode in the browser, with files never leaving their machine.",
+   "内容创作者浏览器转码",
+   "创作者想把视频转成 GIF 又不想上传到不明网站；他在本页一键面板用 ffmpeg.wasm 直接在浏览器转码，文件不离开自己电脑。"
+  ],
+  [
+   "前端做隱私轉檔工具",
+   "想做保護隱私的轉檔網頁的前端工程師，用 ffmpeg.wasm；他 import FFmpeg 讓使用者的影片在瀏覽器內處理，不必架後端。",
+   "Front-end's private converter",
+   "A front-end developer building a privacy-friendly conversion site uses ffmpeg.wasm, importing FFmpeg so users' videos are processed in-browser with no backend.",
+   "前端做隐私转码工具",
+   "想做保护隐私的转码网页的前端工程师，用 ffmpeg.wasm；他 import FFmpeg 让用户的视频在浏览器内处理，不必架后端。"
+  ],
+  [
+   "老師抽影片片段",
+   "老師想從教學影片抽幾幀或剪一段當教材；他用 ffmpeg.wasm 在瀏覽器執行抽幀與剪輯，省去安裝桌面軟體。",
+   "Teacher clips video",
+   "A teacher wanting a few frames or a clip from a lesson video for materials uses ffmpeg.wasm to extract frames and trim in the browser, skipping desktop software.",
+   "老师抽视频片段",
+   "老师想从教学视频抽几帧或剪一段当教材；他用 ffmpeg.wasm 在浏览器执行抽帧与剪辑，省去安装桌面软件。"
+  ],
+  [
+   "小商家壓縮影片",
+   "小商家要把產品影片壓小才能上架；他用 ffmpeg.wasm 在瀏覽器轉碼壓縮，不必把素材傳到第三方服務。",
+   "Shop owner compresses video",
+   "A small-business owner needing to shrink product videos for listing uses ffmpeg.wasm to transcode and compress in-browser without sending material to a third party.",
+   "小商家压缩视频",
+   "小商家要把产品视频压小才能上架；他用 ffmpeg.wasm 在浏览器转码压缩，不必把素材传到第三方服务。"
+  ],
+  [
+   "開發者做批次處理",
+   "需要批次處理使用者上傳影片的開發者，用多執行緒版 ffmpeg.wasm；他設好 COOP/COEP 標頭加速轉檔，減輕伺服器負擔。",
+   "Developer batch-processes",
+   "A developer needing to batch-process user video uses the multi-threaded ffmpeg.wasm build, setting COOP/COEP headers to speed transcoding and offload the server.",
+   "开发者做批次处理",
+   "需要批次处理用户上传视频的开发者，用多线程版 ffmpeg.wasm；他设好 COOP/COEP 标头加速转码，减轻服务器负担。"
+  ]
+ ],
+ "jspdf": [
+  [
+   "前端做報表下載",
+   "前端工程師想讓使用者把頁面資料下載成 PDF；他用 jsPDF 在瀏覽器生成含文字與表格的報表，點一下就存檔。",
+   "Front-end adds PDF export",
+   "A front-end developer letting users download page data as PDF uses jsPDF to generate a report with text and tables in the browser, saved with one click.",
+   "前端做报表下载",
+   "前端工程师想让用户把页面数据下载成 PDF；他用 jsPDF 在浏览器生成含文字与表格的报表，点一下就存档。"
+  ],
+  [
+   "小商家做收據",
+   "網拍小商家想自動產生出貨收據；他用 jsPDF 把訂單資料排成 PDF，顧客結帳後即可下載，不必手工開單。",
+   "Shop owner makes receipts",
+   "An online shop owner wanting auto-generated shipping receipts uses jsPDF to lay order data into a PDF customers download after checkout, skipping manual paperwork.",
+   "小商家做收据",
+   "网店小商家想自动产生出货收据；他用 jsPDF 把订单数据排成 PDF，顾客结账后即可下载，不必手工开单。"
+  ],
+  [
+   "開發者 HTML 轉 PDF",
+   "開發者想把現成的 HTML 區塊轉成 PDF；他用 jsPDF 的 HTML 轉 PDF 功能，把網頁內容直接輸出成可下載的檔案；也可在本頁一鍵面板直接在瀏覽器產生 PDF。",
+   "Developer HTML-to-PDF",
+   "A developer wanting to turn existing HTML into PDF uses jsPDF's HTML-to-PDF feature to output page content as a downloadable file. You can also generate the PDF right in the browser in this page's one-click panel.",
+   "开发者 HTML 转 PDF",
+   "开发者想把现成的 HTML 区块转成 PDF；他用 jsPDF 的 HTML 转 PDF 功能，把网页内容直接输出成可下载的文件；也可在本页一键面板直接在浏览器生成 PDF。"
+  ],
+  [
+   "做中文 PDF",
+   "要產生中文 PDF 的開發者發現預設字型不支援中文；他用 jsPDF 的 addFont 載入中文 TTF，正確輸出含繁體字的文件。",
+   "Generate Chinese PDFs",
+   "A developer producing Chinese PDFs who finds the default font lacks Chinese uses jsPDF's addFont to load a Chinese TTF and correctly output documents with Traditional characters.",
+   "做中文 PDF",
+   "要产生中文 PDF 的开发者发现默认字体不支持中文；他用 jsPDF 的 addFont 载入中文 TTF，正确输出含繁体字的文件。"
+  ],
+  [
+   "活動方發證書",
+   "辦線上活動的團隊想發個人化完成證書；他們用 jsPDF 在前端把參加者姓名套進版型，當場生成 PDF 讓學員下載。",
+   "Event issues certificates",
+   "A team running an online event wanting personalised completion certificates uses jsPDF to merge each attendee's name into a template on the front end and generate a downloadable PDF.",
+   "活动方发证书",
+   "办在线活动的团队想发个性化完成证书；他们用 jsPDF 在前端把参加者姓名套进版式，当场生成 PDF 让学员下载。"
+  ]
+ ],
+ "kokoro-js": [
+  [
+   "創作者離線配音",
+   "想幫短片配旁白又不想付 TTS 費用的創作者，用 Kokoro.js；他在瀏覽器離線合成語音，產生 WAV 直接拿去配影片。",
+   "Creator's offline voiceover",
+   "A creator wanting narration for shorts without paying for TTS uses Kokoro.js to synthesize speech offline in the browser and produce a WAV for the video.",
+   "创作者离线配音",
+   "想帮短片配旁白又不想付 TTS 费用的创作者，用 Kokoro.js；他在浏览器离线合成语音，产生 WAV 直接拿去配视频。"
+  ],
+  [
+   "前端加語音播報",
+   "想讓網頁會說話的前端工程師，用 Kokoro.js；他載入模型後把文字轉語音，為公告或通知加上語音播報，資料不外送。",
+   "Front-end adds speech",
+   "A front-end developer wanting a talking web page uses Kokoro.js, loading the model to turn text to speech for announcements or alerts, with data staying local.",
+   "前端加语音播报",
+   "想让网页会说话的前端工程师，用 Kokoro.js；他载入模型后把文字转语音，为公告或通知加上语音播报，数据不外送。"
+  ],
+  [
+   "視障無障礙朗讀",
+   "想提升無障礙的團隊，用 Kokoro.js 幫視障使用者朗讀內容；語音在瀏覽器本地合成，離線也能用。",
+   "Accessibility read-aloud",
+   "A team improving accessibility uses Kokoro.js to read content aloud for visually impaired users, synthesizing speech locally in the browser so it works offline.",
+   "视障无障碍朗读",
+   "想提升无障碍的团队，用 Kokoro.js 帮视障用户朗读内容；语音在浏览器本地合成，离线也能用。"
+  ],
+  [
+   "語言學習做發音",
+   "語言學習 App 想提供即時發音示範；他們用 Kokoro.js 在瀏覽器把例句轉成語音，讓學生隨時聽正確唸法。",
+   "Language app pronunciation",
+   "A language-learning app wanting instant pronunciation demos uses Kokoro.js to turn example sentences into speech in the browser so students hear correct readings anytime.",
+   "语言学习做发音",
+   "语言学习 App 想提供即时发音示范；他们用 Kokoro.js 在浏览器把例句转成语音，让学生随时听正确读法。"
+  ],
+  [
+   "WebGPU 加速合成",
+   "想要更快語音合成的開發者，用 Kokoro.js 的 WebGPU；他在支援的瀏覽器啟用 WebGPU 裝置，讓長文朗讀更流暢；也可在本頁一鍵面板直接在瀏覽器合成語音。",
+   "WebGPU-accelerated TTS",
+   "A developer wanting faster synthesis uses Kokoro.js with WebGPU, enabling the WebGPU device in supported browsers so long-text narration runs more smoothly. You can also synthesize speech right in the browser in this page's one-click panel.",
+   "WebGPU 加速合成",
+   "想要更快语音合成的开发者，用 Kokoro.js 的 WebGPU；他在支持的浏览器启用 WebGPU 设备，让长文朗读更流畅；也可在本页一键面板直接在浏览器合成语音。"
+  ]
+ ],
+ "mediapipe": [
+  [
+   "前端做手勢控制",
+   "想讓網頁支援手勢操作的前端工程師，用 MediaPipe 的 HandLandmarker；他在瀏覽器即時偵測手部動作，不必上傳影像到伺服器。",
+   "Front-end gesture control",
+   "A front-end developer adding gesture control to a web page uses MediaPipe's HandLandmarker to detect hand movements in real time in the browser without uploading video.",
+   "前端做手势控制",
+   "想让网页支持手势操作的前端工程师，用 MediaPipe 的 HandLandmarker；他在浏览器即时检测手部动作，不必上传图像到服务器。"
+  ],
+  [
+   "健身 App 偵測姿態",
+   "做健身 App 的開發者想即時檢查使用者動作；他用 MediaPipe 的姿態偵測在裝置端分析動作，給出姿勢回饋又保護隱私。",
+   "Fitness app pose detection",
+   "A fitness-app developer wanting to check users' form in real time uses MediaPipe's pose detection on-device to analyse movement and give form feedback while protecting privacy.",
+   "健身 App 检测姿态",
+   "做健身 App 的开发者想即时检查用户动作；他用 MediaPipe 的姿态检测在设备端分析动作，给出姿势反馈又保护隐私。"
+  ],
+  [
+   "教育做互動教材",
+   "想做互動科學教材的老師團隊，用 MediaPipe 的人臉或物件偵測；他們讓學生用攝影機與教材互動，所有運算都在本地完成；也可在本頁一鍵面板直接在瀏覽器試跑偵測。",
+   "Interactive teaching material",
+   "A teaching team building interactive science material uses MediaPipe's face or object detection so students interact with content via webcam, with all computation done locally. You can also run detection right in the browser in this page's one-click panel.",
+   "教育做互动教材",
+   "想做互动科学教材的老师团队，用 MediaPipe 的人脸或物体检测；他们让学生用摄像头与教材互动，所有运算都在本地完成；也可在本页一键面板直接在浏览器试跑检测。"
+  ],
+  [
+   "裝置端跑 LLM",
+   "想在瀏覽器離線跑小型 LLM 的開發者，用 MediaPipe 的 LLM 推論；他讓問答功能在裝置端運行，不必每次呼叫雲端 API。",
+   "On-device LLM",
+   "A developer wanting a small offline LLM in the browser uses MediaPipe's LLM inference so a Q&A feature runs on-device without calling a cloud API each time.",
+   "设备端跑 LLM",
+   "想在浏览器离线跑小型 LLM 的开发者，用 MediaPipe 的 LLM 推理；他让问答功能在设备端运行，不必每次调用云端 API。"
+  ],
+  [
+   "零售做虛擬試戴",
+   "想做虛擬試戴的電商團隊，用 MediaPipe 的人臉偵測；他們在瀏覽器即時定位臉部特徵，讓顧客用攝影機試戴眼鏡或飾品。",
+   "Retail virtual try-on",
+   "An e-commerce team building virtual try-on uses MediaPipe's face detection to locate facial landmarks in real time so customers try glasses or accessories via webcam.",
+   "零售做虚拟试戴",
+   "想做虚拟试戴的电商团队，用 MediaPipe 的人脸检测；他们在浏览器即时定位脸部特征，让顾客用摄像头试戴眼镜或饰品。"
+  ]
+ ],
+ "mermaid": [
+  [
+   "工程師寫文件配圖",
+   "工程師想在 Markdown 文件裡附流程圖又不想另外畫；他寫一段 Mermaid 語法，頁面一 import 就直接渲染成圖。",
+   "Developer diagrams in docs",
+   "A developer wanting a flowchart in a Markdown doc without drawing separately writes Mermaid syntax that renders as a diagram once the page imports the library.",
+   "工程师写文档配图",
+   "工程师想在 Markdown 文档里附流程图又不想另外画；他写一段 Mermaid 语法，页面一 import 就直接渲染成图。"
+  ],
+  [
+   "老師課堂畫圖",
+   "老師想在課堂即時把觀念畫成圖；他在本頁一鍵面板或 mermaid.live 打字即渲染，邊講邊調整流程圖給學生看。",
+   "Teacher diagrams live",
+   "A teacher wanting to turn concepts into diagrams live types in this page's one-click panel or mermaid.live to render instantly and adjust flowcharts while teaching.",
+   "老师课堂画图",
+   "老师想在课堂即时把观念画成图；他在本页一键面板或 mermaid.live 打字即渲染，边讲边调整流程图给学生看。"
+  ],
+  [
+   "PM 畫甘特圖",
+   "產品經理想快速做一張專案甘特圖放進規劃文件；他用 Mermaid 的甘特語法寫出時程，直接在頁面渲染不必用專門軟體。",
+   "PM makes a Gantt chart",
+   "A product manager wanting a quick project Gantt chart for a planning doc writes it in Mermaid's Gantt syntax and renders it on the page without dedicated software.",
+   "PM 画甘特图",
+   "产品经理想快速做一张项目甘特图放进规划文档；他用 Mermaid 的甘特语法写出时程，直接在页面渲染不必用专门软件。"
+  ],
+  [
+   "讓 AI 輸出圖",
+   "想讓 AI 幫忙畫圖的使用者，請 AI 產出 Mermaid 語法；他把輸出貼進頁面即渲染成流程圖，用文字就能維護與版本控管。",
+   "AI outputs diagrams",
+   "A user wanting AI help with diagrams has the AI produce Mermaid syntax, pastes the output into a page to render a flowchart, and maintains and version-controls it as text.",
+   "让 AI 输出图",
+   "想让 AI 帮忙画图的用户，请 AI 产出 Mermaid 语法；他把输出贴进页面即渲染成流程图，用文字就能维护与版本控管。"
+  ],
+  [
+   "團隊維護架構圖",
+   "團隊想把架構圖和程式一起版本控管；他們用 Mermaid 把圖寫成文字放進 repo，改架構時直接改語法，diff 一目了然。",
+   "Team versions diagrams",
+   "A team wanting architecture diagrams version-controlled with code writes them as Mermaid text in the repo, editing syntax when the architecture changes so diffs are clear.",
+   "团队维护架构图",
+   "团队想把架构图和代码一起版本控管；他们用 Mermaid 把图写成文字放进 repo，改架构时直接改语法，diff 一目了然。"
+  ]
+ ],
+ "monaco-editor": [
+  [
+   "前端做線上編輯器",
+   "想在網站嵌入程式編輯器的前端工程師，用 Monaco；他載入後建立編輯器實例，讓使用者在網頁享有語法高亮與 IntelliSense。",
+   "Front-end's web editor",
+   "A front-end developer embedding a code editor in a site uses Monaco, loading it and creating an editor instance so users get syntax highlighting and IntelliSense in the browser.",
+   "前端做在线编辑器",
+   "想在网站嵌入代码编辑器的前端工程师，用 Monaco；他载入后建立编辑器实例，让用户在网页享有语法高亮与 IntelliSense。"
+  ],
+  [
+   "教學平台做練習環境",
+   "線上程式課平台想讓學生在瀏覽器寫程式；他們用 Monaco 當編輯器核心，提供接近 VS Code 的寫碼體驗；也可在本頁一鍵面板直接試用編輯器。",
+   "Coding course's practice IDE",
+   "An online coding-course platform wanting students to code in the browser uses Monaco as the editor core for a near-VS-Code writing experience. You can also try the editor right in this page's one-click panel.",
+   "教学平台做练习环境",
+   "在线编程课平台想让学生在浏览器写代码；他们用 Monaco 当编辑器核心，提供接近 VS Code 的写码体验；也可在本页一键面板直接试用编辑器。"
+  ],
+  [
+   "工具做設定編輯",
+   "做開發者工具的團隊想讓使用者編輯設定檔；他們嵌入 Monaco 並開啟語法檢查，讓 JSON 或 YAML 設定編輯更不易出錯。",
+   "Config editing in a tool",
+   "A team building a developer tool wanting users to edit config embeds Monaco with syntax checking so JSON or YAML editing is less error-prone.",
+   "工具做设置编辑",
+   "做开发者工具的团队想让用户编辑配置文件；他们嵌入 Monaco 并开启语法检查，让 JSON 或 YAML 配置编辑更不易出错。"
+  ],
+  [
+   "做互動技術文件",
+   "技術文件團隊想讓讀者直接在文件裡試改程式；他們嵌入 Monaco 做可編輯的程式區塊，讀者改完即時看效果。",
+   "Interactive tech docs",
+   "A docs team wanting readers to edit code inline embeds Monaco as editable code blocks so readers tweak and see the effect immediately.",
+   "做互动技术文档",
+   "技术文档团队想让读者直接在文档里试改代码；他们嵌入 Monaco 做可编辑的代码区块，读者改完即时看效果。"
+  ],
+  [
+   "內部後台做查詢編輯",
+   "工程團隊想在內部後台提供好用的 SQL 編輯框；他們用 Monaco 加上語法高亮，讓同事寫查詢時更順手不易打錯。",
+   "Query editor in admin",
+   "An engineering team wanting a nice SQL box in an internal admin uses Monaco with syntax highlighting so colleagues write queries more comfortably with fewer typos.",
+   "内部后台做查询编辑",
+   "工程团队想在内部后台提供好用的 SQL 编辑框；他们用 Monaco 加上语法高亮，让同事写查询时更顺手不易打错。"
+  ]
+ ],
+ "onnxruntime-web": [
+  [
+   "前端跑模型推論",
+   "想在瀏覽器跑 AI 模型的前端工程師，用 ONNX Runtime Web；他載入 .onnx 模型，優先用 WebGPU 執行推論，不必架後端。",
+   "Front-end runs inference",
+   "A front-end developer wanting to run AI models in the browser uses ONNX Runtime Web, loading an .onnx model and running inference preferring WebGPU without a backend.",
+   "前端跑模型推理",
+   "想在浏览器跑 AI 模型的前端工程师，用 ONNX Runtime Web；他载入 .onnx 模型，优先用 WebGPU 执行推理，不必架后端。"
+  ],
+  [
+   "隱私優先做分類",
+   "要做保護隱私的影像分類的開發者，用 ONNX Runtime Web；他讓模型在使用者裝置端執行，影像不上傳也能得到結果；也可在本頁一鍵面板直接在瀏覽器試跑。",
+   "Privacy-first classification",
+   "A developer building privacy-friendly image classification uses ONNX Runtime Web so the model runs on the user's device, returning results without uploading images. You can also run it right in the browser in this page's one-click panel.",
+   "隐私优先做分类",
+   "要做保护隐私的图像分类的开发者，用 ONNX Runtime Web；他让模型在用户设备端执行，图像不上传也能得到结果；也可在本页一键面板直接在浏览器试跑。"
+  ],
+  [
+   "開發者比較後端",
+   "想知道哪個執行後端最快的開發者，用 ONNX Runtime Web 的多後端；他在 WASM、WebGL、WebGPU 間切換，測同一模型的效能。",
+   "Developer compares backends",
+   "A developer wanting to know the fastest execution backend uses ONNX Runtime Web's multiple providers, switching among WASM, WebGL and WebGPU to benchmark the same model.",
+   "开发者比较后端",
+   "想知道哪个执行后端最快的开发者，用 ONNX Runtime Web 的多后端；他在 WASM、WebGL、WebGPU 间切换，测同一模型的性能。"
+  ],
+  [
+   "教學示範部署",
+   "教機器學習部署的老師想讓學生看到模型在瀏覽器跑；他用 ONNX Runtime Web 載入訓練好的模型，示範前端如何做推論。",
+   "Teaching model deployment",
+   "A teacher of ML deployment wanting students to see a model run in-browser uses ONNX Runtime Web to load a trained model and demonstrate front-end inference.",
+   "教学示范部署",
+   "教机器学习部署的老师想让学生看到模型在浏览器跑；他用 ONNX Runtime Web 载入训练好的模型，示范前端如何做推理。"
+  ],
+  [
+   "產品做離線功能",
+   "想讓產品離線也能用 AI 功能的團隊，用 ONNX Runtime Web；他們把模型打包進前端，在沒有連線時仍能在裝置端推論。",
+   "Product's offline AI",
+   "A team wanting AI features to work offline uses ONNX Runtime Web, bundling the model into the front end so inference still runs on-device without a connection.",
+   "产品做离线功能",
+   "想让产品离线也能用 AI 功能的团队，用 ONNX Runtime Web；他们把模型打包进前端，在没有连接时仍能在设备端推理。"
+  ]
+ ],
+ "opencv-js": [
+  [
+   "前端做影像處理",
+   "想在瀏覽器做影像處理的前端工程師，用 OpenCV.js；他載入圖片做灰階與邊緣偵測，結果直接畫到 canvas 不必上傳。",
+   "Front-end image processing",
+   "A front-end developer doing image processing in the browser uses OpenCV.js to load an image, convert to grayscale and detect edges, drawing results to canvas without uploading.",
+   "前端做图像处理",
+   "想在浏览器做图像处理的前端工程师，用 OpenCV.js；他载入图片做灰阶与边缘检测，结果直接画到 canvas 不必上传。"
+  ],
+  [
+   "教學示範電腦視覺",
+   "教電腦視覺的老師想讓學生即時看到效果；他用 OpenCV.js 在網頁示範各種影像運算，學生改參數就看到不同結果。",
+   "Teaching computer vision",
+   "A computer-vision teacher wanting students to see effects live uses OpenCV.js on a web page to demo image operations where students change parameters and see different results.",
+   "教学示范计算机视觉",
+   "教计算机视觉的老师想让学生即时看到效果；他用 OpenCV.js 在网页示范各种图像运算，学生改参数就看到不同结果。"
+  ],
+  [
+   "做即時濾鏡",
+   "想做網頁即時濾鏡的開發者，用 OpenCV.js 處理攝影機畫面；他在瀏覽器逐幀做影像處理，做出互動的視覺效果。",
+   "Build live filters",
+   "A developer building web live filters uses OpenCV.js on the webcam feed, processing frame by frame in the browser to create interactive visual effects.",
+   "做即时滤镜",
+   "想做网页即时滤镜的开发者，用 OpenCV.js 处理摄像头画面；他在浏览器逐帧做图像处理，做出互动的视觉效果。"
+  ],
+  [
+   "隱私優先偵測",
+   "要做人臉偵測又保護隱私的團隊，用 OpenCV.js；他們在裝置端處理影像做偵測，照片不離開瀏覽器；也可在本頁一鍵面板直接在瀏覽器處理影像。",
+   "Privacy-first detection",
+   "A team doing face detection while protecting privacy uses OpenCV.js to process images on-device so photos never leave the browser. You can also process images right in the browser in this page's one-click panel.",
+   "隐私优先检测",
+   "要做人脸检测又保护隐私的团队，用 OpenCV.js；他们在设备端处理图像做检测，照片不离开浏览器；也可在本页一键面板直接在浏览器处理图像。"
+  ],
+  [
+   "文件掃描前處理",
+   "做網頁掃描功能的開發者，用 OpenCV.js 幫文件影像做前處理；他先做邊緣偵測與校正，再交給 OCR 提升辨識率。",
+   "Scan pre-processing",
+   "A developer building web document scanning uses OpenCV.js to pre-process page images, doing edge detection and correction before handing off to OCR for better accuracy.",
+   "文档扫描前处理",
+   "做网页扫描功能的开发者，用 OpenCV.js 帮文档图像做前处理；他先做边缘检测与校正，再交给 OCR 提升识别率。"
+  ]
+ ],
+ "pdf-js": [
+  [
+   "前端嵌 PDF 檢視器",
+   "想在網站內嵌 PDF 檢視的前端工程師，用 PDF.js；他把 PDF 渲染到 canvas，讓使用者不離開頁面就能閱讀文件。",
+   "Front-end embeds a PDF viewer",
+   "A front-end developer embedding PDF viewing in a site uses PDF.js to render PDFs to canvas so users read documents without leaving the page.",
+   "前端嵌 PDF 查看器",
+   "想在网站内嵌 PDF 查看的前端工程师，用 PDF.js；他把 PDF 渲染到 canvas，让用户不离开页面就能阅读文档。"
+  ],
+  [
+   "開發者抽 PDF 文字",
+   "要從 PDF 擷取文字的開發者，用 PDF.js；他在瀏覽器讀取每頁內容抽出文字，當作後續搜尋或分析的輸入。",
+   "Developer extracts PDF text",
+   "A developer extracting text from PDFs uses PDF.js to read each page's content in the browser and pull text as input for search or analysis.",
+   "开发者抽 PDF 文字",
+   "要从 PDF 提取文字的开发者，用 PDF.js；他在浏览器读取每页内容抽出文字，当作后续搜索或分析的输入。"
+  ],
+  [
+   "隱私優先讀文件",
+   "不想把機密 PDF 上傳的使用者，用 PDF.js 在本地開啟；文件完全在瀏覽器內渲染，不經過任何伺服器；也可在本頁一鍵面板直接在瀏覽器開啟 PDF。",
+   "Privacy-first document viewing",
+   "A user unwilling to upload confidential PDFs uses PDF.js to open them locally, rendering entirely in the browser with no server involved. You can also open the PDF right in the browser in this page's one-click panel.",
+   "隐私优先读文档",
+   "不想把机密 PDF 上传的用户，用 PDF.js 在本地打开；文档完全在浏览器内渲染，不经过任何服务器；也可在本页一键面板直接在浏览器打开 PDF。"
+  ],
+  [
+   "做 PDF 轉 Skill 前處理",
+   "想把書變成 Skill 的使用者，先用 PDF.js 抽出文字；他在瀏覽器取得乾淨文字，再交給 AI 生成 SKILL.md。",
+   "Pre-process PDF-to-skill",
+   "A user turning a book into a skill first uses PDF.js to extract text, getting clean text in the browser to hand to the AI for generating SKILL.md.",
+   "做 PDF 转 Skill 前处理",
+   "想把书变成 Skill 的用户，先用 PDF.js 抽出文字；他在浏览器取得干净文字，再交给 AI 生成 SKILL.md。"
+  ],
+  [
+   "教學平台顯示教材",
+   "線上課程平台想讓學生在頁面直接看 PDF 講義；他們用 PDF.js 渲染教材並加上翻頁，學生不必下載就能閱讀。",
+   "Course platform shows material",
+   "An online-course platform wanting students to view PDF handouts inline uses PDF.js to render material with page navigation so students read without downloading.",
+   "教学平台显示教材",
+   "在线课程平台想让学生在页面直接看 PDF 讲义；他们用 PDF.js 渲染教材并加上翻页，学生不必下载就能阅读。"
+  ]
+ ],
+ "pyodide": [
+  [
+   "學生瀏覽器學 Python",
+   "想學 Python 又不想裝環境的學生，用 Pyodide；他在本頁一鍵面板直接在瀏覽器跑 Python，連 numpy、pandas 都能用。",
+   "Student learns Python in-browser",
+   "A student wanting to learn Python without installing anything uses Pyodide to run Python right in the browser in this page's one-click panel, even with numpy and pandas.",
+   "学生浏览器学 Python",
+   "想学 Python 又不想装环境的学生，用 Pyodide；他在本页一键面板直接在浏览器跑 Python，连 numpy、pandas 都能用。"
+  ],
+  [
+   "老師做互動教材",
+   "教 Python 的老師想讓學生在網頁即時執行範例；他用 Pyodide 做互動教材，學生改程式碼立刻看到輸出與圖表。",
+   "Teacher's interactive material",
+   "A Python teacher wanting students to run examples live on a web page uses Pyodide for interactive material where students edit code and instantly see output and charts.",
+   "老师做互动教材",
+   "教 Python 的老师想让学生在网页即时执行范例；他用 Pyodide 做互动教材，学生改代码立刻看到输出与图表。"
+  ],
+  [
+   "開發者做資料工具",
+   "想做純前端資料分析工具的開發者，用 Pyodide；他載入 pandas 在瀏覽器處理使用者上傳的 CSV，不必架後端。",
+   "Developer's data tool",
+   "A developer building a pure front-end data tool uses Pyodide, loading pandas to process user-uploaded CSVs in the browser with no backend.",
+   "开发者做数据工具",
+   "想做纯前端数据分析工具的开发者，用 Pyodide；他载入 pandas 在浏览器处理用户上传的 CSV，不必架后端。"
+  ],
+  [
+   "文件嵌可跑範例",
+   "技術作者想讓文件裡的 Python 範例可以直接跑；他用 Pyodide 讓讀者在頁面執行並修改程式碼，加深理解。",
+   "Runnable examples in docs",
+   "A technical author wanting runnable Python in docs uses Pyodide so readers execute and modify code on the page, deepening understanding.",
+   "文档嵌可跑范例",
+   "技术作者想让文档里的 Python 范例可以直接跑；他用 Pyodide 让读者在页面执行并修改代码，加深理解。"
+  ],
+  [
+   "隱私優先算資料",
+   "不想把資料上傳的使用者，用 Pyodide 在本地算；他把 CSV 丟進瀏覽器用 Python 分析，資料全程不離開電腦。",
+   "Privacy-first computation",
+   "A user unwilling to upload data uses Pyodide to compute locally, dropping a CSV into the browser to analyse with Python so data never leaves the machine.",
+   "隐私优先算数据",
+   "不想把数据上传的用户，用 Pyodide 在本地算；他把 CSV 丢进浏览器用 Python 分析，数据全程不离开电脑。"
+  ]
+ ],
+ "sql-js": [
+  [
+   "學生練 SQL",
+   "想練 SQL 又不想裝資料庫的學生，用 sql.js；他在本頁一鍵面板於瀏覽器建表、查詢 SQLite，立刻看到結果。",
+   "Student practises SQL",
+   "A student wanting to practise SQL without installing a database uses sql.js to create tables and query SQLite in the browser in this page's one-click panel with instant results.",
+   "学生练 SQL",
+   "想练 SQL 又不想装数据库的学生，用 sql.js；他在本页一键面板于浏览器建表、查询 SQLite，立刻看到结果。"
+  ],
+  [
+   "前端做離線小工具",
+   "想做純前端資料工具的開發者，用 sql.js；他讓使用者的資料在瀏覽器以 SQLite 儲存與查詢，匯出 Uint8Array 下載備份。",
+   "Front-end offline tool",
+   "A developer building a pure front-end data tool uses sql.js so users' data is stored and queried as SQLite in the browser, exporting a Uint8Array to download a backup.",
+   "前端做离线小工具",
+   "想做纯前端数据工具的开发者，用 sql.js；他让用户的数据在浏览器以 SQLite 存储与查询，导出 Uint8Array 下载备份。"
+  ],
+  [
+   "老師教資料庫",
+   "教資料庫的老師想讓全班即時練 SQL 又不想每台裝軟體；他用 sql.js 做網頁練習環境，學生打開瀏覽器就能跑查詢。",
+   "Teacher teaches databases",
+   "A database teacher wanting the class to practise SQL live without installs uses sql.js as a web practice environment where students run queries by just opening the browser.",
+   "老师教数据库",
+   "教数据库的老师想让全班即时练 SQL 又不想每台装软件；他用 sql.js 做网页练习环境，学生打开浏览器就能跑查询。"
+  ],
+  [
+   "隱私優先查資料",
+   "不想把資料傳到伺服器的使用者，用 sql.js 在本地查；他把資料載入瀏覽器的 SQLite 做查詢，資料完全留在本地。",
+   "Privacy-first querying",
+   "A user unwilling to send data to a server uses sql.js to query locally, loading data into in-browser SQLite so it stays entirely local.",
+   "隐私优先查数据",
+   "不想把数据传到服务器的用户，用 sql.js 在本地查；他把数据载入浏览器的 SQLite 做查询，数据完全留在本地。"
+  ],
+  [
+   "做可分享的資料 demo",
+   "想做一個可分享查詢 demo 的開發者，用 sql.js；他把資料與查詢包進純前端頁面，對方打開連結就能互動試查。",
+   "Shareable data demo",
+   "A developer wanting a shareable query demo uses sql.js, packing data and queries into a pure front-end page so anyone opening the link can interactively try queries.",
+   "做可分享的数据 demo",
+   "想做一个可分享查询 demo 的开发者，用 sql.js；他把数据与查询包进纯前端页面，对方打开链接就能互动试查。"
+  ]
+ ],
+ "tesseract-js": [
+  [
+   "學生擷取筆記文字",
+   "想把拍下的板書轉成文字的學生，用 Tesseract.js；他在本頁一鍵面板上傳照片，瀏覽器直接辨識出含繁中的文字。",
+   "Student extracts note text",
+   "A student wanting to turn a photo of the board into text uses Tesseract.js, uploading the image in this page's one-click panel to recognise Traditional-Chinese text right in the browser.",
+   "学生提取笔记文字",
+   "想把拍下的板书转成文字的学生，用 Tesseract.js；他在本页一键面板上传照片，浏览器直接识别出含繁中的文字。"
+  ],
+  [
+   "前端做 OCR 功能",
+   "想在網站加 OCR 又不想架伺服器的前端工程師，用 Tesseract.js；他建 worker 辨識使用者上傳的圖片，影像不外送。",
+   "Front-end OCR feature",
+   "A front-end developer adding OCR without a server uses Tesseract.js, creating a worker to recognise user-uploaded images with no image leaving the device.",
+   "前端做 OCR 功能",
+   "想在网站加 OCR 又不想架服务器的前端工程师，用 Tesseract.js；他建 worker 识别用户上传的图片，图像不外送。"
+  ],
+  [
+   "小商家數位化單據",
+   "小商家想把紙本收據轉成可搜尋文字；他用 Tesseract.js 在瀏覽器辨識收據照片，省下人工輸入的時間。",
+   "Shop digitises receipts",
+   "A small-business owner wanting paper receipts as searchable text uses Tesseract.js to recognise receipt photos in the browser, saving manual data entry.",
+   "小商家数字化单据",
+   "小商家想把纸本收据转成可搜索文字；他用 Tesseract.js 在浏览器识别收据照片，省下人工输入的时间。"
+  ],
+  [
+   "多語文件辨識",
+   "需要處理多語文件的團隊，用 Tesseract.js 支援 100+ 語言；他們指定 chi_tra+eng 等語言一次辨識中英混排的內容。",
+   "Multi-language OCR",
+   "A team handling multi-language documents uses Tesseract.js's 100+ languages, specifying chi_tra+eng to recognise mixed Chinese-English content in one pass.",
+   "多语文档识别",
+   "需要处理多语文档的团队，用 Tesseract.js 支持 100+ 语言；他们指定 chi_tra+eng 等语言一次识别中英混排的内容。"
+  ],
+  [
+   "無障礙讀圖文字",
+   "想幫視障者讀出圖片文字的團隊，用 Tesseract.js 做 OCR；他們在瀏覽器把圖片轉成文字，再交給朗讀功能唸出來。",
+   "Accessibility image text",
+   "A team helping visually impaired users read text in images uses Tesseract.js for OCR, turning images into text in the browser to feed a read-aloud feature.",
+   "无障碍读图文字",
+   "想帮视障者读出图片文字的团队，用 Tesseract.js 做 OCR；他们在浏览器把图片转成文字，再交给朗读功能念出来。"
+  ]
+ ],
+ "transformers-js": [
+  [
+   "前端做情感分析",
+   "想在網頁做情感分析又不想架後端的前端工程師，用 Transformers.js；他載入 pipeline 直接在瀏覽器判斷文字情緒。",
+   "Front-end sentiment analysis",
+   "A front-end developer wanting in-page sentiment analysis without a backend uses Transformers.js, loading a pipeline to judge text sentiment right in the browser.",
+   "前端做情感分析",
+   "想在网页做情感分析又不想架后端的前端工程师，用 Transformers.js；他载入 pipeline 直接在浏览器判断文字情绪。"
+  ],
+  [
+   "零後端跑模型",
+   "想做零後端 AI 功能的開發者，用 Transformers.js 在本頁一鍵面板直接在瀏覽器試跑模型；文字、視覺、語音都能跑。",
+   "Run models with no backend",
+   "A developer wanting zero-backend AI uses Transformers.js to run the model right in the browser in this page's one-click panel, covering text, vision and speech.",
+   "零后端跑模型",
+   "想做零后端 AI 功能的开发者，用 Transformers.js 在本页一键面板直接在浏览器试跑模型；文字、视觉、语音都能跑。"
+  ],
+  [
+   "隱私優先做嵌入",
+   "要做語意搜尋又在意隱私的開發者，用 Transformers.js 在裝置端算嵌入；使用者的文字不上傳也能做相似度比對。",
+   "Privacy-first embeddings",
+   "A developer building semantic search but privacy-conscious uses Transformers.js to compute embeddings on-device so users' text supports similarity matching without uploading.",
+   "隐私优先做嵌入",
+   "要做语意搜索又在意隐私的开发者，用 Transformers.js 在设备端算嵌入；用户的文字不上传也能做相似度比对。"
+  ],
+  [
+   "WebGPU 加速推論",
+   "想要更快推論的開發者，用 Transformers.js 加上 device: 'webgpu'；他在支援的瀏覽器啟用 WebGPU，讓模型跑得更順。",
+   "WebGPU-accelerated inference",
+   "A developer wanting faster inference uses Transformers.js with device: 'webgpu', enabling WebGPU in supported browsers so models run more smoothly.",
+   "WebGPU 加速推理",
+   "想要更快推理的开发者，用 Transformers.js 加上 device: 'webgpu'；他在支持的浏览器启用 WebGPU，让模型跑得更顺。"
+  ],
+  [
+   "老師示範 NLP",
+   "教自然語言處理的老師想讓學生動手試模型；他用 Transformers.js 做網頁 demo，學生改輸入就看到模型即時反應。",
+   "Teacher demos NLP",
+   "An NLP teacher wanting students to try models hands-on uses Transformers.js for a web demo where students change input and see the model respond live.",
+   "老师示范 NLP",
+   "教自然语言处理的老师想让学生动手试模型；他用 Transformers.js 做网页 demo，学生改输入就看到模型即时反应。"
+  ]
+ ],
+ "whisper-web": [
+  [
+   "記者轉錄訪談",
+   "要把訪談錄音轉成文字的記者，用 Whisper Web；他直接在瀏覽器錄音或上傳辨識，音檔不離開裝置保護受訪者隱私。",
+   "Journalist transcribes interviews",
+   "A journalist turning interview audio into text uses Whisper Web to record or upload for recognition in the browser, with audio never leaving the device to protect sources.",
+   "记者转录采访",
+   "要把采访录音转成文字的记者，用 Whisper Web；他直接在浏览器录音或上传识别，音频不离开设备保护受访者隐私。"
+  ],
+  [
+   "學生做逐字稿",
+   "要把課堂錄音整理成逐字稿的學生，用 Whisper Web；他上傳錄音在瀏覽器辨識成文字，省下手打的時間。",
+   "Student makes transcripts",
+   "A student turning lecture recordings into transcripts uses Whisper Web, uploading audio to recognise as text in the browser and saving typing time.",
+   "学生做逐字稿",
+   "要把课堂录音整理成逐字稿的学生，用 Whisper Web；他上传录音在浏览器识别成文字，省下手打的时间。"
+  ],
+  [
+   "隱私優先轉錄",
+   "處理機密錄音、不能上傳的人，用 Whisper Web 在本地辨識；整段語音辨識都在瀏覽器完成，音檔不外送。",
+   "Privacy-first transcription",
+   "Someone handling confidential audio that can't be uploaded uses Whisper Web to recognise locally, with the whole speech-to-text done in the browser and audio never sent out.",
+   "隐私优先转录",
+   "处理机密录音、不能上传的人，用 Whisper Web 在本地识别；整段语音识别都在浏览器完成，音频不外送。"
+  ],
+  [
+   "開發者自架轉錄站",
+   "想要自己的轉錄服務的開發者，clone Whisper Web 自架；他跑起開發伺服器，提供一個不依賴雲端的瀏覽器轉錄工具。",
+   "Developer self-hosts transcription",
+   "A developer wanting their own transcription service clones Whisper Web and self-hosts it, running the dev server to offer a cloud-free in-browser transcription tool.",
+   "开发者自建转录站",
+   "想要自己的转录服务的开发者，clone Whisper Web 自建；他跑起开发服务器，提供一个不依赖云端的浏览器转录工具。"
+  ],
+  [
+   "WebGPU 加速辨識",
+   "想加快長音檔辨識的使用者，用 Whisper Web 的 WebGPU 版；他在支援的瀏覽器啟用 WebGPU，讓轉錄速度明顯提升；也可在本頁一鍵面板直接在瀏覽器試跑。",
+   "WebGPU-accelerated recognition",
+   "A user wanting faster long-audio recognition uses the WebGPU build of Whisper Web, enabling WebGPU in supported browsers for noticeably faster transcription. You can also run it right in the browser in this page's one-click panel.",
+   "WebGPU 加速识别",
+   "想加快长音频识别的用户，用 Whisper Web 的 WebGPU 版；他在支持的浏览器启用 WebGPU，让转录速度明显提升；也可在本页一键面板直接在浏览器试跑。"
+  ]
+ ],
+ "wllama": [
+  [
+   "前端跑本地 LLM",
+   "想在瀏覽器跑小型語言模型又沒 GPU 的開發者，用 wllama；他在 Worker 載入 GGUF 模型做對話，不必後端也不必顯卡。",
+   "Front-end runs a local LLM",
+   "A developer wanting a small LLM in the browser without a GPU uses wllama, loading a GGUF model in a worker for chat with no backend and no graphics card.",
+   "前端跑本地 LLM",
+   "想在浏览器跑小型语言模型又没 GPU 的开发者，用 wllama；他在 Worker 载入 GGUF 模型做对话，不必后端也不必显卡。"
+  ],
+  [
+   "隱私優先聊天",
+   "不想把對話送到雲端的使用者，用 wllama 在本地跑模型；所有生成都在瀏覽器 Worker 完成，內容不外送。",
+   "Privacy-first chat",
+   "A user unwilling to send chats to the cloud uses wllama to run the model locally, with all generation done in a browser worker and nothing sent out.",
+   "隐私优先聊天",
+   "不想把对话送到云端的用户，用 wllama 在本地跑模型；所有生成都在浏览器 Worker 完成，内容不外送。"
+  ],
+  [
+   "做離線 AI 功能",
+   "想讓產品沒網路也能用 AI 的開發者，用 wllama；他把 GGUF 模型載進前端，在斷線時仍能提供基本的文字生成；也可在本頁一鍵面板直接在瀏覽器跑模型。",
+   "Build offline AI",
+   "A developer wanting AI that works offline uses wllama, loading a GGUF model into the front end to offer basic text generation even without a connection. You can also run the model right in the browser in this page's one-click panel.",
+   "做离线 AI 功能",
+   "想让产品没网络也能用 AI 的开发者，用 wllama；他把 GGUF 模型载进前端，在断线时仍能提供基本的文字生成；也可在本页一键面板直接在浏览器跑模型。"
+  ],
+  [
+   "老師示範 LLM 原理",
+   "想讓學生看到 LLM 在本地運作的老師，用 wllama 做課堂 demo；學生在自己瀏覽器跑小模型，直觀理解生成過程。",
+   "Teacher demos how LLMs work",
+   "A teacher wanting students to see an LLM run locally uses wllama for a class demo where students run a small model in their own browser to grasp generation.",
+   "老师示范 LLM 原理",
+   "想让学生看到 LLM 在本地运作的老师，用 wllama 做课堂 demo；学生在自己浏览器跑小模型，直观理解生成过程。"
+  ],
+  [
+   "低成本試模型",
+   "想免費試各種 GGUF 模型的開發者，用 wllama 從 Hugging Face 載入；他不必付 API 費也不必架機器，直接在瀏覽器比較模型。",
+   "Low-cost model testing",
+   "A developer wanting to try various GGUF models for free uses wllama to load them from Hugging Face, comparing models in the browser with no API fees or servers.",
+   "低成本试模型",
+   "想免费试各种 GGUF 模型的开发者，用 wllama 从 Hugging Face 载入；他不必付 API 费也不必架机器，直接在浏览器比较模型。"
+  ]
+ ],
+ "free-for-dev": [
+  [
+   "學生找免費資源",
+   "預算為零的學生想找免費的雲端與 AI API 來做專案；他開 free-for.dev 搜尋對應類別，挑出有免費額度的服務。",
+   "Student finds free resources",
+   "A student with zero budget wanting free cloud and AI APIs for a project opens free-for.dev, searches the relevant category, and picks services with free tiers.",
+   "学生找免费资源",
+   "预算为零的学生想找免费的云端与 AI API 来做项目；他开 free-for.dev 搜索对应类别，挑出有免费额度的服务。"
+  ],
+  [
+   "獨立開發者省成本",
+   "想壓低側專案開銷的獨立開發者，用這份清單找免費方案；他在本頁一鍵面板即時載入 README 並搜尋 Hosting 與資料庫的免費額度。",
+   "Indie dev cuts costs",
+   "An indie developer minimising side-project spend uses this list to find free options, loading the README in this page's one-click panel and searching free Hosting and database tiers.",
+   "独立开发者省成本",
+   "想压低侧项目开销的独立开发者，用这份清单找免费方案；他在本页一键面板即时载入 README 并搜索 Hosting 与数据库的免费额度。"
+  ],
+  [
+   "新創 MVP 選服務",
+   "預算有限的新創要用免費額度先做出 MVP；他們照 free-for-dev 盤點各類免費服務，拼出一套零成本的技術棧。",
+   "Startup picks services for an MVP",
+   "A budget-limited startup wanting to build an MVP on free tiers uses free-for-dev to inventory free services across categories and assemble a zero-cost stack.",
+   "创业 MVP 选服务",
+   "预算有限的创业团队要用免费额度先做出 MVP；他们照 free-for-dev 盘点各类免费服务，拼出一套零成本的技术栈。"
+  ],
+  [
+   "找免費 AI 額度",
+   "想試用各家 AI API 又不想先付費的開發者，用這份清單找含免費額度的 AI 服務；他挑幾家試用後再決定要不要升級。",
+   "Find free AI quotas",
+   "A developer wanting to try AI APIs without paying first uses this list to find AI services with free quotas, trying a few before deciding whether to upgrade.",
+   "找免费 AI 额度",
+   "想试用各家 AI API 又不想先付费的开发者，用这份清单找含免费额度的 AI 服务；他挑几家试用后再决定要不要升级。"
+  ],
+  [
+   "講師整理教學資源",
+   "教程式的講師想給學生一份免費工具清單；他從 free-for-dev 挑出適合課程的免費服務，讓學生不花錢也能實作。",
+   "Instructor curates resources",
+   "A coding instructor wanting a free-tool list for students picks course-appropriate free services from free-for-dev so students can build without spending.",
+   "讲师整理教学资源",
+   "教编程的讲师想给学生一份免费工具清单；他从 free-for-dev 挑出适合课程的免费服务，让学生不花钱也能实现。"
+  ]
+ ],
+ "freellmapi": [
+  [
+   "開發者聚合免費額度",
+   "想省 LLM 費用的開發者，把各家免費額度聚合成一個端點；他跑 npx freellmapi，貼上各家 key，應用改打 localhost:4000 自動輪替。",
+   "Developer pools free quotas",
+   "A developer saving on LLM costs aggregates providers' free tiers into one endpoint, running npx freellmapi, pasting keys, and pointing the app at localhost:4000 for automatic rotation.",
+   "开发者聚合免费额度",
+   "想省 LLM 费用的开发者，把各家免费额度聚合成一个端点；他跑 npx freellmapi，贴上各家 key，应用改打 localhost:4000 自动轮替。"
+  ],
+  [
+   "本頁直連試對話",
+   "想先試試聚合端點好不好用的人，在本頁一鍵面板直連該端點對話；他不必改自己的程式就能體驗輪替效果。",
+   "Try chat on this page",
+   "Someone wanting to test the aggregated endpoint uses this page's one-click panel to chat with it directly, experiencing the rotation without changing their own code.",
+   "本页直连试对话",
+   "想先试试聚合端点好不好用的人，在本页一键面板直连该端点对话；他不必改自己的程序就能体验轮替效果。"
+  ],
+  [
+   "學生低成本做專案",
+   "預算有限的學生想做 AI 專案又怕 API 費用；他用 freellmapi 把免費額度集中成一個 OpenAI 相容端點，省著用做完作業。",
+   "Student's low-cost project",
+   "A budget-limited student wanting an AI project but wary of API costs uses freellmapi to pool free quotas into one OpenAI-compatible endpoint to stretch through the assignment.",
+   "学生低成本做项目",
+   "预算有限的学生想做 AI 项目又怕 API 费用；他用 freellmapi 把免费额度集中成一个 OpenAI 兼容端点，省着用做完作业。"
+  ],
+  [
+   "換端點不改程式",
+   "已有 OpenAI 相容程式的開發者想改用聚合端點；他只把 base_url 改成 localhost:4000/v1，程式其餘不動就接上多家模型。",
+   "Swap endpoint, keep code",
+   "A developer with OpenAI-compatible code wanting to use the aggregated endpoint just changes base_url to localhost:4000/v1, leaving the rest untouched to reach many models.",
+   "换端点不改程序",
+   "已有 OpenAI 兼容程序的开发者想改用聚合端点；他只把 base_url 改成 localhost:4000/v1，程序其余不动就接上多家模型。"
+  ],
+  [
+   "原型期省開銷",
+   "做原型的小團隊想在驗證想法階段壓低模型成本；他們用 freellmapi 輪替各家免費額度，撐過原型期再評估付費方案。",
+   "Save during prototyping",
+   "A small team prototyping wanting to minimise model cost while validating an idea uses freellmapi to rotate free tiers through the prototype phase before weighing paid plans.",
+   "原型期省开销",
+   "做原型的小团队想在验证想法阶段压低模型成本；他们用 freellmapi 轮替各家免费额度，撑过原型期再评估付费方案。"
+  ]
+ ],
+ "omniroute": [
+  [
+   "開發者統一多模型",
+   "想用一個端點接多家模型的開發者，用 OmniRoute；他 docker 跑起來加入各家 key，應用改打 localhost:20128 就自動輪替。",
+   "Developer unifies many models",
+   "A developer wanting one endpoint for many models uses OmniRoute, running it in docker, adding provider keys, and pointing the app at localhost:20128 for automatic rotation.",
+   "开发者统一多模型",
+   "想用一个端点接多家模型的开发者，用 OmniRoute；他 docker 跑起来加入各家 key，应用改打 localhost:20128 就自动轮替。"
+  ],
+  [
+   "本頁對話框直連",
+   "想立刻試用這個 AI 網關的人，用本頁一鍵面板下方對話框直連該端點；他不必自己部署就能體驗多模型輪替。",
+   "Chat directly on this page",
+   "Someone wanting to try this AI gateway immediately uses the chat box in this page's one-click panel to connect directly, experiencing multi-model rotation without deploying.",
+   "本页对话框直连",
+   "想立刻试用这个 AI 网关的人，用本页一键面板下方对话框直连该端点；他不必自己部署就能体验多模型轮替。"
+  ],
+  [
+   "團隊集中管 key",
+   "團隊想集中管理各家模型 key 又能輪替；他們自架 OmniRoute 當內部 AI 網關，把所有 key 收在一處並統一出口。",
+   "Team centralises keys",
+   "A team wanting to manage provider keys centrally with rotation self-hosts OmniRoute as an internal AI gateway, collecting all keys in one place behind one exit.",
+   "团队集中管 key",
+   "团队想集中管理各家模型 key 又能轮替；他们自建 OmniRoute 当内部 AI 网关，把所有 key 收在一处并统一出口。"
+  ],
+  [
+   "省成本接免費額度",
+   "想壓低模型開銷的開發者，用 OmniRoute 聚合含免費額度的各家模型；端點會自動輪替，盡量用免費的那份。",
+   "Cut cost with free tiers",
+   "A developer minimising model spend uses OmniRoute to aggregate providers including free tiers, with the endpoint rotating to use the free allotment where possible.",
+   "省成本接免费额度",
+   "想压低模型开销的开发者，用 OmniRoute 聚合含免费额度的各家模型；端点会自动轮替，尽量用免费的那份。"
+  ],
+  [
+   "換一個端點接全部",
+   "已有 OpenAI 相容程式的開發者不想為每家模型改程式；他把應用指向 OmniRoute 的 /v1 端點，一個相容介面接上所有供應商。",
+   "One endpoint for all",
+   "A developer with OpenAI-compatible code not wanting to rewrite per provider points the app at OmniRoute's /v1 endpoint, reaching all providers through one compatible interface.",
+   "换一个端点接全部",
+   "已有 OpenAI 兼容程序的开发者不想为每家模型改程序；他把应用指向 OmniRoute 的 /v1 端点，一个兼容接口接上所有供应商。"
+  ]
+ ]
+}

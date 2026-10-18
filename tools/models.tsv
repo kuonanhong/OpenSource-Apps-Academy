@@ -1,0 +1,4 @@
+# id	file	bytes	sha256	url	label   (tab-separated; read by academy.sh without Python)
+qwen25-05b	qwen2.5-0.5b-instruct-q4_k_m.gguf	491400032	74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db	https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/main/qwen2.5-0.5b-instruct-q4_k_m.gguf	Qwen2.5 0.5B Instruct Q4_K_M (browser CPU, Apache-2.0)
+qwen3-06b	Qwen3-0.6B-Q8_0.gguf	639446688	9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031	https://huggingface.co/Qwen/Qwen3-0.6B-GGUF/resolve/main/Qwen3-0.6B-Q8_0.gguf	Qwen3 0.6B Q8_0 (browser CPU, Apache-2.0)
+qwen3-17b	Qwen3-1.7B-Q8_0.gguf	1834426016	061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a	https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/main/Qwen3-1.7B-Q8_0.gguf	Qwen3 1.7B Q8_0 (llama.cpp server, Apache-2.0)

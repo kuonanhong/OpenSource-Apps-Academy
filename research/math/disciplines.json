@@ -1,0 +1,138 @@
+[
+ {
+  "i": 0,
+  "zh": "數論",
+  "en": "Number theory",
+  "bz": "研究整數、質數與方程式整數解的性質；現代數論大量運用橢圓曲線、模形式與 L 函數等工具。",
+  "be": "The study of integers, primes and integer solutions of equations; modern number theory relies on elliptic curves, modular forms and L-functions.",
+  "families": 31
+ },
+ {
+  "i": 1,
+  "zh": "代數幾何與複幾何",
+  "en": "Algebraic and complex geometry",
+  "bz": "研究由多項式方程定義的幾何物件（代數簇）以及複流形的幾何，例如 Hodge 猜想與極小模型綱領。",
+  "be": "Geometry of shapes cut out by polynomial equations (varieties) and of complex manifolds, including the Hodge conjecture and the minimal model program.",
+  "families": 36
+ },
+ {
+  "i": 2,
+  "zh": "實分析與複分析",
+  "en": "Real and complex analysis",
+  "bz": "研究函數、級數、積分與不等式的精細性質，包括多項式估計與調和分析。",
+  "be": "Fine properties of functions, series, integrals and inequalities, including polynomial estimates and harmonic analysis.",
+  "families": 16
+ },
+ {
+  "i": 3,
+  "zh": "凸幾何與度量幾何",
+  "en": "Convex and metric geometry",
+  "bz": "研究凸體的體積、截面與投影，以及一般距離空間的幾何與嵌入問題。",
+  "be": "Volumes, sections and projections of convex bodies, and the geometry of general distance spaces and their embeddings.",
+  "families": 15
+ },
+ {
+  "i": 4,
+  "zh": "理論資訊科學",
+  "en": "Theoretical computer science",
+  "bz": "計算的數學理論：演算法、計算複雜度（例如 NP 困難性）、近似演算法與各種下界。",
+  "be": "The mathematics of computation: algorithms, complexity (such as NP-hardness), approximation and lower bounds.",
+  "families": 40
+ },
+ {
+  "i": 5,
+  "zh": "動態系統與遍歷理論",
+  "en": "Dynamical systems and ergodic theory",
+  "bz": "研究隨時間演化之系統的長期行為，以及平均、混合、熵等統計性質。",
+  "be": "Long-term behaviour of systems that evolve in time, and statistical properties such as averages, mixing and entropy.",
+  "families": 12
+ },
+ {
+  "i": 6,
+  "zh": "組合數學",
+  "en": "Combinatorics",
+  "bz": "研究圖、集合族、數列等有限結構的計數、存在性與極值問題，例如 Ramsey 理論與加法組合。",
+  "be": "Counting, existence and extremal questions for finite structures such as graphs, set systems and sequences, e.g. Ramsey theory and additive combinatorics.",
+  "families": 37
+ },
+ {
+  "i": 7,
+  "zh": "代數",
+  "en": "Algebra",
+  "bz": "研究環、模、代數等抽象結構，以及它們的表示與分類。",
+  "be": "Abstract structures such as rings, modules and algebras, together with their representations and classification.",
+  "families": 18
+ },
+ {
+  "i": 8,
+  "zh": "機率論與統計力學",
+  "en": "Probability and statistical mechanics",
+  "bz": "隨機過程與大量粒子系統的數學：隨機圖、自旋玻璃、相變與尺度極限。",
+  "be": "Random processes and many-particle systems: random graphs, spin glasses, phase transitions and scaling limits.",
+  "families": 29
+ },
+ {
+  "i": 9,
+  "zh": "數理邏輯",
+  "en": "Mathematical logic",
+  "bz": "研究證明、可計算性、模型論與集合論，例如可判定性與獨立性問題。",
+  "be": "Proof, computability, model theory and set theory, e.g. questions of decidability and independence.",
+  "families": 6
+ },
+ {
+  "i": 10,
+  "zh": "群論",
+  "en": "Group theory",
+  "bz": "研究描述對稱的代數結構「群」，包括有限群、幾何群論與群的增長。",
+  "be": "Groups, the algebra of symmetry: finite groups, geometric group theory and growth.",
+  "families": 14
+ },
+ {
+  "i": 11,
+  "zh": "數學物理",
+  "en": "Mathematical physics",
+  "bz": "為物理模型（量子自旋系統、場論、動力論方程等）提供嚴格的數學證明。",
+  "be": "Rigorous mathematics for physical models such as quantum spin systems, field theories and kinetic equations.",
+  "families": 25
+ },
+ {
+  "i": 12,
+  "zh": "算子代數",
+  "en": "Operator algebras",
+  "bz": "研究 Hilbert 空間上算子所構成的代數（C*-代數、von Neumann 代數），與量子理論關係密切。",
+  "be": "Algebras of operators on Hilbert space (C*-algebras and von Neumann algebras), closely tied to quantum theory.",
+  "families": 19
+ },
+ {
+  "i": 13,
+  "zh": "拓樸學",
+  "en": "Topology",
+  "bz": "研究在連續變形下保持不變的性質，例如紐結、流形與同倫理論。",
+  "be": "Properties that survive continuous deformation: knots, manifolds and homotopy theory.",
+  "families": 18
+ },
+ {
+  "i": 14,
+  "zh": "泛函分析",
+  "en": "Functional analysis",
+  "bz": "研究無窮維向量空間（Banach 空間、Hilbert 空間）及其上的線性算子。",
+  "be": "Infinite-dimensional vector spaces (Banach and Hilbert spaces) and the linear operators acting on them.",
+  "families": 11
+ },
+ {
+  "i": 15,
+  "zh": "微分幾何",
+  "en": "Differential geometry",
+  "bz": "用微積分研究曲率、度量與幾何流，例如 Ricci 流、極小曲面與辛幾何。",
+  "be": "Curvature, metrics and geometric flows studied with calculus, e.g. Ricci flow, minimal surfaces and symplectic geometry.",
+  "families": 29
+ },
+ {
+  "i": 16,
+  "zh": "偏微分方程",
+  "en": "Partial differential equations",
+  "bz": "研究描述流體、波動與擴散的方程，例如解的存在性、正則性與爆破。",
+  "be": "Equations of fluids, waves and diffusion: existence, regularity and blow-up of solutions.",
+  "families": 16
+ }
+]

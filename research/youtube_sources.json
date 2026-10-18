@@ -1,0 +1,76 @@
+{
+  "channels": {
+    "oraink": {
+      "name": "Oraink 灵砚",
+      "url": "https://www.youtube.com/@Oraink%E7%81%B5%E7%A0%9A/shorts",
+      "channel_id": "UC7nSdrHf_8k9JzDBxbO-kDQ",
+      "note": "每週 GitHub 開源熱榜 Top5 短片；與 Bilibili「Github一周热点」(IT咖啡馆) 週榜同源。",
+      "videos": [
+        {"id":"tGslN4iDbQA","title":"本周爆火的开源项目，建议先收藏！（七月第三周）","apps":["ai-agent-book","worldmonitor","code-review-graph","kimi-code","deeptutor"]},
+        {"id":"pJWK-ZEy5_A","title":"Github本周开源热榜：截图生成前端代码、实时地球 OSINT、多智能体课堂…九月第一周 Top5","apps":["screenshot-to-code","gods-eye-view","openmaic","archify","scientific-agent-skills","voicestudio"]},
+        {"id":"5md6MSFHoZg","title":"Github本周开源热榜：八月第一周 Top5","apps":["img2threejs","omarchy","omlx","switchyard","needle"]},
+        {"id":"F4mIdxeThYo","title":"（短片，標題未能抓取；依同週榜單整理）","apps":["paperclip","video-use","octop","openstock","dbx"]},
+        {"id":"GTvrwYp0IGc","title":"GitHub上最值得收藏的5个AI宝藏项目！","apps":["comfyui","open-webui","ollama","dify","n8n"]},
+        {"id":"weekly-116","title":"Github一周热点116期","apps":["everos","deepseek-reasonix","hyperframes","understand-anything","academic-research-skills"]},
+        {"id":"weekly-118","title":"Github一周热点118期","apps":["career-ops","tolaria","planning-with-files","heretic"]},
+        {"id":"weekly-119","title":"Github一周热点119期","apps":["agent-skills","apple-container","nvidia-cosmos","chatwoot","iptv"]},
+        {"id":"weekly-120","title":"Github一周热点120期","apps":["openmontage","maigret","agent-reach","codebase-memory-mcp","opencut"]},
+        {"id":"weekly-121","title":"Github一周热点121期","apps":["deepspec","design-md","ai-berkshire","strix","free-for-dev"]},
+        {"id":"weekly-123","title":"Github一周热点123期","apps":["moss-transcribe-diarize","orca","awesome-design-md","vibe-trading","exercises-dataset"]},
+        {"id":"weekly-124","title":"Github一周热点124期","apps":["kimi-code","omniroute","openship","hallmark","buzz"]},
+        {"id":"weekly-125","title":"Github一周热点125期","apps":["build-your-own-x","bitchat","open-code-review","ai-agent-book","book-to-skill"]},
+        {"id":"weekly-126","title":"Github一周热点126期","apps":["minimax-h3","pdf-inspector","airllm","reverse-skill","tencentdb-agent-memory"]},
+        {"id":"weekly-127","title":"Github一周热点127期","apps":["deepseek-harness","diagram-design","prime-agent","macro","semantica"]},
+        {"id":"weekly-129","title":"Github一周热点129期","apps":["munder-difflin","awesome-gpt-image-2","openai-codex","apache-maka","freellmapi"]},
+        {"id":"weekly-131","title":"Github一周热点131期","apps":["i-have-adhd","lark-cli","colibri","text-to-cad","tinycast"]},
+        {"id":"weekly-132","title":"Github一周热点132期","apps":["laya","security-audit-skill","univer","google-ax","hindsight"]},
+        {"id":"weekly-134","title":"Github一周热点134期","apps":["paper-shaders","anyps5","rea","impeccable","opengym"]},
+        {"id":"ailazy-0928","title":"GitHub AI 周榜 9/21–9/27","apps":["hindsight","orca","security-audit-skill","ecc","paperclip","open-code-review","ai-engineering-from-scratch","weknora","claude-code"]},
+        {"id":"donge-1011","title":"本周GitHub上升趋势最猛的7个AI项目 (2026-10-11)","apps":["rea","anyps5","impeccable","ifixai","hyperframes","openmontage","ppt-master"]}
+      ]
+    },
+    "qingqingwang": {
+      "name": "qingqing wang",
+      "url": "https://www.youtube.com/@qingqingwang-d4n/shorts",
+      "channel_id": "UCjxbEnYqr4oUcl2UGGTXThA",
+      "note": "免費 AI／開源應用短片。",
+      "videos": [
+        {"id":"reU6hFu0gI8","title":"Ai也能帮你完成CAD创作的开源项目来了","apps":["cad-1000-hours","text-to-cad","openscad","freecad","cadquery"]},
+        {"id":"R0bUkg6brGA","title":"上交大一出手，直接引爆github了…","apps":["dive-into-llms"]},
+        {"id":"WfXJF1DGrk8","title":"（短片，標題未能抓取）","apps":[]},
+        {"id":"aXB27uGFAeY","title":"（短片，標題未能抓取）","apps":[]},
+        {"id":"M-sZresocRQ","title":"（短片，標題未能抓取）","apps":[]}
+      ]
+    }
+  },
+  "sources": [
+    "https://www.youtube.com/shorts/tGslN4iDbQA",
+    "https://www.youtube.com/shorts/pJWK-ZEy5_A",
+    "https://www.youtube.com/shorts/5md6MSFHoZg",
+    "https://www.youtube.com/shorts/GTvrwYp0IGc",
+    "https://www.youtube.com/shorts/R0bUkg6brGA",
+    "https://www.youtube.com/shorts/reU6hFu0gI8",
+    "https://www.bilibili.com/video/BV1m4bn6jErE/",
+    "https://www.bilibili.com/video/BV152eS69EX4/",
+    "https://www.bilibili.com/video/BV1GbH469Erp/",
+    "https://www.bilibili.com/video/BV17Xp76gEgR/",
+    "https://www.bilibili.com/video/BV1rma36QEqw/",
+    "https://www.bilibili.com/video/BV15Mh96xEZH/",
+    "https://www.bilibili.com/video/BV1xHgg6NEJA/",
+    "https://www.bilibili.com/video/BV1nfuT6EELu/",
+    "https://www.bilibili.com/video/BV1tZG36jEHe/",
+    "https://www.bilibili.com/video/BV15s3K66EmB/",
+    "https://www.bilibili.com/video/BV11WNo6DErc/",
+    "https://www.bilibili.com/video/BV1wW421X7uU/",
+    "https://www.bilibili.com/video/BV1jz8C6hEz5/",
+    "https://www.bilibili.com/video/BV19SMF67EoZ/",
+    "https://www.bilibili.com/video/BV1zJjE6FEDb/",
+    "https://www.bilibili.com/video/BV1eH7n68EUm/",
+    "https://www.youtube.com/watch?v=K_2Lu41SEuw",
+    "https://www.youtube.com/watch?v=6OTbcHwjxFc",
+    "https://www.youtube.com/watch?v=lxPHok-Jqeg",
+    "https://itcoffee66.github.io/githubweekly/",
+    "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+    "https://github.com/Lordog/dive-into-llms"
+  ]
+}

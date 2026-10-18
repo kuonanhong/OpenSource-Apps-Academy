@@ -1,0 +1,13 @@
+# Cloudflare Worker for the AI tutor proxy — deploy with:  bash academy.sh ai-proxy   (or: npx wrangler deploy)
+name = "oss-academy-ai"
+main = "ai-proxy.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# gemini | anthropic | openai   (leave empty to use whichever secret you set)
+PROVIDER = ""
+MODEL = ""
+# any OpenAI-compatible endpoint when PROVIDER = "openai" (OpenRouter, Groq, DeepSeek, Mistral …)
+OPENAI_BASE = "https://api.openai.com/v1"
+# who may call the worker: your GitHub Pages origin, and "null" for index.html opened by double-click
+ALLOWED_ORIGINS = "*"

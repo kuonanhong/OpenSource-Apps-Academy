@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuonanhong.github.io/OpenSource-Apps-Academy/public/academy/sitemap.txt

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>lazydocker · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="Simple docker/docker-compose interface.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">lazydocker</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>lazydocker</h1><p class="sub">簡易的 docker／docker-compose 介面。</p><p class="sub">Simple docker/docker-compose interface.</p><p><a href="https://github.com/jesseduffield/lazydocker" rel="noopener">https://github.com/jesseduffield/lazydocker</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"lazydocker","name":"lazydocker","repo":"https://github.com/jesseduffield/lazydocker","homepage":null,"forge":"github","cat":"devops","catIcon":"☁️","sub":"Containers","subIdx":239,"subN":["容器","容器"],"s":{"en":"Simple docker/docker-compose interface.","zh":"簡易的 docker／docker-compose 介面。","cn":"简易的 docker／docker-compose 界面。"},"platforms":["cli"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["ctop","ctop"],["decompose","decompose"],["docker-pushrm","docker-pushrm"],["dockly","dockly"],["kool","kool"],["lstags","lstags"],["moby-docker-engine","Moby (Docker Engine)"],["podman","Podman"]],"otherCats":["games","data-dashboard","database"],"flags":64,"tags":["Docker"],"howT":[["readme"],["cli"],["cliRun"],["ask"]],"uc":[["開發環境一致化","團隊把應用程式與相依套件打包成容器映像，新人一行指令就能啟動相同環境，不再出現「我電腦可以跑」。","Consistent dev environments","A team packages the app and dependencies into container images so newcomers start the same environment with one command, ending works-on-my-machine issues.","开发环境一致化","团队把应用程序与依赖包打包成容器镜像，新人一条命令就能启动相同环境，不再出现“我电脑能跑”。"],["無常駐程序執行容器","注重安全的管理員改用 Podman 以非 root 身分執行容器，不需要常駐背景服務，降低權限風險。","Run containers without a daemon","A security-conscious admin switches to Podman to run rootless containers without a background daemon, lowering privilege risks.","无守护进程运行容器","注重安全的管理员改用 Podman 以非 root 身份运行容器，不需要常驻后台服务，降低权限风险。"],["同步多個映像倉庫","DevOps 工程師用工具在公有與私有映像倉庫之間同步映像標籤，確保內網部署取得正確版本。","Sync images across registries","A DevOps engineer syncs image tags between public and private registries, making sure internal deployments pull the right versions.","同步多个镜像仓库","DevOps 工程师用工具在公有与私有镜像仓库之间同步镜像标签，确保内网部署获取正确版本。"]],"ucFrom":true,"srcList":["awesome-cli-apps","https://github.com/agarrharr/awesome-cli-apps"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

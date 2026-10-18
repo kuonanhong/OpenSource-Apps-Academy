@@ -1,0 +1,1126 @@
+[
+ {
+  "id": "ai-agent-book",
+  "name": "ai-agent-book 《深入理解 AI Agent》",
+  "summary_zh": "李博傑撰寫的開源書《深入理解 AI Agent：設計原理與工程實踐》，涵蓋上下文、記憶、工具、評測與多 Agent 協作。",
+  "summary_en": "An open-source book on AI agent engineering: context, memory, tools, evaluation and multi-agent collaboration.",
+  "how_zh": [
+   "git clone https://github.com/bojieli/ai-agent-book",
+   "依章節閱讀 Markdown（或在 GitHub 直接閱讀）",
+   "把章節丟給 AI 師傅做摘要與測驗",
+   "用 book-to-skill 轉成 Agent Skill 供 Claude Code／Codex 使用"
+  ]
+ },
+ {
+  "id": "worldmonitor",
+  "name": "WorldMonitor",
+  "summary_zh": "即時全球風險儀表板：新聞、航運、能源、衝突與供應鏈訊號整合在一張地圖，供安全與供應鏈分析師使用。",
+  "summary_en": "Real-time global risk dashboard combining news, shipping, energy, conflict and supply-chain signals on one map.",
+  "how_zh": [
+   "直接開 https://worldmonitor.app（免安裝）",
+   "自架：git clone https://github.com/koala73/worldmonitor && npm install && npm run dev",
+   "在 .env 填入免費資料來源 API key（多數可留空）",
+   "瀏覽器開 http://localhost:5173"
+  ]
+ },
+ {
+  "id": "code-review-graph",
+  "name": "code-review-graph",
+  "summary_zh": "在 AI 讀程式碼之前先建立函式／模組關係圖，讓大型倉庫的 AI 程式碼審查有結構可循。",
+  "summary_en": "Builds a relationship graph of a codebase before the AI reads it, so reviews of large repositories stay grounded.",
+  "how_zh": [
+   "pip install code-review-graph",
+   "cd 你的專案 && code-review-graph build",
+   "code-review-graph serve  # 啟動 MCP server",
+   "在 Claude Code／Codex 加入該 MCP，請 AI 依圖審查"
+  ]
+ },
+ {
+  "id": "kimi-code",
+  "name": "Kimi Code (Kimi K3 CLI)",
+  "summary_zh": "Moonshot 把 Kimi K3 帶進終端機與真實專案的開源編程代理，可讀寫檔案、執行命令、接 MCP。",
+  "summary_en": "Moonshot's open-source coding agent that brings Kimi K3 into the terminal and real projects, with file edits, shell and MCP.",
+  "how_zh": [
+   "npm install -g @moonshotai/kimi-code  (或 pip install kimi-code)",
+   "kimi login  # 取得 API key 後登入",
+   "cd 專案 && kimi  # 互動模式",
+   "kimi \"幫我加上單元測試\"  # 單次任務"
+  ]
+ },
+ {
+  "id": "deeptutor",
+  "name": "DeepTutor",
+  "summary_zh": "Agent 原生的個人化學習伴侶：讀文件、出題、解題、追蹤長期學習，而不是單純聊天機器人。",
+  "summary_en": "An agent-native personalised learning companion: reads documents, generates questions, solves and tracks long-term learning.",
+  "how_zh": [
+   "git clone https://github.com/HKUDS/DeepTutor && cd DeepTutor",
+   "cp .env.example .env  # 填 LLM API key 或指向本機 Ollama",
+   "docker compose up -d  (或 pip install -r requirements.txt && python main.py)",
+   "瀏覽器開 http://localhost:3000"
+  ]
+ },
+ {
+  "id": "screenshot-to-code",
+  "name": "screenshot-to-code",
+  "summary_zh": "把網頁截圖／設計稿丟給視覺模型，直接生成 HTML/Tailwind/React 程式碼。",
+  "summary_en": "Drop a screenshot or mockup and a vision model generates HTML/Tailwind/React code.",
+  "how_zh": [
+   "git clone https://github.com/abi/screenshot-to-code",
+   "cd backend && poetry install && OPENAI_API_KEY=... poetry run uvicorn main:app --port 7001",
+   "cd frontend && yarn && yarn dev  → http://localhost:5173",
+   "或：本頁一鍵版用 AI 師傅的視覺路線直接生成並預覽"
+  ]
+ },
+ {
+  "id": "gods-eye-view",
+  "name": "gods-eye-view 3D 地球觀測台",
+  "summary_zh": "用公開資料（衛星、航班、船舶、地震、火災）做成的 3D 地球即時觀測儀表板。",
+  "summary_en": "A 3D Earth observation dashboard built from public feeds: satellites, flights, ships, earthquakes and fires.",
+  "how_zh": [
+   "git clone https://github.com/bilawalsidhu/gods-eye-view",
+   "npm install && npm run dev",
+   "瀏覽器開 http://localhost:5173",
+   "本頁內建同類「公開資料地球」：地震（USGS）＋ 國際太空站位置即時圖"
+  ]
+ },
+ {
+  "id": "openmaic",
+  "name": "OpenMAIC 多智能體互動課堂",
+  "summary_zh": "清華大學的多智能體課堂：AI 老師、助教與同學多個 Agent 一起上課、討論與答疑。",
+  "summary_en": "Tsinghua's multi-agent interactive classroom: AI teacher, TA and classmate agents hold lessons and Q&A together.",
+  "how_zh": [
+   "git clone https://github.com/THU-MAIC/OpenMAIC",
+   "pip install -r requirements.txt",
+   "設定 LLM API key（或 Ollama）後 python app.py",
+   "瀏覽器開 http://localhost:7860"
+  ]
+ },
+ {
+  "id": "archify",
+  "name": "archify 可信架構圖 Skill",
+  "summary_zh": "讓 AI 讀真實程式碼後產生「可信」的架構圖（Mermaid／SVG），不是憑想像畫圖。",
+  "summary_en": "A skill that makes the AI read real code before drawing trustworthy architecture diagrams (Mermaid/SVG).",
+  "how_zh": [
+   "把 archify 的 SKILL.md 放到 ~/.claude/skills/archify/",
+   "在 Claude Code 輸入：/archify 畫出本專案架構",
+   "產出 Mermaid 原始碼 → 本頁可直接貼上即時渲染",
+   "導出 SVG/PNG 放進文件"
+  ]
+ },
+ {
+  "id": "scientific-agent-skills",
+  "name": "scientific-agent-skills",
+  "summary_zh": "科研用 Agent Skills 函式庫：文獻檢索、統計、繪圖、論文撰寫等可直接掛到 Claude Code／Codex。",
+  "summary_en": "A library of agent skills for scientific research: literature search, statistics, plotting and paper writing.",
+  "how_zh": [
+   "git clone https://github.com/K-Dense-AI/scientific-agent-skills",
+   "把需要的 skills/ 子資料夾複製到 ~/.claude/skills/",
+   "在 Claude Code 輸入 /skill-name 使用",
+   "可與 academic-research-skills 併用"
+  ]
+ },
+ {
+  "id": "voicestudio",
+  "name": "VoiceStudio 本地語音工作台",
+  "summary_zh": "本地 AI 語音工作台：TTS、聲音克隆、ASR 一站式，資料不出本機。",
+  "summary_en": "A local AI voice workstation: TTS, voice cloning and ASR in one app, nothing leaves your machine.",
+  "how_zh": [
+   "git clone https://github.com/debpalash/VoiceStudio",
+   "pip install -r requirements.txt",
+   "python app.py → http://localhost:7860",
+   "本頁一鍵版：瀏覽器內 Kokoro TTS（真實開源權重，無需伺服器）"
+  ]
+ },
+ {
+  "id": "img2threejs",
+  "name": "img2threejs",
+  "summary_zh": "從一張參考圖生成 Three.js 3D 場景程式碼。",
+  "summary_en": "Generates a Three.js 3D scene from a single reference image.",
+  "how_zh": [
+   "git clone https://github.com/img2threejs/img2threejs && npm install",
+   "設定視覺模型 API key",
+   "npm run dev → 上傳圖片 → 取得 three.js 程式碼",
+   "本頁一鍵版：three.js 即時沙盒，可貼上生成的程式碼預覽"
+  ]
+ },
+ {
+  "id": "omarchy",
+  "name": "Omarchy (Basecamp Linux)",
+  "summary_zh": "DHH／Basecamp 打造的現代化 Arch Linux 桌面發行版，一鍵安裝開發者環境。",
+  "summary_en": "A modern opinionated Arch Linux desktop by Basecamp/DHH with a one-shot developer setup.",
+  "how_zh": [
+   "下載 ISO：https://omarchy.org",
+   "安裝 Arch 後執行：curl -fsSL https://omarchy.org/install | bash",
+   "重開機進入 Hyprland 桌面",
+   "用 omarchy-menu 安裝常用工具"
+  ]
+ },
+ {
+  "id": "omlx",
+  "name": "omlx — Mac 本地推理",
+  "summary_zh": "針對 Apple Silicon 最佳化的本地大模型推理伺服器（MLX），提供 OpenAI 相容 API。",
+  "summary_en": "An Apple-Silicon-optimised local LLM server on MLX exposing an OpenAI-compatible API.",
+  "how_zh": [
+   "pip install omlx",
+   "omlx serve --model mlx-community/Qwen3-4B-4bit --port 8000",
+   "curl http://localhost:8000/v1/models",
+   "本頁一鍵版：下方對話框直接呼叫 localhost:8000/v1"
+  ]
+ },
+ {
+  "id": "switchyard",
+  "name": "NVIDIA Switchyard 模型路由",
+  "summary_zh": "依任務難度把請求智慧路由到不同大小模型，省成本又保品質。",
+  "summary_en": "Routes each request to the right-sized model by difficulty to save cost without losing quality.",
+  "how_zh": [
+   "pip install switchyard",
+   "撰寫 routes.yaml 指定小／大模型端點",
+   "switchyard serve --port 8010",
+   "應用改打 http://localhost:8010/v1（OpenAI 相容）"
+  ]
+ },
+ {
+  "id": "needle",
+  "name": "needle 端側小模型",
+  "summary_zh": "極小的工具呼叫（function calling）模型，專為手機／邊緣裝置設計。",
+  "summary_en": "A very small tool-calling model designed for phones and edge devices.",
+  "how_zh": [
+   "pip install cactus-needle",
+   "from needle import Needle; n=Needle(); n.call(tools, prompt)",
+   "可匯出 GGUF 用 llama.cpp／wllama 跑",
+   "本頁一鍵版：瀏覽器 CPU 執行小型 GGUF（wllama）"
+  ]
+ },
+ {
+  "id": "paperclip",
+  "name": "Paperclip — 給 Agent 開家公司",
+  "summary_zh": "管理一整個 AI Agent 團隊的工作空間：職位、任務、預算、審核，像經營公司一樣指揮 Agent。",
+  "summary_en": "A workspace for running a whole team of AI agents: roles, tasks, budgets and approvals, like running a company.",
+  "how_zh": [
+   "npx paperclip@latest init my-company",
+   "設定 LLM provider（OpenAI／Anthropic／Ollama）",
+   "npx paperclip dev → http://localhost:3100",
+   "建立 Agent 職位並指派任務"
+  ]
+ },
+ {
+  "id": "video-use",
+  "name": "video-use (browser-use)",
+  "summary_zh": "browser-use 團隊的開源影片剪輯 Skill：讓 Agent 用自然語言剪輯影片。",
+  "summary_en": "An open-source video-editing skill from the browser-use team: agents cut and edit video from natural language.",
+  "how_zh": [
+   "pip install video-use",
+   "from video_use import Agent; Agent(task='把前 10 秒剪掉並加字幕').run('in.mp4')",
+   "需要 ffmpeg 在 PATH",
+   "本頁一鍵版：ffmpeg.wasm 直接在瀏覽器剪輯／轉檔"
+  ]
+ },
+ {
+  "id": "octop",
+  "name": "Octop（騰訊雲開源 WorkBuddy 替代）",
+  "summary_zh": "騰訊雲開源的桌面工作助理（WorkBuddy 的開源替代），可操作應用、瀏覽器與檔案。",
+  "summary_en": "Tencent Cloud's open-source desktop work assistant (an open alternative to WorkBuddy) that drives apps, browsers and files.",
+  "how_zh": [
+   "git clone https://github.com/TencentCloud/Octop",
+   "npm install && npm run build",
+   "npm run start（Electron 桌面）",
+   "設定模型 API key 後下達任務"
+  ]
+ },
+ {
+  "id": "openstock",
+  "name": "OpenStock 免費股票看板",
+  "summary_zh": "免費開源的股票儀表板：自選股、K 線、財報與警示，可自架。",
+  "summary_en": "A free open-source stock dashboard: watchlists, candlesticks, financials and alerts, self-hostable.",
+  "how_zh": [
+   "git clone https://github.com/Open-Dev-Society/OpenStock",
+   "npm install && cp .env.example .env",
+   "npm run dev → http://localhost:3000",
+   "本頁一鍵版：ECharts K 線（以免費公開資料示範）"
+  ]
+ },
+ {
+  "id": "dbx",
+  "name": "DBX 輕量多資料庫客戶端",
+  "summary_zh": "支援 MySQL／PostgreSQL／SQLite／Redis 等的輕量開源資料庫客戶端。",
+  "summary_en": "A lightweight open-source client that connects to MySQL, PostgreSQL, SQLite, Redis and more.",
+  "how_zh": [
+   "從 Releases 下載桌面版（macOS／Windows／Linux）",
+   "新增連線並輸入主機、帳號",
+   "執行 SQL 並匯出 CSV",
+   "本頁一鍵版：sql.js 在瀏覽器直接跑 SQLite"
+  ]
+ },
+ {
+  "id": "everos",
+  "name": "EverOS — Agent 記憶作業系統",
+  "summary_zh": "為 AI Agent 管理長期記憶的系統：儲存、檢索、遺忘與衝突處理。",
+  "summary_en": "A memory operating system for AI agents: store, retrieve, forget and resolve conflicts.",
+  "how_zh": [
+   "pip install everos",
+   "from everos import Memory; m=Memory(); m.add('user likes tea'); m.search('drink')",
+   "可接 Ollama 本地嵌入模型",
+   "搭配 LangGraph／CrewAI 使用"
+  ]
+ },
+ {
+  "id": "deepseek-reasonix",
+  "name": "DeepSeek-Reasonix 終端編程代理",
+  "summary_zh": "原生為 DeepSeek 模型打造的超省錢終端編程代理。",
+  "summary_en": "A low-cost native terminal coding agent built around DeepSeek models.",
+  "how_zh": [
+   "npm install -g deepseek-reasonix",
+   "export DEEPSEEK_API_KEY=...",
+   "reasonix  # 進入專案後互動",
+   "本頁一鍵版：下方對話框直連 DeepSeek（OpenAI 相容）"
+  ]
+ },
+ {
+  "id": "hyperframes",
+  "name": "HyperFrames — 寫 HTML 輸出影片",
+  "summary_zh": "HeyGen 開源：用 HTML/CSS 動畫逐幀渲染成影片，讓 Agent 直接「寫網頁變影片」。",
+  "summary_en": "From HeyGen: render HTML/CSS animations frame by frame into video so agents can write a page and get a video.",
+  "how_zh": [
+   "npm install -g hyperframes",
+   "hyperframes render scene.html --out out.mp4",
+   "用 AI 師傅生成 scene.html（含 CSS 動畫）",
+   "本頁一鍵版：瀏覽器 MediaRecorder 直接把 HTML 動畫錄成 WebM"
+  ]
+ },
+ {
+  "id": "understand-anything",
+  "name": "Understand-Anything 程式庫知識圖譜",
+  "summary_zh": "把整個程式庫轉成知識圖譜，讓 AI 與人都能快速理解大型專案。",
+  "summary_en": "Turns a whole codebase into a knowledge graph so both AI and people can understand large projects fast.",
+  "how_zh": [
+   "pip install understand-anything",
+   "understand-anything index ./repo",
+   "understand-anything serve → http://localhost:8501",
+   "本頁一鍵版：貼上 Mermaid 依賴圖即時渲染"
+  ]
+ },
+ {
+  "id": "academic-research-skills",
+  "name": "academic-research-skills",
+  "summary_zh": "完整學術研究 Skill 包：選題、文獻綜述、實驗設計、投稿。",
+  "summary_en": "A complete academic research skill pack: topic selection, literature review, experiment design and submission.",
+  "how_zh": [
+   "git clone https://github.com/Imbad0202/academic-research-skills",
+   "複製 skills/ 至 ~/.claude/skills/",
+   "在 Claude Code 用 /literature-review 等指令",
+   "與 scientific-agent-skills 併用"
+  ]
+ },
+ {
+  "id": "career-ops",
+  "name": "Career-Ops AI 求職系統",
+  "summary_zh": "AI 驅動的求職流程：職缺追蹤、履歷客製、面試準備一條龍。",
+  "summary_en": "An AI-driven job-search pipeline: tracking, tailored résumés and interview prep.",
+  "how_zh": [
+   "git clone https://github.com/santifer/career-ops",
+   "npm install && npm run dev",
+   "匯入職缺連結，AI 產生客製履歷",
+   "本頁一鍵版：請 AI 師傅依職缺改寫你的履歷段落"
+  ]
+ },
+ {
+  "id": "tolaria",
+  "name": "Tolaria Markdown 知識庫",
+  "summary_zh": "Markdown 知識庫桌面應用：雙鏈、圖譜、AI 問答，本地優先。",
+  "summary_en": "A local-first Markdown knowledge-base desktop app with backlinks, graph view and AI Q&A.",
+  "how_zh": [
+   "從 Releases 下載安裝",
+   "開啟資料夾作為 vault",
+   "用 [[雙鏈]] 連結筆記",
+   "本頁一鍵版：瀏覽器 Markdown 編輯＋即時預覽（marked）"
+  ]
+ },
+ {
+  "id": "planning-with-files",
+  "name": "Planning-with-Files Skill",
+  "summary_zh": "讓 Agent 把計畫寫進檔案（task_plan.md 等）持久化，跨對話不失憶。",
+  "summary_en": "A skill that makes agents persist plans in files so long tasks survive across sessions.",
+  "how_zh": [
+   "git clone https://github.com/OthmanAdi/planning-with-files",
+   "複製到 ~/.claude/skills/planning-with-files",
+   "在 Claude Code 說：use planning-with-files",
+   "檢視 task_plan.md／findings.md 進度"
+  ]
+ },
+ {
+  "id": "heretic",
+  "name": "Heretic 大模型解禁工具",
+  "summary_zh": "自動移除開源大模型的拒答限制（abliteration）的研究工具；請遵守各地法規與模型授權。",
+  "summary_en": "A research tool that automatically removes refusal behaviour from open LLMs (abliteration); respect local law and model licences.",
+  "how_zh": [
+   "pip install heretic-llm",
+   "heretic Qwen/Qwen3-4B  # 需 GPU",
+   "輸出的模型可轉 GGUF 用 llama.cpp 跑",
+   "本頁僅做介紹；不提供線上執行"
+  ]
+ },
+ {
+  "id": "agent-skills",
+  "name": "agent-skills (Addy Osmani)",
+  "summary_zh": "Google Chrome 團隊 Addy Osmani 整理的生產級工程 Agent Skill 包：測試、效能、審查、部署。",
+  "summary_en": "Production-grade engineering agent skills curated by Addy Osmani: testing, performance, review and deployment.",
+  "how_zh": [
+   "git clone https://github.com/addyosmani/agent-skills",
+   "cp -r skills/* ~/.claude/skills/",
+   "在 Claude Code／Codex 以 /skill 呼叫",
+   "依 README 調整團隊規範"
+  ]
+ },
+ {
+  "id": "apple-container",
+  "name": "Apple container",
+  "summary_zh": "Apple 官方的 macOS 輕量 Linux 容器工具，以 Swift 撰寫，每個容器一台微型 VM。",
+  "summary_en": "Apple's official lightweight Linux container tool for macOS, written in Swift, one micro-VM per container.",
+  "how_zh": [
+   "從 Releases 安裝 .pkg（需 macOS 26+／Apple Silicon）",
+   "container system start",
+   "container run -it --rm alpine sh",
+   "container images pull docker.io/library/nginx"
+  ]
+ },
+ {
+  "id": "nvidia-cosmos",
+  "name": "NVIDIA Cosmos 物理 AI 世界模型",
+  "summary_zh": "NVIDIA 的物理 AI 世界模型平台：生成符合物理的影片以訓練機器人與自駕。",
+  "summary_en": "NVIDIA's physical-AI world-model platform generating physics-consistent video to train robots and autonomous vehicles.",
+  "how_zh": [
+   "git clone https://github.com/NVIDIA/cosmos",
+   "需 NVIDIA GPU；pip install -e .",
+   "從 Hugging Face 下載 Cosmos 權重",
+   "python examples/text2world.py --prompt '...'"
+  ]
+ },
+ {
+  "id": "chatwoot",
+  "name": "Chatwoot 開源客服平台",
+  "summary_zh": "開源客服／客戶對話平台：整合網站聊天、Email、WhatsApp、LINE 等，內建 AI 助理。",
+  "summary_en": "An open-source customer support platform unifying website chat, email, WhatsApp, LINE and more, with AI assist.",
+  "how_zh": [
+   "docker compose -f docker-compose.production.yaml up -d",
+   "瀏覽器開 http://localhost:3000 建立管理員",
+   "新增收件匣（網站 widget／LINE）",
+   "把 widget 程式碼貼到你的網站"
+  ]
+ },
+ {
+  "id": "iptv",
+  "name": "iptv-org 全球公開 IPTV",
+  "summary_zh": "全球公開可合法收看的 IPTV 頻道播放清單（M3U），依國家／類別分類。",
+  "summary_en": "Collection of publicly available IPTV channel playlists (M3U) from around the world by country and category.",
+  "how_zh": [
+   "複製播放清單：https://iptv-org.github.io/iptv/index.m3u",
+   "用 VLC／IINA 開啟網路串流",
+   "本頁一鍵版：hls.js 在瀏覽器直接播放",
+   "依 countries/tw.m3u 等篩選"
+  ]
+ },
+ {
+  "id": "openmontage",
+  "name": "OpenMontage Agent 影片生產",
+  "summary_zh": "開源的 Agent 式影片生產系統：腳本、素材、剪輯、配音自動串起來。",
+  "summary_en": "An open-source agentic video production system: script, assets, editing and voice-over chained automatically.",
+  "how_zh": [
+   "git clone https://github.com/calesthio/OpenMontage",
+   "pip install -r requirements.txt（需 ffmpeg）",
+   "設定 LLM／TTS key 後 python main.py --topic '...'",
+   "輸出 mp4 於 output/"
+  ]
+ },
+ {
+  "id": "maigret",
+  "name": "Maigret 使用者名稱情報",
+  "summary_zh": "用一個使用者名稱在 3,000+ 網站搜尋帳號足跡的 OSINT 工具（請只用於合法用途）。",
+  "summary_en": "OSINT tool that searches a username across 3,000+ sites (use lawfully).",
+  "how_zh": [
+   "pip install maigret",
+   "maigret username --html",
+   "或 docker run soxoj/maigret username",
+   "報告在 reports/"
+  ]
+ },
+ {
+  "id": "agent-reach",
+  "name": "Agent-Reach 一步讓 Agent 上網",
+  "summary_zh": "一步設定讓 AI Agent 具備搜尋、瀏覽、下載網頁能力的工具包。",
+  "summary_en": "A one-step setup giving AI agents web search, browsing and download abilities.",
+  "how_zh": [
+   "npx agent-reach init",
+   "選擇要啟用的搜尋／瀏覽後端",
+   "在 Claude Code／Codex 加入產生的 MCP 設定",
+   "測試：請 Agent 搜尋今天的新聞"
+  ]
+ },
+ {
+  "id": "codebase-memory-mcp",
+  "name": "codebase-memory-mcp",
+  "summary_zh": "把程式庫轉成知識圖譜的 MCP server，讓 Claude Code／Codex 看懂大型程式碼。",
+  "summary_en": "An MCP server that turns repositories into knowledge graphs so Claude Code/Codex understand large codebases.",
+  "how_zh": [
+   "npm install -g codebase-memory-mcp",
+   "在 Claude Code：claude mcp add codebase-memory -- codebase-memory-mcp",
+   "首次會索引專案",
+   "之後問：這個函式被誰呼叫？"
+  ]
+ },
+ {
+  "id": "opencut",
+  "name": "OpenCut 開源影片剪輯",
+  "summary_zh": "CapCut 的免費開源替代：瀏覽器內時間軸剪輯、多軌、字幕，不用上傳伺服器。",
+  "summary_en": "A free open-source CapCut alternative: in-browser timeline editing, multi-track and captions, nothing uploaded.",
+  "how_zh": [
+   "直接用 https://opencut.app",
+   "自架：git clone … && bun install && bun dev",
+   "瀏覽器開 http://localhost:3000",
+   "本頁可直接載入線上版"
+  ]
+ },
+ {
+  "id": "deepspec",
+  "name": "DeepSpec — DeepSeek 推理加速",
+  "summary_zh": "DeepSeek 開源的推測解碼推理加速框架。",
+  "summary_en": "DeepSeek's open-source speculative-decoding inference acceleration framework.",
+  "how_zh": [
+   "git clone https://github.com/deepseek-ai/DeepSpec",
+   "pip install -e .（需 CUDA）",
+   "python -m deepspec.serve --model deepseek-ai/DeepSeek-V3",
+   "應用改打 OpenAI 相容端點"
+  ]
+ },
+ {
+  "id": "design-md",
+  "name": "DESIGN.md (Google Labs)",
+  "summary_zh": "Google Labs 提出的設計系統記憶格式：把品牌色、字體、元件規範寫進 DESIGN.md 給 AI 編程代理讀。",
+  "summary_en": "Google Labs' design-system memory format: brand colours, type and component rules in DESIGN.md for AI coding agents.",
+  "how_zh": [
+   "在專案根目錄建立 DESIGN.md",
+   "依模板填色票、字體、間距、元件",
+   "Claude Code／Codex 生成 UI 時會遵守",
+   "本頁一鍵版：請 AI 師傅依本站配色生成 DESIGN.md"
+  ]
+ },
+ {
+  "id": "ai-berkshire",
+  "name": "AI Berkshire 價值投資研究框架",
+  "summary_zh": "AI 時代的價值投資研究 Skill 包：讀財報、估值、護城河分析。",
+  "summary_en": "A value-investing research skill pack for the AI era: financial statements, valuation and moat analysis.",
+  "how_zh": [
+   "git clone https://github.com/xbtlin/ai-berkshire",
+   "複製 skills 到 ~/.claude/skills/",
+   "輸入 /value-analysis TSMC",
+   "輸出僅供研究，不是投資建議"
+  ]
+ },
+ {
+  "id": "strix",
+  "name": "Strix AI 滲透測試代理",
+  "summary_zh": "開源 AI 滲透測試 Agent：對自己的應用做授權的漏洞掃描與驗證。",
+  "summary_en": "An open-source AI penetration-testing agent for authorised vulnerability discovery on your own apps.",
+  "how_zh": [
+   "pipx install strix-agent",
+   "export STRIX_LLM=openai/gpt-4o",
+   "strix --target ./my-app  （只能測你有權限的目標）",
+   "閱讀 HTML 報告"
+  ]
+ },
+ {
+  "id": "free-for-dev",
+  "name": "free-for-dev 免費開發者資源",
+  "summary_zh": "開發者可用的免費方案 SaaS／PaaS／IaaS 清單，含 AI API 免費額度。",
+  "summary_en": "A list of SaaS/PaaS/IaaS with free tiers for developers, including AI API free quotas.",
+  "how_zh": [
+   "開 https://free-for.dev",
+   "搜尋需要的類別（AI、Hosting、DB）",
+   "本頁一鍵版：即時載入 README 並可搜尋"
+  ]
+ },
+ {
+  "id": "moss-transcribe-diarize",
+  "name": "MOSS-Transcribe-Diarize 多說話人 ASR",
+  "summary_zh": "復旦 MOSS 團隊的長音訊多說話人轉寫與分離模型。",
+  "summary_en": "Fudan MOSS's long-audio transcription with speaker diarization.",
+  "how_zh": [
+   "pip install moss-transcribe",
+   "moss-transcribe meeting.wav --diarize",
+   "輸出帶說話人標記的字幕",
+   "本頁一鍵版：瀏覽器 Whisper（transformers.js）即時轉寫"
+  ]
+ },
+ {
+  "id": "orca",
+  "name": "Orca 並行 Agent 工作台",
+  "summary_zh": "同時跑多個編程 Agent（Claude Code、Codex、Gemini CLI）的並行工作台，各自 git worktree。",
+  "summary_en": "A workbench that runs several coding agents (Claude Code, Codex, Gemini CLI) in parallel, each in its own git worktree.",
+  "how_zh": [
+   "npm install -g @stablyai/orca",
+   "orca  # 在專案根目錄",
+   "新增任務並選擇 Agent",
+   "比較各分支結果後合併"
+  ]
+ },
+ {
+  "id": "awesome-design-md",
+  "name": "awesome-design-md",
+  "summary_zh": "DESIGN.md 設計系統範例大集合，可直接複製給 AI 生成 UI。",
+  "summary_en": "A curated collection of DESIGN.md design systems to copy into AI UI generation.",
+  "how_zh": [
+   "瀏覽 README 挑選風格",
+   "下載對應 DESIGN.md 到專案",
+   "請 AI 依此生成頁面",
+   "本頁一鍵版：即時載入清單"
+  ]
+ },
+ {
+  "id": "vibe-trading",
+  "name": "Vibe-Trading 個人 AI 交易代理",
+  "summary_zh": "港大 HKUDS 的個人 AI 交易研究代理：資料、策略、回測一體（研究用途）。",
+  "summary_en": "HKU's personal AI trading research agent: data, strategy and backtesting (research use).",
+  "how_zh": [
+   "git clone https://github.com/HKUDS/Vibe-Trading",
+   "pip install -r requirements.txt",
+   "python main.py --symbol AAPL --mode backtest",
+   "結果僅供研究，不構成投資建議"
+  ]
+ },
+ {
+  "id": "exercises-dataset",
+  "name": "exercises-dataset 健身動作資料集",
+  "summary_zh": "1,324 個健身動作的 JSON 資料集（肌群、器材、步驟、圖片）。",
+  "summary_en": "A JSON dataset of 1,324 exercises with muscles, equipment, steps and images.",
+  "how_zh": [
+   "git clone https://github.com/hasaneyldrm/exercises-dataset",
+   "讀取 exercises.json",
+   "搭配 openGym 建自己的訓練 App",
+   "本頁一鍵版：即時載入資料集並搜尋"
+  ]
+ },
+ {
+  "id": "omniroute",
+  "name": "OmniRoute 免費 AI 網關",
+  "summary_zh": "免費的 AI 網關／代理：把多家模型（含免費額度）聚合成一個 OpenAI 相容端點並自動輪替。",
+  "summary_en": "A free AI gateway/proxy aggregating many providers (incl. free tiers) behind one OpenAI-compatible endpoint with rotation.",
+  "how_zh": [
+   "npx omniroute  (或 docker run -p 20128:20128 omniroute)",
+   "瀏覽器開 http://localhost:20128 加入各家 key",
+   "應用改打 http://localhost:20128/v1",
+   "本頁一鍵版：下方對話框直連該端點"
+  ]
+ },
+ {
+  "id": "openship",
+  "name": "Openship 自架部署平台",
+  "summary_zh": "開源自架的 Vercel／Heroku 替代：git push 即部署。",
+  "summary_en": "An open-source self-hosted Vercel/Heroku alternative: git push to deploy.",
+  "how_zh": [
+   "curl -fsSL https://get.openship.dev | bash",
+   "瀏覽器開 http://伺服器IP:3000",
+   "連接 GitHub 倉庫",
+   "每次 push 自動建置部署"
+  ]
+ },
+ {
+  "id": "hallmark",
+  "name": "Hallmark 反 AI 味設計 Skill",
+  "summary_zh": "讓 AI 生成的介面不再有「AI 味」的設計 Skill（排版、色彩、留白原則）。",
+  "summary_en": "A design skill that keeps AI-generated interfaces from looking generic: layout, colour and whitespace rules.",
+  "how_zh": [
+   "git clone https://github.com/Nutlope/hallmark",
+   "cp -r hallmark ~/.claude/skills/",
+   "生成 UI 時加上：use hallmark",
+   "本頁一鍵版：請 AI 師傅用 Hallmark 原則評析你的頁面"
+  ]
+ },
+ {
+  "id": "buzz",
+  "name": "Buzz (Block) 人與 Agent 協作台",
+  "summary_zh": "Block 開源的人機協作工作台：人與多個 Agent 在同一看板分工。",
+  "summary_en": "Block's open-source workspace where people and multiple agents share one board.",
+  "how_zh": [
+   "git clone https://github.com/block/buzz",
+   "npm install && npm run dev",
+   "設定 goose／Claude 等 Agent 後端",
+   "在看板指派任務"
+  ]
+ },
+ {
+  "id": "build-your-own-x",
+  "name": "build-your-own-x 從零實現技術合集",
+  "summary_zh": "從零自己寫一個 Git、資料庫、作業系統、神經網路… 的教學合集。",
+  "summary_en": "Tutorials for building your own Git, database, OS, neural network and more from scratch.",
+  "how_zh": [
+   "開 README 選擇想做的 X",
+   "依連結教學一步步實作",
+   "本頁一鍵版：即時載入清單，可用 Pyodide 跑 Python 範例"
+  ]
+ },
+ {
+  "id": "bitchat",
+  "name": "bitchat 離線藍牙聊天",
+  "summary_zh": "Jack Dorsey 發起的去中心化藍牙 mesh 聊天 App：沒網路也能聊。",
+  "summary_en": "A decentralised Bluetooth-mesh chat app started by Jack Dorsey: chat without internet.",
+  "how_zh": [
+   "iOS：App Store 搜尋 bitchat／TestFlight",
+   "Android：從 Releases 安裝 APK",
+   "開啟藍牙，附近裝置自動組網",
+   "/j #房間 加入頻道"
+  ]
+ },
+ {
+  "id": "open-code-review",
+  "name": "Open Code Review (Alibaba)",
+  "summary_zh": "阿里開源的 AI 程式碼審查 Agent，可接 GitHub／GitLab PR。",
+  "summary_en": "Alibaba's open-source AI code review agent for GitHub/GitLab pull requests.",
+  "how_zh": [
+   "docker run -p 8080:8080 -e LLM_API_KEY=... alibaba/open-code-review",
+   "在倉庫設定 webhook 指向 /webhook",
+   "開 PR 自動留下審查意見",
+   "本頁一鍵版：貼程式碼讓 AI 師傅審查"
+  ]
+ },
+ {
+  "id": "book-to-skill",
+  "name": "book-to-skill 把書變成 Skill",
+  "summary_zh": "把技術書／PDF 轉成 Agent Skill（SKILL.md + 參考檔），讓 AI 依書中方法做事。",
+  "summary_en": "Turns a technical book/PDF into an agent skill (SKILL.md + references) so the AI works by the book.",
+  "how_zh": [
+   "npx book-to-skill ./book.pdf --out ~/.claude/skills/my-book",
+   "檢查生成的 SKILL.md",
+   "在 Claude Code 用 /my-book",
+   "本頁一鍵版：PDF.js 抽文字 → AI 師傅生成 SKILL.md"
+  ]
+ },
+ {
+  "id": "minimax-h3",
+  "name": "MiniMax-H3 全模態音視頻模型",
+  "summary_zh": "MiniMax 開源的全模態音視頻生成模型（文字→有聲影片）。",
+  "summary_en": "MiniMax's open-source omni-modal audio-video generation model (text → video with sound).",
+  "how_zh": [
+   "git clone https://github.com/MiniMax-AI/MiniMax-H3",
+   "從 Hugging Face 下載權重（需大顯存 GPU）",
+   "python generate.py --prompt '...'",
+   "本頁提供官方 Space 入口"
+  ]
+ },
+ {
+  "id": "pdf-inspector",
+  "name": "pdf-inspector (Firecrawl)",
+  "summary_zh": "Firecrawl 開源的快速 PDF 分類與抽取工具：判斷是否掃描檔、抽文字／表格。",
+  "summary_en": "Firecrawl's fast PDF classification and extraction: detects scans, extracts text and tables.",
+  "how_zh": [
+   "npm install pdf-inspector",
+   "const r = await inspect('file.pdf')",
+   "r.kind / r.text / r.tables",
+   "本頁一鍵版：PDF.js 在瀏覽器抽文字與檢視"
+  ]
+ },
+ {
+  "id": "airllm",
+  "name": "AirLLM 低顯存跑大模型",
+  "summary_zh": "逐層載入讓 4GB 顯存也能跑 70B 模型（慢但可行）。",
+  "summary_en": "Layer-by-layer loading lets a 4 GB GPU run 70B models (slow but possible).",
+  "how_zh": [
+   "pip install airllm",
+   "from airllm import AutoModel; m=AutoModel.from_pretrained('meta-llama/Llama-3-70B')",
+   "m.generate(...)",
+   "本頁一鍵版：瀏覽器 CPU 小模型（wllama）體驗"
+  ]
+ },
+ {
+  "id": "reverse-skill",
+  "name": "reverse-skill 逆向工程 Skill 路由包",
+  "summary_zh": "面向逆向與安全研究的 Skill 路由包：反編譯、協議分析、樣本分析流程。",
+  "summary_en": "A skill-routing pack for reverse engineering and security research: decompiling, protocol and sample analysis.",
+  "how_zh": [
+   "git clone https://github.com/zhaoxuya520/reverse-skill",
+   "複製到 ~/.claude/skills/",
+   "只用於你有授權分析的軟體",
+   "搭配 Ghidra／Frida 等工具"
+  ]
+ },
+ {
+  "id": "tencentdb-agent-memory",
+  "name": "TencentDB-Agent-Memory",
+  "summary_zh": "騰訊雲開源的團隊級 Agent 記憶系統：多 Agent 共享、權限與版本。",
+  "summary_en": "Tencent Cloud's team-level agent memory system: shared across agents with permissions and versions.",
+  "how_zh": [
+   "docker compose up -d",
+   "pip install tencentdb-agent-memory",
+   "client.remember(agent='a1', text='...')",
+   "client.recall('...')"
+  ]
+ },
+ {
+  "id": "deepseek-harness",
+  "name": "deepseek-harness",
+  "summary_zh": "DeepSeek 官方開源的 Agent harness：工具、沙盒、評測一套。",
+  "summary_en": "DeepSeek's official open-source agent harness: tools, sandbox and evaluation.",
+  "how_zh": [
+   "pip install deepseek-harness",
+   "export DEEPSEEK_API_KEY=...",
+   "dsh run --task '修復測試'",
+   "本頁一鍵版：直連 DeepSeek API 對話"
+  ]
+ },
+ {
+  "id": "diagram-design",
+  "name": "diagram-design 出版級圖表 Skill",
+  "summary_zh": "讓 Agent 產出出版級品質圖表（Mermaid／SVG／D2）的設計 Skill。",
+  "summary_en": "A skill that gets agents to produce publication-quality diagrams (Mermaid/SVG/D2).",
+  "how_zh": [
+   "複製到 ~/.claude/skills/diagram-design",
+   "在 Claude Code：use diagram-design，畫出登入流程",
+   "輸出 Mermaid → 本頁即時渲染",
+   "匯出 SVG"
+  ]
+ },
+ {
+  "id": "prime-agent",
+  "name": "prime-agent 自進化編程 Agent",
+  "summary_zh": "Prime Intellect 的開源自進化 RLM 編程／研究 Agent。",
+  "summary_en": "Prime Intellect's open-source self-evolving RLM agent for coding and research.",
+  "how_zh": [
+   "pip install prime-agent",
+   "prime-agent init",
+   "prime-agent run --task '...'",
+   "觀察 evolve/ 目錄的策略演化"
+  ]
+ },
+ {
+  "id": "macro",
+  "name": "macro 團隊工作台（團隊記憶）",
+  "summary_zh": "開源團隊工作台，內建團隊層級記憶系統供 Agent 與人共用。",
+  "summary_en": "An open-source team workspace with a team-level memory system shared by agents and people.",
+  "how_zh": [
+   "docker compose up -d",
+   "http://localhost:3000 建立工作區",
+   "連接 Slack／GitHub",
+   "Agent 自動讀寫團隊記憶"
+  ]
+ },
+ {
+  "id": "semantica",
+  "name": "semantica 可審計語義圖譜",
+  "summary_zh": "為可審計 AI 系統打造的語義知識圖譜基礎設施。",
+  "summary_en": "Semantic knowledge-graph infrastructure for auditable AI systems.",
+  "how_zh": [
+   "pip install semantica",
+   "semantica ingest ./docs",
+   "semantica query '...'",
+   "匯出圖譜為 JSON／Mermaid"
+  ]
+ },
+ {
+  "id": "munder-difflin",
+  "name": "munder-difflin Agent 辦公室",
+  "summary_zh": "一間由 AI Agent 組成的虛擬辦公室模擬：各部門 Agent 協作完成業務。",
+  "summary_en": "A virtual office of AI agents where departmental agents collaborate on business tasks.",
+  "how_zh": [
+   "git clone https://github.com/chaitanyagiri/munder-difflin",
+   "pip install -r requirements.txt",
+   "python office.py",
+   "觀察各 Agent 日誌"
+  ]
+ },
+ {
+  "id": "awesome-gpt-image-2",
+  "name": "awesome-gpt-image-2 提示詞集",
+  "summary_zh": "GPT-Image-2 提示詞範例、模板與 Agent Skill 大全。",
+  "summary_en": "Prompt examples, templates and an agent skill for GPT-Image-2.",
+  "how_zh": [
+   "瀏覽 README 的分類提示詞",
+   "複製模板替換你的主題",
+   "本頁一鍵版：即時載入清單"
+  ]
+ },
+ {
+  "id": "openai-codex",
+  "name": "OpenAI Codex CLI",
+  "summary_zh": "OpenAI 開源的終端編程代理：讀寫檔案、跑測試、沙盒執行，可接自備模型。",
+  "summary_en": "OpenAI's open-source terminal coding agent: edits files, runs tests in a sandbox, supports custom model providers.",
+  "how_zh": [
+   "npm install -g @openai/codex",
+   "codex login（或 export OPENAI_API_KEY）",
+   "cd 專案 && codex",
+   "codex --provider ollama 使用本機模型"
+  ]
+ },
+ {
+  "id": "apache-maka",
+  "name": "Apache Maka 本地 Agent 工作台",
+  "summary_zh": "Apache 基金會的本地優先 AI Agent 工作台。",
+  "summary_en": "Apache's local-first AI agent workbench.",
+  "how_zh": [
+   "git clone https://github.com/apache/maka",
+   "./mvnw package 或 docker compose up",
+   "http://localhost:8080",
+   "建立工作流並接本機模型"
+  ]
+ },
+ {
+  "id": "freellmapi",
+  "name": "freellmapi 免費模型路由",
+  "summary_zh": "聚合各家免費 LLM 額度，自動輪替成一個 OpenAI 相容端點。",
+  "summary_en": "Aggregates free LLM quotas from many providers into one rotating OpenAI-compatible endpoint.",
+  "how_zh": [
+   "npx freellmapi  → http://localhost:4000",
+   "在設定頁貼上各家免費 key",
+   "應用 base_url 改成 http://localhost:4000/v1",
+   "本頁一鍵版：直連該端點對話"
+  ]
+ },
+ {
+  "id": "i-have-adhd",
+  "name": "i-have-adhd — 讓 Agent 少說廢話",
+  "summary_zh": "一份讓 AI 編程助理回答更直接、少鋪陳的系統提示／Skill。",
+  "summary_en": "A system prompt/skill that makes AI coding assistants answer directly with less filler.",
+  "how_zh": [
+   "複製 PROMPT.md 內容到 CLAUDE.md／AGENTS.md",
+   "或放到 ~/.claude/skills/i-have-adhd",
+   "重新開啟 Agent 即生效",
+   "本頁一鍵版：把它套在 AI 師傅上試試"
+  ]
+ },
+ {
+  "id": "lark-cli",
+  "name": "lark-cli 飛書官方 CLI",
+  "summary_zh": "飛書／Lark 官方命令列工具與 Agent Skills：讀寫文件、日曆、訊息。",
+  "summary_en": "Feishu/Lark's official CLI and agent skills for docs, calendar and messages.",
+  "how_zh": [
+   "npm install -g @larksuite/cli",
+   "lark auth login",
+   "lark docs create --title '週報'",
+   "在 Claude Code 加入 lark skill"
+  ]
+ },
+ {
+  "id": "colibri",
+  "name": "colibri 消費級硬體跑 MoE 大模型",
+  "summary_zh": "在消費級與異構硬體（CPU+GPU 混合）跑最新 MoE 超大模型的推理引擎。",
+  "summary_en": "An inference engine running cutting-edge MoE models on consumer and heterogeneous hardware.",
+  "how_zh": [
+   "git clone https://github.com/JustVugg/colibri && make",
+   "./colibri-server -m model.gguf --port 8080",
+   "OpenAI 相容：http://localhost:8080/v1",
+   "本頁一鍵版：直連該端點對話"
+  ]
+ },
+ {
+  "id": "text-to-cad",
+  "name": "text-to-cad CAD Agent Skills",
+  "summary_zh": "CAD 用的 Agent Skills：用自然語言生成 OpenSCAD／CadQuery 參數化模型。",
+  "summary_en": "Agent skills for CAD: generate OpenSCAD/CadQuery parametric models from natural language.",
+  "how_zh": [
+   "複製 skills 到 ~/.claude/skills/text-to-cad",
+   "在 Claude Code：畫一個 M6 螺絲孔的 L 型支架",
+   "輸出 .scad → 本頁 OpenSCAD 線上渲染",
+   "匯出 STL 列印"
+  ]
+ },
+ {
+  "id": "tinycast",
+  "name": "Tinycast macOS 效率啟動器",
+  "summary_zh": "原生 macOS 啟動器（Raycast 的輕量開源替代）。",
+  "summary_en": "A native macOS launcher, a lightweight open-source Raycast alternative.",
+  "how_zh": [
+   "從 Releases 下載 .dmg",
+   "拖到 Applications 並授權",
+   "⌥+Space 呼叫",
+   "設定擴充"
+  ]
+ },
+ {
+  "id": "laya",
+  "name": "Laya 結構化決策模型",
+  "summary_zh": "為結構化決策打造的開源模型與框架。",
+  "summary_en": "An open-source model and framework built for structured decision-making.",
+  "how_zh": [
+   "pip install laya",
+   "from laya import Decide",
+   "Decide(options, criteria).run()",
+   "可接本機 Ollama"
+  ]
+ },
+ {
+  "id": "security-audit-skill",
+  "name": "Cloudflare security-audit-skill",
+  "summary_zh": "Cloudflare 開源的 Agent 安全稽核 Skill：審查程式碼中的漏洞與風險。",
+  "summary_en": "Cloudflare's open-source agent skill that audits code for security vulnerabilities and risks.",
+  "how_zh": [
+   "git clone https://github.com/cloudflare/security-audit-skill",
+   "cp -r security-audit ~/.claude/skills/",
+   "在 Claude Code：/security-audit",
+   "本頁一鍵版：貼程式碼讓 AI 師傅做安全審查"
+  ]
+ },
+ {
+  "id": "univer",
+  "name": "Univer 開源 Office SDK",
+  "summary_zh": "可擴充的開源 Office SDK：在網頁內嵌入試算表、文件、簡報，相容 Excel 公式。",
+  "summary_en": "An extensible open-source office SDK embedding spreadsheets, docs and slides in the browser with Excel-compatible formulas.",
+  "how_zh": [
+   "npm install @univerjs/presets",
+   "import { createUniver } from '@univerjs/presets'",
+   "createUniver({...}).createUnit(UniverInstanceType.UNIVER_SHEET)",
+   "本頁一鍵版：CDN 直接載入真實 Univer 試算表"
+  ]
+ },
+ {
+  "id": "google-ax",
+  "name": "Google AX Agent 編排器",
+  "summary_zh": "Google 開源的 Agent 工作負載編排器（Agent 的 Kubernetes）。",
+  "summary_en": "Google's open-source orchestrator for agent workloads (Kubernetes for agents).",
+  "how_zh": [
+   "go install github.com/google/ax/cmd/ax@latest",
+   "ax init && ax apply -f agents.yaml",
+   "ax status",
+   "ax logs agent/researcher"
+  ]
+ },
+ {
+  "id": "hindsight",
+  "name": "Hindsight Agent 長期記憶",
+  "summary_zh": "一週漲 7,000+ star 的 Agent 長期記憶系統：事件、實體、反思三層記憶。",
+  "summary_en": "An agent long-term memory system (7k+ stars in a week): episodic, entity and reflective memory layers.",
+  "how_zh": [
+   "pip install hindsight-memory",
+   "from hindsight import Memory; m=Memory(store='sqlite')",
+   "m.observe(conversation); m.recall('user goal')",
+   "搭配任何 Agent 框架"
+  ]
+ },
+ {
+  "id": "paper-shaders",
+  "name": "Paper Shaders WebGPU 效果元件",
+  "summary_zh": "把 WebGPU／WebGL 著色器效果做成 React／原生元件的開源庫，一行加到網頁。",
+  "summary_en": "Open-source WebGPU/WebGL shader effects packaged as React and vanilla components.",
+  "how_zh": [
+   "npm install @paper-design/shaders",
+   "import { MeshGradient } from '@paper-design/shaders'",
+   "new MeshGradient(canvas, {...})",
+   "本頁一鍵版：CDN 直接載入真實著色器"
+  ]
+ },
+ {
+  "id": "anyps5",
+  "name": "AnyPS5 — PS5 遊戲搬到 PC",
+  "summary_zh": "把 PS5 遊戲自動移植到 PC 執行（非模擬器）的研究專案；僅限你合法擁有的遊戲。",
+  "summary_en": "Automatically ports PS5 games to PC without emulation (research project; only games you legally own).",
+  "how_zh": [
+   "閱讀 README 的法律與硬體需求",
+   "從 Releases 下載工具",
+   "指向你擁有的遊戲檔案",
+   "依指引轉換並執行"
+  ]
+ },
+ {
+  "id": "rea",
+  "name": "rea AI 逆向工程代理",
+  "summary_zh": "讓 AI Agent 做軟體逆向：從 App 行為到二進位分析（兩天 5 萬 star）。",
+  "summary_en": "An AI agent for reverse-engineering software from app behaviour down to binaries (50k stars in two days).",
+  "how_zh": [
+   "pipx install rea-agent",
+   "rea analyze ./app.bin  （僅限你有權分析的軟體）",
+   "rea report --html",
+   "搭配 Ghidra MCP"
+  ]
+ },
+ {
+  "id": "impeccable",
+  "name": "impeccable 去 AI 味設計語言",
+  "summary_zh": "Paul Bakaus 的設計語言 Skill：移除介面的「AI 感」，提升 AI 前端設計能力。",
+  "summary_en": "Paul Bakaus' design-language skill that removes the generic AI look and raises AI front-end design quality.",
+  "how_zh": [
+   "npx impeccable init",
+   "Claude Code／Codex 自動載入 skill",
+   "生成 UI 時說：make it impeccable",
+   "本頁一鍵版：請 AI 師傅用 impeccable 原則改寫你的 CSS"
+  ]
+ },
+ {
+  "id": "opengym",
+  "name": "openGym 自架健身 App",
+  "summary_zh": "可自架的健身紀錄應用：課表、組數、進度圖。",
+  "summary_en": "A self-hostable fitness tracker: routines, sets and progress charts.",
+  "how_zh": [
+   "docker compose up -d",
+   "http://localhost:8080 註冊",
+   "建立課表並記錄",
+   "搭配 exercises-dataset"
+  ]
+ },
+ {
+  "id": "ecc",
+  "name": "ECC (Everything Claude Code)",
+  "summary_zh": "Claude Code 的設定、hooks、skills 與工作流大全。",
+  "summary_en": "A comprehensive collection of Claude Code configs, hooks, skills and workflows.",
+  "how_zh": [
+   "git clone https://github.com/affaan-m/ECC",
+   "依 README 複製 .claude/ 設定",
+   "重新啟動 Claude Code",
+   "本頁一鍵版：即時載入 README"
+  ]
+ },
+ {
+  "id": "ai-engineering-from-scratch",
+  "name": "AI Engineering from Scratch",
+  "summary_zh": "從零學 AI 工程：RAG、Agent、評測、部署的實作教材。",
+  "summary_en": "Learn AI engineering from scratch: hands-on RAG, agents, evals and deployment.",
+  "how_zh": [
+   "git clone 後依章節閱讀",
+   "每章有 notebook",
+   "本頁一鍵版：Pyodide 跑小範例",
+   "搭配 AI 師傅出題"
+  ]
+ },
+ {
+  "id": "weknora",
+  "name": "WeKnora（騰訊 RAG 知識庫）",
+  "summary_zh": "騰訊開源的文件理解與 RAG 知識庫框架，微信對話開放平台同源。",
+  "summary_en": "Tencent's open-source document-understanding and RAG knowledge-base framework.",
+  "how_zh": [
+   "git clone https://github.com/Tencent/WeKnora",
+   "cp .env.example .env && docker compose up -d",
+   "http://localhost:8080 上傳文件",
+   "用 API 問答"
+  ]
+ },
+ {
+  "id": "claude-code",
+  "name": "Claude Code",
+  "summary_zh": "Anthropic 的終端編程代理：讀寫專案、跑測試、MCP、Skills、Hooks。",
+  "summary_en": "Anthropic's terminal coding agent: edits projects, runs tests, MCP, skills and hooks.",
+  "how_zh": [
+   "npm install -g @anthropic-ai/claude-code",
+   "cd 專案 && claude",
+   "/init 產生 CLAUDE.md",
+   "加入 skills 與 MCP"
+  ]
+ },
+ {
+  "id": "ifixai",
+  "name": "iFixAi — Agent 獨立稽核",
+  "summary_zh": "約 120 秒產出 AI Agent 獨立稽核報告：權限、提示注入、資料外洩風險。",
+  "summary_en": "Produces an independent AI-agent audit report in ~120 seconds: permissions, prompt injection and data-leak risks.",
+  "how_zh": [
+   "npx ifixai audit ./my-agent",
+   "閱讀 report.html",
+   "修復高風險項目",
+   "本頁一鍵版：貼上 Agent 設定讓 AI 師傅稽核"
+  ]
+ },
+ {
+  "id": "ppt-master",
+  "name": "ppt-master AI 生成原生 PPT",
+  "summary_zh": "用 AI 生成「原生可編輯」PowerPoint 的工具／Skill。",
+  "summary_en": "Generates native, editable PowerPoint decks with AI.",
+  "how_zh": [
+   "npx ppt-master '主題' --out deck.pptx",
+   "或作為 Claude Code skill：/ppt-master",
+   "本頁一鍵版：AI 師傅產生大綱 → PptxGenJS 在瀏覽器生成 .pptx 下載"
+  ]
+ }
+]

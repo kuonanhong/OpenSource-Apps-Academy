@@ -1,0 +1,239 @@
+{
+ "_note": "Real library code that runs in the browser with Pyodide (CPython → WebAssembly). Packages are installed with micropip (Pyodide-built packages from the Pyodide CDN, pure-Python wheels from PyPI). A printed line starting with data:image/png;base64, is shown as an image.",
+ "numpy": {
+  "packages": [
+   "numpy"
+  ],
+  "code": "import numpy as np\nrng = np.random.default_rng(0)\nA = rng.normal(size=(4, 4))\nprint('A =\\n', A.round(2))\nw, v = np.linalg.eig(A @ A.T)\nprint('eigenvalues of A·Aᵀ:', np.sort(w.real).round(3))\nx = np.linspace(0, 2*np.pi, 9)\nprint('sin on a grid:', np.sin(x).round(3))\nprint('solve Ax=b:', np.linalg.solve(A, np.ones(4)).round(3))"
+ },
+ "pandas": {
+  "packages": [
+   "pandas"
+  ],
+  "code": "import pandas as pd, io\ncsv = '''city,month,sales\\nTaipei,1,120\\nTaipei,2,135\\nTainan,1,80\\nTainan,2,95\\nTaichung,1,100\\nTaichung,2,90'''\ndf = pd.read_csv(io.StringIO(csv))\nprint(df)\nprint('\\nTotal by city:')\nprint(df.groupby('city')['sales'].sum().sort_values(ascending=False))\nprint('\\nPivot:')\nprint(df.pivot(index='city', columns='month', values='sales'))"
+ },
+ "scipy": {
+  "packages": [
+   "scipy"
+  ],
+  "code": "from scipy import optimize, integrate, stats\nimport math\nr = optimize.minimize_scalar(lambda x: (x - 2) ** 2 + math.sin(5 * x))\nprint('minimum near x =', round(r.x, 4))\nval, err = integrate.quad(lambda t: math.exp(-t * t), -math.inf, math.inf)\nprint('∫ e^(-t²) dt =', round(val, 6), '≈ √π =', round(math.sqrt(math.pi), 6))\nprint('t-test p-value:', round(stats.ttest_ind([5.1, 4.9, 5.3, 5.0], [5.6, 5.8, 5.5, 5.9]).pvalue, 5))"
+ },
+ "matplotlib": {
+  "packages": [
+   "matplotlib"
+  ],
+  "code": "import matplotlib\nmatplotlib.use('agg')\nimport matplotlib.pyplot as plt, io, base64, math\nxs = [i / 20 for i in range(0, 126)]\nplt.figure(figsize=(6, 3))\nplt.plot(xs, [math.sin(x) for x in xs], label='sin')\nplt.plot(xs, [math.cos(x) for x in xs], label='cos')\nplt.legend(); plt.title('matplotlib in your browser'); plt.tight_layout()\nbuf = io.BytesIO(); plt.savefig(buf, format='png', dpi=110)\nprint('data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode())"
+ },
+ "seaborn": {
+  "packages": [
+   "seaborn"
+  ],
+  "code": "import matplotlib\nmatplotlib.use('agg')\nimport seaborn as sns, matplotlib.pyplot as plt, numpy as np, pandas as pd, io, base64\nrng = np.random.default_rng(1)\ndf = pd.DataFrame({'group': np.repeat(['A', 'B', 'C'], 60), 'value': np.concatenate([rng.normal(m, 1, 60) for m in (0, 1.5, 3)])})\nplt.figure(figsize=(6, 3)); sns.violinplot(data=df, x='group', y='value'); plt.tight_layout()\nbuf = io.BytesIO(); plt.savefig(buf, format='png', dpi=110)\nprint('data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode())"
+ },
+ "scikit-learn": {
+  "packages": [
+   "scikit-learn"
+  ],
+  "code": "from sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.metrics import accuracy_score\nX, y = load_iris(return_X_y=True)\nXtr, Xte, ytr, yte = train_test_split(X, y, test_size=0.3, random_state=0)\nclf = RandomForestClassifier(n_estimators=100, random_state=0).fit(Xtr, ytr)\nprint('iris accuracy:', round(accuracy_score(yte, clf.predict(Xte)), 3))\nprint('feature importances:', clf.feature_importances_.round(3))"
+ },
+ "statsmodels": {
+  "packages": [
+   "statsmodels"
+  ],
+  "code": "import numpy as np, statsmodels.api as sm\nrng = np.random.default_rng(0)\nx = rng.uniform(0, 10, 80)\ny = 3.0 + 2.0 * x + rng.normal(0, 1.5, 80)\nmodel = sm.OLS(y, sm.add_constant(x)).fit()\nprint(model.summary().tables[1])\nprint('R² =', round(model.rsquared, 3))"
+ },
+ "xgboost": {
+  "packages": [
+   "xgboost",
+   "scikit-learn"
+  ],
+  "code": "import xgboost as xgb\nfrom sklearn.datasets import load_breast_cancer\nfrom sklearn.model_selection import train_test_split\nX, y = load_breast_cancer(return_X_y=True)\nXtr, Xte, ytr, yte = train_test_split(X, y, random_state=0)\nm = xgb.XGBClassifier(n_estimators=60, max_depth=3).fit(Xtr, ytr)\nprint('XGBoost accuracy:', round((m.predict(Xte) == yte).mean(), 3))"
+ },
+ "lightgbm": {
+  "packages": [
+   "lightgbm",
+   "scikit-learn"
+  ],
+  "code": "import lightgbm as lgb\nfrom sklearn.datasets import load_breast_cancer\nfrom sklearn.model_selection import train_test_split\nX, y = load_breast_cancer(return_X_y=True)\nXtr, Xte, ytr, yte = train_test_split(X, y, random_state=0)\nm = lgb.LGBMClassifier(n_estimators=80, verbose=-1).fit(Xtr, ytr)\nprint('LightGBM accuracy:', round((m.predict(Xte) == yte).mean(), 3))"
+ },
+ "nltk": {
+  "packages": [
+   "nltk"
+  ],
+  "code": "from nltk.stem import PorterStemmer\nfrom nltk.util import ngrams\nfrom collections import Counter\ntext = 'open source tools let learners learn by running real software and running it again'\nwords = text.split()\nps = PorterStemmer()\nprint('stems:', [ps.stem(w) for w in words])\nprint('bigrams:', list(ngrams(words, 2))[:5])\nprint('most common stems:', Counter(ps.stem(w) for w in words).most_common(3))"
+ },
+ "jinja": {
+  "packages": [
+   "jinja2"
+  ],
+  "code": "from jinja2 import Template\nt = Template('''<h1>{{ title }}</h1>\n<ul>{% for app in apps %}<li>{{ app.name }} — ★{{ app.stars }}</li>{% endfor %}</ul>''')\nprint(t.render(title='My favourite apps', apps=[{'name': 'Jellyfin', 'stars': '40k'}, {'name': 'Immich', 'stars': '60k'}]))"
+ },
+ "sqlalchemy": {
+  "packages": [
+   "sqlalchemy"
+  ],
+  "code": "from sqlalchemy import create_engine, Column, Integer, String, select\nfrom sqlalchemy.orm import declarative_base, Session\nBase = declarative_base()\nclass App(Base):\n    __tablename__ = 'apps'\n    id = Column(Integer, primary_key=True); name = Column(String); stars = Column(Integer)\nengine = create_engine('sqlite://')\nBase.metadata.create_all(engine)\nwith Session(engine) as s:\n    s.add_all([App(name='Ollama', stars=160000), App(name='n8n', stars=150000), App(name='Immich', stars=60000)])\n    s.commit()\n    for a in s.scalars(select(App).where(App.stars > 100000).order_by(App.stars.desc())):\n        print(a.name, a.stars)"
+ },
+ "marshmallow": {
+  "packages": [
+   "marshmallow"
+  ],
+  "code": "from marshmallow import Schema, fields, ValidationError\nclass AppSchema(Schema):\n    name = fields.Str(required=True)\n    stars = fields.Int(required=True)\n    homepage = fields.Url()\ns = AppSchema()\nprint(s.load({'name': 'Gitea', 'stars': '45000', 'homepage': 'https://about.gitea.com'}))\ntry:\n    s.load({'name': 'x', 'stars': 'many'})\nexcept ValidationError as e:\n    print('errors:', e.messages)"
+ },
+ "pydantic": {
+  "packages": [
+   "pydantic"
+  ],
+  "code": "from pydantic import BaseModel, ValidationError, HttpUrl\nclass App(BaseModel):\n    name: str\n    stars: int\n    repo: HttpUrl\nprint(App(name='Gitea', stars='45000', repo='https://github.com/go-gitea/gitea'))\ntry:\n    App(name='x', stars='lots', repo='not-a-url')\nexcept ValidationError as e:\n    print(e.error_count(), 'validation errors')\n    print(e.errors()[0]['msg'])"
+ },
+ "jsonschema": {
+  "packages": [
+   "jsonschema"
+  ],
+  "code": "import jsonschema\nschema = {'type': 'object', 'required': ['name', 'stars'], 'properties': {'name': {'type': 'string'}, 'stars': {'type': 'integer', 'minimum': 0}}}\nfor doc in ({'name': 'Gitea', 'stars': 45000}, {'name': 'x', 'stars': -3}):\n    try:\n        jsonschema.validate(doc, schema); print(doc, '→ valid')\n    except jsonschema.ValidationError as e:\n        print(doc, '→', e.message)"
+ },
+ "geopy": {
+  "packages": [
+   "geopy"
+  ],
+  "code": "from geopy.distance import geodesic, great_circle\ntaipei, tokyo, paris = (25.0330, 121.5654), (35.6762, 139.6503), (48.8566, 2.3522)\nprint('Taipei → Tokyo (geodesic): %.1f km' % geodesic(taipei, tokyo).km)\nprint('Taipei → Paris (geodesic): %.1f km' % geodesic(taipei, paris).km)\nprint('Taipei → Paris (great circle): %.1f km' % great_circle(taipei, paris).km)"
+ },
+ "rdkit": {
+  "packages": [
+   "rdkit"
+  ],
+  "code": "from rdkit import Chem\nfrom rdkit.Chem import Descriptors, rdMolDescriptors\nfor name, smi in [('caffeine', 'CN1C=NC2=C1C(=O)N(C(=O)N2C)C'), ('aspirin', 'CC(=O)OC1=CC=CC=C1C(=O)O')]:\n    m = Chem.MolFromSmiles(smi)\n    print(name, rdMolDescriptors.CalcMolFormula(m), 'MW=%.2f' % Descriptors.MolWt(m), 'logP=%.2f' % Descriptors.MolLogP(m), 'H-bond donors', rdMolDescriptors.CalcNumHBD(m))"
+ },
+ "biopython": {
+  "packages": [
+   "biopython"
+  ],
+  "code": "from Bio.Seq import Seq\ndna = Seq('ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG')\nprint('DNA       :', dna)\nprint('complement:', dna.complement())\nprint('RNA       :', dna.transcribe())\nprint('protein   :', dna.translate(to_stop=True))\nprint('GC content: %.1f%%' % (100 * (dna.count('G') + dna.count('C')) / len(dna)))"
+ },
+ "pint": {
+  "packages": [
+   "pint"
+  ],
+  "code": "import pint\nu = pint.UnitRegistry()\nspeed = (100 * u.kilometer / u.hour).to(u.meter / u.second)\nprint('100 km/h =', round(speed, 3))\nenergy = (2 * u.kilowatt * 3 * u.hour).to(u.megajoule)\nprint('2 kW for 3 h =', round(energy, 2))\nprint('1 inch =', (1 * u.inch).to(u.centimeter))"
+ },
+ "astropy": {
+  "packages": [
+   "astropy"
+  ],
+  "code": "from astropy import units as u\nfrom astropy.coordinates import SkyCoord\nfrom astropy.time import Time\nsirius = SkyCoord(ra=101.287 * u.deg, dec=-16.716 * u.deg)\nvega = SkyCoord(ra=279.235 * u.deg, dec=38.784 * u.deg)\nprint('Sirius in galactic coords:', sirius.galactic)\nprint('angular distance Sirius–Vega: %.2f deg' % sirius.separation(vega).deg)\nprint('now (UTC) as Julian date:', round(Time.now().jd, 5))\nprint('1 parsec =', (1 * u.pc).to(u.lyr))"
+ },
+ "simpy": {
+  "packages": [
+   "simpy"
+  ],
+  "code": "import simpy, random\nrandom.seed(3)\nwaits = []\ndef customer(env, name, counter):\n    arrive = env.now\n    with counter.request() as req:\n        yield req\n        waits.append(env.now - arrive)\n        yield env.timeout(random.expovariate(1 / 4))\ndef source(env, counter):\n    for i in range(30):\n        env.process(customer(env, i, counter))\n        yield env.timeout(random.expovariate(1 / 3))\nfor servers in (1, 2):\n    waits.clear(); env = simpy.Environment(); counter = simpy.Resource(env, capacity=servers)\n    env.process(source(env, counter)); env.run()\n    print('%d counter(s): mean wait %.2f min' % (servers, sum(waits) / len(waits)))"
+ },
+ "shapely": {
+  "packages": [
+   "shapely"
+  ],
+  "code": "from shapely.geometry import Point, Polygon\npark = Polygon([(0, 0), (6, 0), (6, 4), (0, 4)])\nlake = Point(4, 2).buffer(1.5)\nprint('park area:', park.area)\nprint('lake area: %.2f' % lake.area)\nprint('lake inside park: %.2f' % park.intersection(lake).area)\nprint('park without lake: %.2f' % park.difference(lake).area)\nprint('is (1,1) in the lake?', lake.contains(Point(1, 1)))"
+ },
+ "sortedcontainers": {
+  "packages": [
+   "sortedcontainers"
+  ],
+  "code": "from sortedcontainers import SortedList, SortedDict\nscores = SortedList([72, 95, 88, 61, 79])\nscores.add(90)\nprint('sorted:', list(scores))\nprint('scores between 75 and 92:', list(scores.irange(75, 92)))\nprint('rank of 88:', scores.index(88))\nd = SortedDict({'zeta': 1, 'alpha': 2, 'mu': 3})\nprint('keys stay sorted:', list(d.keys()))"
+ },
+ "faker": {
+  "packages": [
+   "faker"
+  ],
+  "code": "from faker import Faker\nfor loc in ('zh_TW', 'en_US', 'ja_JP'):\n    f = Faker(loc); Faker.seed(1)\n    print(loc, '|', f.name(), '|', f.city(), '|', f.email())"
+ },
+ "click": {
+  "packages": [
+   "click"
+  ],
+  "code": "import click\nfrom click.testing import CliRunner\n@click.command()\n@click.option('--count', default=2, help='How many greetings')\n@click.argument('name')\ndef hello(count, name):\n    for _ in range(count):\n        click.echo(f'Hello, {name}!')\nr = CliRunner()\nprint(r.invoke(hello, ['--count', '3', 'apprentice']).output)\nprint(r.invoke(hello, ['--help']).output)"
+ },
+ "rich": {
+  "packages": [
+   "rich"
+  ],
+  "code": "from rich.console import Console\nfrom rich.table import Table\nc = Console(record=True, width=72, color_system=None)\nt = Table(title='Self-hosted favourites')\nfor col in ('App', 'Category', 'Stars'): t.add_column(col)\nt.add_row('Immich', 'Photos', '60k'); t.add_row('Jellyfin', 'Media', '40k'); t.add_row('Vaultwarden', 'Passwords', '45k')\nc.print(t)\nprint(c.export_text())"
+ },
+ "pygments": {
+  "packages": [
+   "pygments"
+  ],
+  "code": "from pygments import highlight, lex\nfrom pygments.lexers import PythonLexer\nfrom pygments.formatters import HtmlFormatter\ncode = 'def square(x):\\n    return x * x\\n'\nprint([(str(tok).split('.')[-1], val) for tok, val in lex(code, PythonLexer()) if val.strip()][:8])\nprint(highlight(code, PythonLexer(), HtmlFormatter(noclasses=True))[:300])"
+ },
+ "pyparsing": {
+  "packages": [
+   "pyparsing"
+  ],
+  "code": "import pyparsing as pp\nnumber = pp.pyparsing_common.number\nexpr = pp.infix_notation(number, [(pp.one_of('* /'), 2, pp.OpAssoc.LEFT), (pp.one_of('+ -'), 2, pp.OpAssoc.LEFT)])\nfor s in ['1 + 2 * 3', '(1 + 2) * 3', '10 / 4 - 1']:\n    print(s, '→', expr.parse_string(s).as_list())"
+ },
+ "lxml": {
+  "packages": [
+   "lxml"
+  ],
+  "code": "from lxml import etree\nxml = b'<apps><app stars=\"160000\"><name>Ollama</name></app><app stars=\"60000\"><name>Immich</name></app></apps>'\nroot = etree.fromstring(xml)\nfor a in root.xpath('//app[@stars > 100000]'):\n    print('popular:', a.findtext('name'), a.get('stars'))\nprint(etree.tostring(root, pretty_print=True).decode())"
+ },
+ "beautifulsoup4": {
+  "packages": [
+   "beautifulsoup4"
+  ],
+  "code": "from bs4 import BeautifulSoup\nhtml = '<html><body><h1>Open source</h1><ul><li><a href=\"https://jellyfin.org\">Jellyfin</a></li><li><a href=\"https://immich.app\">Immich</a></li></ul></body></html>'\nsoup = BeautifulSoup(html, 'html.parser')\nprint('title:', soup.h1.text)\nfor a in soup.select('ul a'):\n    print(a.text, '→', a['href'])"
+ },
+ "pyyaml": {
+  "packages": [
+   "pyyaml"
+  ],
+  "code": "import yaml\ndoc = '''\nservices:\n  jellyfin:\n    image: jellyfin/jellyfin\n    ports: [\"8096:8096\"]\n  immich:\n    image: ghcr.io/immich-app/immich-server\n'''\ndata = yaml.safe_load(doc)\nprint(data)\nprint(yaml.safe_dump({'apps': sorted(data['services'])}, allow_unicode=True))"
+ },
+ "pillow": {
+  "packages": [
+   "pillow"
+  ],
+  "code": "from PIL import Image, ImageDraw, ImageFilter\nimport io, base64\nimg = Image.new('RGB', (320, 160), (21, 60, 53))\nd = ImageDraw.Draw(img)\nfor i in range(8):\n    d.ellipse((20 + i * 34, 40, 60 + i * 34, 120), outline=(221, 238, 170), width=3)\nimg = img.filter(ImageFilter.SMOOTH)\nbuf = io.BytesIO(); img.save(buf, 'PNG')\nprint('size', img.size, 'mode', img.mode)\nprint('data:image/png;base64,' + base64.b64encode(buf.getvalue()).decode())"
+ },
+ "scikit-image": {
+  "packages": [
+   "scikit-image"
+  ],
+  "code": "import numpy as np\nfrom skimage import data, filters, measure\nimg = data.coins()\nedges = filters.sobel(img)\nmask = img > filters.threshold_otsu(img)\nlabels = measure.label(mask)\nprint('image', img.shape, 'Otsu threshold', filters.threshold_otsu(img))\nprint('connected regions:', labels.max(), '· mean edge strength %.4f' % edges.mean())"
+ },
+ "attrs": {
+  "packages": [
+   "attrs"
+  ],
+  "code": "import attrs\n@attrs.define(order=True)\nclass App:\n    stars: int\n    name: str = attrs.field(order=False)\napps = [App(160000, 'Ollama'), App(60000, 'Immich'), App(150000, 'n8n')]\nprint(sorted(apps, reverse=True))\nprint(attrs.asdict(apps[0]))"
+ },
+ "more-itertools": {
+  "packages": [
+   "more-itertools"
+  ],
+  "code": "import more_itertools as mi\nprint('chunked:', list(mi.chunked(range(10), 3)))\nprint('windowed:', list(mi.windowed('abcde', 3)))\nprint('distinct permutations of aab:', list(mi.distinct_permutations('aab')))\nprint('partitions of {1,2,3}:', len(list(mi.set_partitions([1, 2, 3]))))"
+ },
+ "toolz": {
+  "packages": [
+   "toolz"
+  ],
+  "code": "from toolz import groupby, pipe, frequencies, sliding_window\nfrom toolz.curried import map, filter\nwords = 'open source apps make learning by doing possible for everyone'.split()\nprint(groupby(len, words))\nprint(sorted(frequencies(''.join(words)).items(), key=lambda kv: -kv[1])[:5])\nprint(pipe(range(10), filter(lambda x: x % 2), map(lambda x: x * x), list))\nprint(list(sliding_window(2, [1, 2, 3, 4])))"
+ },
+ "python-dateutil": {
+  "packages": [
+   "python-dateutil"
+  ],
+  "code": "from dateutil import parser, rrule, relativedelta\nfrom datetime import datetime\nd = parser.parse('2026-10-18 09:30 +0800')\nprint('parsed:', d, '| weekday', d.strftime('%A'))\nprint('in 1 month and 10 days:', d + relativedelta.relativedelta(months=1, days=10))\nfor x in rrule.rrule(rrule.MONTHLY, count=4, byweekday=rrule.FR(-1), dtstart=datetime(2026, 11, 1)):\n    print('last Friday:', x.date())"
+ },
+ "sympy": {
+  "packages": [
+   "sympy"
+  ],
+  "code": "import sympy as sp\nx = sp.symbols('x')\nprint(sp.factor(x**4 - 1))\nprint(sp.integrate(sp.sin(x)**2, (x, 0, sp.pi)))\nprint(sp.solve(x**2 - 5*x + 6, x))\nprint(sp.isprime(2**61 - 1), sp.factorint(2**32 + 1))"
+ },
+ "networkx": {
+  "packages": [
+   "networkx"
+  ],
+  "code": "import networkx as nx\nG = nx.petersen_graph()\nprint('Petersen graph:', G.number_of_nodes(), 'nodes', G.number_of_edges(), 'edges')\nprint('colors used by greedy coloring:', max(nx.greedy_color(G).values()) + 1)\nprint('shortest cycle length:', min(len(c) for c in nx.minimum_cycle_basis(G)))\nprint('diameter:', nx.diameter(G))"
+ }
+}

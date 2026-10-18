@@ -1,0 +1,4866 @@
+[
+{
+"cat": "agent-framework",
+"sub": "Autonomous agents",
+"count": 42,
+"examples": [
+{
+"name": "AgentGPT",
+"en": "Browser-based no-code version of AutoGPT"
+},
+{
+"name": "AgentPilot",
+"en": "Build, manage, and chat with agents in desktop app"
+},
+{
+"name": "AIlice",
+"en": "Create agents-calling tree to execute your tasks"
+},
+{
+"name": "AutoGPT",
+"en": "Experimental attempt to make GPT4 fully autonomous"
+},
+{
+"name": "Autonomous HR Chatbot",
+"en": "Agent that answers HR-related queries using tools"
+}
+]
+},
+{
+"cat": "agent-framework",
+"sub": "Build-your-own agents",
+"count": 2,
+"examples": [
+{
+"name": "Langroid",
+"en": "Multi-agent framework for building LLM apps"
+},
+{
+"name": "MemFree",
+"en": "Open Source Hybrid AI Search Engine"
+}
+]
+},
+{
+"cat": "agent-framework",
+"sub": "LLM app templates",
+"count": 111,
+"examples": [
+{
+"name": "The Magician IA Reader: AI-Powered NLP & Tarot Insights ✨",
+"en": "Welcome to The Magician IA Reader! This project presents a unique application combining the power of Artificial Intelligence with the mystiq"
+},
+{
+"name": "Excaliflow",
+"en": "Hand-drawn diagrams with live animated flows. Sketch out AI agents, RAG pipelines, or system architectures just like in Excalidraw, and watc"
+},
+{
+"name": "GPT-OSS Advanced Critique & Improvement Loop",
+"en": "A Streamlit app demonstrating the \"Automatic Critique + Improvement Loop\" pattern using GPT-OSS via Groq."
+},
+{
+"name": "LLM Optimization Tools",
+"en": "A collection of tools and techniques to optimize your LLM applications - reduce costs, improve performance, and maximize efficiency."
+},
+{
+"name": "Multimodal Video Moment Finder",
+"en": "Find any moment in a video using images or text. Drop a screenshot to find where it appears, or describe a scene in words. Pure visual match"
+}
+]
+},
+{
+"cat": "agent-framework",
+"sub": "Multi-agent frameworks",
+"count": 18,
+"examples": [
+{
+"name": "Adala",
+"en": "Adala: Autonomous Data (Labeling) Agent framework"
+},
+{
+"name": "Agent4Rec",
+"en": "Recommender system simulator with 1,000 agents"
+},
+{
+"name": "AgentForge",
+"en": "LLM-agnostic platform for agent building & testing"
+},
+{
+"name": "Agents",
+"en": "Library/framework for building language agents"
+},
+{
+"name": "AgentVerse",
+"en": "Platform for task-solving & simulation agents"
+}
+]
+},
+{
+"cat": "agent-framework",
+"sub": "Python AI & agent libraries",
+"count": 33,
+"examples": [
+{
+"name": "django-ai-plugins",
+"en": "Django backend agent skills for Django, DRF, Celery, and Django-specific code review."
+},
+{
+"name": "sentry-skills",
+"en": "Agent skills the Sentry team uses for code review, pull requests, and Django reviews."
+},
+{
+"name": "trailofbits-skills",
+"en": "Security skills for vulnerability detection, auditing, and testing."
+},
+{
+"name": "wshobson-agents",
+"en": "Plugins, agents, and skills for AI coding tools, including Python skills for testing, async, packaging, and uv."
+},
+{
+"name": "langchain",
+"en": "A framework for building agents and LLM-powered applications."
+}
+]
+},
+{
+"cat": "ai-chat",
+"sub": "Deep learning frameworks",
+"count": 7,
+"examples": [
+{
+"name": "pytorch",
+"en": "Tensors and Dynamic neural networks in Python with strong GPU acceleration."
+},
+{
+"name": "pytorch-lightning",
+"en": "Deep learning framework to train, deploy, and ship AI products Lightning fast."
+},
+{
+"name": "jax",
+"en": "A library for high-performance numerical computing with automatic differentiation and JIT compilation."
+},
+{
+"name": "keras",
+"en": "A high-level deep learning library with support for JAX, TensorFlow, and PyTorch backends."
+},
+{
+"name": "tensorflow",
+"en": "An end-to-end machine learning platform from Google."
+}
+]
+},
+{
+"cat": "ai-chat",
+"sub": "NLP libraries",
+"count": 8,
+"examples": [
+{
+"name": "nltk",
+"en": "A leading platform for building Python programs to work with human language data."
+},
+{
+"name": "spacy",
+"en": "A library for industrial-strength natural language processing in Python and Cython."
+},
+{
+"name": "gensim",
+"en": "Topic Modeling for Humans."
+},
+{
+"name": "stanza",
+"en": "The Stanford NLP Group's official Python library, supporting 60+ languages."
+},
+{
+"name": "jieba",
+"en": "The most popular Chinese text segmentation library."
+}
+]
+},
+{
+"cat": "ai-chat",
+"sub": "Terminal LLM clients",
+"count": 3,
+"examples": [
+{
+"name": "aye-chat",
+"en": "Workspace for editing, running commands, and chatting with your codebase."
+},
+{
+"name": "cmd-ai",
+"en": "Turns natural language into executable shell commands."
+},
+{
+"name": "lilbee",
+"en": "Use local models to talk to your files, code, and more."
+}
+]
+},
+{
+"cat": "automation",
+"sub": "Automation",
+"count": 29,
+"examples": [
+{
+"name": "Huginn",
+"en": "Build agents that monitor and act on your behalf."
+},
+{
+"name": "Apache Airflow",
+"en": "Platform to programmatically author, schedule, and monitor workflows."
+},
+{
+"name": "changedetection.io",
+"en": "Stay up-to-date with web-site content changes."
+},
+{
+"name": "Kestra",
+"en": "Event-driven, language-agnostic platform to create, schedule, and monitor workflows. In code. Coordinate data pipelines and tasks such as ET"
+},
+{
+"name": "Activepieces",
+"en": "No-code business automation tool like Zapier or Tray. For example, you can send a Slack notification for each new Trello card."
+}
+]
+},
+{
+"cat": "automation",
+"sub": "Automation (Android)",
+"count": 5,
+"examples": [
+{
+"name": "Automation",
+"en": "Open-source Android app — Automation (available on F-Droid)"
+},
+{
+"name": "Dicio",
+"en": "Open-source Android app — Automation (available on F-Droid)"
+},
+{
+"name": "Home Assistant",
+"en": "Open-source Android app — Automation (available on F-Droid)"
+},
+{
+"name": "OpenTasker",
+"en": "Open-source Android app — Automation"
+},
+{
+"name": "Smart AutoClicker",
+"en": "Open-source Android app — Automation (available on F-Droid)"
+}
+]
+},
+{
+"cat": "automation",
+"sub": "Web scraping",
+"count": 6,
+"examples": [
+{
+"name": "scrapy",
+"en": "A fast high-level web crawling and scraping framework."
+},
+{
+"name": "crawl4ai",
+"en": "An open-source, LLM-friendly web crawler that provides lightning-fast, structured data extraction specifically designed for AI agents."
+},
+{
+"name": "scrapling",
+"en": "An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders."
+},
+{
+"name": "markdownify",
+"en": "Convert HTML to Markdown, with customizable tag handling."
+},
+{
+"name": "feedparser",
+"en": "Universal feed parser."
+}
+]
+},
+{
+"cat": "cad-3d",
+"sub": "3D modeling & animation",
+"count": 1,
+"examples": [
+{
+"name": "Blender",
+"en": "Free 3D creation suite: modeling, sculpting, animation, simulation, rendering and video editing."
+}
+]
+},
+{
+"cat": "cad-3d",
+"sub": "Electronics design (EDA)",
+"count": 1,
+"examples": [
+{
+"name": "KiCad",
+"en": "Cross-platform electronics design automation suite: schematics, PCB layout, 3D viewer."
+}
+]
+},
+{
+"cat": "cad-3d",
+"sub": "Manufacturing & 3D printing",
+"count": 6,
+"examples": [
+{
+"name": "Octoprint",
+"en": "Snappy web interface for controlling consumer 3D printers."
+},
+{
+"name": "CNCjs",
+"en": "Web interface for CNC milling controllers running Grbl, Smoothieware, or TinyG."
+},
+{
+"name": "LinuxCNC",
+"en": "Linux based CNC machine controller. It can drive milling machines, lathes, 3D printers, laser cutters, plasma cutters, robot arms, hexapods,"
+},
+{
+"name": "Mainsail",
+"en": "Modern and responsive user interface for the Klipper 3D printer firmware. Control and monitor your printer from everywhere, from any device."
+},
+{
+"name": "Manyfold",
+"en": "Digital asset manager for 3d print files; STL, OBJ, 3MF and more."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Books",
+"count": 5,
+"examples": [
+{
+"name": "epr",
+"en": "epy](https://github.com/wustho/epy) - EPUB reader."
+},
+{
+"name": "Bible.Js CLI",
+"en": "Bible."
+},
+{
+"name": "SpeedRead",
+"en": "Spritz-alike speedreader."
+},
+{
+"name": "medium-cli",
+"en": "Read medium.com stories."
+},
+{
+"name": "hygg",
+"en": "Document reader."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "CLI frameworks",
+"count": 12,
+"examples": [
+{
+"name": "argparse",
+"en": "(Python standard library) Command-line option and argument parsing."
+},
+{
+"name": "click",
+"en": "A package for creating beautiful command line interfaces in a composable way."
+},
+{
+"name": "typer",
+"en": "Modern CLI framework that uses Python type hints. Built on Click."
+},
+{
+"name": "prompt_toolkit",
+"en": "A library for building powerful interactive command lines."
+},
+{
+"name": "cyclopts",
+"en": "Build CLIs from type-hinted functions, with docstring-based help."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Disk usage",
+"count": 7,
+"examples": [
+{
+"name": "diskonaut",
+"en": "Disk space navigator."
+},
+{
+"name": "dua-cli",
+"en": "Disk usage analyzer."
+},
+{
+"name": "duf",
+"en": "A better df alternative."
+},
+{
+"name": "dust",
+"en": "A more intuitive version of du in Rust."
+},
+{
+"name": "dutree",
+"en": "A tool to analyze file system usage written in Rust."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Entertainment",
+"count": 3,
+"examples": [
+{
+"name": "newsboat",
+"en": "An extendable RSS feed reader for text terminals."
+},
+{
+"name": "mal-cli",
+"en": "MyAnimeList client."
+},
+{
+"name": "golazo",
+"en": "Soccer matches."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Files & directories",
+"count": 36,
+"examples": [
+{
+"name": "trash-cli",
+"en": "Move files and directories to the trash."
+},
+{
+"name": "empty-trash-cli",
+"en": "Empty the trash."
+},
+{
+"name": "del-cli",
+"en": "Delete files and folders."
+},
+{
+"name": "cpy-cli",
+"en": "Copies files."
+},
+{
+"name": "rename-cli",
+"en": "Rename files quickly."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Just for fun",
+"count": 21,
+"examples": [
+{
+"name": "gitmoji-cli",
+"en": "Use emoji in commit messages."
+},
+{
+"name": "gitmoji-changelog",
+"en": "Generate gitmoji changelogs."
+},
+{
+"name": "cmatrix",
+"en": "Scrolling 'Matrix'-like screen."
+},
+{
+"name": "pipes.sh",
+"en": "Random pipes that grow across the screen."
+},
+{
+"name": "YuleLog",
+"en": "Christmas Yule Log fireplace."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Music",
+"count": 18,
+"examples": [
+{
+"name": "cmus",
+"en": "Small, fast and powerful console music player."
+},
+{
+"name": "Instant-Music-Downloader",
+"en": "Instant music downloader."
+},
+{
+"name": "itunes-remote",
+"en": "Control iTunes via CLI."
+},
+{
+"name": "pianobar",
+"en": "Pandora client."
+},
+{
+"name": "somafm-cli",
+"en": "Listen to SomaFM in your terminal."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Search",
+"count": 16,
+"examples": [
+{
+"name": "happyfinder",
+"en": "(another) Fuzzy file finder for the command line."
+},
+{
+"name": "find-up-cli",
+"en": "Find a file by walking up parent directories."
+},
+{
+"name": "ripgrep",
+"en": "A line-oriented search tool that recursively searches your current directory for a regex pattern."
+},
+{
+"name": "fzf",
+"en": "A general purpose command-line fuzzy finder, can be used with any list: files/directories, command history, processes, hostnames, bookmarks,"
+},
+{
+"name": "fd",
+"en": "A simple, fast and user-friendly alternative to find."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Shell theming",
+"count": 9,
+"examples": [
+{
+"name": "splash-cli",
+"en": "Beautiful wallpapers from Unsplash."
+},
+{
+"name": "wallpaper-cli",
+"en": "Get or set the desktop wallpaper."
+},
+{
+"name": "themer",
+"en": "Generate personalized themes for your editor, terminal, wallpaper, Slack, and more."
+},
+{
+"name": "JackPaper",
+"en": "Set images from Unsplash as wallpaper."
+},
+{
+"name": "QuickWall",
+"en": "Directly set wallpapers from Unsplash."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Shell utilities",
+"count": 10,
+"examples": [
+{
+"name": "has",
+"en": "Checks for the presence of various commands and their versions on the path."
+},
+{
+"name": "Ultimate Plumber",
+"en": "Write Linux pipes with live previews."
+},
+{
+"name": "fkill-cli",
+"en": "Simple cross-platform process killer."
+},
+{
+"name": "task-spooler",
+"en": "Queue jobs for linear execution."
+},
+{
+"name": "undollar",
+"en": "Strip the '$' preceding copy-pasted terminal commands."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "System interaction",
+"count": 9,
+"examples": [
+{
+"name": "fastfetch",
+"en": "System information tool."
+},
+{
+"name": "battery-level-cli",
+"en": "Get current battery level."
+},
+{
+"name": "brightness-cli",
+"en": "Change screen brightness (windows)."
+},
+{
+"name": "yank",
+"en": "Yank terminal output to clipboard."
+},
+{
+"name": "screensaver",
+"en": "Start the screensaver."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Terminal sharing",
+"count": 3,
+"examples": [
+{
+"name": "gotty",
+"en": "Share your terminal as a web application."
+},
+{
+"name": "warp",
+"en": "Secure and simple terminal sharing."
+},
+{
+"name": "upterm",
+"en": "Instant terminal sharing."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Text processing",
+"count": 2,
+"examples": [
+{
+"name": "figlet",
+"en": "Creates large text out of ASCII characters."
+},
+{
+"name": "stegcloak",
+"en": "Hide secrets with invisible characters in plain text securely."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Utilities",
+"count": 17,
+"examples": [
+{
+"name": "aria2",
+"en": "HTTP, FTP, SFTP, BitTorrent and Metalink download utility."
+},
+{
+"name": "bitly-client",
+"en": "Bitly client."
+},
+{
+"name": "deadlink",
+"en": "Find dead links in files."
+},
+{
+"name": "crawley",
+"en": "Unix-way web crawler."
+},
+{
+"name": "kill-tabs",
+"en": "Kill all Chrome tabs."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Video",
+"count": 10,
+"examples": [
+{
+"name": "youtube-dl",
+"en": "Download videos from YouTube.com and many other video sites."
+},
+{
+"name": "streamlink",
+"en": "Extract streams from various websites to a video player of your choosing."
+},
+{
+"name": "mps-youtube",
+"en": "Youtube player."
+},
+{
+"name": "mpv",
+"en": "Superior video player."
+},
+{
+"name": "editly",
+"en": "Declarative video editing."
+}
+]
+},
+{
+"cat": "cli",
+"sub": "Weather",
+"count": 5,
+"examples": [
+{
+"name": "wttr.in",
+"en": ""
+},
+{
+"name": "wego",
+"en": ""
+},
+{
+"name": "weather-cli",
+"en": ""
+},
+{
+"name": "weathr",
+"en": "ASCII animations."
+},
+{
+"name": "linecast",
+"en": "Weather, tides, sun, moon, and maps."
+}
+]
+},
+{
+"cat": "coding-agent",
+"sub": "Coding agents",
+"count": 44,
+"examples": [
+{
+"name": "Aider",
+"en": "Use command line to edit code in your local repo"
+},
+{
+"name": "Automata",
+"en": "Generate code based on your project context"
+},
+{
+"name": "AutoPR",
+"en": "AI-generated pull requests agent that fixes issues"
+},
+{
+"name": "BabyCommandAGI",
+"en": "Test what happens when you combine CLI and LLM"
+},
+{
+"name": "Blinky",
+"en": "An open-source AI debugging agent for VSCode"
+}
+]
+},
+{
+"cat": "coding-agent",
+"sub": "LLM app templates",
+"count": 9,
+"examples": [
+{
+"name": "Advisor Orchestrator Worker",
+"en": "One model is a bottleneck. A team with one brain, twenty hands, and a board advisor is not."
+},
+{
+"name": "Commit Archaeologist Agent Skill",
+"en": "git blame tells you who last changed a line. Commit Archaeologist reconstructs why the line exists."
+},
+{
+"name": "Dependency Doctor Agent Skill",
+"en": "Dependency Doctor inspects one dependency manifest for surface-level, direct-manifest footguns. It catches unpinned versions, standard-libra"
+},
+{
+"name": "Skill Evals",
+"en": "How this repo checks that its skills actually work — before they ship and on every change after. Layout: one folder per skill, evals//, mirr"
+},
+{
+"name": "First Reader",
+"en": "Most AI slop skills look at the text itself: banned words, sentence length, em dashes. They cannot tell you whether a real person would keep"
+}
+]
+},
+{
+"cat": "coding-agent",
+"sub": "Terminal AI",
+"count": 18,
+"examples": [
+{
+"name": "greywall",
+"en": "Deny-by-default sandbox with filesystem and network isolation."
+},
+{
+"name": "agent-of-empires",
+"en": "Coding agent session manager via tmux and git worktrees."
+},
+{
+"name": "agent-deck",
+"en": "Dashboard for managing multiple AI coding agent sessions."
+},
+{
+"name": "Sugar",
+"en": "Autonomous agent that queues and executes tasks in the background."
+},
+{
+"name": "Shep",
+"en": "Multi-session SDLC control center for AI coding agents."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Chat clients (macOS)",
+"count": 19,
+"examples": [
+{
+"name": "Swiftcord",
+"en": "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU."
+},
+{
+"name": "Beagle IM",
+"en": "Powerful XMPP client with support for file transfer, VoIP and end-to-end encryption."
+},
+{
+"name": "ChitChat",
+"en": "Native Mac app wrapper for WhatsApp Web."
+},
+{
+"name": "Electronic WeChat",
+"en": "Better WeChat on macOS and Linux."
+},
+{
+"name": "Franz",
+"en": "Franz is messaging application for services like WhatsApp, Slack, Messenger and many more."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Community clients",
+"count": 16,
+"examples": [
+{
+"name": "Dhaaga (Lite)",
+"en": "Open-source Android app — Community Clients"
+},
+{
+"name": "Eternity",
+"en": "Open-source Android app — Community Clients (available on F-Droid)"
+},
+{
+"name": "Fedilab",
+"en": "Open-source Android app — Community Clients (available on F-Droid)"
+},
+{
+"name": "Hacki",
+"en": "Open-source Android app — Community Clients (available on F-Droid)"
+},
+{
+"name": "Husky",
+"en": "Open-source Android app — Community Clients (available on F-Droid)"
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Email libraries",
+"count": 3,
+"examples": [
+{
+"name": "aiosmtplib",
+"en": "An asyncio SMTP client."
+},
+{
+"name": "django-anymail",
+"en": "Django email backends and webhooks for transactional email services such as Amazon SES, Brevo, Mailgun, Postmark, and Resend."
+},
+{
+"name": "yagmail",
+"en": "Yet another Gmail/SMTP client."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Email servers (complete)",
+"count": 18,
+"examples": [
+{
+"name": "docker-mailserver",
+"en": "Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, etc.) running inside a container. Only configurati"
+},
+{
+"name": "Postal",
+"en": "Complete and fully featured mail server for use by websites & web servers."
+},
+{
+"name": "Mail-in-a-Box",
+"en": "Turns any Ubuntu server into a fully functional mail server with one command."
+},
+{
+"name": "Stalwart Mail Server",
+"en": "All-in-one mail server with JMAP, IMAP4, and SMTP support and a wide range of modern features."
+},
+{
+"name": "Mailcow",
+"en": "Mail server suite based on Dovecot, Postfix and other open source software, that provides a modern Web UI for administration."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Groupware",
+"count": 13,
+"examples": [
+{
+"name": "Colanode",
+"en": "Collaboration suite with real-time messaging, rich text pages, file management, and dynamic databases - built for offline work (alternative "
+},
+{
+"name": "SOGo",
+"en": "SOGo offers multiple ways to access the calendaring and messaging data. CalDAV, CardDAV, GroupDAV, as well as ActiveSync, including native O"
+},
+{
+"name": "Openmeetings",
+"en": "Video conferencing, instant messaging, whiteboard, collaborative document editing and other groupware tools using API functions of the Red5 "
+},
+{
+"name": "egroupware",
+"en": "Software suite including calendars, address books, notepad, project management tools, client relationship management tools (CRM), knowledge "
+},
+{
+"name": "Group Office",
+"en": "Enterprise CRM and groupware tool. Share projects, calendars, files and e-mail online with co-workers and clients."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "IRC",
+"count": 11,
+"examples": [
+{
+"name": "The Lounge",
+"en": "Self-hosted web IRC client."
+},
+{
+"name": "Weechat",
+"en": "Fast, light and extensible chat client."
+},
+{
+"name": "Ergo",
+"en": "Modern IRCv3 server written in Go, combining the features of an ircd, a services framework, and a bouncer."
+},
+{
+"name": "ZNC",
+"en": "Advanced IRC bouncer."
+},
+{
+"name": "InspIRCd",
+"en": "Modular IRC server written in C++ for Linux, BSD, Windows, and macOS."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Mail clients",
+"count": 14,
+"examples": [
+{
+"name": "Thunderbird for Android",
+"en": "Open-source Android email client (formerly K-9 Mail)."
+},
+{
+"name": "Correo",
+"en": "Menubar/taskbar Gmail App for Windows and macOS."
+},
+{
+"name": "dejalu",
+"en": "Fast and Simple Email Client."
+},
+{
+"name": "Mailspring",
+"en": "💌 A beautiful, fast and maintained fork of @nylas Mail by one of the original authors"
+},
+{
+"name": "Rambox",
+"en": "Cross Platform messaging and emailing app that combines common web applications into one."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Mail delivery agents",
+"count": 3,
+"examples": [
+{
+"name": "Dovecot",
+"en": "IMAP and POP3 server written primarily with security in mind."
+},
+{
+"name": "DavMail",
+"en": "POP/IMAP/SMTP/Caldav/Carddav/LDAP exchange gateway allowing users to use any mail/calendar client with an Exchange server, even from the int"
+},
+{
+"name": "Cyrus IMAP",
+"en": "Email (IMAP/POP3), contacts and calendar server."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Mail transfer agents",
+"count": 9,
+"examples": [
+{
+"name": "Haraka",
+"en": "Fast, highly extensible, and event driven SMTP server."
+},
+{
+"name": "OpenSMTPD",
+"en": "Secure SMTP server implementation from the OpenBSD project."
+},
+{
+"name": "DragonFly",
+"en": "A small MTA for home and office use. Works on Linux and FreeBSD."
+},
+{
+"name": "chasquid",
+"en": "SMTP (email) server with a focus on simplicity, security, and ease of operation."
+},
+{
+"name": "Courier MTA",
+"en": "Fast, scalable, enterprise mail/groupware server providing ESMTP, IMAP, POP3, webmail, mailing list, basic web-based calendaring and schedul"
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Mailing lists & newsletters",
+"count": 11,
+"examples": [
+{
+"name": "Listmonk",
+"en": "High performance, self-hosted newsletter and mailing list manager with a modern dashboard."
+},
+{
+"name": "Mautic",
+"en": "Marketing automation software (email, social and more)."
+},
+{
+"name": "Keila",
+"en": "Reliable and easy-to-use newsletter tool (alternative to Mailchimp and Sendinblue)."
+},
+{
+"name": "phpList",
+"en": "Newsletter and email marketing with advanced management of subscribers, bounces, and plugins."
+},
+{
+"name": "Sympa",
+"en": "Mailing list manager."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Messaging (Android)",
+"count": 28,
+"examples": [
+{
+"name": "ArcaneChat",
+"en": "Open-source Android app — Messaging (available on F-Droid)"
+},
+{
+"name": "blabber.im",
+"en": "Open-source Android app — Messaging (available on F-Droid)"
+},
+{
+"name": "Briar",
+"en": "Open-source Android app — Messaging (available on F-Droid)"
+},
+{
+"name": "Conversations",
+"en": "Open-source Android app — Messaging (available on F-Droid)"
+},
+{
+"name": "another.im",
+"en": "Open-source Android app — Messaging (available on F-Droid)"
+}
+]
+},
+{
+"cat": "communication",
+"sub": "SMS",
+"count": 5,
+"examples": [
+{
+"name": "Clear SMS",
+"en": "Open-source Android app — SMS (available on F-Droid)"
+},
+{
+"name": "Fossify SMS Messenger",
+"en": "Open-source Android app — SMS (available on F-Droid)"
+},
+{
+"name": "Messages",
+"en": "Open-source Android app — SMS (available on F-Droid)"
+},
+{
+"name": "Messages",
+"en": "Open-source Android app — SMS (available on F-Droid)"
+},
+{
+"name": "Quik",
+"en": "Open-source Android app — SMS (available on F-Droid)"
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Secure messaging",
+"count": 1,
+"examples": [
+{
+"name": "Signal Desktop",
+"en": "End-to-end encrypted messenger desktop app."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Social networking",
+"count": 9,
+"examples": [
+{
+"name": "Caprine",
+"en": "Elegant Facebook Messenger desktop app."
+},
+{
+"name": "Goofy",
+"en": "Unofficial Facebook Messenger client."
+},
+{
+"name": "Leviathan",
+"en": "Leviathan is a iOS and macOS client application for the Mastodon social network."
+},
+{
+"name": "Messenger",
+"en": "macOS app wrapping Facebook's Messenger for desktop."
+},
+{
+"name": "Product Hunt",
+"en": "share and discover your favorite new products and applications."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Social networks & forums",
+"count": 40,
+"examples": [
+{
+"name": "Discourse",
+"en": "Advanced forum / community solution based on Ruby and JS."
+},
+{
+"name": "Flarum",
+"en": "Delightfully simple forums. Flarum is the next-generation forum software that makes online discussion fun again."
+},
+{
+"name": "Answer",
+"en": "Knowledge-based community software. You can use it to quickly build your Q&A community for product technical support, customer support, user"
+},
+{
+"name": "NodeBB",
+"en": "Forum software built for the modern web."
+},
+{
+"name": "Lemmy",
+"en": "Link aggregator for the fediverse (alternative to Reddit)."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Team chat & custom messaging",
+"count": 44,
+"examples": [
+{
+"name": "Rocket.Chat",
+"en": "Communications platform that puts data protection first (alternative to Gitter.im and Slack)."
+},
+{
+"name": "Novu",
+"en": "Notification infrastructure for developers."
+},
+{
+"name": "Mattermost",
+"en": "Platform for secure collaboration across the entire software development lifecycle, can be integrated with Gitlab (alternative to Slack)."
+},
+{
+"name": "ntfy",
+"en": "Push notifications to phone or desktop using HTTP PUT/POST, with Android app, CLI and web app, similar to Pushover and Gotify."
+},
+{
+"name": "Zulip",
+"en": "Zulip is a powerful, open source group chat application."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Terminal chat",
+"count": 6,
+"examples": [
+{
+"name": "WeeChat",
+"en": "Fast, light and extensible chat client."
+},
+{
+"name": "irssi",
+"en": "IRC chat client."
+},
+{
+"name": "kirc",
+"en": "Tiny IRC client."
+},
+{
+"name": "concord",
+"en": "Discord client."
+},
+{
+"name": "signal-cli",
+"en": "Signal client."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Video conferencing",
+"count": 10,
+"examples": [
+{
+"name": "BigBlueButton",
+"en": "Supports real-time sharing of audio, video, slides (with whiteboard controls), chat, and the screen. Instructors can engage remote students "
+},
+{
+"name": "Janus",
+"en": "General-purpose, lightweight, minimalist WebRTC Server."
+},
+{
+"name": "MiroTalk P2P",
+"en": "Simple, secure, fast real-time video conferences up to 4k and 60fps, compatible with all browsers and platforms."
+},
+{
+"name": "MiroTalk SFU",
+"en": "Simple, secure, scalable real-time video conferences up to 4k, compatible with all browsers and platforms."
+},
+{
+"name": "Jitsi Video Bridge",
+"en": "WebRTC compatible Selective Forwarding Unit (SFU) that allows for multiuser video communication."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "VoIP / SIP",
+"count": 13,
+"examples": [
+{
+"name": "FreeSWITCH",
+"en": "Scalable open source cross-platform telephony platform."
+},
+{
+"name": "Asterisk",
+"en": "Easy to use but advanced IP PBX system, VoIP gateway and conference server."
+},
+{
+"name": "Kamailio",
+"en": "Modular SIP server (registrar/proxy/router/etc)."
+},
+{
+"name": "SIPCAPTURE Homer",
+"en": "Troubleshooting and monitoring VoIP calls."
+},
+{
+"name": "Routr",
+"en": "Lightweight SIP proxy, location server, and registrar for a reliable and scalable SIP infrastructure."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "Webmail clients",
+"count": 4,
+"examples": [
+{
+"name": "Roundcube",
+"en": "Browser-based IMAP client with an application-like user interface."
+},
+{
+"name": "Cypht",
+"en": "Feed reader for your email accounts."
+},
+{
+"name": "SnappyMail",
+"en": "Simple, modern, lightweight & fast web-based email client (fork of RainLoop)."
+},
+{
+"name": "SquirrelMail",
+"en": "Another browser-based IMAP client."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "XMPP servers",
+"count": 6,
+"examples": [
+{
+"name": "ejabberd",
+"en": "XMPP instant messaging server."
+},
+{
+"name": "Openfire",
+"en": "Real time collaboration (RTC) server."
+},
+{
+"name": "MongooseIM",
+"en": "Mobile messaging platform with a focus on performance and scalability."
+},
+{
+"name": "Snikket",
+"en": "All-in-one Dockerized easy XMPP solution, including web admin and clients."
+},
+{
+"name": "Tigase",
+"en": "XMPP server implementation in Java."
+}
+]
+},
+{
+"cat": "communication",
+"sub": "XMPP web clients",
+"count": 3,
+"examples": [
+{
+"name": "Converse.js",
+"en": "XMPP chat client in your browser."
+},
+{
+"name": "Libervia",
+"en": "Web frontend from Salut à Toi."
+},
+{
+"name": "Salut à Toi",
+"en": "Multipurpose, multi frontend, libre and decentralized communication tool."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Data analysis (Python)",
+"count": 3,
+"examples": [
+{
+"name": "pandas",
+"en": "A library providing high-performance, easy-to-use data structures and data analysis tools."
+},
+{
+"name": "polars",
+"en": "A fast DataFrame library implemented in Rust with a Python API."
+},
+{
+"name": "ibis-framework",
+"en": "A portable Python dataframe library with a single API for 20+ backends."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Data wrangling",
+"count": 11,
+"examples": [
+{
+"name": "visidata",
+"en": "Spreadsheet multitool for data discovery and arrangement."
+},
+{
+"name": "sc-im",
+"en": "Vim-like spreadsheet calculator."
+},
+{
+"name": "nless",
+"en": "Interactive pager for exploring tabular data."
+},
+{
+"name": "jq",
+"en": "JSON processor."
+},
+{
+"name": "yq",
+"en": "YAML processor."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "ETL & pipelines",
+"count": 6,
+"examples": [
+{
+"name": "awswrangler",
+"en": "Pandas integration with AWS services like Athena, Glue, Redshift, S3, and DynamoDB."
+},
+{
+"name": "dlt",
+"en": "A Python library for building data pipelines with automatic schema inference, incremental loading, and support for multiple sources and dest"
+},
+{
+"name": "yfinance",
+"en": "Easy Pythonic way to download market and financial data from Yahoo Finance."
+},
+{
+"name": "akshare",
+"en": "A financial data interface library, with data provided for academic research only."
+},
+{
+"name": "edgartools",
+"en": "Library for downloading structured data from SEC EDGAR filings and XBRL financial statements."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Machine learning (Python)",
+"count": 16,
+"examples": [
+{
+"name": "scikit-learn",
+"en": "The most popular Python library for Machine Learning with extensive documentation and community support."
+},
+{
+"name": "imbalanced-learn",
+"en": "Resampling techniques for datasets with imbalanced classes, compatible with scikit-learn."
+},
+{
+"name": "pgmpy",
+"en": "A Python library for causal and probabilistic reasoning with graphical models."
+},
+{
+"name": "feature-engine",
+"en": "sklearn compatible API with the widest toolset for feature engineering and selection."
+},
+{
+"name": "xgboost",
+"en": "A scalable, portable, and distributed gradient boosting library."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Maps & GPS",
+"count": 23,
+"examples": [
+{
+"name": "Dawarich",
+"en": "Visualize your location history, track your movements, and analyze your travel patterns with complete privacy and control (alternative to Go"
+},
+{
+"name": "Open Source Routing Machine (OSRM)",
+"en": "High performance routing engine designed to run on OpenStreetMap data and offering an HTTP API, C++ library interface, and Nodejs wrapper."
+},
+{
+"name": "GraphHopper",
+"en": "Fast routing library and server using OpenStreetMap."
+},
+{
+"name": "Nominatim",
+"en": "Server application for geocoding (address -> coordinates) and reverse geocoding (coordinates -> address) on OpenStreetMap data."
+},
+{
+"name": "wanderer",
+"en": "Trail database where you can upload your recorded tracks or create new ones and add various metadata to build an easily searchable catalogue"
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Maps & navigation",
+"count": 15,
+"examples": [
+{
+"name": "OsmAnd",
+"en": "Offline maps and navigation based on OpenStreetMap."
+},
+{
+"name": "Alpi Maps",
+"en": "Open-source Android app — Maps & Navigation"
+},
+{
+"name": "CoMaps",
+"en": "Open-source Android app — Maps & Navigation (available on F-Droid)"
+},
+{
+"name": "Compass",
+"en": "Open-source Android app — Maps & Navigation (available on F-Droid)"
+},
+{
+"name": "Geo Share",
+"en": "Open-source Android app — Maps & Navigation (available on F-Droid)"
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Public transport",
+"count": 3,
+"examples": [
+{
+"name": "Bimba",
+"en": "Open-source Android app — Public Transport (available on F-Droid)"
+},
+{
+"name": "Transito",
+"en": "Open-source Android app — Public Transport (available on F-Droid)"
+},
+{
+"name": "Transportr",
+"en": "Open-source Android app — Public Transport (available on F-Droid)"
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Visualization libraries",
+"count": 11,
+"examples": [
+{
+"name": "matplotlib",
+"en": "A comprehensive library for creating static, animated, and interactive visualizations."
+},
+{
+"name": "plotly",
+"en": "Interactive graphing library for Python."
+},
+{
+"name": "seaborn",
+"en": "Statistical data visualization using Matplotlib."
+},
+{
+"name": "altair",
+"en": "Declarative statistical visualization library for Python."
+},
+{
+"name": "bokeh",
+"en": "Interactive Web Plotting for Python."
+}
+]
+},
+{
+"cat": "data-dashboard",
+"sub": "Web analytics",
+"count": 30,
+"examples": [
+{
+"name": "Superset",
+"en": "Modern data exploration and visualization platform."
+},
+{
+"name": "PostHog",
+"en": "Product analytics, session recording, feature flagging and a/b testing that you can self-host (alternative to Mixpanel, Amplitude, Heap, Hot"
+},
+{
+"name": "Umami",
+"en": "Simple, fast, privacy-focused alternative to Google Analytics."
+},
+{
+"name": "Postiz",
+"en": "Schedule posts, track the performance of your content, and manage all your social media accounts in one place (Alternative to Buffer, Hootsu"
+},
+{
+"name": "Netron",
+"en": "Visualizer for neural network and machine learning models."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Caching",
+"count": 6,
+"examples": [
+{
+"name": "cachetools",
+"en": "Extensible memoizing collections and decorators."
+},
+{
+"name": "diskcache",
+"en": "SQLite and file backed cache backend, compatible with Django."
+},
+{
+"name": "dogpile.cache",
+"en": "A caching API for Redis, Memcached, and other backends, with coordinated value regeneration."
+},
+{
+"name": "hishel",
+"en": "RFC 9111 compliant HTTP caching for clients like httpx and requests and servers like FastAPI, with sync and async support."
+},
+{
+"name": "django-redis",
+"en": "Full-featured Redis cache backend for Django."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Database CLIs",
+"count": 8,
+"examples": [
+{
+"name": "mycli",
+"en": "MySQL client with autocompletion and syntax highlighting."
+},
+{
+"name": "pgcli",
+"en": "Postgres client with autocompletion and syntax highlighting."
+},
+{
+"name": "sqlline",
+"en": "Shell for issuing SQL via JDBC."
+},
+{
+"name": "iredis",
+"en": "Redis client with autocompletion and syntax highlighting."
+},
+{
+"name": "usql",
+"en": "Universal SQL client with autocompletion and syntax highlighting."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Database clients",
+"count": 19,
+"examples": [
+{
+"name": "DBeaver",
+"en": "Universal database tool and SQL client."
+},
+{
+"name": "DB Browser for SQLite",
+"en": "SQLite database management GUI."
+},
+{
+"name": "mongoDB.app",
+"en": "The easiest way to get started with mongoDB on the Mac."
+},
+{
+"name": "Postbird",
+"en": "PostgreSQL GUI client for macOS."
+},
+{
+"name": "Postgres.app",
+"en": "The easiest way to get started with PostgreSQL on the Mac."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Database management",
+"count": 21,
+"examples": [
+{
+"name": "drawDB",
+"en": "Browser-based visual and DBML database diagram editor and SQL generator for MySQL, PostgreSQL, SQLite, MariaDB, MSSQL and Oracle."
+},
+{
+"name": "MindsDB",
+"en": "AI layer for existing databases that allows you to effortlessly develop, train and deploy state-of-the-art machine learning models using sta"
+},
+{
+"name": "Directus",
+"en": "An Instant App & API for your SQL Database. Directus wraps your new or existing SQL database with a realtime GraphQL+REST API for developers"
+},
+{
+"name": "ChartDB",
+"en": "Database diagrams editor that allows you to visualize and design your DB with a single query."
+},
+{
+"name": "Bytebase",
+"en": "Safe database schema change and version control for DevOps teams, supports MySQL, PostgreSQL, TiDB, ClickHouse, and Snowflake."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Embedded databases",
+"count": 6,
+"examples": [
+{
+"name": "duckdb",
+"en": "An in-process SQL OLAP database management system; optimized for analytics and fast queries, similar to SQLite but for analytical workloads."
+},
+{
+"name": "chdb",
+"en": "In-process OLAP SQL engine with the full ClickHouse dialect, zero-copy pandas/Arrow interop, and federation to remote ClickHouse clusters vi"
+},
+{
+"name": "lancedb",
+"en": "A developer-friendly embedded retrieval database for multimodal AI."
+},
+{
+"name": "chromadb",
+"en": "An open-source embedding database for building AI applications with embeddings and semantic search."
+},
+{
+"name": "zvec",
+"en": "A lightweight, in-process vector database that embeds directly into applications."
+}
+]
+},
+{
+"cat": "database",
+"sub": "ORMs & drivers",
+"count": 23,
+"examples": [
+{
+"name": "sqlalchemy",
+"en": "The Python SQL Toolkit and Object Relational Mapper."
+},
+{
+"name": "peewee",
+"en": "A small, expressive ORM."
+},
+{
+"name": "sqlmodel",
+"en": "SQLModel is based on Python type annotations, and powered by Pydantic and SQLAlchemy."
+},
+{
+"name": "pynamodb",
+"en": "A Pythonic interface for Amazon DynamoDB."
+},
+{
+"name": "mongoengine",
+"en": "A Python Object-Document-Mapper for working with MongoDB."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Object storage & file servers",
+"count": 6,
+"examples": [
+{
+"name": "SeaweedFS",
+"en": "SeaweedFS is an open source distributed file system supporting WebDAV, S3 API, FUSE mount, HDFS, etc, optimized for lots of small files, and"
+},
+{
+"name": "Harbor",
+"en": "Cloud native image registry that stores, signs, and scans content."
+},
+{
+"name": "sftpgo Community Edition",
+"en": "Flexible, fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support."
+},
+{
+"name": "ZOT OCI Registry",
+"en": "A production-ready vendor-neutral OCI-native container image registry."
+},
+{
+"name": "Zenko CloudServer",
+"en": "Implementation of the Amazon S3 protocol on the front-end and backend storage capabilities to multiple clouds, including Azure and Google."
+}
+]
+},
+{
+"cat": "database",
+"sub": "Search engines",
+"count": 20,
+"examples": [
+{
+"name": "ElasticSearch",
+"en": "Distributed, RESTful search and analytics engine."
+},
+{
+"name": "MeiliSearch",
+"en": "Ultra relevant, instant and typo-tolerant full-text search API."
+},
+{
+"name": "SearXNG",
+"en": "Internet metasearch engine which aggregates results from various search services and databases (Fork of Searx)."
+},
+{
+"name": "Typesense",
+"en": "Blazing fast, typo-tolerant open source search engine optimized for developer happiness and ease of use."
+},
+{
+"name": "OpenSearch",
+"en": "Distributed and RESTful search engine."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Desktop publishing",
+"count": 1,
+"examples": [
+{
+"name": "Scribus",
+"en": "Desktop publishing application for page layout."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Diagrams",
+"count": 1,
+"examples": [
+{
+"name": "Graphviz",
+"en": "Graph visualization software that draws diagrams from the DOT language."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Digital painting",
+"count": 1,
+"examples": [
+{
+"name": "Krita",
+"en": "Professional free and open-source painting program for illustrators and concept artists."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Graphics (Android)",
+"count": 5,
+"examples": [
+{
+"name": "Fossify Paint",
+"en": "Open-source Android app — Graphics (available on F-Droid)"
+},
+{
+"name": "FreePaint",
+"en": "Open-source Android app — Graphics (available on F-Droid)"
+},
+{
+"name": "Pocket Paint",
+"en": "Open-source Android app — Graphics (available on F-Droid)"
+},
+{
+"name": "PxerStudio",
+"en": "Open-source Android app — Graphics (available on F-Droid)"
+},
+{
+"name": "Tux Paint",
+"en": "Open-source Android app — Graphics (available on F-Droid)"
+}
+]
+},
+{
+"cat": "design",
+"sub": "Graphics (macOS)",
+"count": 16,
+"examples": [
+{
+"name": "Aseprite",
+"en": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)."
+},
+{
+"name": "CaptuocrToy",
+"en": "Tool to capture screenshot and recognize text by online ocr apis."
+},
+{
+"name": "GifCapture",
+"en": "Gif capture app for macOS."
+},
+{
+"name": "Gifcurry",
+"en": "Video to GIF maker with a graphical interface capable of cropping, adding text, seeking, and trimming."
+},
+{
+"name": "Gifski",
+"en": "Convert videos to high-quality GIFs."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Image editing (Android)",
+"count": 9,
+"examples": [
+{
+"name": "Easy Watermark",
+"en": "Open-source Android app — Image Manipulation (available on F-Droid)"
+},
+{
+"name": "Exif Thumbnail Adder",
+"en": "Open-source Android app — Image Manipulation (available on F-Droid)"
+},
+{
+"name": "FFShare",
+"en": "Open-source Android app — Image Manipulation (available on F-Droid)"
+},
+{
+"name": "Image Toolbox",
+"en": "Open-source Android app — Image Manipulation (available on F-Droid)"
+},
+{
+"name": "ImagePipe",
+"en": "Open-source Android app — Image Manipulation (available on F-Droid)"
+}
+]
+},
+{
+"cat": "design",
+"sub": "Image processing libraries",
+"count": 7,
+"examples": [
+{
+"name": "qrcode",
+"en": "A pure Python QR Code generator."
+},
+{
+"name": "python-barcode",
+"en": "Create barcodes in Python with no extra dependencies."
+},
+{
+"name": "pillow",
+"en": "Pillow is the friendly PIL fork."
+},
+{
+"name": "scikit-image",
+"en": "A Python library for (scientific) image processing."
+},
+{
+"name": "rembg",
+"en": "A tool to remove image backgrounds."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Image tools",
+"count": 38,
+"examples": [
+{
+"name": "APNGb",
+"en": "macOS app which assembles and disassembles animated png files."
+},
+{
+"name": "ExifCleaner",
+"en": "Remove image metadata with drag and drop, multi-core batch processing, and dark mode."
+},
+{
+"name": "Crunch",
+"en": "Insane(ly slow but wicked good) PNG image optimization."
+},
+{
+"name": "Freehand",
+"en": "macOS Status Bar App for quick sketch."
+},
+{
+"name": "Gimp",
+"en": "Gimp is GNU Image Manipulation Program."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Raster graphics & photo editing",
+"count": 3,
+"examples": [
+{
+"name": "GIMP",
+"en": "GNU Image Manipulation Program — free raster graphics editor."
+},
+{
+"name": "darktable",
+"en": "Photography workflow application and raw developer."
+},
+{
+"name": "RawTherapee",
+"en": "Powerful cross-platform raw photo processing program."
+}
+]
+},
+{
+"cat": "design",
+"sub": "Vector graphics",
+"count": 1,
+"examples": [
+{
+"name": "Inkscape",
+"en": "Professional vector graphics editor for Windows, macOS and Linux."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Container orchestration",
+"count": 1,
+"examples": [
+{
+"name": "Kubernetes",
+"en": "Production-grade container scheduling and management."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Containers",
+"count": 9,
+"examples": [
+{
+"name": "Moby (Docker Engine)",
+"en": "The open-source container engine behind Docker."
+},
+{
+"name": "Podman",
+"en": "Daemonless tool for managing OCI containers and pods."
+},
+{
+"name": "lstags",
+"en": "Synchronize images across registries."
+},
+{
+"name": "dockly",
+"en": "Interactively manage containers."
+},
+{
+"name": "lazydocker",
+"en": "Simple docker/docker-compose interface."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "DevOps CLIs",
+"count": 34,
+"examples": [
+{
+"name": "htconvert",
+"en": "Convert .htaccess redirects to nginx.conf redirects."
+},
+{
+"name": "SAWS",
+"en": "Supercharged AWS CLI."
+},
+{
+"name": "s3cmd",
+"en": "Fully-Featured S3 client."
+},
+{
+"name": "pm2",
+"en": "Production Process Manager for Node.js."
+},
+{
+"name": "ops",
+"en": "Unikernel compilation and orchestration tool."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Distributed computing",
+"count": 5,
+"examples": [
+{
+"name": "pyspark",
+"en": "Apache Spark](https://spark.apache.org/) Python API."
+},
+{
+"name": "dask",
+"en": "A flexible parallel computing library for analytic computing."
+},
+{
+"name": "ray",
+"en": "A unified framework for scaling AI and Python applications."
+},
+{
+"name": "joblib",
+"en": "Parallel computing and disk-based caching for Python functions."
+},
+{
+"name": "mpi4py",
+"en": "Python bindings for MPI."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Logging",
+"count": 4,
+"examples": [
+{
+"name": "logging",
+"en": "(Python standard library) Logging facility for Python."
+},
+{
+"name": "structlog",
+"en": "Structured logging made easy."
+},
+{
+"name": "loguru",
+"en": "Library which aims to bring enjoyable logging in Python."
+},
+{
+"name": "logfire",
+"en": "The observability platform for Python, from the makers of Pydantic."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Message brokers",
+"count": 4,
+"examples": [
+{
+"name": "confluent-kafka",
+"en": "Confluent's Python client for Apache Kafka, built on librdkafka."
+},
+{
+"name": "pika",
+"en": "Pure-Python RabbitMQ/AMQP 0-9-1 client library."
+},
+{
+"name": "paho-mqtt",
+"en": "The Eclipse Paho MQTT client for Python."
+},
+{
+"name": "faststream",
+"en": "A framework for building asynchronous services over Apache Kafka, RabbitMQ, NATS, MQTT and Redis."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Release tools",
+"count": 6,
+"examples": [
+{
+"name": "release-it",
+"en": "Automate releases for Git repositories and/or npm packages. Changelog generation, GitHub/GitLab releases, etc."
+},
+{
+"name": "clog",
+"en": "A conventional changelog for the rest of us."
+},
+{
+"name": "np",
+"en": "A better npm publish."
+},
+{
+"name": "release",
+"en": "Generate changelogs with a single command."
+},
+{
+"name": "semantic-release",
+"en": "Fully automated version management and package publishing."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Schedulers",
+"count": 5,
+"examples": [
+{
+"name": "apscheduler",
+"en": "A light but powerful in-process task scheduler that lets you schedule functions."
+},
+{
+"name": "schedule",
+"en": "Python job scheduling for humans."
+},
+{
+"name": "temporalio",
+"en": "Temporal SDK for durable, fault-tolerant workflows that survive crashes and retries."
+},
+{
+"name": "dagster",
+"en": "An orchestration platform for the development, production, and observation of data assets."
+},
+{
+"name": "prefect",
+"en": "A modern workflow orchestration framework that makes it easy to build, schedule and monitor robust data pipelines."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Task queues",
+"count": 5,
+"examples": [
+{
+"name": "celery",
+"en": "An asynchronous task queue/job queue based on distributed message passing."
+},
+{
+"name": "rq",
+"en": "Simple job queues for Python."
+},
+{
+"name": "dramatiq",
+"en": "A fast and reliable background task processing library for Python 3."
+},
+{
+"name": "huey",
+"en": "A little task queue with multi-process, multi-thread, or greenlet workers."
+},
+{
+"name": "taskiq",
+"en": "Distributed task queue with native asyncio support and pluggable brokers."
+}
+]
+},
+{
+"cat": "devops",
+"sub": "Web servers",
+"count": 27,
+"examples": [
+{
+"name": "Caddy",
+"en": "Powerful, enterprise-ready, open source web server with automatic HTTPS."
+},
+{
+"name": "Traefik",
+"en": "HTTP reverse proxy and load balancer that makes deploying microservices easy."
+},
+{
+"name": "Nginx Proxy Manager",
+"en": "Docker container for managing Nginx proxy hosts with a simple, powerful interface."
+},
+{
+"name": "NGINX",
+"en": "HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP proxy server."
+},
+{
+"name": "Pangolin",
+"en": "Identity-aware tunneled reverse proxy with dashboard UI, access control, and WireGuard-based tunnels (alternative to Cloudflare Tunnel, Tail"
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "API management",
+"count": 16,
+"examples": [
+{
+"name": "Hoppscotch Community Edition",
+"en": "Fast and beautiful API request builder."
+},
+{
+"name": "Kong",
+"en": "Microservice API Gateway and Platform."
+},
+{
+"name": "Hasura",
+"en": "Fast, instant realtime GraphQL APIs on Postgres with fine grained access control, also trigger webhooks on database events."
+},
+{
+"name": "Composio",
+"en": "Integration platform for AI agents & LLMs with support for 250+ apps and custom tools."
+},
+{
+"name": "Opik",
+"en": "Evaluate, test, and ship LLM applications with a suite of observability tools to calibrate language model outputs across your dev and produc"
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Android tools",
+"count": 1,
+"examples": [
+{
+"name": "Open mtp",
+"en": "Free Advanced Android File Transfer Application for macOS"
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Build & packaging",
+"count": 24,
+"examples": [
+{
+"name": "invoke",
+"en": "A tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks."
+},
+{
+"name": "poethepoet",
+"en": "A task runner that defines tasks in pyproject.toml and works with poetry or uv."
+},
+{
+"name": "scons",
+"en": "A software construction tool."
+},
+{
+"name": "doit",
+"en": "A task runner and build tool."
+},
+{
+"name": "virtualenv",
+"en": "A tool to create isolated Python environments."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "CLI developer tools",
+"count": 18,
+"examples": [
+{
+"name": "legit",
+"en": "Generate Open Source licences as files or file headers."
+},
+{
+"name": "mklicense",
+"en": "Create a custom LICENSE file painlessly with customized info."
+},
+{
+"name": "rebound",
+"en": "Fetch Stack Overflow results on compiler error."
+},
+{
+"name": "foy",
+"en": "Lightweight general purpose task runner/build tool."
+},
+{
+"name": "just",
+"en": "Modern make-like command runner."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Code & text editors",
+"count": 16,
+"examples": [
+{
+"name": "Neovim",
+"en": "Hyperextensible Vim-based text editor."
+},
+{
+"name": "Helix",
+"en": "Post-modern modal text editor."
+},
+{
+"name": "Chime",
+"en": "An editor for macOS"
+},
+{
+"name": "ImHex",
+"en": "A Hex Editor for Reverse Engineers."
+},
+{
+"name": "LiteEdit",
+"en": "Fast, native macOS code editor under 1 MB built with Swift and AppKit, no Electron."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Code quality",
+"count": 16,
+"examples": [
+{
+"name": "import-linter",
+"en": "A linter that enforces architectural constraints on imports between Python modules."
+},
+{
+"name": "vulture",
+"en": "A tool for finding and analyzing dead Python code."
+},
+{
+"name": "complexipy",
+"en": "Cognitive complexity analysis for Python code, written in Rust."
+},
+{
+"name": "prospector",
+"en": "A tool to analyze Python code."
+},
+{
+"name": "pre-commit",
+"en": "A framework for managing and maintaining multi-language pre-commit hooks."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Data validation",
+"count": 4,
+"examples": [
+{
+"name": "pydantic",
+"en": "Data validation using Python type hints."
+},
+{
+"name": "jsonschema",
+"en": "An implementation of JSON Schema for Python."
+},
+{
+"name": "great-expectations",
+"en": "A data quality framework for validating, documenting, and profiling data with declarative expectations."
+},
+{
+"name": "pandera",
+"en": "A data validation library for dataframes, with support for pandas, polars, PySpark, and more."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Debugging",
+"count": 11,
+"examples": [
+{
+"name": "ipdb",
+"en": "IPython-enabled pdb."
+},
+{
+"name": "pudb",
+"en": "A full-screen, console-based Python debugger."
+},
+{
+"name": "viztracer",
+"en": "A low-overhead tool that traces and visualizes Python code execution."
+},
+{
+"name": "py-spy",
+"en": "A sampling profiler for Python programs. Written in Rust."
+},
+{
+"name": "memray",
+"en": "A memory profiler that tracks allocations in Python code, native extensions, and the interpreter itself."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Developer apps (macOS)",
+"count": 26,
+"examples": [
+{
+"name": "Stringz",
+"en": "A lightweight and powerful editor for localizing iOS, macOS, tvOS, and watchOS applications."
+},
+{
+"name": "ChefInspector",
+"en": "Node and Attribute viewer for Chef"
+},
+{
+"name": "macho-browser",
+"en": "Browser for macOS Mach-O binaries."
+},
+{
+"name": "vegvisir",
+"en": "Browser based GUI for LLDB Debugger."
+},
+{
+"name": "utmapp",
+"en": "Virtualization for other operating systems."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Documentation tools",
+"count": 5,
+"examples": [
+{
+"name": "sphinx",
+"en": "Python Documentation generator."
+},
+{
+"name": "mkdocs-material",
+"en": "A documentation framework and Material Design theme built on MkDocs."
+},
+{
+"name": "diagrams",
+"en": "Diagram as Code."
+},
+{
+"name": "pdoc",
+"en": "Auto-generates API documentation for Python projects."
+},
+{
+"name": "zensical",
+"en": "A modern static site generator for technical documentation."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Feature flags",
+"count": 5,
+"examples": [
+{
+"name": "Flagsmith",
+"en": "Dashboard, API and SDKs for adding Feature Flags to your applications (alternative to LaunchDarkly)."
+},
+{
+"name": "Flipt",
+"en": "Feature flag solution with support for multiple data backends (alternative to LaunchDarkly)."
+},
+{
+"name": "GO Feature Flag",
+"en": "Simple, complete, and lightweight feature flag solution (alternative to LaunchDarkly)."
+},
+{
+"name": "Featbit",
+"en": "Enterprise-grade feature flag platform that you can self-host."
+},
+{
+"name": "Nona",
+"en": "Remote configuration and feature flag service with a single REST API, multiple environments, and official JavaScript and .NET clients (alter"
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "GUI toolkits",
+"count": 12,
+"examples": [
+{
+"name": "PyGObject",
+"en": "Python Bindings for GLib/GObject/GIO/GTK."
+},
+{
+"name": "dearpygui",
+"en": "A simple GPU-accelerated Python GUI framework."
+},
+{
+"name": "Kivy",
+"en": "An open-source framework for cross-platform GUI apps on desktop, mobile, and embedded platforms."
+},
+{
+"name": "wxPython",
+"en": "A cross-platform GUI toolkit that wraps the wxWidgets C++ library."
+},
+{
+"name": "toga",
+"en": "A Python native, OS native GUI toolkit."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Git clients",
+"count": 19,
+"examples": [
+{
+"name": "Cashew",
+"en": "Cashew macOS Github Issue Tracker."
+},
+{
+"name": "Gitee",
+"en": "Gitee, macOS status bar application for Github."
+},
+{
+"name": "Github contributions",
+"en": "GitHub contributions app, for iOS, WatchOS, and macOS."
+},
+{
+"name": "GitHub Desktop",
+"en": "Simple collaboration from your desktop."
+},
+{
+"name": "GithubListener",
+"en": "Simple app that will notify about new commits to watched repositories."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Git tools",
+"count": 28,
+"examples": [
+{
+"name": "Git",
+"en": "Distributed version control system."
+},
+{
+"name": "SnowFS",
+"en": "A fast, scalable version control system for binaries."
+},
+{
+"name": "git commander",
+"en": "Interactive git tool."
+},
+{
+"name": "git-stats",
+"en": "A local GitHub-like contributions calendar."
+},
+{
+"name": "dev-time",
+"en": "Get the current local time of a GitHub user."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "HTTP clients",
+"count": 12,
+"examples": [
+{
+"name": "HTTPie",
+"en": "A user-friendly HTTP client."
+},
+{
+"name": "HTTP Prompt",
+"en": "Interactive HTTP client featuring autocomplete and syntax highlighting."
+},
+{
+"name": "ain",
+"en": "HTTP client with a simple format to organize API endpoints."
+},
+{
+"name": "curlie",
+"en": "A curl frontend with the ease of use of HTTPie."
+},
+{
+"name": "ATAC",
+"en": "A feature-full TUI API client made in Rust."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "IDEs",
+"count": 15,
+"examples": [
+{
+"name": "Visual Studio Code",
+"en": "Open-source code editor (Code – OSS) from Microsoft."
+},
+{
+"name": "VSCodium",
+"en": "Free/libre binaries of VS Code without Microsoft telemetry."
+},
+{
+"name": "Zed",
+"en": "High-performance multiplayer code editor with built-in AI."
+},
+{
+"name": "Apache Netbeans",
+"en": "Apache NetBeans is an IDE, Tooling Platform and Application Framework suitable for development in Java, JavaScript, PHP, HTML5, CSS, and mor"
+},
+{
+"name": "AuroraEditor",
+"en": "Lightweight Code Editor (IDE) for macOS."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "IDEs & dev tools",
+"count": 12,
+"examples": [
+{
+"name": "code-server",
+"en": "VS Code in the browser, hosted on a remote server."
+},
+{
+"name": "Langfuse",
+"en": "LLM engineering platform for model tracing, prompt management, and application evaluation. Langfuse helps teams collaboratively debug, analy"
+},
+{
+"name": "Coder",
+"en": "Remote development machines on your own infrastructure."
+},
+{
+"name": "Eclipse Che",
+"en": "Open source workspace server and cloud IDE."
+},
+{
+"name": "RStudio Server",
+"en": "Web browser based IDE for R."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "JSON tools",
+"count": 16,
+"examples": [
+{
+"name": "j2s",
+"en": "macOS app to convert JSON objects into Swift structs (currently targets Swift 4 and Codable)."
+},
+{
+"name": "JSON Mapper",
+"en": "Simple macOS app to generate Swift Object Mapper classes from JSON."
+},
+{
+"name": "JSONExport",
+"en": "Desktop application for macOS which enables you to export JSON objects as model classes with their associated constructors, utility methods,"
+},
+{
+"name": "JSON to Model class",
+"en": "Template based highly customizable macOS app to generate classes from JSON string, supports many languages."
+},
+{
+"name": "TableTool",
+"en": "A simple CSV editor for macOS."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Localization",
+"count": 4,
+"examples": [
+{
+"name": "Weblate",
+"en": "Web-based translation tool with tight version control integration."
+},
+{
+"name": "Tolgee",
+"en": "Developer & translator friendly web-based localization platform enabling users to translate directly in the app they develop."
+},
+{
+"name": "Traduora",
+"en": "Translation management platform for teams."
+},
+{
+"name": "Accent",
+"en": "Developer-oriented translation tool."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Low-code platforms",
+"count": 11,
+"examples": [
+{
+"name": "PocketBase",
+"en": "Backend for your next SaaS and Mobile app in one file."
+},
+{
+"name": "Appwrite",
+"en": "End to end backend server for web, native, and mobile developers 🚀."
+},
+{
+"name": "ToolJet",
+"en": "Low-code framework to build & deploy internal tools with minimal engineering effort (alternative to Retool and Mendix)."
+},
+{
+"name": "Appsmith",
+"en": "Build admin panels, CRUD apps and workflows. Build everything you need, 10x faster."
+},
+{
+"name": "Halo",
+"en": "A powerful and easy-to-use website building tool (documentation in Chinese)."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Mobile development",
+"count": 5,
+"examples": [
+{
+"name": "OpenCode Mobile",
+"en": "Open-source Android app — Development"
+},
+{
+"name": "TermuC",
+"en": "Open-source Android app — Development (available on F-Droid)"
+},
+{
+"name": "mobicon-cli",
+"en": "Mobile app icon generator."
+},
+{
+"name": "mobisplash-cli",
+"en": "Mobile app splash screen generator."
+},
+{
+"name": "deviceframe",
+"en": "Put device frames around your mobile/web/progressive app screenshots."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Package tooling",
+"count": 8,
+"examples": [
+{
+"name": "npm-name-cli",
+"en": "Check whether a package name is available on npm."
+},
+{
+"name": "npm-user-cli",
+"en": "Get user info of a npm user."
+},
+{
+"name": "npm-home",
+"en": "Open the npm page of the package in the current directory."
+},
+{
+"name": "pkg-dir-cli",
+"en": "Find the root directory of a npm package."
+},
+{
+"name": "npm-check-updates",
+"en": "Find newer versions of package dependencies than what your package.json allows."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Pastebins",
+"count": 20,
+"examples": [
+{
+"name": "PrivateBin",
+"en": "Minimalist pastebin/discussion board where the server has zero knowledge of hosted data."
+},
+{
+"name": "Opengist",
+"en": "Pastebin powered by Git."
+},
+{
+"name": "Password Pusher",
+"en": "Dead-simple application to securely communicate passwords (or text) over the web. Passwords automatically expire after a certain number of v"
+},
+{
+"name": "Yopass",
+"en": "Secure sharing of secrets, passwords and files."
+},
+{
+"name": "ByteStash",
+"en": "Pastebin and file storage service with a simple web interface. Supports syntax highlighting, optional user authentication and public sharing"
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Programming languages",
+"count": 4,
+"examples": [
+{
+"name": "CPython",
+"en": "The reference implementation of the Python language."
+},
+{
+"name": "Node.js",
+"en": "JavaScript runtime built on V8."
+},
+{
+"name": "Rust",
+"en": "Language for reliable and efficient software."
+},
+{
+"name": "Go",
+"en": "The Go programming language."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Python implementations",
+"count": 3,
+"examples": [
+{
+"name": "micropython",
+"en": "A lean and efficient Python implementation for microcontrollers and constrained systems."
+},
+{
+"name": "pypy",
+"en": "A very fast and compliant implementation of the Python language."
+},
+{
+"name": "Cython",
+"en": "Optimizing Static Compiler for Python."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Python language tools",
+"count": 22,
+"examples": [
+{
+"name": "attrs",
+"en": "Replacement for init, eq, repr, etc. boilerplate in class definitions."
+},
+{
+"name": "bidict",
+"en": "Efficient, Pythonic bidirectional map data structures and related functionality."
+},
+{
+"name": "uuid-utils",
+"en": "A fast, Rust-backed drop-in replacement for Python's built-in uuid module."
+},
+{
+"name": "python-box",
+"en": "Python dictionaries with advanced dot notation access."
+},
+{
+"name": "functools",
+"en": "(Python standard library) Higher-order functions and operations on callable objects."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Python libraries",
+"count": 2,
+"examples": [
+{
+"name": "blinker",
+"en": "A fast Python in-process signal/event dispatching system."
+},
+{
+"name": "boltons",
+"en": "A set of pure-Python utilities."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Python web frameworks",
+"count": 33,
+"examples": [
+{
+"name": "flask",
+"en": "A microframework for Python."
+},
+{
+"name": "django",
+"en": "A high-level web framework that encourages rapid development and clean, pragmatic design."
+},
+{
+"name": "bottle",
+"en": "A fast and simple micro-framework distributed as a single file with no dependencies."
+},
+{
+"name": "pyramid",
+"en": "A small, fast, down-to-earth, open source Python web framework."
+},
+{
+"name": "fasthtml",
+"en": "The fastest way to create an HTML app."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Scaffolding",
+"count": 5,
+"examples": [
+{
+"name": "yo",
+"en": "Scaffolding tool for running Yeoman generators."
+},
+{
+"name": "boilr",
+"en": "Create projects from boilerplate templates."
+},
+{
+"name": "cookiecutter",
+"en": "Create projects from templates."
+},
+{
+"name": "mevn-cli",
+"en": "Light speed setup for MEVN (Mongo Express Vue Node) Apps."
+},
+{
+"name": "scaffold-static",
+"en": "Scaffolding utility for vanilla JS."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Serialization",
+"count": 11,
+"examples": [
+{
+"name": "msgpack",
+"en": "MessagePack serializer implementation for Python."
+},
+{
+"name": "orjson",
+"en": "Fast, correct JSON library."
+},
+{
+"name": "marshmallow",
+"en": "A lightweight library for converting complex objects to and from simple Python datatypes."
+},
+{
+"name": "msgspec",
+"en": "A fast serialization and validation library with built-in support for JSON, MessagePack, YAML, and TOML."
+},
+{
+"name": "cloudpickle",
+"en": "Extends pickle to functions, lambdas, and interactively defined classes, for shipping code to remote workers."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Testing",
+"count": 33,
+"examples": [
+{
+"name": "Sentry Self-Hosted",
+"en": "Powerful error tracking platform with wide language support and a robust API."
+},
+{
+"name": "Bencher",
+"en": "Suite of continuous benchmarking tools designed to catch performance regressions in CI."
+},
+{
+"name": "WebHook Tester",
+"en": "Powerful tool for testing WebHooks and more."
+},
+{
+"name": "Request Inbox",
+"en": "Collect and inspect HTTP requests for testing and debugging. Create and manage inboxes, capture detailed request data, configure custom resp"
+},
+{
+"name": "Bamboo",
+"en": "Continuous integration server."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Text processing libraries",
+"count": 26,
+"examples": [
+{
+"name": "charset-normalizer",
+"en": "Universal character encoding detector, and a dependency of requests."
+},
+{
+"name": "chardet",
+"en": "Python character encoding detector."
+},
+{
+"name": "ftfy",
+"en": "Makes Unicode text less broken and more consistent automagically."
+},
+{
+"name": "rapidfuzz",
+"en": "Rapid fuzzy string matching using various string metrics, with a C++ core."
+},
+{
+"name": "difflib",
+"en": "(Python standard library) Helpers for computing deltas."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "Web development",
+"count": 19,
+"examples": [
+{
+"name": "SimpleLocalize CLI",
+"en": "Open source tool for managing i18n keys in software projects."
+},
+{
+"name": "aws-s3-uploader",
+"en": "Simple macOS app for uploading files to Amazon Web Services."
+},
+{
+"name": "Corectl App for macOS",
+"en": "Corectl App is a macOS Status bar App which works like a wrapper around the corectl command line tool corectld to control the server runtime"
+},
+{
+"name": "CoreOS VM",
+"en": "CoreOS VM is macOS status bar app which allows in an easy way to control CoreOS VM on your Mac."
+},
+{
+"name": "HTTP Toolkit",
+"en": "HTTP Toolkit is a cross-platform tool to intercept, debug & mock HTTP."
+}
+]
+},
+{
+"cat": "devtools",
+"sub": "iOS / macOS development",
+"count": 40,
+"examples": [
+{
+"name": "AppBox",
+"en": "Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dro"
+},
+{
+"name": "AppIcons",
+"en": "Tool for generating icons in all sizes as required by macOS and iOS apps."
+},
+{
+"name": "AppStoreReviewTimes",
+"en": "Gives you indication about the average iOS / macOS app stores review times."
+},
+{
+"name": "Asset Catalog Tinkerer",
+"en": "App that lets you open .car files and browse/extract their images."
+},
+{
+"name": "Assets",
+"en": "Assets is a macOS app that manages assets for your development projects (Xcode, web, etc)."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Academic tools",
+"count": 3,
+"examples": [
+{
+"name": "papis",
+"en": "Extensible document and bibliography manager."
+},
+{
+"name": "pubs",
+"en": "Scientific bibliography manager."
+},
+{
+"name": "OneCite",
+"en": "Universal toolkit to generate citations."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Algorithms",
+"count": 5,
+"examples": [
+{
+"name": "sortedcontainers",
+"en": "Fast and pure-Python implementation of sorted collections."
+},
+{
+"name": "algorithms",
+"en": "Minimal examples of data structures and algorithms."
+},
+{
+"name": "thealgorithms",
+"en": "All Algorithms implemented in Python."
+},
+{
+"name": "python-patterns",
+"en": "A collection of design patterns and idioms in Python."
+},
+{
+"name": "python-statemachine",
+"en": "Expressive statecharts and finite state machines with a declarative API, in sync and async codebases."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Command-line learning",
+"count": 11,
+"examples": [
+{
+"name": "cmdchallenge",
+"en": "Presents small shell challenge with user submitted solutions."
+},
+{
+"name": "explainshell",
+"en": "Type a snippet to see the help text for each argument."
+},
+{
+"name": "howdoi",
+"en": "Instant coding answers."
+},
+{
+"name": "how2",
+"en": "Node.js implementation of howdoi."
+},
+{
+"name": "The Fuck",
+"en": "Magnificent app which corrects your previous console command."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Dictionaries",
+"count": 8,
+"examples": [
+{
+"name": "Aard 2",
+"en": "Open-source Android app — Dictionaries (available on F-Droid)"
+},
+{
+"name": "OSS-Dict",
+"en": "Open-source Android app — Dictionaries (available on F-Droid)"
+},
+{
+"name": "Ciyue",
+"en": "Open-source Android app — Dictionaries (available on F-Droid)"
+},
+{
+"name": "freeDictionaryApp",
+"en": "Open-source Android app — Dictionaries (available on F-Droid)"
+},
+{
+"name": "Notification Dictionary",
+"en": "Open-source Android app — Dictionaries (available on F-Droid)"
+}
+]
+},
+{
+"cat": "education",
+"sub": "Flashcards",
+"count": 4,
+"examples": [
+{
+"name": "Anki",
+"en": "Spaced-repetition flashcard program."
+},
+{
+"name": "AnkiDroid",
+"en": "Open-source Android app — Flashcard (available on F-Droid)"
+},
+{
+"name": "Flash Deck",
+"en": "Open-source Android app — Flashcard (available on F-Droid)"
+},
+{
+"name": "QuizFlow",
+"en": "Open-source Android app — Flashcard"
+}
+]
+},
+{
+"cat": "education",
+"sub": "Learning platforms & courses",
+"count": 15,
+"examples": [
+{
+"name": "Canvas LMS",
+"en": "Learning management system (LMS) that is revolutionizing the way we educate."
+},
+{
+"name": "Chamilo LMS",
+"en": "Create a virtual campus for the provision of online or semi-online training."
+},
+{
+"name": "Gibbon",
+"en": "Flexible school management platform designed to make life better for teachers, students, parents and leaders."
+},
+{
+"name": "ILIAS",
+"en": "Learning management system that can cope with anything you throw at it."
+},
+{
+"name": "OpenOLAT",
+"en": "Learning management system for teaching, education, assessment and communication."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Religion",
+"count": 4,
+"examples": [
+{
+"name": "AndBible: Bible Study",
+"en": "Open-source Android app — Religion (available on F-Droid)"
+},
+{
+"name": "Bhagavad Gita",
+"en": "Open-source Android app — Religion (available on F-Droid)"
+},
+{
+"name": "Dharmik",
+"en": "Open-source Android app — Religion (available on F-Droid)"
+},
+{
+"name": "PocketDhamma",
+"en": "Open-source Android app — Religion (available on F-Droid)"
+}
+]
+},
+{
+"cat": "education",
+"sub": "Research & citations",
+"count": 1,
+"examples": [
+{
+"name": "Zotero",
+"en": "Free tool to collect, organize, cite and share research papers."
+}
+]
+},
+{
+"cat": "education",
+"sub": "Science & education (Android)",
+"count": 10,
+"examples": [
+{
+"name": "Atomic - Periodic Table",
+"en": "Open-source Android app — Science & Education"
+},
+{
+"name": "Brainf",
+"en": "Open-source Android app — Science & Education (available on F-Droid)"
+},
+{
+"name": "Bubble",
+"en": "Open-source Android app — Science & Education (available on F-Droid)"
+},
+{
+"name": "Git+ Coach",
+"en": "Open-source Android app — Science & Education"
+},
+{
+"name": "Linux Command Library",
+"en": "Open-source Android app — Science & Education (available on F-Droid)"
+}
+]
+},
+{
+"cat": "education",
+"sub": "Translation",
+"count": 5,
+"examples": [
+{
+"name": "DeepL",
+"en": "Open-source Android app — Translation (available on F-Droid)"
+},
+{
+"name": "Offline Translator",
+"en": "Open-source Android app — Translation (available on F-Droid)"
+},
+{
+"name": "Seamless",
+"en": "Open-source Android app — Translation (available on F-Droid)"
+},
+{
+"name": "SimplyTranslate Mobile",
+"en": "Open-source Android app — Translation (available on F-Droid)"
+},
+{
+"name": "Translate You",
+"en": "Open-source Android app — Translation (available on F-Droid)"
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Budgeting & personal finance",
+"count": 42,
+"examples": [
+{
+"name": "HyperSwitch",
+"en": "Payment switch to make payments fast, reliable and affordable. Connect with multiple payment processors and route traffic effortlessly, all "
+},
+{
+"name": "Actual",
+"en": "Local-first personal finance tool based on zero-sum budgeting, supporting synchronization across devices, custom rules, manual transaction i"
+},
+{
+"name": "Firefly III",
+"en": "Firefly III is a modern financial manager. It helps you to keep track of your money and make budget forecasts. It supports credit cards, has"
+},
+{
+"name": "Lago",
+"en": "Metering and usage-based billing."
+},
+{
+"name": "Sure",
+"en": "Personal finance application for everyone (fork of Maybe)."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "CRM",
+"count": 7,
+"examples": [
+{
+"name": "Twenty",
+"en": "A modern CRM offering the flexibility of open source, advanced features, and a sleek design."
+},
+{
+"name": "Krayin",
+"en": "CRM solution for SMEs and Enterprises for complete customer lifecycle management."
+},
+{
+"name": "SuiteCRM",
+"en": "The award-winning, enterprise-class open source CRM."
+},
+{
+"name": "EspoCRM",
+"en": "CRM with a frontend designed as a single page application, and a REST API."
+},
+{
+"name": "Corteza",
+"en": "CRM including a unified workspace, enterprise messaging and a low code environment for rapidly and securely delivering records-based managem"
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Community-supported agriculture",
+"count": 8,
+"examples": [
+{
+"name": "Open Food Network",
+"en": "Online marketplace for local food. It enables a network of independent online food stores that connect farmers and food hubs with individual"
+},
+{
+"name": "Foodsoft",
+"en": "Manage a non-profit food coop (product catalog, ordering, accounting, job scheduling)."
+},
+{
+"name": "FoodCoopShop",
+"en": "User-friendly software for food-coops."
+},
+{
+"name": "ACP Admin",
+"en": "CSA administration. Manage members, subscriptions, deliveries, drop-off locations, member participation, invoices and emails (documentation "
+},
+{
+"name": "teikei",
+"en": "A web application that maps out community-supported agriculture based on crowdsourced data."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Cryptocurrency",
+"count": 5,
+"examples": [
+{
+"name": "Bitcoin Core",
+"en": "Official Bitcoin Core software for running a full Bitcoin node."
+},
+{
+"name": "CoinBar",
+"en": "macOS menu bar application for tracking crypto coin prices."
+},
+{
+"name": "Copay",
+"en": "A secure bitcoin wallet platform for both desktop and mobile devices."
+},
+{
+"name": "Crypto Bar",
+"en": "macOS menu bar application built with Electron."
+},
+{
+"name": "Float coin",
+"en": "Native menu bar app with floating window and support for many Exchanges."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "E-commerce",
+"count": 23,
+"examples": [
+{
+"name": "MedusaJs",
+"en": "Headless commerce engine that enables developers to create amazing digital commerce experiences."
+},
+{
+"name": "Bagisto",
+"en": "Leading Laravel open source e-commerce framework with multi-inventory sources, taxation, localization, dropshipping and more exciting featur"
+},
+{
+"name": "Saleor",
+"en": "GraphQL native, API-only platform for scalable composable e-commerce storefront."
+},
+{
+"name": "Spree Commerce",
+"en": "Spree is a complete, modular & API-driven open source e-commerce solution for Ruby on Rails."
+},
+{
+"name": "Magento Open Source",
+"en": "Leading provider of open omnichannel innovation."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "ERP & resource planning",
+"count": 8,
+"examples": [
+{
+"name": "Odoo",
+"en": "Free open source ERP system."
+},
+{
+"name": "ERPNext",
+"en": "ERP system to help you run your business."
+},
+{
+"name": "grocy",
+"en": "ERP beyond your fridge. Groceries & household management solution for your home."
+},
+{
+"name": "Dolibarr",
+"en": "Modern CRM software package to manage your company or foundation activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting"
+},
+{
+"name": "farmOS",
+"en": "Web-based farm record keeping application."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Finance (Android)",
+"count": 8,
+"examples": [
+{
+"name": "Arru",
+"en": "Open-source Android app — Finance"
+},
+{
+"name": "CryptoTracker",
+"en": "Open-source Android app — Finance"
+},
+{
+"name": "Currencies",
+"en": "Open-source Android app — Finance (available on F-Droid)"
+},
+{
+"name": "GreenStash",
+"en": "Open-source Android app — Finance (available on F-Droid)"
+},
+{
+"name": "Money Manager Ex",
+"en": "Open-source Android app — Finance (available on F-Droid)"
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Finance CLIs",
+"count": 7,
+"examples": [
+{
+"name": "ledger",
+"en": "Powerful, double-entry accounting system."
+},
+{
+"name": "hledger",
+"en": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces."
+},
+{
+"name": "moeda",
+"en": "Foreign exchange rates and currency conversion."
+},
+{
+"name": "cash-cli",
+"en": "Convert Currency Rates."
+},
+{
+"name": "cointop",
+"en": "Track cryptocurrencies."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "HR management",
+"count": 3,
+"examples": [
+{
+"name": "Frappe HR",
+"en": "Complete HRMS solution with over 13 different modules right from employee management, onboarding, leaves, to payroll, taxation, and more."
+},
+{
+"name": "admidio",
+"en": "User management system for websites of organizations and groups. The system has a flexible role model so that it’s possible to reflect the s"
+},
+{
+"name": "MintHCM",
+"en": "Tool for Human Capital Management based on two popular, well-known business applications SugarCRM Community Edition and SuiteCRM."
+}
+]
+},
+{
+"cat": "finance",
+"sub": "Inventory management",
+"count": 9,
+"examples": [
+{
+"name": "Inventree",
+"en": "Inventory management system which provides intuitive parts management and stock control."
+},
+{
+"name": "HomeBox (SysAdminsMedia)",
+"en": "Inventory and organization system built for the home user."
+},
+{
+"name": "Spoolman",
+"en": "Keep track of your inventory of 3D-printer filament spools."
+},
+{
+"name": "Part-DB",
+"en": "Inventory management system for your electronic components."
+},
+{
+"name": "DVinyl",
+"en": "Modern collection manager for physical media (vinyls, CDs, cassettes, books, movies, and video games)."
+}
+]
+},
+{
+"cat": "games",
+"sub": "Board games",
+"count": 11,
+"examples": [
+{
+"name": "Chess",
+"en": "Open-source Android game — Board (available on F-Droid)"
+},
+{
+"name": "Chess Clock",
+"en": "Open-source Android game — Board (available on F-Droid)"
+},
+{
+"name": "DroidFish",
+"en": "Open-source Android game — Board (available on F-Droid)"
+},
+{
+"name": "Flang",
+"en": "Open-source Android game — Board (available on F-Droid)"
+},
+{
+"name": "Freebloks",
+"en": "Open-source Android game — Board (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Card games",
+"count": 2,
+"examples": [
+{
+"name": "MTG Familiar",
+"en": "Open-source Android game — Card (available on F-Droid)"
+},
+{
+"name": "TriPeaks",
+"en": "Open-source Android game — Card (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Casual games",
+"count": 16,
+"examples": [
+{
+"name": "Apple Flinger",
+"en": "Open-source Android game — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "Ball2Box",
+"en": "Open-source Android game — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "Breakout 71",
+"en": "Open-source Android game — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "Burger Party",
+"en": "Open-source Android game — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "DekaDico",
+"en": "Open-source Android game — Miscellaneous (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Educational games",
+"count": 10,
+"examples": [
+{
+"name": "Braincup",
+"en": "Open-source Android game — Educational (available on F-Droid)"
+},
+{
+"name": "Digits",
+"en": "Open-source Android game — Educational (available on F-Droid)"
+},
+{
+"name": "Everest",
+"en": "Open-source Android game — Educational (available on F-Droid)"
+},
+{
+"name": "GCompris",
+"en": "Open-source Android game — Educational (available on F-Droid)"
+},
+{
+"name": "Geoperion",
+"en": "Open-source Android game — Educational (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Emulators",
+"count": 7,
+"examples": [
+{
+"name": "Cemu",
+"en": "Open-source Android game — Emulator"
+},
+{
+"name": "Eden",
+"en": "Open-source Android game — Emulator"
+},
+{
+"name": "J2ME Loader",
+"en": "Open-source Android game — Emulator (available on F-Droid)"
+},
+{
+"name": "Lemuroid",
+"en": "Open-source Android game — Emulator (available on F-Droid)"
+},
+{
+"name": "PPSSPP",
+"en": "Open-source Android game — Emulator (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Game engines",
+"count": 7,
+"examples": [
+{
+"name": "Godot Engine",
+"en": "Multi-platform 2D and 3D game engine."
+},
+{
+"name": "panda3d",
+"en": "3D game engine developed jointly by Disney and contributors from around the world."
+},
+{
+"name": "pyglet",
+"en": "A cross-platform windowing and multimedia library for Python."
+},
+{
+"name": "pygame-ce",
+"en": "An actively developed drop-in replacement with new features and performance improvements (pygame fork)."
+},
+{
+"name": "pygame",
+"en": "Pygame is a set of Python modules designed for writing games."
+}
+]
+},
+{
+"cat": "games",
+"sub": "Game server panels",
+"count": 22,
+"examples": [
+{
+"name": "Sunshine",
+"en": "Remote game stream host for Moonlight with support up to 120 frames per second and 4K resolution."
+},
+{
+"name": "RomM",
+"en": "ROM manager for organizing, enriching, and playing retro games, with support for 400+ platforms."
+},
+{
+"name": "Pterodactyl",
+"en": "Management panel for game servers, with an intuitive UI for end users."
+},
+{
+"name": "LinuxGSM",
+"en": "CLI tool for deployment and management of dedicated game servers on Linux: more than 120 games are supported."
+},
+{
+"name": "Pelican Panel",
+"en": "Web application for easy management of game servers, offering a user-friendly interface for deploying, configuring, and managing servers, se"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Games (macOS)",
+"count": 13,
+"examples": [
+{
+"name": "Amazing Tic Tac Toe",
+"en": "Fun Tic Tac Toe game equipped with multiplayer (local and online) and leveled single player available on the App Store."
+},
+{
+"name": "Boxer",
+"en": "The DOS game emulator that’s fit for your Mac."
+},
+{
+"name": "Dolphin",
+"en": "Powerful emulator for Nintendo GameCube and Wii games."
+},
+{
+"name": "OpenEmu",
+"en": "Retro video game emulation for macOS."
+},
+{
+"name": "OpenRCT2",
+"en": "Re-implementation of RollerCoaster Tycoon 2."
+}
+]
+},
+{
+"cat": "games",
+"sub": "Music games",
+"count": 3,
+"examples": [
+{
+"name": "Beat Feet",
+"en": "Open-source Android game — Music (available on F-Droid)"
+},
+{
+"name": "CDLC Player",
+"en": "Open-source Android game — Music (available on F-Droid)"
+},
+{
+"name": "PianOli",
+"en": "Open-source Android game — Music (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Puzzle games",
+"count": 12,
+"examples": [
+{
+"name": "Block Puzzle Stone Wars",
+"en": "Open-source Android game — Puzzle (available on F-Droid)"
+},
+{
+"name": "Flowit",
+"en": "Open-source Android game — Puzzle (available on F-Droid)"
+},
+{
+"name": "Gauguin",
+"en": "Open-source Android game — Puzzle (available on F-Droid)"
+},
+{
+"name": "LibreSudoku",
+"en": "Open-source Android game — Puzzle (available on F-Droid)"
+},
+{
+"name": "Minesweeper - Antimine",
+"en": "Open-source Android game — Puzzle (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Racing games",
+"count": 3,
+"examples": [
+{
+"name": "Lato",
+"en": "Open-source Android game — Racing (available on F-Droid)"
+},
+{
+"name": "Pixel Wheels",
+"en": "Open-source Android game — Racing (available on F-Droid)"
+},
+{
+"name": "SuperTuxKart",
+"en": "Open-source Android game — Racing (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Retro games",
+"count": 1,
+"examples": [
+{
+"name": "Super Retro Mega Wars",
+"en": "Open-source Android game — Retro (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Self-hosted games",
+"count": 20,
+"examples": [
+{
+"name": "Mindustry",
+"en": "Factorio-like tower defense game. Build production chains to gather more resources, and build complex facilities."
+},
+{
+"name": "Lila",
+"en": "Ad-less chess server powering lichess.org, with official iOS and Android client apps."
+},
+{
+"name": "Luanti",
+"en": "Voxel game engine (formerly Minetest). Play one of our many games, mod a game to your liking, make your own game, or play on a multiplayer s"
+},
+{
+"name": "OpenTTD",
+"en": "Transport tycoon simulation game."
+},
+{
+"name": "A Dark Room",
+"en": "Minimalist text adventure game for your browser."
+}
+]
+},
+{
+"cat": "games",
+"sub": "Strategy games",
+"count": 7,
+"examples": [
+{
+"name": "Chip Defense",
+"en": "Open-source Android game — Strategy (available on F-Droid)"
+},
+{
+"name": "Feudal Tactics",
+"en": "Open-source Android game — Strategy (available on F-Droid)"
+},
+{
+"name": "OpenTTD",
+"en": "Open-source Android game — Strategy (available on F-Droid)"
+},
+{
+"name": "Planes",
+"en": "Open-source Android game — Strategy (available on F-Droid)"
+},
+{
+"name": "Revengate",
+"en": "Open-source Android game — Strategy (available on F-Droid)"
+}
+]
+},
+{
+"cat": "games",
+"sub": "Terminal games",
+"count": 4,
+"examples": [
+{
+"name": "Dwarf Fortress",
+"en": "Roguelike construction and management simulation."
+},
+{
+"name": "Cataclysm-DDA",
+"en": "Turn-based survival game set in a post-apocalyptic world."
+},
+{
+"name": "Pokete",
+"en": "Pokemon-like."
+},
+{
+"name": "NetHack",
+"en": "Roguelike dungeon crawler."
+}
+]
+},
+{
+"cat": "games",
+"sub": "Word games",
+"count": 5,
+"examples": [
+{
+"name": "CrossWords",
+"en": "Open-source Android game — Word (available on F-Droid)"
+},
+{
+"name": "Forkyz",
+"en": "Open-source Android game — Word (available on F-Droid)"
+},
+{
+"name": "Gurgle",
+"en": "Open-source Android game — Word (available on F-Droid)"
+},
+{
+"name": "Lexica",
+"en": "Open-source Android game — Word (available on F-Droid)"
+},
+{
+"name": "Word Tracer",
+"en": "Open-source Android game — Word (available on F-Droid)"
+}
+]
+},
+{
+"cat": "health",
+"sub": "Health & fitness",
+"count": 8,
+"examples": [
+{
+"name": "wger",
+"en": "Web-based personal workout, fitness and weight logger/tracker. It can also be used as a simple gym management utility and offers a full REST"
+},
+{
+"name": "SparkyFitness",
+"en": "Fitness-Tracker which tracks nutrition, exercise, body metrics, and health data (alternative to MyFitnessPal)."
+},
+{
+"name": "OpenEMR",
+"en": "Electronic health records and medical practice management solution."
+},
+{
+"name": "FitTrackee",
+"en": "Simple workout/activity tracker."
+},
+{
+"name": "NutriTrace",
+"en": "Nutrition and diet tracker with barcode scanning, wearable integrations (Fitbit, Withings, Garmin, Health Connect), adaptive calorie goals, "
+}
+]
+},
+{
+"cat": "health",
+"sub": "Medical",
+"count": 1,
+"examples": [
+{
+"name": "InVesalius",
+"en": "3D medical imaging reconstruction software"
+}
+]
+},
+{
+"cat": "health",
+"sub": "Recipes & cooking",
+"count": 11,
+"examples": [
+{
+"name": "Mealie",
+"en": "Material design inspired recipe manager with category and tag management, shopping-lists, meal-planner, and site customizations. Mealie is f"
+},
+{
+"name": "Tandoor Recipes",
+"en": "Django application to manage, tag and search recipes using either built-in models or external storage providers hosting PDFs, Images or othe"
+},
+{
+"name": "CookCLI",
+"en": "Command-line tool for automating meal planning and shopping with Cooklang recipes, scriptable for UNIX workflows, includes web server."
+},
+{
+"name": "Bar Assistant",
+"en": "Manage your home bar while adding your ingredients, searching for cocktails and creating custom cocktail recipes."
+},
+{
+"name": "RecipeSage",
+"en": "A recipe keeper, meal plan organizer, and shopping list manager that can import recipes directly from any URL."
+}
+]
+},
+{
+"cat": "health",
+"sub": "Sports & health (Android)",
+"count": 12,
+"examples": [
+{
+"name": "Box, Box!",
+"en": "Open-source Android app — Sports & Health (available on F-Droid)"
+},
+{
+"name": "Chompass",
+"en": "Open-source Android app — Sports & Health (available on F-Droid)"
+},
+{
+"name": "Feeel",
+"en": "Open-source Android app — Sports & Health (available on F-Droid)"
+},
+{
+"name": "FitoTrack",
+"en": "Open-source Android app — Sports & Health (available on F-Droid)"
+},
+{
+"name": "Flexify",
+"en": "Open-source Android app — Sports & Health (available on F-Droid)"
+}
+]
+},
+{
+"cat": "home-iot",
+"sub": "Hardware & embedded",
+"count": 4,
+"examples": [
+{
+"name": "pyserial",
+"en": "Python serial port access library for Windows, macOS, Linux, and BSD."
+},
+{
+"name": "pynput",
+"en": "A library to control and monitor input devices."
+},
+{
+"name": "bleak",
+"en": "A cross platform Bluetooth Low Energy Client for Python using asyncio."
+},
+{
+"name": "jumpstarter",
+"en": "A hardware-in-the-loop testing framework with a Python client library for automated testing on real and virtual hardware."
+}
+]
+},
+{
+"cat": "home-iot",
+"sub": "Home automation & IoT",
+"count": 19,
+"examples": [
+{
+"name": "Tasmota",
+"en": "Open source firmware for ESP devices. Total local control with quick setup and updates. Control using MQTT, Web UI, HTTP or serial. Automate"
+},
+{
+"name": "Node RED",
+"en": "Browser-based flow editor that helps you wiring hardware devices, APIs and online services to create IoT solutions."
+},
+{
+"name": "Thingsboard",
+"en": "IoT Platform - Device management, data collection, processing and visualization."
+},
+{
+"name": "EMQX",
+"en": "Scalable MQTT broker. Connect 100M+ IoT devices in one single cluster, move and process real-time IoT data with 1M msg/s throughput at 1ms l"
+},
+{
+"name": "evcc",
+"en": "Extensible Electric Vehicle Charge Controller and home energy management system."
+}
+]
+},
+{
+"cat": "image-video",
+"sub": "Computer vision libraries",
+"count": 6,
+"examples": [
+{
+"name": "opencv-python",
+"en": "Open Source Computer Vision Library."
+},
+{
+"name": "ultralytics",
+"en": "Ultralytics YOLO for object detection, segmentation, pose estimation, classification, and tracking."
+},
+{
+"name": "kornia",
+"en": "Open Source Differentiable Computer Vision Library for PyTorch."
+},
+{
+"name": "fiftyone",
+"en": "The open-source tool for building high-quality datasets and computer vision models."
+},
+{
+"name": "pytesseract",
+"en": "A wrapper for the Tesseract OCR engine."
+}
+]
+},
+{
+"cat": "image-video",
+"sub": "Video editors",
+"count": 5,
+"examples": [
+{
+"name": "Kdenlive",
+"en": "Free and open-source multi-track video editor from KDE."
+},
+{
+"name": "Shotcut",
+"en": "Cross-platform video editor."
+},
+{
+"name": "LibreCuts",
+"en": "Open-source Android app — Video Editor (available on F-Droid)"
+},
+{
+"name": "Miniter",
+"en": "Open-source Android app — Video Editor (available on F-Droid)"
+},
+{
+"name": "Open Video Editor",
+"en": "Open-source Android app — Video Editor (available on F-Droid)"
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Bookmarks & link sharing",
+"count": 18,
+"examples": [
+{
+"name": "Karakeep",
+"en": "Bookmark-everything app with a touch of AI for the data hoarders out there."
+},
+{
+"name": "LinkWarden",
+"en": "Bookmark and archive manager to store your useful links."
+},
+{
+"name": "Shiori",
+"en": "Simple bookmark manager built with Go."
+},
+{
+"name": "linkding",
+"en": "Minimal bookmark management with a fast and clean UI. Simple installation through Docker and can run on your Raspberry Pi."
+},
+{
+"name": "Buku",
+"en": "Powerful bookmark manager and a personal textual mini-web."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Diaries & journals",
+"count": 2,
+"examples": [
+{
+"name": "Daily You",
+"en": "Open-source Android app — Diary (available on F-Droid)"
+},
+{
+"name": "Easy Diary",
+"en": "Open-source Android app — Diary (available on F-Droid)"
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Genealogy",
+"count": 5,
+"examples": [
+{
+"name": "webtrees",
+"en": "Webtrees is the web's leading online collaborative genealogy application."
+},
+{
+"name": "GeneWeb",
+"en": "Genealogy software that can be used offline or as a Web service."
+},
+{
+"name": "Genealogy",
+"en": "Record family members and their relationships and build a family tree."
+},
+{
+"name": "Genea.app",
+"en": "Genealogy tool designed with privacy in mind that anyone can use to author or edit their family tree. Data is stored in the GEDCOM format an"
+},
+{
+"name": "Gramps Web",
+"en": "Web app for collaborative genealogy, based on and interoperable with Gramps, the open source genealogy desktop application."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Knowledge management",
+"count": 8,
+"examples": [
+{
+"name": "SiYuan",
+"en": "A privacy-first personal knowledge management software, written in typescript and golang."
+},
+{
+"name": "Atomic Server",
+"en": "Knowledge graph database with documents (similar to Notion), tables, search, and a powerful linked data API. Lightweight, very fast and no r"
+},
+{
+"name": "Marmot",
+"en": "Data catalog for discovering and organizing data assets across your stack, including databases, APIs, message queues, and pipelines."
+},
+{
+"name": "TeamMapper",
+"en": "Host and create your own mindmaps. Share your mindmap sessions with your team and collaborate live on mindmaps."
+},
+{
+"name": "LibreKB",
+"en": "Web-based knowledge base solution. A simple web app, it runs on pretty much any web server or hosting provider with PHP and MySQL."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "LLM app templates",
+"count": 24,
+"examples": [
+{
+"name": "Agentic Rag Embedding Gemma",
+"en": "This Streamlit app demonstrates an agentic Retrieval-Augmented Generation (RAG) Agent using Google's EmbeddingGemma for embeddings and Llama"
+},
+{
+"name": "Agentic RAG with GPT-5",
+"en": "An agentic RAG application built with the Agno framework, featuring GPT-5 and LanceDB for efficient knowledge retrieval and question answeri"
+},
+{
+"name": "Math Tutor Agent – Agentic RAG with Feedback Loop",
+"en": "This project implements an Agentic-RAG architecture to simulate a math professor that solves JEE-level math questions with step-by-step expl"
+},
+{
+"name": "Agentic RAG with Reasoning",
+"en": "A sophisticated RAG system that demonstrates an AI agent's step-by-step reasoning process using Agno, Gemini and OpenAI. This implementation"
+},
+{
+"name": "Typed Agentic RAG with Pydantic AI",
+"en": "This Streamlit app answers questions from uploaded PDFs or a documentation URL. Every response is a validated Answer object with exact sourc"
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Markdown editors",
+"count": 17,
+"examples": [
+{
+"name": "Zettlr",
+"en": "Markdown editor for academic writing and Zettelkasten notes."
+},
+{
+"name": "mxMarkEdit",
+"en": "A visual editor of Markdown document, tasks and tables."
+},
+{
+"name": "Gingko",
+"en": "Tree-structured markdown editor for macOS, Windows, and Linux."
+},
+{
+"name": "MacDown",
+"en": "Markdown editor for macOS."
+},
+{
+"name": "Mark Text",
+"en": "Realtime preview markdown editor for macOS Windows and Linux."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Markdown tools",
+"count": 8,
+"examples": [
+{
+"name": "DocToc",
+"en": "Generates table of contents for markdown files."
+},
+{
+"name": "grip",
+"en": "Preview markdown files as GitHub would render them."
+},
+{
+"name": "mdv",
+"en": "Styled terminal markdown viewer."
+},
+{
+"name": "glow",
+"en": "Styled markdown rendering."
+},
+{
+"name": "gtree",
+"en": "Use markdown to generate directory trees and the directories itself."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Note-taking & editors",
+"count": 19,
+"examples": [
+{
+"name": "TriliumNext Notes",
+"en": "Cross-platform hierarchical note taking application with focus on building large personal knowledge bases (fork of Trilium Notes)."
+},
+{
+"name": "Docs",
+"en": "Collaborative note taking, wiki and documentation platform that scales."
+},
+{
+"name": "Blinko",
+"en": "A personal note tool with AI features."
+},
+{
+"name": "draw.io",
+"en": "Diagram software for making flowcharts, process diagrams, org charts, UML, ER and network diagrams."
+},
+{
+"name": "HedgeDoc",
+"en": "Realtime collaborative markdown notes on all platforms, formerly known as CodiMD and HackMD CE."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Notes",
+"count": 17,
+"examples": [
+{
+"name": "Joplin",
+"en": "Privacy-focused note-taking app with sync on every platform."
+},
+{
+"name": "Boostnote",
+"en": "Note-taking application made for programmers just like you."
+},
+{
+"name": "FromScratch",
+"en": "Little app that you can use as a quick note taking or todo app."
+},
+{
+"name": "FSNotes",
+"en": "Notes manager for macOS/iOS: modern notational velocity (nvALT) on steroids."
+},
+{
+"name": "Jupyter Notebook Viewer",
+"en": "Notebook viewer for macOS."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Notes (Android)",
+"count": 23,
+"examples": [
+{
+"name": "Butterfly",
+"en": "Open-source Android app — Notes (available on F-Droid)"
+},
+{
+"name": "Easy Notes",
+"en": "Open-source Android app — Notes (available on F-Droid)"
+},
+{
+"name": "Fossify Notes",
+"en": "Open-source Android app — Notes (available on F-Droid)"
+},
+{
+"name": "Jotter",
+"en": "Open-source Android app — Notes"
+},
+{
+"name": "jtx Board",
+"en": "Open-source Android app — Notes (available on F-Droid)"
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Text tools",
+"count": 8,
+"examples": [
+{
+"name": "CotEditor",
+"en": "Lightweight Plain-Text Editor for macOS."
+},
+{
+"name": "MacVim",
+"en": "Text editor for macOS."
+},
+{
+"name": "micro",
+"en": "A terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the capabilities of modern terminals."
+},
+{
+"name": "Noto",
+"en": "Plain text editor for macOS with customizable themes."
+},
+{
+"name": "TextMate",
+"en": "TextMate is a graphical text editor for macOS."
+}
+]
+},
+{
+"cat": "knowledge",
+"sub": "Wikis",
+"count": 24,
+"examples": [
+{
+"name": "Outline",
+"en": "Extensible wiki for your team."
+},
+{
+"name": "Wiki.js",
+"en": "Modern, lightweight and powerful wiki app using Git and Markdown."
+},
+{
+"name": "docmost Community Edition",
+"en": "Collaborative wiki and documentation software (alternative to Confluence, Notion)."
+},
+{
+"name": "TiddlyWiki",
+"en": "Reusable non-linear personal web notebook."
+},
+{
+"name": "Dokuwiki",
+"en": "Easy to use, lightweight, standards-compliant wiki engine with a simple syntax allowing reading the data outside the wiki. All data is store"
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "AI theorem proving",
+"count": 4,
+"examples": [
+{
+"name": "LeanDojo",
+"en": "Toolkit for machine learning on Lean: extract data, interact with proofs programmatically, train provers."
+},
+{
+"name": "Lean Copilot",
+"en": "LLMs as copilots inside Lean 4: suggest tactics, search proofs and select premises."
+},
+{
+"name": "DeepSeek-Prover-V2",
+"en": "Open-weight LLM for formal theorem proving in Lean 4 with recursive subgoal decomposition."
+},
+{
+"name": "openai/math",
+"en": "OpenAI's collection of ~720 AI-generated research-math manuscripts with Lean formalizations — explored in this academy's Math 722 module."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Calculators",
+"count": 9,
+"examples": [
+{
+"name": "ArityCalc",
+"en": "Open-source Android app — Calculator (available on F-Droid)"
+},
+{
+"name": "Calculator You",
+"en": "Open-source Android app — Calculator"
+},
+{
+"name": "CuteCalc",
+"en": "Open-source Android app — Calculator (available on F-Droid)"
+},
+{
+"name": "Fossify Calculator",
+"en": "Open-source Android app — Calculator (available on F-Droid)"
+},
+{
+"name": "NumberHub",
+"en": "Open-source Android app — Calculator"
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Computer algebra systems",
+"count": 10,
+"examples": [
+{
+"name": "SageMath",
+"en": "Open-source mathematics system built on Python covering algebra, number theory, combinatorics, geometry and more."
+},
+{
+"name": "SageMathCell",
+"en": "Embeddable web cell that runs SageMath code on a public server — evaluate number theory or algebra snippets from any page."
+},
+{
+"name": "PARI/GP",
+"en": "Fast computer algebra system for number theory: factorization, elliptic curves, L-functions, number fields."
+},
+{
+"name": "GAP",
+"en": "System for computational discrete algebra, especially computational group theory."
+},
+{
+"name": "Macaulay2",
+"en": "Software system for research in algebraic geometry and commutative algebra."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Graph theory",
+"count": 1,
+"examples": [
+{
+"name": "NetworkX",
+"en": "Python package for creating and analyzing complex networks and graphs; runs in Pyodide."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Math CLIs",
+"count": 3,
+"examples": [
+{
+"name": "mdlt",
+"en": "Do quick math right from the command line."
+},
+{
+"name": "Qalculate",
+"en": "Calculate non-trivial math expressions. Unit conversions, symbolic calculations and more."
+},
+{
+"name": "numr",
+"en": "Natural-language calculator with variables, units, currencies, and live exchange rates."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Math typesetting",
+"count": 4,
+"examples": [
+{
+"name": "KaTeX",
+"en": "Fastest math typesetting library for the web — renders LaTeX formulas in the browser."
+},
+{
+"name": "MathJax",
+"en": "JavaScript display engine for mathematics in all browsers (LaTeX, MathML, AsciiMath)."
+},
+{
+"name": "Typst",
+"en": "Markup-based typesetting system designed to be as powerful as LaTeX while much easier to learn."
+},
+{
+"name": "Overleaf Community Edition",
+"en": "Self-hostable collaborative LaTeX editor."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Math visualization",
+"count": 2,
+"examples": [
+{
+"name": "Manim",
+"en": "Animation engine for explanatory math videos (community edition of 3Blue1Brown's tool)."
+},
+{
+"name": "Penrose",
+"en": "Create beautiful diagrams just by typing mathematical notation in plain text."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Notebooks & REPLs",
+"count": 7,
+"examples": [
+{
+"name": "CoCalc",
+"en": "Collaborative online platform for Jupyter, SageMath, LaTeX and terminals; can be self-hosted."
+},
+{
+"name": "JupyterLab",
+"en": "Next-generation web interface for Jupyter notebooks, code and data."
+},
+{
+"name": "JupyterLite",
+"en": "JupyterLab distribution that runs entirely in the browser via Pyodide — no server needed."
+},
+{
+"name": "ipython",
+"en": "A powerful interactive Python shell, and the kernel behind Jupyter notebooks."
+},
+{
+"name": "notebook",
+"en": "A web-based notebook environment for interactive computing."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Number theory libraries",
+"count": 2,
+"examples": [
+{
+"name": "FLINT",
+"en": "Fast Library for Number Theory: integers, polynomials, finite fields, arbitrary-precision ball arithmetic."
+},
+{
+"name": "LMFDB",
+"en": "The L-functions and Modular Forms Database: elliptic curves, modular forms, number fields and their L-functions."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Numerical computing",
+"count": 3,
+"examples": [
+{
+"name": "Julia",
+"en": "High-performance dynamic language for technical computing."
+},
+{
+"name": "GNU Octave",
+"en": "Scientific programming language largely compatible with MATLAB."
+},
+{
+"name": "Scilab",
+"en": "Numerical computation software for engineering and science (hosted on GitLab)."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Optimization",
+"count": 2,
+"examples": [
+{
+"name": "CVXPY",
+"en": "Python-embedded modeling language for convex optimization problems."
+},
+{
+"name": "OR-Tools",
+"en": "Google's operations research suite: linear/integer programming, routing, constraint programming."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "PDE & simulation",
+"count": 1,
+"examples": [
+{
+"name": "FEniCSx (DOLFINx)",
+"en": "Finite element computing platform for solving partial differential equations."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Quantum computing",
+"count": 4,
+"examples": [
+{
+"name": "QuTiP",
+"en": "Quantum Toolbox in Python for simulating open quantum systems."
+},
+{
+"name": "qiskit",
+"en": "An IBM-backed quantum SDK for building, simulating, and running circuits on real quantum hardware."
+},
+{
+"name": "pennylane",
+"en": "A cross-platform library for quantum computing, quantum machine learning, and quantum chemistry."
+},
+{
+"name": "cirq",
+"en": "A Google-developed framework focused on hardware-aware quantum circuit design for NISQ devices."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "SAT / SMT solvers",
+"count": 4,
+"examples": [
+{
+"name": "Z3",
+"en": "SMT theorem prover from Microsoft Research; also runs in the browser via WebAssembly."
+},
+{
+"name": "cvc5",
+"en": "Efficient open-source SMT solver for program verification and automated reasoning."
+},
+{
+"name": "Kissat",
+"en": "Award-winning SAT solver used for combinatorics problems like Ramsey and Schur numbers."
+},
+{
+"name": "CaDiCaL",
+"en": "Simplified yet competitive CDCL SAT solver with proof output."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Science CLIs",
+"count": 3,
+"examples": [
+{
+"name": "periodic-table-cli",
+"en": "View and explore the Periodic Table of Elements."
+},
+{
+"name": "astroterm",
+"en": "An ASCII planetarium."
+},
+{
+"name": "birda",
+"en": "Identify bird species from audio recordings."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Scientific Python",
+"count": 13,
+"examples": [
+{
+"name": "numpy",
+"en": "A fundamental package for scientific computing with Python."
+},
+{
+"name": "scipy",
+"en": "Fundamental algorithms for scientific computing in Python."
+},
+{
+"name": "numba",
+"en": "A NumPy-aware JIT compiler for Python, using LLVM."
+},
+{
+"name": "statsmodels",
+"en": "Statistical modeling and econometrics in Python."
+},
+{
+"name": "rdkit",
+"en": "Cheminformatics and Machine Learning Software."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Statistics",
+"count": 3,
+"examples": [
+{
+"name": "R",
+"en": "Language and environment for statistical computing and graphics (GitHub mirror of the official SVN)."
+},
+{
+"name": "Stan",
+"en": "Probabilistic programming language for Bayesian statistical modeling and computation."
+},
+{
+"name": "PyMC",
+"en": "Probabilistic programming in Python: Bayesian modeling with modern MCMC and variational inference."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "TeX / LaTeX",
+"count": 1,
+"examples": [
+{
+"name": "Qilin Editor",
+"en": "Text editor for exact sciences with built-in KaTeX/AsciiMath support."
+}
+]
+}
+]

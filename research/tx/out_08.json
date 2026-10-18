@@ -1,0 +1,1654 @@
+{
+ "whisper-windows-mcp": [
+  "在 Windows 上使用 whisper.cpp 搭配 Vulkan GPU 加速進行本機音訊與影片轉錄：支援批次處理、多語言與背景工作。",
+  "在 Windows 上使用 whisper.cpp 配合 Vulkan GPU 加速进行本地音频和视频转录：支持批处理、多语言和后台任务。"
+ ],
+ "pepys-mcp": [
+  "透過 Pepys 轉錄音訊、影片、YouTube 連結與 Podcast 訂閱源，提供說話者分離、SRT/VTT 匯出與逐字稿搜尋。",
+  "通过 Pepys 转录音频、视频、YouTube 链接和播客订阅源，提供说话人分离、SRT/VTT 导出和转录文本搜索。"
+ ],
+ "spoken": [
+  "透過 Spoken API 搜尋 Podcast 單集，並以 Markdown 取得已發布的逐字稿，附上真實說話者名稱。",
+  "通过 Spoken API 搜索播客单集，并以 Markdown 获取已发布的转录文本，附带真实说话人姓名。"
+ ],
+ "daisys-mcp": [
+  "使用 DAISYS 平台產生文字轉語音與文字轉人聲音訊，並播放及儲存產生的音訊。",
+  "使用 DAISYS 平台生成文本转语音和文本转人声音频，并播放和存储生成的音频。"
+ ],
+ "brainiall-mcp-server": [
+  "語音工具：提供音素層級回饋的發音評估、具語言偵測的語音轉文字，以及多種聲音的文字轉語音。",
+  "语音工具：提供音素级反馈的发音评估、带语言检测的语音转文本，以及多种声音的文本转语音。"
+ ],
+ "voice-mcp": [
+  "在 Base 上以 x402 按次付費的語音生成：多種聲音、角色與語言，速度與品質控制，OpenAI 風格請求與批次音訊。",
+  "在 Base 上以 x402 按次付费的语音生成：多种声音、角色和语言，速度与质量控制，OpenAI 风格请求和批量音频。"
+ ],
+ "loudkit": [
+  "使用裝置端模型的本機文字轉語音，支援多種聲音與語言、複製聲音設定檔，並可輸出 WAV、FLAC、MP3 或 Opus。",
+  "使用设备端模型的本地文本转语音，支持多种声音和语言、克隆声音配置文件，并可输出 WAV、FLAC、MP3 或 Opus。"
+ ],
+ "cuqu-skill": [
+  "透過自然語言在中國各城市尋找、預訂並支付本地線下社交活動（桌遊、羽球、健行、飛盤等 100 多種興趣類別）。託管式 MCP 閘道（agent.cuqu.net），每位使用者擁有各自的 API 金鑰；也支援主辦方建立活動與搜尋場地。",
+  "通过自然语言在中国各城市查找、预订并支付本地线下社交活动（桌游、羽毛球、徒步、飞盘等 100 多种兴趣类别）。托管式 MCP 网关（agent.cuqu.net），每位用户拥有各自的 API 密钥；还支持主办方创建活动和搜索场地。"
+ ],
+ "airbnb-mcp": [
+  "依地點、日期與房客人數搜尋 Airbnb 住宿，並以 JSON 讀取完整房源詳情（價格、設施、房東、評論）。",
+  "按地点、日期和房客人数搜索 Airbnb 住宿，并以 JSON 读取完整房源详情（价格、设施、房东、评价）。"
+ ],
+ "google-flights-mcp": [
+  "Google Flights 的遠端 MCP 伺服器：單程、來回與多城市行程，以 JSON 提供票價、航段、轉機、碳排放與價格歷史。",
+  "Google Flights 的远程 MCP 服务器：单程、往返和多城市行程，以 JSON 提供票价、航段、中转、碳排放和价格历史。"
+ ],
+ "google-hotels-mcp": [
+  "Google Hotels 的遠端 MCP 伺服器：為住宿搜尋飯店與度假租屋，取得房價、評分與設施，再開啟單一房源查看 Google 所比較各訂房網站的價格，以 JSON 輸出。",
+  "Google Hotels 的远程 MCP 服务器：为住宿搜索酒店和度假租房，获取房价、评分和设施，再打开单个房源查看 Google 所比较各预订网站的价格，以 JSON 输出。"
+ ],
+ "pickadive-mcp": [
+  "水肺潛水規劃：排序的潛水預報時段、逐月氣候資料、依 GBIF 目擊紀錄的海洋生物季節性，以及潛點資訊。",
+  "水肺潜水规划：排序的潜水预报时段、逐月气候数据、基于 GBIF 观测记录的海洋生物季节性，以及潜点信息。"
+ ],
+ "luxembourg-mcp": [
+  "盧森堡公共資料：法律、統計、即時停車與交通、天氣警報、環境、國會、地理資料、GTFS 站點與開放資料目錄。",
+  "卢森堡公共数据：法律、统计、实时停车和交通、天气预警、环境、议会、地理数据、GTFS 站点和开放数据目录。"
+ ],
+ "mcp-server-campertunity": [
+  "在 Campertunity 上搜尋全球露營地、查詢空位並取得預訂連結。",
+  "在 Campertunity 上搜索全球露营地、查询空位并获取预订链接。"
+ ],
+ "aviation-data-mcp": [
+  "Flight Master DAST 航空資料：航班狀態、航線搜尋、機上舒適度、延誤與取消風險、機場天氣與飛行軌跡。",
+  "Flight Master DAST 航空数据：航班状态、航线搜索、机上舒适度、延误和取消风险、机场天气和飞行轨迹。"
+ ],
+ "gondola-mcp": [
+  "並列比較飯店、機票與租車的現金價與點數兌換價，提供每點價值（美分）估算、會員點數餘額、價格提醒與預訂。",
+  "并列比较酒店、机票和租车的现金价与积分兑换价，提供每积分价值（美分）估算、会员积分余额、价格提醒和预订。"
+ ],
+ "kids-stay-mcp": [
+  "日本親子友善飯店：依已驗證條件搜尋，例如嬰兒床、適合包尿布幼兒的浴池與兒童餐，並附來源與驗證日期。",
+  "日本亲子友好酒店：按已验证条件搜索，例如婴儿床、适合穿尿布幼儿的浴池和儿童餐，并附来源和验证日期。"
+ ],
+ "hemmabo-mcp-server": [
+  "度假租屋直接訂房：找出房東的網域、驗證已簽署的住宿報價、查詢即時空房與價格，並直接向房東預訂。",
+  "度假租房直接预订：找出房东的域名、验证已签名的住宿报价、查询实时空房和价格，并直接向房东预订。"
+ ],
+ "mcp-server-negm17111995": [
+  "MAQAMI 飯店與機票搜尋，提供即時價格與飯店詳情，並在 book.maqami.co 提供安全結帳連結。",
+  "MAQAMI 酒店和机票搜索，提供实时价格和酒店详情，并在 book.maqami.co 提供安全结账链接。"
+ ],
+ "onvaou-itineraires-mcp": [
+  "透過 On va où ? Routing API 規劃全歐洲的自行車、電動自行車、滑板車、機車、輪椅與步行路線，提供安全、平衡與快速等方案。",
+  "通过 On va où ? Routing API 规划全欧洲的自行车、电动自行车、滑板车、摩托车、轮椅和步行路线，提供安全、平衡和快速等方案。"
+ ],
+ "mcp-server-roamzy-io": [
+  "購買並管理全球 eSIM，以 USDT 或 USDC 按 MB 付費，支援 TRON、Solana、Polygon 與 TON 等鏈。",
+  "购买并管理全球 eSIM，以 USDT 或 USDC 按 MB 付费，支持 TRON、Solana、Polygon 和 TON 等链。"
+ ],
+ "mcp-azure-devops": [
+  "Azure DevOps 工作項目、儲存庫、Pull Request、管線與專案，具備存取模式、專案允許清單、受保護專案與刪除確認。",
+  "Azure DevOps 工作项、代码仓库、Pull Request、流水线和项目，具备访问模式、项目白名单、受保护项目和删除确认。"
+ ],
+ "mcp-git-ingest": [
+  "讀取並分析 GitHub 儲存庫。",
+  "读取并分析 GitHub 仓库。"
+ ],
+ "oss-autopilot": [
+  "開源貢獻管理工具：跨儲存庫追蹤 PR、發掘 issue、診斷 CI 失敗，以及草擬給維護者的回覆。",
+  "开源贡献管理工具：跨仓库跟踪 PR、发现 issue、诊断 CI 失败，以及起草给维护者的回复。"
+ ],
+ "bitbucket-mcp": [
+  "Bitbucket Cloud Pull Request 審查：讀取 PR、差異、留言、提交與檔案，發布行內或一般留言，核准或要求修改。",
+  "Bitbucket Cloud Pull Request 审查：读取 PR、差异、评论、提交和文件，发布行内或普通评论，批准或请求修改。"
+ ],
+ "gitwarren-app": [
+  "供你與程式設計代理使用的本機程式碼審查：代理針對其變更開啟審查，你在程式碼行上留言，代理回覆並解決。直接讀取 git worktree，包含未提交的工作；任何資料都不會離開你的電腦。",
+  "供你和编程代理使用的本地代码审查：代理针对其更改发起审查，你在代码行上评论，代理回复并解决。直接读取 git worktree，包括未提交的工作；任何数据都不会离开你的电脑。"
+ ],
+ "reviewgate": [
+  "依據團隊書面規則進行程式碼審查：由產生器找出問題，再由獨立評審篩選，並提供推送前關卡與 PR 機器人。",
+  "依据团队书面规则进行代码审查：由生成器找出问题，再由独立评审筛选，并提供推送前关卡和 PR 机器人。"
+ ],
+ "mcp-google-contacts": [
+  "Google 聯絡人（People API）：搜尋、建立、更新與刪除聯絡人，並管理聯絡人群組。",
+  "Google 通讯录（People API）：搜索、创建、更新和删除联系人，并管理联系人分组。"
+ ],
+ "mcp-google-docs": [
+  "Google Docs API：以文字、結構或 Markdown 讀取文件，並編輯範圍、樣式、表格與註解。",
+  "Google Docs API：以文本、结构或 Markdown 读取文档，并编辑范围、样式、表格和批注。"
+ ],
+ "mcp-google-forms": [
+  "Google 表單：建立與發布表單、管理問題並讀取回覆。",
+  "Google 表单：创建和发布表单、管理问题并读取回复。"
+ ],
+ "mcp-google-slides": [
+  "Google Slides API：建立與編輯簡報、投影片、圖形、表格與圖片、演講者備忘稿及匯出。",
+  "Google Slides API：创建和编辑演示文稿、幻灯片、形状、表格和图片、演讲者备注及导出。"
+ ],
+ "crosspaste-desktop": [
+  "跨裝置剪貼簿管理工具：搜尋同步的剪貼簿歷史、讀取複製圖片中的 OCR 文字，並新增剪貼簿項目。",
+  "跨设备剪贴板管理工具：搜索同步的剪贴板历史、读取复制图片中的 OCR 文本，并添加剪贴板条目。"
+ ],
+ "signwell-mcp": [
+  "SignWell 電子簽名：從檔案或範本建立文件、送出簽署、追蹤狀態、發送提醒、下載已簽署的 PDF 並管理範本。",
+  "SignWell 电子签名：从文件或模板创建文档、发送签署、跟踪状态、发送提醒、下载已签署的 PDF 并管理模板。"
+ ],
+ "aiia-mcp-server": [
+  "AI 面試代理：建立職缺、篩選履歷、安排語音面試並讀取評分報告，支援英語、印地語及其他印度語言。",
+  "AI 面试代理：创建职位、筛选简历、安排语音面试并读取评分报告，支持英语、印地语及其他印度语言。"
+ ],
+ "everypage-mcp": [
+  "EveryPage：上傳 PDF、建立可追蹤的分享連結，並讀取逐頁閱讀分析（誰讀了、讀到哪裡、讀了多久）。",
+  "EveryPage：上传 PDF、创建可追踪的分享链接，并读取逐页阅读分析（谁读了、读到哪里、读了多久）。"
+ ],
+ "alai-mcp-server": [
+  "產生、編輯 AI 簡報，並匯出為 PDF、PPTX 或可分享連結。",
+  "生成、编辑 AI 演示文稿，并导出为 PDF、PPTX 或可分享链接。"
+ ],
+ "humanpen-mcp": [
+  "文件層級的 AI 文字人性化工具：就地改寫整份 .docx 或 .pptx 檔案、選取段落或被 Turnitin/iThenticate 標記的文字，並保留格式。",
+  "文档级的 AI 文本人性化工具：就地改写整份 .docx 或 .pptx 文件、选定段落或被 Turnitin/iThenticate 标记的文本，并保留格式。"
+ ],
+ "officeagent-net": [
+  "編輯磁碟上或 SharePoint 中的 Word（.docx）檔案：追蹤修訂、表格、樣式、註解與內容控制項，儲存前先驗證並預覽。",
+  "编辑磁盘上或 SharePoint 中的 Word（.docx）文件：修订、表格、样式、批注和内容控件，保存前先验证并预览。"
+ ],
+ "meetbot-mcp": [
+  "Meet.bot 排程：查詢行事曆空檔，並在已連結的 Google 與 Microsoft 行事曆上預約會議。",
+  "Meet.bot 日程安排：查询日历空闲时间，并在已连接的 Google 和 Microsoft 日历上预约会议。"
+ ],
+ "presentations-ai-mcp-server": [
+  "從主題、文字或文件（PDF、DOCX、PPTX）產生與編輯簡報，並匯出為 PPTX、PDF、圖片或可分享連結。",
+  "从主题、文本或文档（PDF、DOCX、PPTX）生成和编辑演示文稿，并导出为 PPTX、PDF、图片或可分享链接。"
+ ],
+ "slideforge-mcp": [
+  "依型別化的投影片意圖產生可編輯的 PowerPoint 簡報：確定性渲染、逐字資料綁定、還原度報告、品牌範本與翻譯。",
+  "根据类型化的幻灯片意图生成可编辑的 PowerPoint 演示文稿：确定性渲染、逐字数据绑定、保真度报告、品牌模板和翻译。"
+ ],
+ "timebook-cli": [
+  "使用 Timebook 進行工時追蹤、開立發票與記帳：管理客戶與專案、啟動與停止計時器，並記錄、更新與刪除工時紀錄。",
+  "使用 Timebook 进行工时跟踪、开具发票和记账：管理客户和项目、启动和停止计时器，并记录、更新和删除工时记录。"
+ ],
+ "mcp-teamwork": [
+  "使用 Teamwork 進行客戶專案的專案與資源管理。",
+  "使用 Teamwork 进行客户项目的项目和资源管理。"
+ ],
+ "workopia-mcp": [
+  "Workopia 職缺搜尋，涵蓋雇主徵才頁面與 ATS 資料源，並提供 PDF 履歷產生、履歷客製化、求職信與職涯建議。",
+  "Workopia 职位搜索，覆盖雇主招聘页面和 ATS 数据源，并提供 PDF 简历生成、简历定制、求职信和职业建议。"
+ ],
+ "chronary-mcp": [
+  "為 AI 代理打造的 Chronary 行事曆 API：活動、空檔、會議時間搜尋、排程提案、空檔規則、Webhook 與 iCal 訂閱源。",
+  "为 AI 代理打造的 Chronary 日历 API：事件、空闲时间、会议时间搜索、日程提案、空闲规则、Webhook 和 iCal 订阅源。"
+ ],
+ "jev-mcp-server": [
+  "來自 TypeSafe Jev 的型別化判斷：經校準的選擇題與評分題、A/B 比較、主張與證據查核，以及批次分類。",
+  "来自 TypeSafe Jev 的类型化判断：经校准的选择题和评分题、A/B 比较、主张与证据核验，以及批量分类。"
+ ],
+ "dsh-novel-writer": [
+  "為中文網路小說作者打造的離線寫作工具組：章節統計、風格檢查、劇情線追蹤、連貫性稽核與語意搜尋。",
+  "为中文网络小说作者打造的离线写作工具包：章节统计、风格检查、情节线跟踪、连贯性审查和语义搜索。"
+ ],
+ "mcp-newbuild": [
+  "俄羅斯新建住宅盡職調查：開發商查核、第三方託管帳戶、建築許可與 214-FZ 法規遵循。",
+  "俄罗斯新建住宅尽职调查：开发商核查、托管账户、施工许可和 214-FZ 合规。"
+ ],
+ "mcp-rosreestr": [
+  "俄羅斯不動產的 Rosreestr 開放資料：公寓與土地查核、可取得時的交易歷史，以及地籍價值。",
+  "俄罗斯房产的 Rosreestr 开放数据：公寓和地块核查、可获取时的交易历史，以及地籍价值。"
+ ],
+ "percolate-mcp": [
+  "唯讀的 Percolate 精品咖啡資料庫：搜尋附風味描述的咖啡、取得各款咖啡的沖煮配方、比較咖啡並取得沖煮建議。",
+  "只读的 Percolate 精品咖啡数据库：搜索附风味描述的咖啡、获取各款咖啡的冲煮配方、比较咖啡并获取冲煮建议。"
+ ],
+ "perfume-picks-mcp": [
+  "唯讀的 Perfume Picks 香水資料庫：搜尋附香調與調性的香氣、尋找平價替代品、比較香水並取得穿搭建議。",
+  "只读的 Perfume Picks 香水数据库：搜索附香调和调性的香氛、寻找平替、比较香水并获取使用建议。"
+ ],
+ "pour-picks-mcp": [
+  "唯讀的 Pour Picks 波本與威士忌資料庫：搜尋附品飲描述、價格與評分的酒款，比較酒款並找出更便宜的替代品。",
+  "只读的 Pour Picks 波本和威士忌数据库：搜索附品鉴描述、价格和评分的酒款，比较酒款并找出更便宜的替代品。"
+ ],
+ "mcp-microsoft": [
+  "存取 Azure 服務，包括 Storage、Cosmos DB 與 Azure Monitor。",
+  "访问 Azure 服务，包括 Storage、Cosmos DB 和 Azure Monitor。"
+ ],
+ "feode-mcp": [
+  "查詢 FEODE 離岸油田服務：油井封堵與棄置、海底井口、連續循環鑽井，以及鑽柱規格參考。",
+  "查询 FEODE 海上油田服务：油井封堵与弃置、水下井口、连续循环钻井，以及钻柱规格参考。"
+ ],
+ "growi-mcp-server": [
+  "與 GROWI API 整合。",
+  "与 GROWI API 集成。"
+ ],
+ "make-mcp-server": [
+  "將 Make 情境轉為 AI 助理可呼叫的工具。",
+  "将 Make 场景转为 AI 助手可调用的工具。"
+ ],
+ "vibecheck": [
+  "SomaCheck：針對某個命題取得「Aligned」或「Unaligned」判讀及模型信心度，作為推理與回應時的額外參考。",
+  "SomaCheck：针对某个命题获取“Aligned”或“Unaligned”判读及模型置信度，作为推理和回应时的额外参考。"
+ ],
+ "screenpipe-mediar-ai": [
+  "本機螢幕與音訊擷取，具時間戳記索引、SQL 與嵌入向量儲存、語意搜尋、歷史分析與事件觸發動作。",
+  "本地屏幕和音频捕获，具有时间戳索引、SQL 和嵌入向量存储、语义搜索、历史分析和事件触发操作。"
+ ],
+ "metorial": [
+  "透過單一介面將 AI 代理連接到眾多服務的整合平台，提供 OAuth、擴展與監控。",
+  "通过单一接口将 AI 代理连接到众多服务的集成平台，提供 OAuth、扩展和监控。"
+ ],
+ "offorte-mcp-server": [
+  "使用 Offorte 提案軟體建立並寄送商業提案。",
+  "使用 Offorte 提案软件创建并发送商业提案。"
+ ],
+ "pantrist-mcp": [
+  "管理你的 Pantrist 食材庫存、購物清單、食譜與每週餐點計畫：勾選項目、追蹤存量，並從已儲存的食譜規劃餐點。",
+  "管理你的 Pantrist 食品储藏、购物清单、食谱和每周膳食计划：勾选条目、跟踪库存，并根据已保存的食谱规划餐食。"
+ ],
+ "thingsboard-mcp": [
+  "你的 ThingsBoard IoT 平台的自然語言介面。",
+  "你的 ThingsBoard IoT 平台的自然语言界面。"
+ ],
+ "thinqconnect-mcp": [
+  "透過 ThinQ Connect 與 LG ThinQ 智慧家庭裝置及家電互動。",
+  "通过 ThinQ Connect 与 LG ThinQ 智能家居设备和家电交互。"
+ ],
+ "htmldrop": [
+  "將 HTML 報告、儀表板與展示發布為可分享連結，支援到期時間、社群預覽卡片與選用的密碼保護。可自行架設。",
+  "将 HTML 报告、仪表板和演示发布为可分享链接，支持过期时间、社交预览卡片和可选的密码保护。可自托管。"
+ ],
+ "adala": [
+  "Adala：自主資料（標註）代理框架。",
+  "Adala：自主数据（标注）代理框架。"
+ ],
+ "agent4rec": [
+  "具 1,000 個代理的推薦系統模擬器。",
+  "具有 1,000 个代理的推荐系统模拟器。"
+ ],
+ "agentforge": [
+  "不綁定特定 LLM 的代理建構與測試平台。",
+  "不绑定特定 LLM 的代理构建与测试平台。"
+ ],
+ "agentgpt": [
+  "在瀏覽器中執行的無程式碼版 AutoGPT。",
+  "在浏览器中运行的无代码版 AutoGPT。"
+ ],
+ "agentpilot": [
+  "在桌面應用程式中建構、管理代理並與之聊天。",
+  "在桌面应用程序中构建、管理代理并与之聊天。"
+ ],
+ "agents": [
+  "用於建構語言代理的函式庫／框架。",
+  "用于构建语言代理的库/框架。"
+ ],
+ "agentverse": [
+  "用於任務解決與模擬代理的平台。",
+  "用于任务求解与模拟代理的平台。"
+ ],
+ "ai-legion": [
+  "多代理 TS 平台，類似 AutoGPT。",
+  "多代理 TS 平台，类似 AutoGPT。"
+ ],
+ "aider-paul-gauthier": [
+  "使用命令列編輯本機儲存庫中的程式碼。",
+  "使用命令行编辑本地仓库中的代码。"
+ ],
+ "ailice": [
+  "建立代理呼叫樹來執行你的任務。",
+  "创建代理调用树来执行你的任务。"
+ ],
+ "autogpt": [
+  "讓 GPT4 完全自主運作的實驗性嘗試。",
+  "让 GPT4 完全自主运行的实验性尝试。"
+ ],
+ "automata": [
+  "根據你的專案脈絡產生程式碼。",
+  "根据你的项目上下文生成代码。"
+ ],
+ "autopr": [
+  "以 AI 產生 Pull Request 來修復 issue 的代理。",
+  "通过 AI 生成 Pull Request 来修复 issue 的代理。"
+ ],
+ "autonomous-hr-chatbot": [
+  "使用工具回答人資相關問題的代理。",
+  "使用工具回答人力资源相关问题的代理。"
+ ],
+ "babyagi": [
+  "使用 AI 管理任務的簡單框架。",
+  "使用 AI 管理任务的简单框架。"
+ ],
+ "babybeeagi": [
+  "在任務管理與功能上擴充 BabyAGI 的版本。",
+  "在任务管理与功能上扩展 BabyAGI 的版本。"
+ ],
+ "babycatagi": [
+  "BabyCatAGI 是 BabyBeeAGI 的修改版。",
+  "BabyCatAGI 是 BabyBeeAGI 的修改版。"
+ ],
+ "babydeeragi": [
+  "BabyAGI 的修改版，程式碼僅約 350 行。",
+  "BabyAGI 的修改版，代码仅约 350 行。"
+ ],
+ "babyelfagi": [
+  "BabyDeerAGI 的修改版，程式碼約 895 行。",
+  "BabyDeerAGI 的修改版，代码约 895 行。"
+ ],
+ "babycommandagi": [
+  "測試將 CLI 與 LLM 結合會發生什麼事。",
+  "测试将 CLI 与 LLM 结合会发生什么。"
+ ],
+ "babyfoxagi": [
+  "BabyAGI 的修改版，新增平行 UI 面板。",
+  "BabyAGI 的修改版，新增并行 UI 面板。"
+ ],
+ "bambooai": [
+  "為非程式設計師打造的資料探索與分析工具。",
+  "为非程序员打造的数据探索与分析工具。"
+ ],
+ "beebot": [
+  "處理多種任務的早期階段專案。",
+  "处理多种任务的早期阶段项目。"
+ ],
+ "blinky": [
+  "適用於 VSCode 的開源 AI 除錯代理。",
+  "适用于 VSCode 的开源 AI 调试代理。"
+ ],
+ "bloop": [
+  "AI 程式碼搜尋，適用於 Rust 與 Typescript。",
+  "AI 代码搜索，适用于 Rust 和 Typescript。"
+ ],
+ "bondai": [
+  "具備 CLI 與 RESTful/WebSocket API 的程式碼直譯器。",
+  "带有 CLI 和 RESTful/WebSocket API 的代码解释器。"
+ ],
+ "bumpgen": [
+  "讓 npm 相依套件保持最新的 AI 代理。",
+  "让 npm 依赖保持最新的 AI 代理。"
+ ],
+ "cal-ai": [
+  "基於 Cal.com 打造的開源排程助理。",
+  "基于 Cal.com 构建的开源日程助手。"
+ ],
+ "camel": [
+  "用於代理「心智」探索的架構。",
+  "用于代理“心智”探索的架构。"
+ ],
+ "chatarena": [
+  "用於多代理互動的聊天工具。",
+  "用于多代理交互的聊天工具。"
+ ],
+ "chatdev": [
+  "用於軟體開發的溝通型代理。",
+  "用于软件开发的交流型代理。"
+ ],
+ "chemcrow": [
+  "處理化學相關任務的 LangChain 代理。",
+  "处理化学相关任务的 LangChain 代理。"
+ ],
+ "clippy-ennucore": [
+  "能規劃、撰寫、除錯與測試程式碼的代理。",
+  "能规划、编写、调试和测试代码的代理。"
+ ],
+ "codefuse-chatbot": [
+  "服務整個軟體開發生命週期的代理。",
+  "服务整个软件开发生命周期的代理。"
+ ],
+ "cody-by-ajhous44": [
+  "查詢並瀏覽你的程式碼庫。",
+  "查询并浏览你的代码库。"
+ ],
+ "cody-by-sourcegraph": [
+  "能撰寫程式碼並回答你問題的代理。",
+  "能编写代码并回答你问题的代理。"
+ ],
+ "crewai-joaomdmoura": [
+  "用於編排角色扮演代理的框架。",
+  "用于编排角色扮演代理的框架。"
+ ],
+ "data-to-paper": [
+  "由 AI 驅動的研究流程，從資料一路產出可供人工驗證的研究論文。",
+  "由 AI 驱动的研究流程，从数据一路生成可供人工验证的研究论文。"
+ ],
+ "databerry": [
+  "（已轉型為 Chaindesk）無程式碼聊天機器人建構工具。",
+  "（已转型为 Chaindesk）无代码聊天机器人构建工具。"
+ ],
+ "demogpt": [
+  "為新應用程式（任何用途）產生展示版本。",
+  "为新应用（任何用途）生成演示版本。"
+ ],
+ "devgpt": [
+  "虛擬開發者團隊。",
+  "虚拟开发者团队。"
+ ],
+ "devika": [
+  "代理式 AI 軟體工程師。",
+  "代理式 AI 软件工程师。"
+ ],
+ "devon": [
+  "開源的 Devin 替代方案。",
+  "开源的 Devin 替代方案。"
+ ],
+ "devopsgpt": [
+  "AI 驅動的軟體開發自動化解決方案。",
+  "AI 驱动的软件开发自动化解决方案。"
+ ],
+ "dotagent": [
+  "在雲端、個人電腦或行動裝置上部署代理。",
+  "在云端、个人电脑或移动设备上部署代理。"
+ ],
+ "eidolon": [
+  "具可插拔模組化元件的多代理 SDK。",
+  "具有可插拔模块化组件的多代理 SDK。"
+ ],
+ "english-compiler": [
+  "將 Markdown 規格轉換為可運作的程式碼。",
+  "将 Markdown 规格转换为可运行的代码。"
+ ],
+ "evo-ninja": [
+  "會調整自身角色以完成任務的 AI 代理。",
+  "会调整自身角色以完成任务的 AI 代理。"
+ ],
+ "fastagency": [
+  "部署多代理工作流程的最快方式。",
+  "部署多代理工作流的最快方式。"
+ ],
+ "friday": [
+  "Node.js 的 AI 開發助理。",
+  "Node.js 的 AI 开发助手。"
+ ],
+ "genia": [
+  "工程平台：平台工程的 AI 團隊成員。",
+  "工程平台：平台工程的 AI 团队成员。"
+ ],
+ "godmode": [
+  "受 AutoGPT 與 BabyAGI 啟發，具美觀的 UI。",
+  "受 AutoGPT 和 BabyAGI 启发，具有美观的 UI。"
+ ],
+ "gpt-discord": [
+  "Discord 的終極 AI 代理整合。",
+  "Discord 的终极 AI 代理集成。"
+ ],
+ "gpt-engineer": [
+  "根據提示詞產生完整程式碼庫。",
+  "根据提示词生成完整代码库。"
+ ],
+ "gpt-migrate": [
+  "在框架或語言之間遷移程式碼庫。",
+  "在框架或语言之间迁移代码库。"
+ ],
+ "gpt-pilot": [
+  "從零開始寫出完整的可擴展應用程式。",
+  "从零开始编写完整的可扩展应用程序。"
+ ],
+ "gpt-researcher": [
+  "針對任何主題研究整個網際網路的代理。",
+  "针对任何主题研究整个互联网的代理。"
+ ],
+ "gpt-runner": [
+  "能與你的檔案對話的代理。",
+  "能与你的文件对话的代理。"
+ ],
+ "gptswarm": [
+  "將語言代理視為可最佳化的圖。",
+  "将语言代理视为可优化的图。"
+ ],
+ "ix": [
+  "代理建構、除錯與部署平台。",
+  "代理构建、调试与部署平台。"
+ ],
+ "jarvis": [
+  "連接 LLM 與 ML 社群的系統。",
+  "连接 LLM 与 ML 社区的系统。"
+ ],
+ "langroid": [
+  "用於建構 LLM 應用程式的多代理框架。",
+  "用于构建 LLM 应用的多代理框架。"
+ ],
+ "lemon-agent": [
+  "用於工作流程自動化的 Plan-Validate-Solve 代理。",
+  "用于工作流自动化的 Plan-Validate-Solve 代理。"
+ ],
+ "llm-agents": [
+  "用於建構代理、使用工具與規劃的函式庫。",
+  "用于构建代理、使用工具和规划的库。"
+ ],
+ "llm-stack": [
+  "建構 LLM 代理的無程式碼平台。",
+  "构建 LLM 代理的无代码平台。"
+ ],
+ "local-gpt": [
+  "在不犧牲隱私的前提下與文件聊天。",
+  "在不牺牲隐私的前提下与文档聊天。"
+ ],
+ "loop-gpt": [
+  "以 Python 套件重新實作的 AutoGPT。",
+  "以 Python 包重新实现的 AutoGPT。"
+ ],
+ "l2mac": [
+  "能產出大型複雜程式碼庫與整本書籍的代理框架。",
+  "能生成大型复杂代码库和整本书籍的代理框架。"
+ ],
+ "maige": [
+  "為你的 GitHub 儲存庫提供自然語言工作流程。",
+  "为你的 GitHub 仓库提供自然语言工作流。"
+ ],
+ "magick": [
+  "用於建立、部署代理並從中獲利的 AIDE。",
+  "用于创建、部署代理并实现变现的 AIDE。"
+ ],
+ "memfree": [
+  "開源混合式 AI 搜尋引擎。",
+  "开源混合式 AI 搜索引擎。"
+ ],
+ "memgpt": [
+  "為 LLM 提供脈絡的記憶管理系統。",
+  "为 LLM 提供上下文的记忆管理系统。"
+ ],
+ "mentat": [
+  "在命令列協助你完成程式設計任務。",
+  "在命令行协助你完成编程任务。"
+ ],
+ "metagpt": [
+  "可回傳設計、任務或儲存庫的代理框架。",
+  "可返回设计、任务或代码仓库的代理框架。"
+ ],
+ "mini-agi": [
+  "基於 GPT-3.5 / GPT-4 的通用代理。",
+  "基于 GPT-3.5 / GPT-4 的通用代理。"
+ ],
+ "multiagent-debate": [
+  "實作一篇關於多代理辯論（Multiagent Debate）的論文。",
+  "实现一篇关于多代理辩论（Multiagent Debate）的论文。"
+ ],
+ "multi-gpt": [
+  "實驗性多代理系統。",
+  "实验性多代理系统。"
+ ],
+ "mutahunterai": [
+  "MutahunterAI：以我們的開源 AI 提升開發者生產力與程式碼安全性。",
+  "MutahunterAI：用我们的开源 AI 提升开发者生产力和代码安全性。"
+ ],
+ "nlsom": [
+  "以自然語言為基礎的心智社會（Societies of Mind）。",
+  "基于自然语言的心智社会（Societies of Mind）。"
+ ],
+ "openagents": [
+  "多代理通用平台。",
+  "多代理通用平台。"
+ ],
+ "openagi": [
+  "研發代理平台。",
+  "研发代理平台。"
+ ],
+ "opendevin": [
+  "OpenDevin：少寫程式碼，多做成果。",
+  "OpenDevin：少写代码，多出成果。"
+ ],
+ "open-interpreter": [
+  "讓 LLM 執行程式碼的程式碼直譯器。",
+  "让 LLM 执行代码的代码解释器。"
+ ],
+ "pezzo": [
+  "用於提示詞管理等用途的開發工具組。",
+  "用于提示词管理等用途的开发工具包。"
+ ],
+ "private-gpt": [
+  "以私密方式與你的文件互動的工具。",
+  "以私密方式与你的文档交互的工具。"
+ ],
+ "promethai": [
+  "協助你達成營養及其他目標的 AI 代理。",
+  "帮助你实现营养及其他目标的 AI 代理。"
+ ],
+ "react-agent": [
+  "開源的 React.js 自主 LLM 代理。",
+  "开源的 React.js 自主 LLM 代理。"
+ ],
+ "self-operating-computer": [
+  "讓多模態模型操作電腦。",
+  "让多模态模型操作电脑。"
+ ],
+ "smol-developer": [
+  "屬於你的初階 AI 開發者，透過 E2B UI 部署。",
+  "属于你的初级 AI 开发者，通过 E2B UI 部署。"
+ ],
+ "stackwise": [
+  "能撰寫 Node.js 函式的 VSCode 擴充功能。",
+  "能编写 Node.js 函数的 VSCode 扩展。"
+ ],
+ "superagi": [
+  "開發與部署 AI 代理的框架。",
+  "开发和部署 AI 代理的框架。"
+ ],
+ "suspicion-agent": [
+  "關於不完全資訊賽局的論文。",
+  "关于不完全信息博弈的论文。"
+ ],
+ "swe-agent": [
+  "開源的 Devin 替代方案。",
+  "开源的 Devin 替代方案。"
+ ],
+ "sweep": [
+  "能修復 issue 並撰寫程式碼的 GitHub 助理。",
+  "能修复 issue 并编写代码的 GitHub 助手。"
+ ],
+ "taxy-ai": [
+  "Taxy AI 是完整的瀏覽器自動化工具。",
+  "Taxy AI 是完整的浏览器自动化工具。"
+ ],
+ "teenage-agi": [
+  "受 BabyAGI 啟發的代理，能回憶無限記憶。",
+  "受 BabyAGI 启发的代理，能回忆无限记忆。"
+ ],
+ "ufo": [
+  "在 Windows 作業系統上以 UI 為核心的代理。",
+  "在 Windows 操作系统上以 UI 为核心的代理。"
+ ],
+ "vanna-ai": [
+  "以 Python 打造、依你的資料庫結構訓練的 AI SQL 代理。",
+  "基于 Python、根据你的数据库结构训练的 AI SQL 代理。"
+ ],
+ "voyager-minedojo": [
+  "在 Minecraft 中由 LLM 驅動的終身學習代理。",
+  "在 Minecraft 中由 LLM 驱动的终身学习代理。"
+ ],
+ "web3-gpt": [
+  "撰寫智慧合約並部署到 EVM 區塊鏈。",
+  "编写智能合约并部署到 EVM 区块链。"
+ ],
+ "westworld-simulation": [
+  "多代理環境模擬函式庫。",
+  "多代理环境模拟库。"
+ ],
+ "workgpt": [
+  "用於呼叫 API 的 GPT 代理框架。",
+  "用于调用 API 的 GPT 代理框架。"
+ ],
+ "wren": [
+  "資料庫的自然語言介面。",
+  "数据库的自然语言界面。"
+ ],
+ "xagent": [
+  "能解決各種任務的實驗性 LLM 代理。",
+  "能解决各种任务的实验性 LLM 代理。"
+ ],
+ "yagents": [
+  "能設計、撰寫與除錯工具。",
+  "能设计、编写和调试工具。"
+ ],
+ "yourgoal": [
+  "BabyAGI 的 Swift 實作。",
+  "BabyAGI 的 Swift 实现。"
+ ],
+ "django-ai-plugins": [
+  "針對 Django、DRF、Celery 的 Django 後端代理技能，以及 Django 專屬的程式碼審查。",
+  "针对 Django、DRF、Celery 的 Django 后端代理技能，以及 Django 专属的代码审查。"
+ ],
+ "sentry-skills": [
+  "Sentry 團隊用於程式碼審查、Pull Request 與 Django 審查的代理技能。",
+  "Sentry 团队用于代码审查、Pull Request 和 Django 审查的代理技能。"
+ ],
+ "trailofbits-skills": [
+  "用於漏洞偵測、稽核與測試的資安技能。",
+  "用于漏洞检测、审计和测试的安全技能。"
+ ],
+ "wshobson-agents": [
+  "適用於 AI 程式設計工具的外掛、代理與技能，包括測試、async、封裝與 uv 等 Python 技能。",
+  "适用于 AI 编程工具的插件、代理和技能，包括测试、async、打包和 uv 等 Python 技能。"
+ ],
+ "langchain": [
+  "用於建構代理與 LLM 驅動應用程式的框架。",
+  "用于构建代理和 LLM 驱动应用的框架。"
+ ],
+ "pydantic-ai": [
+  "以結構化 schema 建構生成式 AI 應用程式的 Python 代理框架。",
+  "使用结构化 schema 构建生成式 AI 应用的 Python 代理框架。"
+ ],
+ "claude-agent-sdk": [
+  "Anthropic 的 Python SDK，用於在 Claude Code 的執行框架上建構 AI 代理：自訂工具、行程內 MCP 伺服器與 hooks。",
+  "Anthropic 的 Python SDK，用于在 Claude Code 的运行框架上构建 AI 代理：自定义工具、进程内 MCP 服务器和 hooks。"
+ ],
+ "openai-agents": [
+  "OpenAI 用於建構與管理 AI 代理的框架。",
+  "OpenAI 用于构建和管理 AI 代理的框架。"
+ ],
+ "google-adk": [
+  "Google 以程式碼為先的工具組，用於建構、評估與部署 AI 代理。",
+  "Google 代码优先的工具包，用于构建、评估和部署 AI 代理。"
+ ],
+ "mcp-modelcontextprotocol": [
+  "用於建構 Model Context Protocol 伺服器與用戶端的官方 Python SDK。",
+  "用于构建 Model Context Protocol 服务器和客户端的官方 Python SDK。"
+ ],
+ "fastmcp": [
+  "高階、Pythonic 的框架，用於建構 MCP 伺服器與用戶端。",
+  "高级、Pythonic 的框架，用于构建 MCP 服务器和客户端。"
+ ],
+ "hermes-agent": [
+  "與你一同成長的自適應個人 AI 助理。",
+  "与你一同成长的自适应个人 AI 助手。"
+ ],
+ "astrbot": [
+  "多平台 AI 助理，將 LLM 連接到 Telegram、Slack 與 QQ 等聊天應用程式，可透過 Python 外掛擴充。",
+  "多平台 AI 助手，将 LLM 连接到 Telegram、Slack 和 QQ 等聊天应用，可通过 Python 插件扩展。"
+ ],
+ "dspy": [
+  "以程式設計而非提示詞來驅動語言模型的框架。",
+  "以编程而非提示词来驱动语言模型的框架。"
+ ],
+ "instructor": [
+  "以 Pydantic 驅動、從 LLM 擷取結構化資料的函式庫。",
+  "由 Pydantic 驱动、从 LLM 提取结构化数据的库。"
+ ],
+ "llama-index": [
+  "在你的資料上建構 RAG 管線與代理的工具組。",
+  "在你的数据上构建 RAG 管道和代理的工具包。"
+ ],
+ "openviking": [
+  "為 AI 代理打造的脈絡資料庫，統一管理記憶、資源與技能。",
+  "为 AI 代理打造的上下文数据库，统一管理记忆、资源和技能。"
+ ],
+ "transformers": [
+  "預訓練模型的模型定義框架，涵蓋文字、電腦視覺、音訊、影片與多模態任務，可用於推論與訓練。",
+  "预训练模型的模型定义框架，涵盖文本、计算机视觉、音频、视频和多模态任务，可用于推理和训练。"
+ ],
+ "sentence-transformers": [
+  "使用預訓練與微調模型計算嵌入向量、執行檢索並重新排序結果。",
+  "使用预训练和微调模型计算嵌入向量、执行检索并重排序结果。"
+ ],
+ "ollama-ollama": [
+  "Ollama 的 Python 用戶端；Ollama 可在本機下載並執行開放權重 LLM。",
+  "Ollama 的 Python 客户端；Ollama 可在本地下载并运行开放权重 LLM。"
+ ],
+ "llama-cpp-python": [
+  "llama.cpp 的 Python 綁定，用於在本機執行 GGUF 模型。",
+  "llama.cpp 的 Python 绑定，用于在本地运行 GGUF 模型。"
+ ],
+ "mlx-lm": [
+  "使用 MLX 在 Apple Silicon 上執行與微調大型語言模型。",
+  "使用 MLX 在 Apple Silicon 上运行和微调大语言模型。"
+ ],
+ "vllm": [
+  "高吞吐量且節省記憶體的 LLM 推論與服務引擎。",
+  "高吞吐量且节省内存的 LLM 推理与服务引擎。"
+ ],
+ "sglang": [
+  "適用於大型語言模型與多模態模型的高效能服務框架。",
+  "适用于大语言模型和多模态模型的高性能服务框架。"
+ ],
+ "litellm": [
+  "以 OpenAI 格式呼叫 100 多種 LLM。",
+  "以 OpenAI 格式调用 100 多种 LLM。"
+ ],
+ "diffusers": [
+  "提供預訓練擴散模型的函式庫，用於產生與編輯圖片、音訊與影片。",
+  "提供预训练扩散模型的库，用于生成和编辑图片、音频和视频。"
+ ],
+ "peft": [
+  "用於大型預訓練模型參數高效微調的函式庫。",
+  "用于大型预训练模型参数高效微调的库。"
+ ],
+ "trl": [
+  "以 SFT、DPO、GRPO 及其他訓練器對 Transformer 語言模型進行後訓練的函式庫。",
+  "使用 SFT、DPO、GRPO 及其他训练器对 Transformer 语言模型进行后训练的库。"
+ ],
+ "unsloth": [
+  "更快、更省記憶體的 LLM 微調，提供 Python 函式庫或桌面應用程式。",
+  "更快、更省内存的 LLM 微调，提供 Python 库或桌面应用程序。"
+ ],
+ "axolotl": [
+  "用於微調與後訓練大型語言模型的框架。",
+  "用于微调和后训练大语言模型的框架。"
+ ],
+ "faster-whisper": [
+  "基於 CTranslate2 重新實作的 Whisper，速度最高可達 openai-whisper 的 4 倍，且使用更少記憶體。",
+  "基于 CTranslate2 重新实现的 Whisper，速度最高可达 openai-whisper 的 4 倍，且占用更少内存。"
+ ],
+ "gtts": [
+  "使用 Google Translate TTS 將文字轉為語音的 Python 函式庫與 CLI 工具。",
+  "使用 Google Translate TTS 将文本转为语音的 Python 库和 CLI 工具。"
+ ],
+ "funasr": [
+  "工業級語音辨識工具組，具說話者分離與情緒偵測功能。",
+  "工业级语音识别工具包，具有说话人分离和情绪检测功能。"
+ ],
+ "pytorch": [
+  "Python 中的張量與動態神經網路，具強大的 GPU 加速。",
+  "Python 中的张量与动态神经网络，具有强大的 GPU 加速。"
+ ],
+ "pytorch-lightning": [
+  "以閃電般速度訓練、部署並交付 AI 產品的深度學習框架。",
+  "以闪电般速度训练、部署和交付 AI 产品的深度学习框架。"
+ ],
+ "jax": [
+  "具自動微分與 JIT 編譯的高效能數值運算函式庫。",
+  "具有自动微分和 JIT 编译的高性能数值计算库。"
+ ],
+ "keras": [
+  "高階深度學習函式庫，支援 JAX、TensorFlow 與 PyTorch 後端。",
+  "高级深度学习库，支持 JAX、TensorFlow 和 PyTorch 后端。"
+ ],
+ "tensorflow": [
+  "Google 推出的端到端機器學習平台。",
+  "Google 推出的端到端机器学习平台。"
+ ],
+ "gymnasium": [
+  "強化學習環境的標準 API，附常用參考環境（gym 的後繼者）。",
+  "强化学习环境的标准 API，附常用参考环境（gym 的继任者）。"
+ ],
+ "stable-baselines3": [
+  "以 PyTorch 實作的 Stable Baselines（深度）強化學習演算法。",
+  "用 PyTorch 实现的 Stable Baselines（深度）强化学习算法。"
+ ],
+ "scikit-learn": [
+  "最受歡迎的 Python 機器學習函式庫，擁有詳盡文件與社群支援。",
+  "最受欢迎的 Python 机器学习库，拥有详尽文档和社区支持。"
+ ],
+ "imbalanced-learn": [
+  "針對類別不平衡資料集的重抽樣技術，相容於 scikit-learn。",
+  "针对类别不平衡数据集的重采样技术，兼容 scikit-learn。"
+ ],
+ "pgmpy": [
+  "以圖模型進行因果與機率推理的 Python 函式庫。",
+  "使用图模型进行因果与概率推理的 Python 库。"
+ ],
+ "feature-engine": [
+  "相容於 sklearn 的 API，提供最齊全的特徵工程與特徵選擇工具。",
+  "兼容 sklearn 的 API，提供最齐全的特征工程与特征选择工具。"
+ ],
+ "xgboost": [
+  "可擴展、可攜且分散式的梯度提升函式庫。",
+  "可扩展、可移植且分布式的梯度提升库。"
+ ],
+ "lightgbm": [
+  "快速、分散式、高效能的梯度提升框架。",
+  "快速、分布式、高性能的梯度提升框架。"
+ ],
+ "catboost": [
+  "快速、可擴展、高效能的決策樹梯度提升函式庫。",
+  "快速、可扩展、高性能的决策树梯度提升库。"
+ ],
+ "prophet": [
+  "為具多重季節性與趨勢變化的時間序列產生預測的工具。",
+  "为具有多重季节性和趋势变化的时间序列生成预测的工具。"
+ ],
+ "statsforecast": [
+  "以 numba 編譯的快速統計預測模型，例如 ARIMA、ETS 與 Theta。",
+  "使用 numba 编译的快速统计预测模型，例如 ARIMA、ETS 和 Theta。"
+ ],
+ "sktime": [
+  "統一的 scikit-learn 風格框架，用於預測及其他時間序列學習任務。",
+  "统一的 scikit-learn 风格框架，用于预测及其他时间序列学习任务。"
+ ],
+ "timesfm": [
+  "Google Research 推出的時間序列預測預訓練基礎模型，預設權重限非商業用途。",
+  "Google Research 推出的时间序列预测预训练基础模型，默认权重仅限非商业用途。"
+ ],
+ "optuna": [
+  "超參數最佳化框架，支援 define-by-run 搜尋空間，並可剪除沒有希望的試驗。",
+  "超参数优化框架，支持 define-by-run 搜索空间，并可剪枝无望的试验。"
+ ],
+ "hyperopt": [
+  "使用樹狀 Parzen 估計器（TPE）的分散式非同步超參數最佳化。",
+  "使用树结构 Parzen 估计器（TPE）的分布式异步超参数优化。"
+ ],
+ "nltk": [
+  "建構處理人類語言資料之 Python 程式的領先平台。",
+  "构建处理人类语言数据的 Python 程序的领先平台。"
+ ],
+ "spacy": [
+  "以 Python 與 Cython 打造的工業級自然語言處理函式庫。",
+  "用 Python 和 Cython 打造的工业级自然语言处理库。"
+ ],
+ "gensim": [
+  "為人類設計的主題模型。",
+  "为人类设计的主题建模。"
+ ],
+ "stanza": [
+  "史丹佛 NLP 小組的官方 Python 函式庫，支援 60 多種語言。",
+  "斯坦福 NLP 小组的官方 Python 库，支持 60 多种语言。"
+ ],
+ "jieba": [
+  "最受歡迎的中文分詞函式庫。",
+  "最受欢迎的中文分词库。"
+ ],
+ "pypinyin": [
+  "將中文漢字轉換為拼音。",
+  "将中文汉字转换为拼音。"
+ ],
+ "opencc": [
+  "繁體與簡體中文轉換，支援地區變體與詞彙層級規則。",
+  "繁体与简体中文转换，支持地区变体和词汇级规则。"
+ ],
+ "pangu-py": [
+  "偏執的文字間距排版工具。",
+  "偏执的文本间距排版工具。"
+ ],
+ "opencv-python": [
+  "開源電腦視覺函式庫。",
+  "开源计算机视觉库。"
+ ],
+ "ultralytics": [
+  "Ultralytics YOLO，用於物件偵測、分割、姿態估計、分類與追蹤。",
+  "Ultralytics YOLO，用于目标检测、分割、姿态估计、分类和跟踪。"
+ ],
+ "kornia": [
+  "適用於 PyTorch 的開源可微分電腦視覺函式庫。",
+  "适用于 PyTorch 的开源可微分计算机视觉库。"
+ ],
+ "fiftyone": [
+  "用於建構高品質資料集與電腦視覺模型的開源工具。",
+  "用于构建高质量数据集和计算机视觉模型的开源工具。"
+ ],
+ "pytesseract": [
+  "Tesseract OCR 引擎的封裝。",
+  "Tesseract OCR 引擎的封装。"
+ ],
+ "easyocr": [
+  "開箱即用的 OCR，支援 80 多種語言。",
+  "开箱即用的 OCR，支持 80 多种语言。"
+ ],
+ "annoy": [
+  "以 C++/Python 實作、針對記憶體用量最佳化的近似最近鄰搜尋。",
+  "用 C++/Python 实现、针对内存占用优化的近似最近邻搜索。"
+ ],
+ "implicit": [
+  "針對隱式資料集的快速 Python 協同過濾實作。",
+  "针对隐式数据集的快速 Python 协同过滤实现。"
+ ],
+ "scikit-surprise": [
+  "用於建構與分析推薦系統的 scikit。",
+  "用于构建和分析推荐系统的 scikit。"
+ ],
+ "flask": [
+  "Python 微框架。",
+  "Python 微框架。"
+ ],
+ "django": [
+  "鼓勵快速開發與簡潔務實設計的高階 Web 框架。",
+  "鼓励快速开发和简洁务实设计的高级 Web 框架。"
+ ],
+ "bottle": [
+  "快速簡單的微框架，以單一檔案發布且無任何相依套件。",
+  "快速简单的微框架，以单个文件发布且无任何依赖。"
+ ],
+ "pyramid": [
+  "小巧、快速、務實的開源 Python Web 框架。",
+  "小巧、快速、务实的开源 Python Web 框架。"
+ ],
+ "fasthtml": [
+  "建立 HTML 應用程式的最快方式。",
+  "创建 HTML 应用的最快方式。"
+ ],
+ "starlette": [
+  "輕量級 ASGI 框架與工具組，用於建構高效能非同步服務。",
+  "轻量级 ASGI 框架和工具包，用于构建高性能异步服务。"
+ ],
+ "tornado": [
+  "Web 框架與非同步網路函式庫。",
+  "Web 框架与异步网络库。"
+ ],
+ "litestar": [
+  "可用於正式環境、功能完善且可擴充的 ASGI Web 框架。",
+  "可用于生产环境、功能完善且可扩展的 ASGI Web 框架。"
+ ],
+ "reflex-reflex-dev": [
+  "完全以 Python 建構響應式全端 Web 應用程式的框架。",
+  "完全用 Python 构建响应式全栈 Web 应用的框架。"
+ ],
+ "django-rest-framework": [
+  "強大且彈性的 Web API 建構工具組。",
+  "强大且灵活的 Web API 构建工具包。"
+ ],
+ "django-ninja": [
+  "基於型別提示與 Pydantic 的快速 Django REST 框架。",
+  "基于类型提示和 Pydantic 的快速 Django REST 框架。"
+ ],
+ "strawberry-django": [
+  "Strawberry GraphQL 與 Django 的整合。",
+  "Strawberry GraphQL 与 Django 的集成。"
+ ],
+ "django-modern-rest": [
+  "現代化的 REST，兼具速度、型別、async、msgspec、pydantic 等好用功能。",
+  "现代化的 REST，兼具速度、类型、async、msgspec、pydantic 等实用功能。"
+ ],
+ "flask-restx": [
+  "功能完整的框架，以 Flask 快速、輕鬆地開發附文件的 API。",
+  "功能完整的框架，用 Flask 快速、轻松地开发带文档的 API。"
+ ],
+ "flask-smorest": [
+  "基於 Flask/Marshmallow 的 REST API 框架，可自動產生 OpenAPI 文件。",
+  "基于 Flask/Marshmallow 的 REST API 框架，可自动生成 OpenAPI 文档。"
+ ],
+ "apiflask": [
+  "基於 Flask 的輕量級 Python Web API 框架，支援 marshmallow schema 與 Pydantic 模型。",
+  "基于 Flask 的轻量级 Python Web API 框架，支持 marshmallow schema 和 Pydantic 模型。"
+ ],
+ "fastapi": [
+  "現代、快速的 Web 框架，使用標準 Python 型別提示建構 API。",
+  "现代、快速的 Web 框架，使用标准 Python 类型提示构建 API。"
+ ],
+ "strawberry": [
+  "利用 Python 型別註記定義 schema 的 GraphQL 函式庫。",
+  "利用 Python 类型注解定义 schema 的 GraphQL 库。"
+ ],
+ "connexion": [
+  "規格優先的框架，依據你的 OpenAPI 規格自動處理請求。",
+  "规范优先的框架，根据你的 OpenAPI 规范自动处理请求。"
+ ],
+ "grpcio": [
+  "Google 打造、基於 HTTP/2 的 RPC 框架，提供 Python 綁定。",
+  "Google 打造、基于 HTTP/2 的 RPC 框架，提供 Python 绑定。"
+ ],
+ "uvicorn": [
+  "閃電般快速的 ASGI 伺服器實作。",
+  "闪电般快速的 ASGI 服务器实现。"
+ ],
+ "granian": [
+  "以 Rust 打造、基於 Hyper 與 Tokio 的 Python 應用程式 HTTP 伺服器，支援 WSGI/ASGI/RSGI。",
+  "用 Rust 打造、基于 Hyper 和 Tokio 的 Python 应用 HTTP 服务器，支持 WSGI/ASGI/RSGI。"
+ ],
+ "hypercorn": [
+  "基於 Hyper 函式庫、受 Gunicorn 啟發的 ASGI 與 WSGI 伺服器。",
+  "基于 Hyper 库、受 Gunicorn 启发的 ASGI 和 WSGI 服务器。"
+ ],
+ "gunicorn": [
+  "pre-fork 模式的 WSGI 伺服器，內建原生 ASGI worker，移植自 Ruby 的 Unicorn 專案。",
+  "pre-fork 模式的 WSGI 服务器，内置原生 ASGI worker，移植自 Ruby 的 Unicorn 项目。"
+ ],
+ "waitress": [
+  "多執行緒，為 Pyramid 提供支撐。",
+  "多线程，为 Pyramid 提供支撑。"
+ ],
+ "websockets": [
+  "建構 WebSocket 伺服器與用戶端的函式庫，著重正確性與簡潔性。",
+  "构建 WebSocket 服务器和客户端的库，注重正确性和简洁性。"
+ ],
+ "channels": [
+  "為 Django 帶來 WebSocket、HTTP 長輪詢及其他非同步支援。",
+  "为 Django 带来 WebSocket、HTTP 长轮询及其他异步支持。"
+ ],
+ "flask-socketio": [
+  "Flask 應用程式的 Socket.IO 整合。",
+  "Flask 应用的 Socket.IO 集成。"
+ ],
+ "autobahn-python": [
+  "基於 Twisted 與 asyncio 的 Python WebSocket 與 WAMP 實作。",
+  "基于 Twisted 和 asyncio 的 Python WebSocket 与 WAMP 实现。"
+ ],
+ "jinja": [
+  "現代且對設計師友善的範本語言。",
+  "现代且对设计师友好的模板语言。"
+ ],
+ "mako": [
+  "適用於 Python 平台的超高速輕量範本引擎。",
+  "适用于 Python 平台的超高速轻量模板引擎。"
+ ],
+ "whitenoise": [
+  "大幅簡化 WSGI 應用程式的靜態檔案服務，支援壓縮與快取標頭。",
+  "大幅简化 WSGI 应用的静态文件服务，支持压缩和缓存头。"
+ ],
+ "django-storages": [
+  "Django 自訂儲存後端合集。",
+  "Django 自定义存储后端合集。"
+ ],
+ "django-compressor": [
+  "將外部連結與內嵌的 JavaScript 或 CSS 壓縮成單一快取檔案。",
+  "将外部链接和内联的 JavaScript 或 CSS 压缩成单个缓存文件。"
+ ],
+ "oauthlib": [
+  "通用且完整的 OAuth 請求簽章邏輯實作。",
+  "通用且完整的 OAuth 请求签名逻辑实现。"
+ ],
+ "authlib": [
+  "全方位函式庫，用於建構 OAuth、OpenID Connect 與 JWT/JWS/JWE/JWK/JWA。",
+  "全方位的库，用于构建 OAuth、OpenID Connect 和 JWT/JWS/JWE/JWK/JWA。"
+ ],
+ "django-allauth": [
+  "「開箱即用」的 Django 身分驗證應用程式。",
+  "“开箱即用”的 Django 身份验证应用。"
+ ],
+ "django-oauth-toolkit": [
+  "適用於 Django 的 OAuth 2.0 授權伺服器。",
+  "适用于 Django 的 OAuth 2.0 授权服务器。"
+ ],
+ "pyjwt": [
+  "JSON Web Token 的 Python 實作。",
+  "JSON Web Token 的 Python 实现。"
+ ],
+ "django-guardian": [
+  "為 Django 實作物件層級權限。",
+  "为 Django 实现对象级权限。"
+ ],
+ "django-rules": [
+  "小巧但強大的應用程式，為 Django 提供物件層級權限，且不需要資料庫。",
+  "小巧但强大的应用，为 Django 提供对象级权限，且无需数据库。"
+ ],
+ "flask-admin": [
+  "簡單且可擴充的 Flask 管理介面框架。",
+  "简单且可扩展的 Flask 管理界面框架。"
+ ],
+ "django-unfold": [
+  "現代化的 Django admin 佈景主題，用於建構儀表板、內部工具與商業應用程式。",
+  "现代化的 Django admin 主题，用于构建仪表板、内部工具和商业应用。"
+ ],
+ "sqladmin": [
+  "FastAPI 與 Starlette 中 SQLAlchemy 模型的管理介面。",
+  "FastAPI 和 Starlette 中 SQLAlchemy 模型的管理界面。"
+ ],
+ "django-grappelli": [
+  "為 Django 管理介面打造的時尚外觀。",
+  "为 Django 管理界面打造的时尚皮肤。"
+ ],
+ "django-cms": [
+  "由 Django 驅動、易於使用且對開發者友善的企業級 CMS。",
+  "由 Django 驱动、易于使用且对开发者友好的企业级 CMS。"
+ ],
+ "pelican": [
+  "支援 Markdown 與 reST 語法的靜態網站產生器。",
+  "支持 Markdown 和 reST 语法的静态网站生成器。"
+ ],
+ "nikola": [
+  "靜態網站與部落格產生器。",
+  "静态网站和博客生成器。"
+ ],
+ "requests": [
+  "為人類設計的 HTTP 請求。",
+  "为人类设计的 HTTP 请求。"
+ ],
+ "aiohttp": [
+  "適用於 asyncio 與 Python 的非同步 HTTP 用戶端／伺服器框架。",
+  "适用于 asyncio 和 Python 的异步 HTTP 客户端/服务器框架。"
+ ],
+ "httpx2": [
+  "具同步與非同步 API 的 HTTP/1.1 與 HTTP/2 用戶端，由 Pydantic 維護（httpx 分支）。",
+  "具有同步和异步 API 的 HTTP/1.1 与 HTTP/2 客户端，由 Pydantic 维护（httpx 分支）。"
+ ],
+ "urllib3": [
+  "具執行緒安全連線池、檔案上傳等功能的 HTTP 函式庫。",
+  "具有线程安全连接池、文件上传等功能的 HTTP 库。"
+ ],
+ "httpx": [
+  "新一代 Python HTTP 用戶端。",
+  "新一代 Python HTTP 客户端。"
+ ],
+ "yarl": [
+  "又一個 URL 函式庫。",
+  "又一个 URL 库。"
+ ],
+ "scrapy": [
+  "快速的高階網頁爬取與擷取框架。",
+  "快速的高级网页爬取与抓取框架。"
+ ],
+ "crawl4ai": [
+  "開源、對 LLM 友善的網路爬蟲，提供閃電般快速的結構化資料擷取，專為 AI 代理設計。",
+  "开源、对 LLM 友好的网络爬虫，提供闪电般快速的结构化数据提取，专为 AI 代理设计。"
+ ],
+ "scrapling": [
+  "自適應爬取框架，其選擇器能在頁面變更後重新定位元素，並提供隱匿式擷取器與爬蟲。",
+  "自适应抓取框架，其选择器能在页面变化后重新定位元素，并提供隐匿式抓取器和爬虫。"
+ ],
+ "markdownify": [
+  "將 HTML 轉換為 Markdown，可自訂標籤處理方式。",
+  "将 HTML 转换为 Markdown，可自定义标签处理方式。"
+ ],
+ "feedparser": [
+  "通用訂閱源解析器。",
+  "通用订阅源解析器。"
+ ],
+ "trafilatura": [
+  "從網路蒐集文字與中繼資料的工具，內建內容過濾。",
+  "从网络收集文本和元数据的工具，内置内容过滤。"
+ ],
+ "aiosmtplib": [
+  "asyncio SMTP 用戶端。",
+  "asyncio SMTP 客户端。"
+ ],
+ "django-anymail": [
+  "適用於交易型郵件服務（如 Amazon SES、Brevo、Mailgun、Postmark 與 Resend）的 Django 郵件後端與 Webhook。",
+  "适用于事务型邮件服务（如 Amazon SES、Brevo、Mailgun、Postmark 和 Resend）的 Django 邮件后端和 Webhook。"
+ ],
+ "yagmail": [
+  "又一個 Gmail/SMTP 用戶端。",
+  "又一个 Gmail/SMTP 客户端。"
+ ],
+ "sqlalchemy": [
+  "Python SQL 工具組與物件關聯對映器（ORM）。",
+  "Python SQL 工具包与对象关系映射器（ORM）。"
+ ],
+ "peewee": [
+  "小巧且富表達力的 ORM。",
+  "小巧且富有表现力的 ORM。"
+ ],
+ "sqlmodel": [
+  "SQLModel 基於 Python 型別註記，並由 Pydantic 與 SQLAlchemy 驅動。",
+  "SQLModel 基于 Python 类型注解，并由 Pydantic 和 SQLAlchemy 驱动。"
+ ],
+ "pynamodb": [
+  "Amazon DynamoDB 的 Pythonic 介面。",
+  "Amazon DynamoDB 的 Pythonic 接口。"
+ ],
+ "mongoengine": [
+  "用於操作 MongoDB 的 Python 物件文件對映器。",
+  "用于操作 MongoDB 的 Python 对象文档映射器。"
+ ],
+ "beanie": [
+  "MongoDB 的非同步 Python 物件文件對映器（ODM）。",
+  "MongoDB 的异步 Python 对象文档映射器（ODM）。"
+ ],
+ "django-mongodb-backend": [
+  "Django 的官方 MongoDB 資料庫後端。",
+  "Django 的官方 MongoDB 数据库后端。"
+ ],
+ "pymysql": [
+  "純 Python 的 MySQL 與 MariaDB 用戶端函式庫，基於 PEP 249。",
+  "纯 Python 的 MySQL 和 MariaDB 客户端库，基于 PEP 249。"
+ ],
+ "mysqlclient": [
+  "MySQL 與 MariaDB 連接器（MySQLdb1 分支）。",
+  "MySQL 和 MariaDB 连接器（MySQLdb1 分支）。"
+ ],
+ "psycopg": [
+  "Python 的 PostgreSQL 轉接器，psycopg2 的後繼者。",
+  "Python 的 PostgreSQL 适配器，psycopg2 的继任者。"
+ ],
+ "asyncpg": [
+  "適用於 Python/asyncio 的快速 PostgreSQL 資料庫用戶端函式庫。",
+  "适用于 Python/asyncio 的快速 PostgreSQL 数据库客户端库。"
+ ],
+ "pgvector": [
+  "Python 的 pgvector 支援，為 psycopg、asyncpg、SQLAlchemy 與 Django 加入向量型別與相似度搜尋。",
+  "Python 的 pgvector 支持，为 psycopg、asyncpg、SQLAlchemy 和 Django 添加向量类型和相似度搜索。"
+ ],
+ "sqlite3": [
+  "（Python 標準函式庫）符合 DB-API 2.0 的 SQLite 介面。",
+  "（Python 标准库）符合 DB-API 2.0 的 SQLite 接口。"
+ ],
+ "apsw": [
+  "另一個 Python SQLite 封裝，公開完整的 SQLite C API。",
+  "另一个 Python SQLite 封装，暴露完整的 SQLite C API。"
+ ],
+ "sqlite-utils": [
+  "操作 SQLite 資料庫的 Python CLI 工具與函式庫。",
+  "操作 SQLite 数据库的 Python CLI 工具和库。"
+ ],
+ "clickhouse-connect": [
+  "官方 ClickHouse 用戶端，附 SQLAlchemy 與 Superset 連接器。",
+  "官方 ClickHouse 客户端，附带 SQLAlchemy 和 Superset 连接器。"
+ ],
+ "clickhouse-driver": [
+  "使用原生介面的 ClickHouse Python 驅動程式。",
+  "使用原生接口的 ClickHouse Python 驱动程序。"
+ ],
+ "pyodbc": [
+  "用於連接 SQL Server 及其他任何可透過 ODBC 存取之資料庫的 ODBC 橋接器。",
+  "用于连接 SQL Server 及其他任何可通过 ODBC 访问的数据库的 ODBC 桥接器。"
+ ],
+ "oracledb": [
+  "Oracle Database 的官方 Python 驅動程式，cxOracle 的後繼者。",
+  "Oracle Database 的官方 Python 驱动程序，cxOracle 的继任者。"
+ ],
+ "mssql-python": [
+  "Microsoft 官方的 SQL Server 與 Azure SQL 驅動程式，基於 ODBC 打造以獲得高效能。",
+  "Microsoft 官方的 SQL Server 和 Azure SQL 驱动程序，基于 ODBC 构建以获得高性能。"
+ ],
+ "redis": [
+  "Redis 的 Python 用戶端。",
+  "Redis 的 Python 客户端。"
+ ],
+ "pymongo": [
+  "MongoDB 的官方 Python 用戶端。",
+  "MongoDB 的官方 Python 客户端。"
+ ],
+ "cassandra-driver": [
+  "Apache Cassandra 的 Python 驅動程式。",
+  "Apache Cassandra 的 Python 驱动程序。"
+ ],
+ "duckdb": [
+  "行程內 SQL OLAP 資料庫管理系統；針對分析與快速查詢最佳化，類似 SQLite，但專為分析型工作負載設計。",
+  "进程内 SQL OLAP 数据库管理系统；针对分析和快速查询优化，类似 SQLite，但专为分析型工作负载设计。"
+ ],
+ "chdb": [
+  "行程內 OLAP SQL 引擎，支援完整 ClickHouse 方言、與 pandas/Arrow 零複製互通，並可透過 remoteSecure() 聯合查詢遠端 ClickHouse 叢集。",
+  "进程内 OLAP SQL 引擎，支持完整 ClickHouse 方言、与 pandas/Arrow 零拷贝互通，并可通过 remoteSecure() 联邦查询远程 ClickHouse 集群。"
+ ],
+ "lancedb": [
+  "對開發者友善的內嵌式檢索資料庫，適用於多模態 AI。",
+  "对开发者友好的嵌入式检索数据库，适用于多模态 AI。"
+ ],
+ "chromadb": [
+  "開源嵌入向量資料庫，用於建構運用嵌入向量與語意搜尋的 AI 應用程式。",
+  "开源嵌入向量数据库，用于构建使用嵌入向量和语义搜索的 AI 应用。"
+ ],
+ "zvec": [
+  "輕量級行程內向量資料庫，可直接嵌入應用程式。",
+  "轻量级进程内向量数据库，可直接嵌入应用程序。"
+ ],
+ "tinydb": [
+  "小巧的文件導向資料庫。",
+  "小巧的面向文档的数据库。"
+ ],
+ "cachetools": [
+  "可擴充的記憶化集合與裝飾器。",
+  "可扩展的记忆化集合与装饰器。"
+ ],
+ "diskcache": [
+  "以 SQLite 與檔案為基礎的快取後端，相容於 Django。",
+  "基于 SQLite 和文件的缓存后端，兼容 Django。"
+ ],
+ "dogpile-cache": [
+  "適用於 Redis、Memcached 等後端的快取 API，具協調式值重新產生機制。",
+  "适用于 Redis、Memcached 等后端的缓存 API，具有协调式值重新生成机制。"
+ ],
+ "hishel": [
+  "符合 RFC 9111 的 HTTP 快取，適用於 httpx、requests 等用戶端與 FastAPI 等伺服器，支援同步與非同步。",
+  "符合 RFC 9111 的 HTTP 缓存，适用于 httpx、requests 等客户端和 FastAPI 等服务器，支持同步和异步。"
+ ],
+ "django-redis": [
+  "功能完整的 Django Redis 快取後端。",
+  "功能完整的 Django Redis 缓存后端。"
+ ],
+ "django-cacheops": [
+  "精巧的 ORM 快取，具自動、細粒度、事件驅動的失效機制。",
+  "精巧的 ORM 缓存，具有自动、细粒度、事件驱动的失效机制。"
+ ],
+ "opensearch-py": [
+  "OpenSearch 的官方低階 Python 用戶端。",
+  "OpenSearch 的官方底层 Python 客户端。"
+ ],
+ "elasticsearch-elastic": [
+  "Elasticsearch 的官方低階 Python 用戶端。",
+  "Elasticsearch 的官方底层 Python 客户端。"
+ ],
+ "meilisearch-meilisearch": [
+  "Meilisearch 搜尋引擎的官方 Python 用戶端。",
+  "Meilisearch 搜索引擎的官方 Python 客户端。"
+ ],
+ "django-haystack": [
+  "Django 的模組化搜尋。",
+  "Django 的模块化搜索。"
+ ],
+ "faiss-cpu": [
+  "高效進行密集向量相似度搜尋與分群的函式庫。",
+  "高效进行稠密向量相似度搜索和聚类的库。"
+ ],
+ "msgpack": [
+  "Python 的 MessagePack 序列化實作。",
+  "Python 的 MessagePack 序列化实现。"
+ ],
+ "orjson": [
+  "快速且正確的 JSON 函式庫。",
+  "快速且正确的 JSON 库。"
+ ],
+ "marshmallow": [
+  "在複雜物件與簡單 Python 資料型別之間互相轉換的輕量級函式庫。",
+  "在复杂对象与简单 Python 数据类型之间相互转换的轻量级库。"
+ ],
+ "msgspec": [
+  "快速的序列化與驗證函式庫，內建支援 JSON、MessagePack、YAML 與 TOML。",
+  "快速的序列化与验证库，内置支持 JSON、MessagePack、YAML 和 TOML。"
+ ],
+ "cloudpickle": [
+  "將 pickle 擴充至函式、lambda 與互動式定義的類別，以便將程式碼傳送給遠端 worker。",
+  "将 pickle 扩展到函数、lambda 和交互式定义的类，以便将代码发送给远程 worker。"
+ ],
+ "dill": [
+  "擴充 pickle，可序列化幾乎任何 Python 物件，包括閉包與整個直譯器工作階段。",
+  "扩展 pickle，可序列化几乎任何 Python 对象，包括闭包和整个解释器会话。"
+ ],
+ "pandas": [
+  "提供高效能、易用資料結構與資料分析工具的函式庫。",
+  "提供高性能、易用数据结构和数据分析工具的库。"
+ ],
+ "polars": [
+  "以 Rust 實作、提供 Python API 的快速 DataFrame 函式庫。",
+  "用 Rust 实现、提供 Python API 的快速 DataFrame 库。"
+ ],
+ "ibis-framework": [
+  "可攜式 Python dataframe 函式庫，以單一 API 支援 20 多種後端。",
+  "可移植的 Python dataframe 库，以单一 API 支持 20 多种后端。"
+ ],
+ "awswrangler": [
+  "Pandas 與 Athena、Glue、Redshift、S3、DynamoDB 等 AWS 服務的整合。",
+  "Pandas 与 Athena、Glue、Redshift、S3、DynamoDB 等 AWS 服务的集成。"
+ ],
+ "dlt": [
+  "用於建構資料管線的 Python 函式庫，具自動 schema 推斷、增量載入，並支援多種來源與目的地。",
+  "用于构建数据管道的 Python 库，具有自动 schema 推断、增量加载，并支持多种数据源和目标。"
+ ],
+ "yfinance": [
+  "以簡單的 Pythonic 方式從 Yahoo Finance 下載市場與財務資料。",
+  "以简单的 Pythonic 方式从 Yahoo Finance 下载市场和金融数据。"
+ ],
+ "akshare": [
+  "財經資料介面函式庫，所提供的資料僅供學術研究使用。",
+  "财经数据接口库，所提供的数据仅供学术研究使用。"
+ ],
+ "edgartools": [
+  "從 SEC EDGAR 申報文件與 XBRL 財務報表下載結構化資料的函式庫。",
+  "从 SEC EDGAR 申报文件和 XBRL 财务报表下载结构化数据的库。"
+ ],
+ "openbb": [
+  "為分析師、量化研究員與 AI 代理打造的財經資料平台。",
+  "为分析师、量化研究员和 AI 代理打造的金融数据平台。"
+ ],
+ "pydantic": [
+  "使用 Python 型別提示進行資料驗證。",
+  "使用 Python 类型提示进行数据验证。"
+ ],
+ "jsonschema": [
+  "JSON Schema 的 Python 實作。",
+  "JSON Schema 的 Python 实现。"
+ ],
+ "great-expectations": [
+  "以宣告式期望驗證、記錄與剖析資料的資料品質框架。",
+  "通过声明式期望验证、记录和剖析数据的数据质量框架。"
+ ],
+ "pandera": [
+  "適用於 dataframe 的資料驗證函式庫，支援 pandas、polars、PySpark 等。",
+  "适用于 dataframe 的数据验证库，支持 pandas、polars、PySpark 等。"
+ ],
+ "matplotlib": [
+  "用於建立靜態、動畫與互動式視覺化的全方位函式庫。",
+  "用于创建静态、动画和交互式可视化的全面库。"
+ ],
+ "plotly": [
+  "Python 互動式繪圖函式庫。",
+  "Python 交互式绘图库。"
+ ],
+ "seaborn": [
+  "使用 Matplotlib 的統計資料視覺化。",
+  "基于 Matplotlib 的统计数据可视化。"
+ ],
+ "altair": [
+  "Python 宣告式統計視覺化函式庫。",
+  "Python 声明式统计可视化库。"
+ ],
+ "bokeh": [
+  "Python 互動式網頁繪圖。",
+  "Python 交互式网页绘图。"
+ ],
+ "graphviz-xflr6": [
+  "建立與渲染 Graphviz 圖形的簡單 Python 介面。",
+  "创建和渲染 Graphviz 图形的简单 Python 接口。"
+ ],
+ "cartopy": [
+  "支援 matplotlib 的 Python 地圖繪製函式庫。",
+  "支持 matplotlib 的 Python 地图制图库。"
+ ],
+ "graphify": [
+  "將任何包含程式碼、SQL schema、文件、論文、圖片或影片的資料夾轉為可查詢的知識圖譜。",
+  "将任何包含代码、SQL schema、文档、论文、图片或视频的文件夹转为可查询的知识图谱。"
+ ],
+ "streamlit": [
+  "讓你在幾分鐘內建構儀表板、產生報告或建立聊天應用程式的框架。",
+  "让你在几分钟内构建仪表板、生成报告或创建聊天应用的框架。"
+ ],
+ "dash": [
+  "基於 Plotly、完全以 Python 建構資料應用程式與儀表板的框架。",
+  "基于 Plotly、完全用 Python 构建数据应用和仪表板的框架。"
+ ],
+ "gradio": [
+  "完全以 Python 建構並分享機器學習應用程式。",
+  "完全用 Python 构建并分享机器学习应用。"
+ ],
+ "geopandas": [
+  "基於 pandas 的 Python 地理資料工具（GeoSeries/GeoDataFrame）。",
+  "基于 pandas 的 Python 地理数据工具（GeoSeries/GeoDataFrame）。"
+ ],
+ "geopy": [
+  "Python 地理編碼工具箱。",
+  "Python 地理编码工具箱。"
+ ],
+ "geojson": [
+  "GeoJSON 的 Python 綁定與工具程式。",
+  "GeoJSON 的 Python 绑定和实用工具。"
+ ],
+ "numpy": [
+  "Python 科學運算的基礎套件。",
+  "Python 科学计算的基础包。"
+ ],
+ "scipy": [
+  "Python 科學運算的基礎演算法。",
+  "Python 科学计算的基础算法。"
+ ],
+ "numba": [
+  "支援 NumPy、使用 LLVM 的 Python JIT 編譯器。",
+  "支持 NumPy、使用 LLVM 的 Python JIT 编译器。"
+ ],
+ "statsmodels": [
+  "Python 中的統計建模與計量經濟學。",
+  "Python 中的统计建模与计量经济学。"
+ ],
+ "rdkit": [
+  "化學資訊學與機器學習軟體。",
+  "化学信息学与机器学习软件。"
+ ],
+ "biopython": [
+  "Biopython 是一套免費提供的生物運算工具。",
+  "Biopython 是一套免费提供的生物计算工具。"
+ ],
+ "pint": [
+  "操作與處理帶單位的物理量，並進行因次分析。",
+  "操作和处理带单位的物理量，并进行量纲分析。"
+ ],
+ "astropy": [
+  "社群維護的 Python 天文學函式庫。",
+  "社区维护的 Python 天文学库。"
+ ],
+ "obspy": [
+  "地震學 Python 工具箱。",
+  "地震学 Python 工具箱。"
+ ],
+ "simpy": [
+  "以行程為基礎的離散事件模擬框架。",
+  "基于进程的离散事件仿真框架。"
+ ],
+ "mesa": [
+  "以代理人為基礎的建模框架，用於建構、分析與視覺化複雜系統模擬。",
+  "基于智能体的建模框架，用于构建、分析和可视化复杂系统仿真。"
+ ],
+ "shapely": [
+  "在笛卡兒平面上操作與分析幾何物件。",
+  "在笛卡尔平面上操作和分析几何对象。"
+ ],
+ "colour-science": [
+  "實作大量色彩理論轉換與演算法。",
+  "实现大量色彩理论转换与算法。"
+ ],
+ "qiskit": [
+  "IBM 支持的量子 SDK，用於建構、模擬電路並在真實量子硬體上執行。",
+  "IBM 支持的量子 SDK，用于构建、模拟电路并在真实量子硬件上运行。"
+ ],
+ "pennylane": [
+  "跨平台的量子運算、量子機器學習與量子化學函式庫。",
+  "跨平台的量子计算、量子机器学习和量子化学库。"
+ ],
+ "cirq": [
+  "Google 開發的框架，專注於為 NISQ 裝置進行考量硬體特性的量子電路設計。",
+  "Google 开发的框架，专注于为 NISQ 设备进行硬件感知的量子电路设计。"
+ ],
+ "sortedcontainers": [
+  "快速的純 Python 有序集合實作。",
+  "快速的纯 Python 有序集合实现。"
+ ],
+ "algorithms": [
+  "資料結構與演算法的精簡範例。",
+  "数据结构与算法的精简示例。"
+ ],
+ "thealgorithms": [
+  "以 Python 實作的所有演算法。",
+  "用 Python 实现的所有算法。"
+ ],
+ "python-patterns": [
+  "Python 設計模式與慣用寫法合集。",
+  "Python 设计模式与惯用写法合集。"
+ ],
+ "python-statemachine": [
+  "以宣告式 API 撰寫富表達力的狀態圖與有限狀態機，適用於同步與非同步程式碼庫。",
+  "通过声明式 API 编写富有表现力的状态图和有限状态机，适用于同步和异步代码库。"
+ ],
+ "ipython": [
+  "強大的互動式 Python shell，也是 Jupyter 筆記本背後的核心。",
+  "强大的交互式 Python shell，也是 Jupyter 笔记本背后的内核。"
+ ],
+ "notebook": [
+  "用於互動式運算的網頁筆記本環境。",
+  "用于交互式计算的网页笔记本环境。"
+ ],
+ "marimo": [
+  "Python 響應式筆記本，以純 Python 儲存，可作為指令碼或應用程式執行。",
+  "Python 响应式笔记本，以纯 Python 存储，可作为脚本或应用运行。"
+ ],
+ "ptpython": [
+  "基於 python-prompt-toolkit 的進階 Python REPL。",
+  "基于 python-prompt-toolkit 的高级 Python REPL。"
+ ],
+ "import-linter": [
+  "對 Python 模組之間的 import 強制套用架構約束的 linter。",
+  "对 Python 模块之间的 import 强制执行架构约束的 linter。"
+ ],
+ "vulture": [
+  "找出並分析 Python 無用程式碼的工具。",
+  "查找并分析 Python 死代码的工具。"
+ ],
+ "complexipy": [
+  "以 Rust 撰寫的 Python 程式碼認知複雜度分析工具。",
+  "用 Rust 编写的 Python 代码认知复杂度分析工具。"
+ ],
+ "prospector": [
+  "分析 Python 程式碼的工具。",
+  "分析 Python 代码的工具。"
+ ],
+ "pre-commit": [
+  "管理與維護多語言 pre-commit hooks 的框架。",
+  "管理和维护多语言 pre-commit hooks 的框架。"
+ ],
+ "ruff": [
+  "極速的 Python linter 與程式碼格式化工具。",
+  "极速的 Python linter 和代码格式化工具。"
+ ],
+ "black": [
+  "毫不妥協的 Python 程式碼格式化工具。",
+  "毫不妥协的 Python 代码格式化工具。"
+ ],
+ "isort": [
+  "排序 import 的 Python 工具程式／函式庫。",
+  "排序 import 的 Python 工具/库。"
+ ],
+ "pylint": [
+  "可完全自訂的原始碼分析器。",
+  "可完全自定义的源代码分析器。"
+ ],
+ "flake8": [
+  "pycodestyle、pyflakes 與 McCabe 的封裝工具。",
+  "pycodestyle、pyflakes 和 McCabe 的封装工具。"
+ ],
+ "bandit": [
+  "專為找出 Python 程式碼常見安全問題而設計的工具。",
+  "专为发现 Python 代码常见安全问题而设计的工具。"
+ ],
+ "rope": [
+  "Rope 是一個 Python 重構函式庫。",
+  "Rope 是一个 Python 重构库。"
+ ]
+}

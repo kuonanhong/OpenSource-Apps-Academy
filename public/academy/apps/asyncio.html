@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>asyncio · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="(Python standard library) Asynchronous I/O, event loop, coroutines and tasks.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">asyncio</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>asyncio</h1><p class="sub">（Python 標準函式庫）非同步 I/O、事件迴圈、協程與任務。</p><p class="sub">(Python standard library) Asynchronous I/O, event loop, coroutines and tasks.</p><p><a href="https://docs.python.org/3/library/asyncio.html" rel="noopener">https://docs.python.org/3/library/asyncio.html</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"asyncio","name":"asyncio","repo":"https://docs.python.org/3/library/asyncio.html","homepage":null,"forge":"other","cat":"devtools","catIcon":"🛠️","sub":"Python language tools","subIdx":210,"subN":["Python 語言工具","Python 语言工具"],"s":{"en":"(Python standard library) Asynchronous I/O, event loop, coroutines and tasks.","zh":"（Python 標準函式庫）非同步 I/O、事件迴圈、協程與任務。","cn":"（Python 标准库）异步 I/O、事件循环、协程和任务。"},"platforms":["library","python"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["anyio","anyio"],["attrs","attrs"],["bidict","bidict"],["concurrent-futures","concurrent.futures"],["dateparser","dateparser"],["functools","functools"],["funcy","funcy"],["gevent","gevent"]],"otherCats":["wasm-browser","free-ai","media"],"flags":128,"tags":["Asynchronous Programming","Async I/O"],"howT":[["readme"],["pip",{"name":"asyncio"}],["import"],["ask"]],"uc":[["減少樣板程式碼","後端工程師用 attrs 定義資料類別，自動產生初始化、比較與輸出方法，程式碼更簡潔。","Cut boilerplate in classes","A backend engineer defines data classes with attrs, generating init, comparison and repr methods automatically for cleaner code.","减少样板代码","后端工程师用 attrs 定义数据类，自动生成初始化、比较与输出方法，代码更简洁。"],["雙向查詢對照表","開發者用 bidict 建立代碼與名稱的雙向對照，正查反查都只要一行，不必維護兩份字典。","Two-way lookup tables","A developer uses bidict for a two-way mapping between codes and names, looking up either direction in one line without two dictionaries.","双向查询对照表","开发者用 bidict 建立代码与名称的双向对照，正查反查都只要一行，不必维护两份字典。"],["高效產生唯一識別碼","高流量服務的工程師改用以 Rust 實作的 UUID 套件，在大量產生識別碼時降低 CPU 負擔。","Generate IDs efficiently","An engineer on a high-traffic service switches to a Rust-backed UUID package, lowering CPU load when generating many identifiers.","高效生成唯一标识符","高流量服务的工程师改用以 Rust 实现的 UUID 包，在大量生成标识符时降低 CPU 负担。"]],"ucFrom":true,"srcList":["awesome-python","https://github.com/vinta/awesome-python"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

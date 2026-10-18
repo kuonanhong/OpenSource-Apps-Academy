@@ -1,0 +1,1382 @@
+[
+{
+"id": "awesome-design-md",
+"name": "awesome-design-md",
+"category": "design",
+"repo": "https://github.com/VoltAgent/awesome-design-md",
+"summary_zh": "DESIGN.md 設計系統範例大集合，可直接複製給 AI 生成 UI。",
+"summary_en": "A curated collection of DESIGN.md design systems to copy into AI UI generation.",
+"how_to_use": [
+"瀏覽 README 挑選風格",
+"下載對應 DESIGN.md 到專案",
+"請 AI 依此生成頁面",
+"本頁一鍵版：即時載入清單"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "diagram-design",
+"name": "diagram-design 出版級圖表 Skill",
+"category": "design",
+"repo": "https://github.com/cathrynlavery/diagram-design",
+"summary_zh": "讓 Agent 產出出版級品質圖表（Mermaid／SVG／D2）的設計 Skill。",
+"summary_en": "A skill that gets agents to produce publication-quality diagrams (Mermaid/SVG/D2).",
+"how_to_use": [
+"複製到 ~/.claude/skills/diagram-design",
+"在 Claude Code：use diagram-design，畫出登入流程",
+"輸出 Mermaid → 本頁即時渲染",
+"匯出 SVG"
+],
+"demo_kind": "mermaid"
+},
+{
+"id": "excalidraw",
+"name": "Excalidraw",
+"category": "design",
+"repo": "https://github.com/excalidraw/excalidraw",
+"summary_zh": "手繪風線上白板，npm 套件可嵌入任何 React 頁面，官方站可直接 iframe。",
+"summary_en": "Hand-drawn style whiteboard; npm package embeds in any React page and the official site can be iframed.",
+"how_to_use": [
+"直接開 https://excalidraw.com",
+"嵌入：<iframe src='https://excalidraw.com'>",
+"React: npm i @excalidraw/excalidraw 後 <Excalidraw />",
+"或 import 自 https://esm.sh/@excalidraw/excalidraw"
+],
+"demo_kind": "excalidraw"
+},
+{
+"id": "hallmark",
+"name": "Hallmark 反 AI 味設計 Skill",
+"category": "design",
+"repo": "https://github.com/Nutlope/hallmark",
+"summary_zh": "讓 AI 生成的介面不再有「AI 味」的設計 Skill（排版、色彩、留白原則）。",
+"summary_en": "A design skill that keeps AI-generated interfaces from looking generic: layout, colour and whitespace rules.",
+"how_to_use": [
+"git clone https://github.com/Nutlope/hallmark",
+"cp -r hallmark ~/.claude/skills/",
+"生成 UI 時加上：use hallmark",
+"本頁一鍵版：請 AI 師傅用 Hallmark 原則評析你的頁面"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "open-pencil",
+"name": "Open Pencil",
+"category": "design",
+"repo": "https://github.com/open-pencil/open-pencil",
+"summary_zh": "AI 原生的開源設計編輯器（Figma 替代），可開 Figma 相容檔案，WebGPU 渲染。",
+"summary_en": "AI-native open-source design editor (Figma alternative) that opens Figma-compatible files, rendered with WebGPU.",
+"how_to_use": [
+"git clone https://github.com/open-pencil/open-pencil",
+"pnpm install && pnpm dev",
+"開本機開發伺服器；README 註明尚未 production-ready"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "paper-shaders",
+"name": "Paper Shaders WebGPU 效果元件",
+"category": "design",
+"repo": "https://github.com/paper-design/shaders",
+"summary_zh": "把 WebGPU／WebGL 著色器效果做成 React／原生元件的開源庫，一行加到網頁。",
+"summary_en": "Open-source WebGPU/WebGL shader effects packaged as React and vanilla components.",
+"how_to_use": [
+"npm install @paper-design/shaders",
+"import { MeshGradient } from '@paper-design/shaders'",
+"new MeshGradient(canvas, {...})",
+"本頁一鍵版：CDN 直接載入真實著色器"
+],
+"demo_kind": "shaders"
+},
+{
+"id": "penpot",
+"name": "Penpot",
+"category": "design",
+"repo": "https://github.com/penpot/penpot",
+"summary_zh": "開源的 Figma 替代品：設計與原型協作、Design Tokens，可自架。",
+"summary_en": "Open-source Figma alternative for design and prototyping collaboration with design tokens; self-hostable.",
+"how_to_use": [
+"免費使用 https://design.penpot.app",
+"自架：wget https://raw.githubusercontent.com/penpot/penpot/main/docker/images/docker-compose.yaml",
+"docker compose -p penpot -f docker-compose.yaml up -d",
+"開 http://localhost:9001"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "screenshot-to-code",
+"name": "screenshot-to-code",
+"category": "design",
+"repo": "https://github.com/abi/screenshot-to-code",
+"summary_zh": "把網頁截圖／設計稿丟給視覺模型，直接生成 HTML/Tailwind/React 程式碼。",
+"summary_en": "Drop a screenshot or mockup and a vision model generates HTML/Tailwind/React code.",
+"how_to_use": [
+"git clone https://github.com/abi/screenshot-to-code",
+"cd backend && poetry install && OPENAI_API_KEY=... poetry run uvicorn main:app --port 7001",
+"cd frontend && yarn && yarn dev  → http://localhost:5173",
+"或：本頁一鍵版用 AI 師傅的視覺路線直接生成並預覽"
+],
+"demo_kind": "screenshot2code"
+},
+{
+"id": "shaders",
+"name": "Shaders (WebGPU components)",
+"category": "design",
+"repo": "https://github.com/shader-effects-inc/shaders",
+"summary_zh": "React/Vue/Svelte/Solid/純 JS/Framer 皆可用的 WebGPU 視覺效果元件庫。",
+"summary_en": "WebGPU visual-effect components for React, Vue, Svelte, Solid, vanilla JS and Framer.",
+"how_to_use": [
+"npm i shaders  (套件名以 README 為準)",
+"import 對應框架的元件並放進頁面",
+"需支援 WebGPU 的瀏覽器"
+],
+"demo_kind": "shaders"
+},
+{
+"id": "tldraw",
+"name": "tldraw",
+"category": "design",
+"repo": "https://github.com/tldraw/tldraw",
+"summary_zh": "高品質無限畫布 SDK 與白板 App，React 元件一行嵌入。",
+"summary_en": "High-quality infinite canvas SDK and whiteboard app; embed with one React component.",
+"how_to_use": [
+"直接開 https://www.tldraw.com",
+"npm i tldraw",
+"import { Tldraw } from 'tldraw'; import 'tldraw/tldraw.css'",
+"<Tldraw /> 放進頁面"
+],
+"demo_kind": "tldraw"
+},
+{
+"id": "ai-berkshire",
+"name": "AI Berkshire 價值投資研究框架",
+"category": "data-dashboard",
+"repo": "https://github.com/xbtlin/ai-berkshire",
+"summary_zh": "AI 時代的價值投資研究 Skill 包：讀財報、估值、護城河分析。",
+"summary_en": "A value-investing research skill pack for the AI era: financial statements, valuation and moat analysis.",
+"how_to_use": [
+"git clone https://github.com/xbtlin/ai-berkshire",
+"複製 skills 到 ~/.claude/skills/",
+"輸入 /value-analysis TSMC",
+"輸出僅供研究，不是投資建議"
+],
+"demo_kind": "skills"
+},
+{
+"id": "dbx",
+"name": "DBX 輕量多資料庫客戶端",
+"category": "data-dashboard",
+"repo": "https://github.com/t8y2/dbx",
+"summary_zh": "支援 MySQL／PostgreSQL／SQLite／Redis 等的輕量開源資料庫客戶端。",
+"summary_en": "A lightweight open-source client that connects to MySQL, PostgreSQL, SQLite, Redis and more.",
+"how_to_use": [
+"從 Releases 下載桌面版（macOS／Windows／Linux）",
+"新增連線並輸入主機、帳號",
+"執行 SQL 並匯出 CSV",
+"本頁一鍵版：sql.js 在瀏覽器直接跑 SQLite"
+],
+"demo_kind": "sqljs"
+},
+{
+"id": "glance",
+"name": "Glance",
+"category": "data-dashboard",
+"repo": "https://github.com/glanceapp/glance",
+"summary_zh": "自架的個人資訊面板：RSS、Reddit、天氣、股價、GitHub 等 widget，一個 YAML 設定搞定。",
+"summary_en": "Self-hosted personal dashboard with RSS, Reddit, weather, stocks and GitHub widgets, configured by one YAML file.",
+"how_to_use": [
+"mkdir glance && cd glance && 建立 config/glance.yml",
+"docker run -d -p 8080:8080 -v ./config:/app/config glanceapp/glance",
+"開 http://localhost:8080"
+],
+"demo_kind": "docker"
+},
+{
+"id": "gods-eye-view",
+"name": "gods-eye-view 3D 地球觀測台",
+"category": "data-dashboard",
+"repo": "https://github.com/bilawalsidhu/gods-eye-view",
+"summary_zh": "用公開資料（衛星、航班、船舶、地震、火災）做成的 3D 地球即時觀測儀表板。",
+"summary_en": "A 3D Earth observation dashboard built from public feeds: satellites, flights, ships, earthquakes and fires.",
+"how_to_use": [
+"git clone https://github.com/bilawalsidhu/gods-eye-view",
+"npm install && npm run dev",
+"瀏覽器開 http://localhost:5173",
+"本頁內建同類「公開資料地球」：地震（USGS）＋ 國際太空站位置即時圖"
+],
+"demo_kind": "leaflet-earth"
+},
+{
+"id": "grafana",
+"name": "Grafana",
+"category": "data-dashboard",
+"repo": "https://github.com/grafana/grafana",
+"summary_zh": "可觀測性與資料視覺化平台，面板可 iframe 嵌入，支援 Prometheus/Loki/SQL 等資料源。",
+"summary_en": "Observability and data visualization platform; panels can be iframed and it supports Prometheus/Loki/SQL sources.",
+"how_to_use": [
+"docker run -d -p 3000:3000 --name grafana grafana/grafana-oss",
+"開 http://localhost:3000（admin/admin）",
+"新增 Data source 與 Dashboard",
+"設定 allow_embedding=true 後用 Panel > Share > Embed"
+],
+"demo_kind": "docker"
+},
+{
+"id": "metabase",
+"name": "Metabase",
+"category": "data-dashboard",
+"repo": "https://github.com/metabase/metabase",
+"summary_zh": "開源 BI：連資料庫即可拖拉做圖表與儀表板，支援公開連結與 iframe 嵌入。",
+"summary_en": "Open-source BI: connect a database and build charts and dashboards; supports public links and iframe embedding.",
+"how_to_use": [
+"docker run -d -p 3000:3000 --name metabase metabase/metabase",
+"開 http://localhost:3000 完成設定",
+"新增資料庫、建立問題與儀表板",
+"啟用 Public sharing 取得 iframe 嵌入碼"
+],
+"demo_kind": "docker"
+},
+{
+"id": "nocodb",
+"name": "NocoDB",
+"category": "data-dashboard",
+"repo": "https://github.com/nocodb/nocodb",
+"summary_zh": "開源 Airtable 替代品：把任何資料庫變成智慧試算表，自動產生 REST API 與可嵌入表單。",
+"summary_en": "Open-source Airtable alternative turning any database into a smart spreadsheet with auto REST APIs and embeddable forms.",
+"how_to_use": [
+"docker run -d --name nocodb -p 8080:8080 nocodb/nocodb:latest",
+"開 http://localhost:8080 建帳號",
+"建立 Base/Table",
+"Account > Tokens 建 API token，呼叫 /api/v2/tables/{tableId}/records"
+],
+"demo_kind": "docker"
+},
+{
+"id": "openstock",
+"name": "OpenStock 免費股票看板",
+"category": "data-dashboard",
+"repo": "https://github.com/Open-Dev-Society/OpenStock",
+"summary_zh": "免費開源的股票儀表板：自選股、K 線、財報與警示，可自架。",
+"summary_en": "A free open-source stock dashboard: watchlists, candlesticks, financials and alerts, self-hostable.",
+"how_to_use": [
+"git clone https://github.com/Open-Dev-Society/OpenStock",
+"npm install && cp .env.example .env",
+"npm run dev → http://localhost:3000",
+"本頁一鍵版：ECharts K 線（以免費公開資料示範）"
+],
+"demo_kind": "echarts-stock"
+},
+{
+"id": "vibe-trading",
+"name": "Vibe-Trading 個人 AI 交易代理",
+"category": "data-dashboard",
+"repo": "https://github.com/HKUDS/Vibe-Trading",
+"summary_zh": "港大 HKUDS 的個人 AI 交易研究代理：資料、策略、回測一體（研究用途）。",
+"summary_en": "HKU's personal AI trading research agent: data, strategy and backtesting (research use).",
+"how_to_use": [
+"git clone https://github.com/HKUDS/Vibe-Trading",
+"pip install -r requirements.txt",
+"python main.py --symbol AAPL --mode backtest",
+"結果僅供研究，不構成投資建議"
+],
+"demo_kind": "echarts-stock"
+},
+{
+"id": "worldmonitor",
+"name": "WorldMonitor",
+"category": "data-dashboard",
+"repo": "https://github.com/koala73/worldmonitor",
+"summary_zh": "即時全球風險儀表板：新聞、航運、能源、衝突與供應鏈訊號整合在一張地圖，供安全與供應鏈分析師使用。",
+"summary_en": "Real-time global risk dashboard combining news, shipping, energy, conflict and supply-chain signals on one map.",
+"how_to_use": [
+"直接開 https://worldmonitor.app（免安裝）",
+"自架：git clone https://github.com/koala73/worldmonitor && npm install && npm run dev",
+"在 .env 填入免費資料來源 API key（多數可留空）",
+"瀏覽器開 http://localhost:5173"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "agent-reach",
+"name": "Agent-Reach 一步讓 Agent 上網",
+"category": "automation",
+"repo": "https://github.com/Panniantong/Agent-Reach",
+"summary_zh": "一步設定讓 AI Agent 具備搜尋、瀏覽、下載網頁能力的工具包。",
+"summary_en": "A one-step setup giving AI agents web search, browsing and download abilities.",
+"how_to_use": [
+"npx agent-reach init",
+"選擇要啟用的搜尋／瀏覽後端",
+"在 Claude Code／Codex 加入產生的 MCP 設定",
+"測試：請 Agent 搜尋今天的新聞"
+],
+"demo_kind": "cli"
+},
+{
+"id": "browser-use",
+"name": "Browser Use",
+"category": "automation",
+"repo": "https://github.com/browser-use/browser-use",
+"summary_zh": "讓 AI 代理操作網站的 Python 庫，另有 web-ui 專案提供 Gradio 介面。",
+"summary_en": "Python library that makes websites usable by AI agents; the companion web-ui project adds a Gradio interface.",
+"how_to_use": [
+"pip install browser-use && uvx browser-use install  (或 playwright install chromium)",
+"from browser_use import Agent, ChatOpenAI; Agent(task='...', llm=ChatOpenAI(model='gpt-4.1-mini')).run_sync()",
+"Web UI: git clone https://github.com/browser-use/web-ui && docker compose up -d",
+"開 http://localhost:7788"
+],
+"demo_kind": "docker"
+},
+{
+"id": "lark-cli",
+"name": "lark-cli 飛書官方 CLI",
+"category": "automation",
+"repo": "https://github.com/larksuite/cli",
+"summary_zh": "飛書／Lark 官方命令列工具與 Agent Skills：讀寫文件、日曆、訊息。",
+"summary_en": "Feishu/Lark's official CLI and agent skills for docs, calendar and messages.",
+"how_to_use": [
+"npm install -g @larksuite/cli",
+"lark auth login",
+"lark docs create --title '週報'",
+"在 Claude Code 加入 lark skill"
+],
+"demo_kind": "cli"
+},
+{
+"id": "n8n",
+"name": "n8n 工作流自動化",
+"category": "automation",
+"repo": "https://github.com/n8n-io/n8n",
+"summary_zh": "節點式自動化平台，內建 AI Agent 節點，400+ 整合，可自架。",
+"summary_en": "Node-based automation with built-in AI agent nodes and 400+ integrations, self-hostable.",
+"how_to_use": [
+"docker run -it --rm -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+"http://localhost:5678 建立帳號",
+"新增工作流 → AI Agent 節點 → 連 Ollama",
+"啟用 webhook 觸發"
+],
+"demo_kind": "docker"
+},
+{
+"id": "nanobrowser",
+"name": "Nanobrowser",
+"category": "automation",
+"repo": "https://github.com/nanobrowser/nanobrowser",
+"summary_zh": "開源 Chrome 擴充：多代理網頁自動化，用自己的 API key（可接 Ollama），OpenAI Operator 的免費替代。",
+"summary_en": "Open-source Chrome extension for multi-agent web automation with your own API key (Ollama supported); a free OpenAI Operator alternative.",
+"how_to_use": [
+"Chrome Web Store 安裝 Nanobrowser",
+"設定 LLM provider（OpenAI/Anthropic/Gemini/Ollama）",
+"側欄輸入任務"
+],
+"demo_kind": "link"
+},
+{
+"id": "octop",
+"name": "Octop（騰訊雲開源 WorkBuddy 替代）",
+"category": "automation",
+"repo": "https://github.com/TencentCloud/Octop",
+"summary_zh": "騰訊雲開源的桌面工作助理（WorkBuddy 的開源替代），可操作應用、瀏覽器與檔案。",
+"summary_en": "Tencent Cloud's open-source desktop work assistant (an open alternative to WorkBuddy) that drives apps, browsers and files.",
+"how_to_use": [
+"git clone https://github.com/TencentCloud/Octop",
+"npm install && npm run build",
+"npm run start（Electron 桌面）",
+"設定模型 API key 後下達任務"
+],
+"demo_kind": "cli"
+},
+{
+"id": "page-agent",
+"name": "Page Agent",
+"category": "automation",
+"repo": "https://github.com/alibaba/page-agent",
+"summary_zh": "阿里開源的「頁內 GUI 代理」：一段 <script> 注入網頁即可用自然語言操控該頁 UI。",
+"summary_en": "Alibaba's in-page GUI agent: inject one <script> into a web page and control its UI with natural language.",
+"how_to_use": [
+"<script src='https://unpkg.com/page-agent'></script>  (或 npm i page-agent)",
+"new PageAgent({ model, apiKey, baseURL })",
+"agent.execute('幫我填好表單並送出')"
+],
+"demo_kind": "cli"
+},
+{
+"id": "playwright",
+"name": "Playwright",
+"category": "automation",
+"repo": "https://github.com/microsoft/playwright",
+"summary_zh": "微軟的跨瀏覽器自動化框架（Node/Python/.NET/Java），另有 playwright-mcp 讓 AI 代理操控瀏覽器。",
+"summary_en": "Microsoft's cross-browser automation framework (Node/Python/.NET/Java); playwright-mcp lets AI agents drive the browser.",
+"how_to_use": [
+"npm init playwright@latest",
+"npx playwright codegen https://example.com  (錄製)",
+"npx playwright test",
+"MCP: npx @playwright/mcp@latest"
+],
+"demo_kind": "cli"
+},
+{
+"id": "skyvern",
+"name": "Skyvern",
+"category": "automation",
+"repo": "https://github.com/Skyvern-AI/skyvern",
+"summary_zh": "用 LLM + 電腦視覺自動化瀏覽器工作流（填表、抓資料），附 UI 與 REST API。",
+"summary_en": "Automates browser workflows (forms, data extraction) with LLMs and computer vision, with a UI and REST API.",
+"how_to_use": [
+"pip install skyvern && skyvern quickstart",
+"或 docker compose up -d（repo 內 docker-compose.yml）",
+"開 http://localhost:8080 UI",
+"API: POST http://localhost:8000/v1/run/tasks"
+],
+"demo_kind": "docker"
+},
+{
+"id": "stagehand",
+"name": "Stagehand",
+"category": "automation",
+"repo": "https://github.com/browserbase/stagehand",
+"summary_zh": "Browserbase 的 AI 瀏覽器自動化 SDK：act/extract/observe 三個自然語言原語，建在 Playwright 之上。",
+"summary_en": "Browserbase's AI browser automation SDK with act/extract/observe natural-language primitives on top of Playwright.",
+"how_to_use": [
+"npx create-browser-app",
+"設定 MODEL_API_KEY（可用本機 LLM）",
+"await stagehand.page.act('click sign in')",
+"await page.extract('get the price', schema)"
+],
+"demo_kind": "cli"
+},
+{
+"id": "ai-agent-book",
+"name": "ai-agent-book 《深入理解 AI Agent》",
+"category": "education",
+"repo": "https://github.com/bojieli/ai-agent-book",
+"summary_zh": "李博傑撰寫的開源書《深入理解 AI Agent：設計原理與工程實踐》，涵蓋上下文、記憶、工具、評測與多 Agent 協作。",
+"summary_en": "An open-source book on AI agent engineering: context, memory, tools, evaluation and multi-agent collaboration.",
+"how_to_use": [
+"git clone https://github.com/bojieli/ai-agent-book",
+"依章節閱讀 Markdown（或在 GitHub 直接閱讀）",
+"把章節丟給 AI 師傅做摘要與測驗",
+"用 book-to-skill 轉成 Agent Skill 供 Claude Code／Codex 使用"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "academic-research-skills",
+"name": "academic-research-skills",
+"category": "education",
+"repo": "https://github.com/Imbad0202/academic-research-skills",
+"summary_zh": "完整學術研究 Skill 包：選題、文獻綜述、實驗設計、投稿。",
+"summary_en": "A complete academic research skill pack: topic selection, literature review, experiment design and submission.",
+"how_to_use": [
+"git clone https://github.com/Imbad0202/academic-research-skills",
+"複製 skills/ 至 ~/.claude/skills/",
+"在 Claude Code 用 /literature-review 等指令",
+"與 scientific-agent-skills 併用"
+],
+"demo_kind": "skills"
+},
+{
+"id": "ai-engineering-from-scratch",
+"name": "AI Engineering from Scratch",
+"category": "education",
+"repo": "https://github.com/rohitg00/ai-engineering-from-scratch",
+"summary_zh": "從零學 AI 工程：RAG、Agent、評測、部署的實作教材。",
+"summary_en": "Learn AI engineering from scratch: hands-on RAG, agents, evals and deployment.",
+"how_to_use": [
+"git clone 後依章節閱讀",
+"每章有 notebook",
+"本頁一鍵版：Pyodide 跑小範例",
+"搭配 AI 師傅出題"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "book-to-skill",
+"name": "book-to-skill 把書變成 Skill",
+"category": "education",
+"repo": "https://github.com/virgiliojr94/book-to-skill",
+"summary_zh": "把技術書／PDF 轉成 Agent Skill（SKILL.md + 參考檔），讓 AI 依書中方法做事。",
+"summary_en": "Turns a technical book/PDF into an agent skill (SKILL.md + references) so the AI works by the book.",
+"how_to_use": [
+"npx book-to-skill ./book.pdf --out ~/.claude/skills/my-book",
+"檢查生成的 SKILL.md",
+"在 Claude Code 用 /my-book",
+"本頁一鍵版：PDF.js 抽文字 → AI 師傅生成 SKILL.md"
+],
+"demo_kind": "pdf-to-skill"
+},
+{
+"id": "build-your-own-x",
+"name": "build-your-own-x 從零實現技術合集",
+"category": "education",
+"repo": "https://github.com/codecrafters-io/build-your-own-x",
+"summary_zh": "從零自己寫一個 Git、資料庫、作業系統、神經網路… 的教學合集。",
+"summary_en": "Tutorials for building your own Git, database, OS, neural network and more from scratch.",
+"how_to_use": [
+"開 README 選擇想做的 X",
+"依連結教學一步步實作",
+"本頁一鍵版：即時載入清單，可用 Pyodide 跑 Python 範例"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "deeptutor",
+"name": "DeepTutor",
+"category": "education",
+"repo": "https://github.com/HKUDS/DeepTutor",
+"summary_zh": "Agent 原生的個人化學習伴侶：讀文件、出題、解題、追蹤長期學習，而不是單純聊天機器人。",
+"summary_en": "An agent-native personalised learning companion: reads documents, generates questions, solves and tracks long-term learning.",
+"how_to_use": [
+"git clone https://github.com/HKUDS/DeepTutor && cd DeepTutor",
+"cp .env.example .env  # 填 LLM API key 或指向本機 Ollama",
+"docker compose up -d  (或 pip install -r requirements.txt && python main.py)",
+"瀏覽器開 http://localhost:3000"
+],
+"demo_kind": "docker"
+},
+{
+"id": "generative-ai-for-beginners",
+"name": "Generative AI for Beginners",
+"category": "education",
+"repo": "https://github.com/microsoft/generative-ai-for-beginners",
+"summary_zh": "微軟 21 課生成式 AI 入門課程（含中文翻譯與程式範例）。",
+"summary_en": "Microsoft's 21-lesson course on generative AI with translations and code samples.",
+"how_to_use": [
+"線上閱讀課程網站",
+"git clone 後開 notebook",
+"每課含影片、文字與練習"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "hello-agents",
+"name": "Hello-Agents (Datawhale)",
+"category": "education",
+"repo": "https://github.com/datawhalechina/hello-agents",
+"summary_zh": "Datawhale 的從零開始構建 Agent 教程（中文），涵蓋原理、框架與實戰。",
+"summary_en": "Datawhale's Chinese tutorial on building agents from scratch, covering principles, frameworks and practice.",
+"how_to_use": [
+"線上閱讀 https://datawhalechina.github.io/hello-agents/",
+"git clone 後執行各章 notebook",
+"參與 Datawhale 組隊學習"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "openmaic",
+"name": "OpenMAIC 多智能體互動課堂",
+"category": "education",
+"repo": "https://github.com/THU-MAIC/OpenMAIC",
+"summary_zh": "清華大學的多智能體課堂：AI 老師、助教與同學多個 Agent 一起上課、討論與答疑。",
+"summary_en": "Tsinghua's multi-agent interactive classroom: AI teacher, TA and classmate agents hold lessons and Q&A together.",
+"how_to_use": [
+"git clone https://github.com/THU-MAIC/OpenMAIC",
+"pip install -r requirements.txt",
+"設定 LLM API key（或 Ollama）後 python app.py",
+"瀏覽器開 http://localhost:7860"
+],
+"demo_kind": "docker"
+},
+{
+"id": "scientific-agent-skills",
+"name": "scientific-agent-skills",
+"category": "education",
+"repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"summary_zh": "科研用 Agent Skills 函式庫：文獻檢索、統計、繪圖、論文撰寫等可直接掛到 Claude Code／Codex。",
+"summary_en": "A library of agent skills for scientific research: literature search, statistics, plotting and paper writing.",
+"how_to_use": [
+"git clone https://github.com/K-Dense-AI/scientific-agent-skills",
+"把需要的 skills/ 子資料夾複製到 ~/.claude/skills/",
+"在 Claude Code 輸入 /skill-name 使用",
+"可與 academic-research-skills 併用"
+],
+"demo_kind": "skills"
+},
+{
+"id": "dive-into-llms",
+"name": "上交大《動手學大模型 Dive into LLMs》",
+"category": "education",
+"repo": "https://github.com/Lordog/dive-into-llms",
+"summary_zh": "上海交大團隊的大模型實作教程：微調、提示、RAG、智能體、安全，附程式碼。",
+"summary_en": "SJTU's hands-on LLM tutorial series: fine-tuning, prompting, RAG, agents and safety with code.",
+"how_to_use": [
+"git clone https://github.com/Lordog/dive-into-llms",
+"依章節開 notebook",
+"本頁一鍵版：Pyodide 跑純 Python 範例",
+"用 AI 師傅出測驗"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "text-to-cad",
+"name": "text-to-cad CAD Agent Skills",
+"category": "cad-3d",
+"repo": "https://github.com/earthtojake/text-to-cad",
+"summary_zh": "CAD 用的 Agent Skills：用自然語言生成 OpenSCAD／CadQuery 參數化模型。",
+"summary_en": "Agent skills for CAD: generate OpenSCAD/CadQuery parametric models from natural language.",
+"how_to_use": [
+"複製 skills 到 ~/.claude/skills/text-to-cad",
+"在 Claude Code：畫一個 M6 螺絲孔的 L 型支架",
+"輸出 .scad → 本頁 OpenSCAD 線上渲染",
+"匯出 STL 列印"
+],
+"demo_kind": "openscad"
+},
+{
+"id": "blender",
+"name": "Blender",
+"category": "cad-3d",
+"repo": "https://github.com/blender/blender",
+"summary_zh": "免費開源 3D 創作套件：建模、雕刻、動畫、渲染、剪輯，Python API 可自動化。",
+"summary_en": "Free open-source 3D creation suite for modeling, sculpting, animation, rendering and editing with a Python API.",
+"how_to_use": [
+"官網下載",
+"Python Console 或 Scripting 工作區執行 bpy",
+"blender -b file.blend -P script.py 批次執行"
+],
+"demo_kind": "threejs"
+},
+{
+"id": "cadquery",
+"name": "CadQuery Python CAD",
+"category": "cad-3d",
+"repo": "https://github.com/CadQuery/cadquery",
+"summary_zh": "用 Python 流暢 API 建立參數化 CAD 模型，適合 AI 生成程式碼。",
+"summary_en": "Parametric CAD with a fluent Python API, well suited to AI-generated code.",
+"how_to_use": [
+"pip install cadquery",
+"import cadquery as cq; r=cq.Workplane('XY').box(20,10,5)",
+"cq.exporters.export(r,'box.step')",
+"本頁一鍵版：請 AI 師傅生成 CadQuery 程式碼"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "chili3d",
+"name": "Chili3D",
+"category": "cad-3d",
+"repo": "https://github.com/xiangechen/chili3d",
+"summary_zh": "完全在瀏覽器執行的 3D CAD（OpenCascade WASM + three.js），支援 STEP/IGES 匯入匯出。",
+"summary_en": "3D CAD that runs entirely in the browser (OpenCascade WASM + three.js) with STEP/IGES import/export.",
+"how_to_use": [
+"直接開 https://chili3d.com",
+"或 git clone && npm install && npm run dev",
+"繪製草圖、拉伸、布林運算",
+"匯出 STEP"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "freecad",
+"name": "FreeCAD",
+"category": "cad-3d",
+"repo": "https://github.com/FreeCAD/FreeCAD",
+"summary_zh": "功能完整的開源參數化 CAD，支援 Python 腳本與 FEM。",
+"summary_en": "A full open-source parametric CAD with Python scripting and FEM.",
+"how_to_use": [
+"下載 https://www.freecad.org/downloads.php",
+"Part Design 工作台建模",
+"Python 主控台自動化",
+"匯出 STEP／STL"
+],
+"demo_kind": "link"
+},
+{
+"id": "cad-1000-hours",
+"name": "markov-ai/cad-1000-hours 開源 CAD 操作資料集",
+"category": "cad-3d",
+"repo": "https://huggingface.co/datasets/markov-ai/cad-1000-hours",
+"summary_zh": "Markov Labs 釋出 1,000+ 小時真實 CAD 操作錄影（SolidWorks、NX、AutoCAD、SketchUp）：螢幕、滑鼠鍵盤、圖紙、輸出、評分與旁白，用來訓練會操作 CAD 的 GUI Agent。",
+"summary_en": "1,000+ hours of real CAD operation recordings (SolidWorks, NX, AutoCAD, SketchUp) with screen, input, drawings, outputs, rubrics and narration for training GUI agents.",
+"how_to_use": [
+"pip install datasets",
+"from datasets import load_dataset; ds=load_dataset('markov-ai/cad-1000-hours', streaming=True)",
+"瀏覽 task_overview.pdf 與錄影",
+"本頁一鍵版：Hugging Face datasets-server API 即時預覽資料列"
+],
+"demo_kind": "hfdataset"
+},
+{
+"id": "openscad",
+"name": "OpenSCAD 程式化 CAD",
+"category": "cad-3d",
+"repo": "https://github.com/openscad/openscad",
+"summary_zh": "用程式碼描述 3D 模型的開源 CAD，是 text-to-cad 類 Skill 的輸出目標。",
+"summary_en": "Script-based open-source 3D CAD; the usual target for text-to-CAD skills.",
+"how_to_use": [
+"下載 https://openscad.org",
+"寫 .scad：cube([20,10,5]);",
+"F6 渲染 → 匯出 STL",
+"本頁一鍵版：OpenSCAD WASM 線上 playground"
+],
+"demo_kind": "openscad"
+},
+{
+"id": "three-js",
+"name": "three.js",
+"category": "cad-3d",
+"repo": "https://github.com/mrdoob/three.js",
+"summary_zh": "最流行的 JavaScript 3D 函式庫（WebGL/WebGPU），附線上編輯器 threejs.org/editor。",
+"summary_en": "The most popular JavaScript 3D library (WebGL/WebGPU) with an online editor at threejs.org/editor.",
+"how_to_use": [
+"<script type='importmap'>{\"imports\":{\"three\":\"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js\"}}</script>",
+"import * as THREE from 'three'",
+"建 Scene/Camera/Renderer，requestAnimationFrame 渲染",
+"線上編輯器 https://threejs.org/editor/"
+],
+"demo_kind": "threejs"
+},
+{
+"id": "security-audit-skill",
+"name": "Cloudflare security-audit-skill",
+"category": "security",
+"repo": "https://github.com/cloudflare/security-audit-skill",
+"summary_zh": "Cloudflare 開源的 Agent 安全稽核 Skill：審查程式碼中的漏洞與風險。",
+"summary_en": "Cloudflare's open-source agent skill that audits code for security vulnerabilities and risks.",
+"how_to_use": [
+"git clone https://github.com/cloudflare/security-audit-skill",
+"cp -r security-audit ~/.claude/skills/",
+"在 Claude Code：/security-audit",
+"本頁一鍵版：貼程式碼讓 AI 師傅做安全審查"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "open-code-review",
+"name": "Open Code Review (Alibaba)",
+"category": "security",
+"repo": "https://github.com/alibaba/open-code-review",
+"summary_zh": "阿里開源的 AI 程式碼審查 Agent，可接 GitHub／GitLab PR。",
+"summary_en": "Alibaba's open-source AI code review agent for GitHub/GitLab pull requests.",
+"how_to_use": [
+"docker run -p 8080:8080 -e LLM_API_KEY=... alibaba/open-code-review",
+"在倉庫設定 webhook 指向 /webhook",
+"開 PR 自動留下審查意見",
+"本頁一鍵版：貼程式碼讓 AI 師傅審查"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "rea",
+"name": "rea AI 逆向工程代理",
+"category": "security",
+"repo": "https://github.com/morluto/rea",
+"summary_zh": "讓 AI Agent 做軟體逆向：從 App 行為到二進位分析（兩天 5 萬 star）。",
+"summary_en": "An AI agent for reverse-engineering software from app behaviour down to binaries (50k stars in two days).",
+"how_to_use": [
+"pipx install rea-agent",
+"rea analyze ./app.bin  （僅限你有權分析的軟體）",
+"rea report --html",
+"搭配 Ghidra MCP"
+],
+"demo_kind": "cli"
+},
+{
+"id": "code-review-graph",
+"name": "code-review-graph",
+"category": "security",
+"repo": "https://github.com/tirth8205/code-review-graph",
+"summary_zh": "在 AI 讀程式碼之前先建立函式／模組關係圖，讓大型倉庫的 AI 程式碼審查有結構可循。",
+"summary_en": "Builds a relationship graph of a codebase before the AI reads it, so reviews of large repositories stay grounded.",
+"how_to_use": [
+"pip install code-review-graph",
+"cd 你的專案 && code-review-graph build",
+"code-review-graph serve  # 啟動 MCP server",
+"在 Claude Code／Codex 加入該 MCP，請 AI 依圖審查"
+],
+"demo_kind": "cli"
+},
+{
+"id": "ghidra",
+"name": "Ghidra",
+"category": "security",
+"repo": "https://github.com/NationalSecurityAgency/ghidra",
+"summary_zh": "NSA 開源的軟體逆向工程框架：反組譯、反編譯、腳本化分析。",
+"summary_en": "NSA's open-source software reverse engineering framework with disassembly, decompilation and scripting.",
+"how_to_use": [
+"安裝 JDK 21",
+"從 Releases 下載 zip 解壓",
+"./ghidraRun",
+"新建專案匯入二進位檔分析"
+],
+"demo_kind": "cli"
+},
+{
+"id": "ifixai",
+"name": "iFixAi — Agent 獨立稽核",
+"category": "security",
+"repo": "https://github.com/ifixai-ai/iFixAi",
+"summary_zh": "約 120 秒產出 AI Agent 獨立稽核報告：權限、提示注入、資料外洩風險。",
+"summary_en": "Produces an independent AI-agent audit report in ~120 seconds: permissions, prompt injection and data-leak risks.",
+"how_to_use": [
+"npx ifixai audit ./my-agent",
+"閱讀 report.html",
+"修復高風險項目",
+"本頁一鍵版：貼上 Agent 設定讓 AI 師傅稽核"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "maigret",
+"name": "Maigret 使用者名稱情報",
+"category": "security",
+"repo": "https://github.com/soxoj/maigret",
+"summary_zh": "用一個使用者名稱在 3,000+ 網站搜尋帳號足跡的 OSINT 工具（請只用於合法用途）。",
+"summary_en": "OSINT tool that searches a username across 3,000+ sites (use lawfully).",
+"how_to_use": [
+"pip install maigret",
+"maigret username --html",
+"或 docker run soxoj/maigret username",
+"報告在 reports/"
+],
+"demo_kind": "cli"
+},
+{
+"id": "reverse-skill",
+"name": "reverse-skill 逆向工程 Skill 路由包",
+"category": "security",
+"repo": "https://github.com/zhaoxuya520/reverse-skill",
+"summary_zh": "面向逆向與安全研究的 Skill 路由包：反編譯、協議分析、樣本分析流程。",
+"summary_en": "A skill-routing pack for reverse engineering and security research: decompiling, protocol and sample analysis.",
+"how_to_use": [
+"git clone https://github.com/zhaoxuya520/reverse-skill",
+"複製到 ~/.claude/skills/",
+"只用於你有授權分析的軟體",
+"搭配 Ghidra／Frida 等工具"
+],
+"demo_kind": "skills"
+},
+{
+"id": "strix",
+"name": "Strix AI 滲透測試代理",
+"category": "security",
+"repo": "https://github.com/usestrix/strix",
+"summary_zh": "開源 AI 滲透測試 Agent：對自己的應用做授權的漏洞掃描與驗證。",
+"summary_en": "An open-source AI penetration-testing agent for authorised vulnerability discovery on your own apps.",
+"how_to_use": [
+"pipx install strix-agent",
+"export STRIX_LLM=openai/gpt-4o",
+"strix --target ./my-app  （只能測你有權限的目標）",
+"閱讀 HTML 報告"
+],
+"demo_kind": "cli"
+},
+{
+"id": "understand-anything",
+"name": "Understand-Anything 程式庫知識圖譜",
+"category": "security",
+"repo": "https://github.com/Lum1104/Understand-Anything",
+"summary_zh": "把整個程式庫轉成知識圖譜，讓 AI 與人都能快速理解大型專案。",
+"summary_en": "Turns a whole codebase into a knowledge graph so both AI and people can understand large projects fast.",
+"how_to_use": [
+"pip install understand-anything",
+"understand-anything index ./repo",
+"understand-anything serve → http://localhost:8501",
+"本頁一鍵版：貼上 Mermaid 依賴圖即時渲染"
+],
+"demo_kind": "mermaid"
+},
+{
+"id": "anyps5",
+"name": "AnyPS5 — PS5 遊戲搬到 PC",
+"category": "selfhost",
+"repo": "https://github.com/boykopovar/AnyPS5",
+"summary_zh": "把 PS5 遊戲自動移植到 PC 執行（非模擬器）的研究專案；僅限你合法擁有的遊戲。",
+"summary_en": "Automatically ports PS5 games to PC without emulation (research project; only games you legally own).",
+"how_to_use": [
+"閱讀 README 的法律與硬體需求",
+"從 Releases 下載工具",
+"指向你擁有的遊戲檔案",
+"依指引轉換並執行"
+],
+"demo_kind": "link"
+},
+{
+"id": "apple-container",
+"name": "Apple container",
+"category": "selfhost",
+"repo": "https://github.com/apple/container",
+"summary_zh": "Apple 官方的 macOS 輕量 Linux 容器工具，以 Swift 撰寫，每個容器一台微型 VM。",
+"summary_en": "Apple's official lightweight Linux container tool for macOS, written in Swift, one micro-VM per container.",
+"how_to_use": [
+"從 Releases 安裝 .pkg（需 macOS 26+／Apple Silicon）",
+"container system start",
+"container run -it --rm alpine sh",
+"container images pull docker.io/library/nginx"
+],
+"demo_kind": "cli"
+},
+{
+"id": "bitchat",
+"name": "bitchat 離線藍牙聊天",
+"category": "selfhost",
+"repo": "https://github.com/permissionlesstech/bitchat",
+"summary_zh": "Jack Dorsey 發起的去中心化藍牙 mesh 聊天 App：沒網路也能聊。",
+"summary_en": "A decentralised Bluetooth-mesh chat app started by Jack Dorsey: chat without internet.",
+"how_to_use": [
+"iOS：App Store 搜尋 bitchat／TestFlight",
+"Android：從 Releases 安裝 APK",
+"開啟藍牙，附近裝置自動組網",
+"/j #房間 加入頻道"
+],
+"demo_kind": "link"
+},
+{
+"id": "career-ops",
+"name": "Career-Ops AI 求職系統",
+"category": "selfhost",
+"repo": "https://github.com/santifer/career-ops",
+"summary_zh": "AI 驅動的求職流程：職缺追蹤、履歷客製、面試準備一條龍。",
+"summary_en": "An AI-driven job-search pipeline: tracking, tailored résumés and interview prep.",
+"how_to_use": [
+"git clone https://github.com/santifer/career-ops",
+"npm install && npm run dev",
+"匯入職缺連結，AI 產生客製履歷",
+"本頁一鍵版：請 AI 師傅依職缺改寫你的履歷段落"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "chatwoot",
+"name": "Chatwoot 開源客服平台",
+"category": "selfhost",
+"repo": "https://github.com/chatwoot/chatwoot",
+"summary_zh": "開源客服／客戶對話平台：整合網站聊天、Email、WhatsApp、LINE 等，內建 AI 助理。",
+"summary_en": "An open-source customer support platform unifying website chat, email, WhatsApp, LINE and more, with AI assist.",
+"how_to_use": [
+"docker compose -f docker-compose.production.yaml up -d",
+"瀏覽器開 http://localhost:3000 建立管理員",
+"新增收件匣（網站 widget／LINE）",
+"把 widget 程式碼貼到你的網站"
+],
+"demo_kind": "docker"
+},
+{
+"id": "exercises-dataset",
+"name": "exercises-dataset 健身動作資料集",
+"category": "selfhost",
+"repo": "https://github.com/hasaneyldrm/exercises-dataset",
+"summary_zh": "1,324 個健身動作的 JSON 資料集（肌群、器材、步驟、圖片）。",
+"summary_en": "A JSON dataset of 1,324 exercises with muscles, equipment, steps and images.",
+"how_to_use": [
+"git clone https://github.com/hasaneyldrm/exercises-dataset",
+"讀取 exercises.json",
+"搭配 openGym 建自己的訓練 App",
+"本頁一鍵版：即時載入資料集並搜尋"
+],
+"demo_kind": "github-json"
+},
+{
+"id": "home-assistant",
+"name": "Home Assistant",
+"category": "selfhost",
+"repo": "https://github.com/home-assistant/core",
+"summary_zh": "本機優先的開源智慧家庭平台，整合數千種裝置，REST/WebSocket API 可供網頁儀表板呼叫。",
+"summary_en": "Local-first open-source smart home platform integrating thousands of devices, with REST/WebSocket APIs for custom dashboards.",
+"how_to_use": [
+"docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Asia/Taipei -v ./config:/config --network=host ghcr.io/home-assistant/home-assistant:stable",
+"開 http://localhost:8123 完成導引",
+"個人設定 > 安全 建立長期存取權杖",
+"GET /api/states 帶 Bearer token"
+],
+"demo_kind": "docker"
+},
+{
+"id": "immich",
+"name": "Immich",
+"category": "selfhost",
+"repo": "https://github.com/immich-app/immich",
+"summary_zh": "高效能自架相片/影片管理（Google Photos 替代），手機自動備份、AI 搜尋與人臉辨識。",
+"summary_en": "High-performance self-hosted photo/video management (Google Photos alternative) with mobile backup, AI search and face recognition.",
+"how_to_use": [
+"mkdir immich-app && cd immich-app",
+"wget -O docker-compose.yml https://github.com/immich-app/immich/releases/latest/download/docker-compose.yml && wget -O .env https://github.com/immich-app/immich/releases/latest/download/example.env",
+"docker compose up -d",
+"開 http://localhost:2283，安裝手機 App 備份"
+],
+"demo_kind": "docker"
+},
+{
+"id": "iptv",
+"name": "iptv-org 全球公開 IPTV",
+"category": "selfhost",
+"repo": "https://github.com/iptv-org/iptv",
+"summary_zh": "全球公開可合法收看的 IPTV 頻道播放清單（M3U），依國家／類別分類。",
+"summary_en": "Collection of publicly available IPTV channel playlists (M3U) from around the world by country and category.",
+"how_to_use": [
+"複製播放清單：https://iptv-org.github.io/iptv/index.m3u",
+"用 VLC／IINA 開啟網路串流",
+"本頁一鍵版：hls.js 在瀏覽器直接播放",
+"依 countries/tw.m3u 等篩選"
+],
+"demo_kind": "iptv"
+},
+{
+"id": "memos",
+"name": "Memos",
+"category": "selfhost",
+"repo": "https://github.com/usememos/memos",
+"summary_zh": "自架、隱私優先的 Markdown 隨手筆記（類 flomo），單一 Go 二進位，附 REST API。",
+"summary_en": "Self-hosted privacy-first Markdown micro-notes (flomo-like) in a single Go binary with a REST API.",
+"how_to_use": [
+"docker run -d --name memos -p 5230:5230 -v ~/.memos/:/var/opt/memos neosmemo/memos:stable",
+"開 http://localhost:5230 建帳號",
+"設定 > Access Tokens 建 token",
+"POST /api/v1/memos"
+],
+"demo_kind": "docker"
+},
+{
+"id": "nextcloud",
+"name": "Nextcloud",
+"category": "selfhost",
+"repo": "https://github.com/nextcloud/server",
+"summary_zh": "自架的檔案同步與協作平台（Drive/Office/日曆/通話），WebDAV 與 OCS API。",
+"summary_en": "Self-hosted file sync and collaboration platform (drive, office, calendar, talk) with WebDAV and OCS APIs.",
+"how_to_use": [
+"docker run -d -p 8080:80 -v nextcloud:/var/www/html nextcloud",
+"開 http://localhost:8080 建管理員",
+"安裝桌面/手機客戶端同步",
+"WebDAV: http://localhost:8080/remote.php/dav/files/<user>/"
+],
+"demo_kind": "docker"
+},
+{
+"id": "omarchy",
+"name": "Omarchy (Basecamp Linux)",
+"category": "selfhost",
+"repo": "https://github.com/basecamp/omarchy",
+"summary_zh": "DHH／Basecamp 打造的現代化 Arch Linux 桌面發行版，一鍵安裝開發者環境。",
+"summary_en": "A modern opinionated Arch Linux desktop by Basecamp/DHH with a one-shot developer setup.",
+"how_to_use": [
+"下載 ISO：https://omarchy.org",
+"安裝 Arch 後執行：curl -fsSL https://omarchy.org/install | bash",
+"重開機進入 Hyprland 桌面",
+"用 omarchy-menu 安裝常用工具"
+],
+"demo_kind": "link"
+},
+{
+"id": "opengym",
+"name": "openGym 自架健身 App",
+"category": "selfhost",
+"repo": "https://github.com/DuarteSantos8/openGym",
+"summary_zh": "可自架的健身紀錄應用：課表、組數、進度圖。",
+"summary_en": "A self-hostable fitness tracker: routines, sets and progress charts.",
+"how_to_use": [
+"docker compose up -d",
+"http://localhost:8080 註冊",
+"建立課表並記錄",
+"搭配 exercises-dataset"
+],
+"demo_kind": "docker"
+},
+{
+"id": "openship",
+"name": "Openship 自架部署平台",
+"category": "selfhost",
+"repo": "https://github.com/oblien/openship",
+"summary_zh": "開源自架的 Vercel／Heroku 替代：git push 即部署。",
+"summary_en": "An open-source self-hosted Vercel/Heroku alternative: git push to deploy.",
+"how_to_use": [
+"curl -fsSL https://get.openship.dev | bash",
+"瀏覽器開 http://伺服器IP:3000",
+"連接 GitHub 倉庫",
+"每次 push 自動建置部署"
+],
+"demo_kind": "docker"
+},
+{
+"id": "tinycast",
+"name": "Tinycast macOS 效率啟動器",
+"category": "selfhost",
+"repo": "https://github.com/abue-ammar/tinycast",
+"summary_zh": "原生 macOS 啟動器（Raycast 的輕量開源替代）。",
+"summary_en": "A native macOS launcher, a lightweight open-source Raycast alternative.",
+"how_to_use": [
+"從 Releases 下載 .dmg",
+"拖到 Applications 並授權",
+"⌥+Space 呼叫",
+"設定擴充"
+],
+"demo_kind": "link"
+},
+{
+"id": "uptime-kuma",
+"name": "Uptime Kuma",
+"category": "selfhost",
+"repo": "https://github.com/louislam/uptime-kuma",
+"summary_zh": "自架的網站/服務監控工具，漂亮的狀態頁可公開分享或嵌入。",
+"summary_en": "Self-hosted uptime monitoring with beautiful public status pages you can share or embed.",
+"how_to_use": [
+"docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:1",
+"開 http://localhost:3001",
+"新增監控項目與狀態頁"
+],
+"demo_kind": "docker"
+},
+{
+"id": "ffmpeg-wasm",
+"name": "ffmpeg.wasm",
+"category": "wasm-browser",
+"repo": "https://github.com/ffmpegwasm/ffmpeg.wasm",
+"summary_zh": "FFmpeg 的 WebAssembly 移植：在瀏覽器內轉檔、剪輯、抽幀，不需上傳伺服器。",
+"summary_en": "WebAssembly port of FFmpeg: transcode, trim and extract frames in the browser without uploading.",
+"how_to_use": [
+"import { FFmpeg } from 'https://esm.sh/@ffmpeg/ffmpeg@0.12.15'",
+"const ffmpeg = new FFmpeg(); await ffmpeg.load({ coreURL: 'https://unpkg.com/@ffmpeg/core@0.12.10/dist/esm/ffmpeg-core.js' })",
+"await ffmpeg.writeFile('in.mp4', await fetchFile(file)); await ffmpeg.exec(['-i','in.mp4','out.gif'])",
+"多執行緒版需 COOP/COEP 標頭"
+],
+"demo_kind": "ffmpeg"
+},
+{
+"id": "jspdf",
+"name": "jsPDF",
+"category": "wasm-browser",
+"repo": "https://github.com/parallax/jsPDF",
+"summary_zh": "在瀏覽器端生成 PDF（文字、圖片、表格、HTML 轉 PDF）。",
+"summary_en": "Client-side PDF generation in the browser: text, images, tables and HTML-to-PDF.",
+"how_to_use": [
+"<script src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js'></script>",
+"const { jsPDF } = window.jspdf; const doc = new jsPDF()",
+"doc.text('Hello', 10, 10); doc.save('a.pdf')",
+"中文需 addFont 載入 TTF"
+],
+"demo_kind": "jspdf"
+},
+{
+"id": "kokoro-js",
+"name": "Kokoro.js (browser TTS)",
+"category": "wasm-browser",
+"repo": "https://github.com/hexgrad/kokoro/tree/main/kokoro.js",
+"summary_zh": "Kokoro-82M 的 JavaScript 版（基於 transformers.js），在瀏覽器以 WASM/WebGPU 離線合成語音。",
+"summary_en": "JavaScript port of Kokoro-82M on transformers.js, synthesizing speech offline in the browser with WASM/WebGPU.",
+"how_to_use": [
+"import { KokoroTTS } from 'https://cdn.jsdelivr.net/npm/kokoro-js'",
+"const tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm' })",
+"const audio = await tts.generate('Hello world', { voice: 'af_heart' })",
+"audio.save('out.wav') 或播放"
+],
+"demo_kind": "kokoro"
+},
+{
+"id": "mediapipe",
+"name": "MediaPipe Tasks (Web)",
+"category": "wasm-browser",
+"repo": "https://github.com/google-ai-edge/mediapipe",
+"summary_zh": "Google 的裝置端 ML 任務庫（手勢、姿態、人臉、物件偵測、LLM 推論），Web 版用 WASM/WebGPU。",
+"summary_en": "Google's on-device ML tasks (hand, pose, face, object detection, LLM inference) with WASM/WebGPU web builds.",
+"how_to_use": [
+"import { HandLandmarker, FilesetResolver } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/vision_bundle.mjs'",
+"const vision = await FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/wasm')",
+"const hl = await HandLandmarker.createFromOptions(vision, { baseOptions: { modelAssetPath: '<model.task URL>' } })",
+"hl.detectForVideo(video, now)"
+],
+"demo_kind": "mediapipe"
+},
+{
+"id": "mermaid",
+"name": "Mermaid",
+"category": "wasm-browser",
+"repo": "https://github.com/mermaid-js/mermaid",
+"summary_zh": "用文字語法畫流程圖、時序圖、甘特圖等，一行 import 就能在網頁渲染。",
+"summary_en": "Text-based diagramming (flowcharts, sequence, Gantt) rendered in the browser with one import.",
+"how_to_use": [
+"<pre class='mermaid'>graph TD; A-->B;</pre>",
+"<script type='module'>import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs'; mermaid.initialize({startOnLoad:true});</script>",
+"線上編輯器 https://mermaid.live"
+],
+"demo_kind": "mermaid"
+},
+{
+"id": "monaco-editor",
+"name": "Monaco Editor",
+"category": "wasm-browser",
+"repo": "https://github.com/microsoft/monaco-editor",
+"summary_zh": "VS Code 的核心程式碼編輯器，可直接嵌入網頁，支援語法高亮與 IntelliSense。",
+"summary_en": "The code editor that powers VS Code, embeddable in any web page with syntax highlighting and IntelliSense.",
+"how_to_use": [
+"<script src='https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js'></script>",
+"require.config({ paths: { vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs' } })",
+"require(['vs/editor/editor.main'], () => monaco.editor.create(el, { value: 'console.log(1)', language: 'javascript' }))"
+],
+"demo_kind": "monaco"
+},
+{
+"id": "onnxruntime-web",
+"name": "ONNX Runtime Web",
+"category": "wasm-browser",
+"repo": "https://github.com/microsoft/onnxruntime",
+"summary_zh": "在瀏覽器執行 ONNX 模型的推論引擎（WASM/WebGL/WebGPU/WebNN），transformers.js 的底層。",
+"summary_en": "Browser inference engine for ONNX models (WASM/WebGL/WebGPU/WebNN); the backend under transformers.js.",
+"how_to_use": [
+"import * as ort from 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.mjs'",
+"const session = await ort.InferenceSession.create('model.onnx', { executionProviders: ['webgpu','wasm'] })",
+"const out = await session.run({ input: new ort.Tensor('float32', data, [1,3,224,224]) })"
+],
+"demo_kind": "transformers"
+},
+{
+"id": "opencv-js",
+"name": "OpenCV.js",
+"category": "wasm-browser",
+"repo": "https://github.com/opencv/opencv",
+"summary_zh": "OpenCV 的 WebAssembly 版本：在瀏覽器做影像處理、邊緣偵測、人臉偵測等。",
+"summary_en": "WebAssembly build of OpenCV for in-browser image processing, edge and face detection and more.",
+"how_to_use": [
+"<script async src='https://docs.opencv.org/4.x/opencv.js' onload='onReady()'></script>",
+"const src = cv.imread(canvasOrImg); const dst = new cv.Mat()",
+"cv.cvtColor(src, dst, cv.COLOR_RGBA2GRAY); cv.imshow('out', dst)",
+"src.delete(); dst.delete()"
+],
+"demo_kind": "opencv"
+},
+{
+"id": "pdf-js",
+"name": "PDF.js",
+"category": "wasm-browser",
+"repo": "https://github.com/mozilla/pdf.js",
+"summary_zh": "Mozilla 的純 JavaScript PDF 渲染器（Firefox 內建），可嵌入檢視器或抽取文字。",
+"summary_en": "Mozilla's pure-JavaScript PDF renderer (built into Firefox) for embedding viewers or extracting text.",
+"how_to_use": [
+"import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.min.mjs'",
+"pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.worker.min.mjs'",
+"const pdf = await pdfjsLib.getDocument(url).promise; const page = await pdf.getPage(1)",
+"await page.render({canvasContext, viewport}).promise"
+],
+"demo_kind": "pdfjs"
+},
+{
+"id": "pyodide",
+"name": "Pyodide",
+"category": "wasm-browser",
+"repo": "https://github.com/pyodide/pyodide",
+"summary_zh": "在瀏覽器執行 CPython（WASM），內建 numpy/pandas/matplotlib 等科學套件。",
+"summary_en": "CPython in the browser via WebAssembly, with numpy, pandas, matplotlib and more available.",
+"how_to_use": [
+"<script src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js'></script>",
+"const py = await loadPyodide()",
+"await py.loadPackage('numpy'); py.runPython('import numpy as np; print(np.arange(5))')",
+"線上 REPL https://pyodide.org/en/stable/console.html"
+],
+"demo_kind": "pyodide"
+},
+{
+"id": "sql-js",
+"name": "sql.js",
+"category": "wasm-browser",
+"repo": "https://github.com/sql-js/sql.js",
+"summary_zh": "SQLite 編譯成 WebAssembly，在瀏覽器內建立、查詢、匯出資料庫。",
+"summary_en": "SQLite compiled to WebAssembly: create, query and export databases in the browser.",
+"how_to_use": [
+"<script src='https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/sql-wasm.js'></script>",
+"const SQL = await initSqlJs({ locateFile: f => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/${f}` })",
+"const db = new SQL.Database(); db.run('CREATE TABLE t(a)'); db.exec('SELECT * FROM t')",
+"db.export() 取得 Uint8Array 下載"
+],
+"demo_kind": "sqljs"
+},
+{
+"id": "tesseract-js",
+"name": "Tesseract.js",
+"category": "wasm-browser",
+"repo": "https://github.com/naptha/tesseract.js",
+"summary_zh": "純 JavaScript/WASM 的 OCR，支援 100+ 語言（含繁中），在瀏覽器直接辨識圖片文字。",
+"summary_en": "Pure JavaScript/WASM OCR supporting 100+ languages (incl. Traditional Chinese), recognizing text in the browser.",
+"how_to_use": [
+"<script src='https://cdn.jsdelivr.net/npm/tesseract.js@6/dist/tesseract.min.js'></script>",
+"const worker = await Tesseract.createWorker('chi_tra+eng')",
+"const { data: { text } } = await worker.recognize(imageFile)",
+"await worker.terminate()"
+],
+"demo_kind": "tesseract"
+},
+{
+"id": "transformers-js",
+"name": "Transformers.js",
+"category": "wasm-browser",
+"repo": "https://github.com/huggingface/transformers.js",
+"summary_zh": "在瀏覽器直接跑 HuggingFace 模型（ONNX/WebGPU）：文字、視覺、語音、嵌入，零後端。",
+"summary_en": "Run HuggingFace models directly in the browser via ONNX/WebGPU: text, vision, speech and embeddings with no backend.",
+"how_to_use": [
+"import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.0'",
+"const clf = await pipeline('sentiment-analysis')",
+"await clf('I love transformers!')",
+"加 { device: 'webgpu' } 啟用 WebGPU"
+],
+"demo_kind": "transformers"
+},
+{
+"id": "whisper-web",
+"name": "Whisper Web",
+"category": "wasm-browser",
+"repo": "https://github.com/xenova/whisper-web",
+"summary_zh": "以 transformers.js 在瀏覽器執行 Whisper 的語音辨識網頁（含 WebGPU 版），不上傳音檔。",
+"summary_en": "Browser speech recognition with Whisper via transformers.js (WebGPU build available); audio never leaves the device.",
+"how_to_use": [
+"直接開 HF Space 上傳或錄音",
+"自架：git clone https://github.com/xenova/whisper-web && npm install && npm run dev",
+"核心：pipeline('automatic-speech-recognition', 'onnx-community/whisper-base') from @huggingface/transformers"
+],
+"demo_kind": "transformers"
+},
+{
+"id": "wllama",
+"name": "wllama",
+"category": "wasm-browser",
+"repo": "https://github.com/ngxson/wllama",
+"summary_zh": "llama.cpp 的 WebAssembly 綁定：不需 GPU、不需後端，在瀏覽器 Worker 中執行 GGUF 模型。",
+"summary_en": "WebAssembly binding for llama.cpp: run GGUF models in a browser worker with no GPU and no backend.",
+"how_to_use": [
+"import { Wllama } from 'https://esm.sh/@wllama/wllama'",
+"import WasmFromCDN from 'https://esm.sh/@wllama/wllama/esm/wasm-from-cdn.js'",
+"const w = new Wllama(WasmFromCDN); await w.loadModelFromHF({repo:'ggml-org/models', file:'tinyllamas/stories260K.gguf'})",
+"await w.createChatCompletion({messages:[{role:'user',content:'Hello!'}], max_tokens:50})"
+],
+"demo_kind": "wllama"
+},
+{
+"id": "free-for-dev",
+"name": "free-for-dev 免費開發者資源",
+"category": "free-ai",
+"repo": "https://github.com/ripienaar/free-for-dev",
+"summary_zh": "開發者可用的免費方案 SaaS／PaaS／IaaS 清單，含 AI API 免費額度。",
+"summary_en": "A list of SaaS/PaaS/IaaS with free tiers for developers, including AI API free quotas.",
+"how_to_use": [
+"開 https://free-for.dev",
+"搜尋需要的類別（AI、Hosting、DB）",
+"本頁一鍵版：即時載入 README 並可搜尋"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "freellmapi",
+"name": "freellmapi 免費模型路由",
+"category": "free-ai",
+"repo": "https://github.com/tashfeenahmed/freellmapi",
+"summary_zh": "聚合各家免費 LLM 額度，自動輪替成一個 OpenAI 相容端點。",
+"summary_en": "Aggregates free LLM quotas from many providers into one rotating OpenAI-compatible endpoint.",
+"how_to_use": [
+"npx freellmapi  → http://localhost:4000",
+"在設定頁貼上各家免費 key",
+"應用 base_url 改成 http://localhost:4000/v1",
+"本頁一鍵版：直連該端點對話"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "omniroute",
+"name": "OmniRoute 免費 AI 網關",
+"category": "free-ai",
+"repo": "https://github.com/diegosouzapw/OmniRoute",
+"summary_zh": "免費的 AI 網關／代理：把多家模型（含免費額度）聚合成一個 OpenAI 相容端點並自動輪替。",
+"summary_en": "A free AI gateway/proxy aggregating many providers (incl. free tiers) behind one OpenAI-compatible endpoint with rotation.",
+"how_to_use": [
+"npx omniroute  (或 docker run -p 20128:20128 omniroute)",
+"瀏覽器開 http://localhost:20128 加入各家 key",
+"應用改打 http://localhost:20128/v1",
+"本頁一鍵版：下方對話框直連該端點"
+],
+"demo_kind": "openai-compat"
+}
+]

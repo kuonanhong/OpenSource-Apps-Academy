@@ -1,0 +1,1654 @@
+{
+ "seedfast-mcp": [
+  "根據 PostgreSQL 資料庫的即時 schema 產生合成測試資料並填入：規劃、執行並追蹤資料填充，無需使用正式環境資料。",
+  "根据 PostgreSQL 数据库的实时 schema 生成合成测试数据并填充：规划、运行并跟踪数据填充，无需使用生产数据。"
+ ],
+ "dbconvert-streams-public": [
+  "跨 PostgreSQL、MySQL、S3 相容儲存與 Parquet／CSV／JSON 檔案執行唯讀 SQL，並由 DuckDB 聯合執行跨來源的 join。",
+  "跨 PostgreSQL、MySQL、S3 兼容存储和 Parquet／CSV／JSON 文件执行只读 SQL，并由 DuckDB 联邦执行跨数据源的 join。"
+ ],
+ "skysql-mcp": [
+  "啟動與刪除無伺服器 MariaDB Cloud 資料庫、執行 SQL，並使用資料庫層級的 AI 代理進行文字轉 SQL 與對話。",
+  "启动和删除无服务器 MariaDB Cloud 数据库、执行 SQL，并使用数据库级 AI 智能体进行文本转 SQL 和对话。"
+ ],
+ "supabase-mcp": [
+  "連接你的 Supabase 專案，以管理資料表、取得設定並查詢資料。",
+  "连接你的 Supabase 项目，以管理数据表、获取配置并查询数据。"
+ ],
+ "mcp-victorialogs": [
+  "整合 VictoriaLogs API 與文件，用於處理日誌並除錯 VictoriaLogs 執行個體。",
+  "集成 VictoriaLogs API 和文档，用于处理日志并调试 VictoriaLogs 实例。"
+ ],
+ "ydb-mcp": [
+  "與 YDB 資料庫互動。",
+  "与 YDB 数据库交互。"
+ ],
+ "mcp-debezium": [
+  "監控並管理 Debezium 與 Kafka Connect CDC 連接器，提供存取模式、連接器允許清單、刪除管控與憑證遮蔽。",
+  "监控并管理 Debezium 和 Kafka Connect CDC 连接器，提供访问模式、连接器允许列表、删除管控和凭据脱敏。"
+ ],
+ "mcp-kafka": [
+  "監控並管理 Apache Kafka 叢集、主題與消費者群組（包括延遲），提供存取模式、主題允許清單與刪除管控。",
+  "监控并管理 Apache Kafka 集群、主题和消费者组（包括延迟），提供访问模式、主题允许列表和删除管控。"
+ ],
+ "metabase-mcp": [
+  "Metabase 整合：自然語言資料分析、儀表板管理、SQL 查詢與自動化洞察，並提供 SQL 防護機制與稽核日誌。",
+  "Metabase 集成：自然语言数据分析、仪表板管理、SQL 查询和自动化洞察，并提供 SQL 防护机制和审计日志。"
+ ],
+ "brasil-data-mcp": [
+  "透過 BrasilAPI 取得巴西公開資料：公司（CNPJ）、地址（CEP）、銀行（BACEN）與國定假日。",
+  "通过 BrasilAPI 获取巴西公开数据：公司（CNPJ）、地址（CEP）、银行（BACEN）和法定节假日。"
+ ],
+ "astrofabric-mcp": [
+  "商業情報：公司與聯絡人探索、驗證、資料擴充、商業訊號、名單與受管控的交付。",
+  "商业情报：公司和联系人发现、验证、数据丰富、商业信号、名单和受管控的交付。"
+ ],
+ "civicdataforge-mcp": [
+  "美國政府紀錄（短租許可、住宿執照、房產違規、醫療排除名單、EPA ECHO）與挪威公司資料。",
+  "美国政府记录（短租许可、住宿执照、房产违规、医疗排除名单、EPA ECHO）和挪威公司数据。"
+ ],
+ "datanika-core": [
+  "Datanika 是開源的 ELT 與 dbt 平台：可瀏覽連線、預覽資料、執行 dbt 轉換、監控執行情況並管理管線。預設為唯讀。",
+  "Datanika 是开源的 ELT 和 dbt 平台：可浏览连接、预览数据、运行 dbt 转换、监控运行情况并管理管道。默认只读。"
+ ],
+ "dbt-mcp": [
+  "dbt 整合：dbt Core 與 Cloud CLI、專案中繼資料探索、模型資訊與語意層查詢。",
+  "dbt 集成：dbt Core 和 Cloud CLI、项目元数据发现、模型信息和语义层查询。"
+ ],
+ "mcp-flowcore-platform": [
+  "與 Flowcore 互動以執行操作、匯入資料，並在你自己或公開的資料核心中分析與交叉比對資料。",
+  "与 Flowcore 交互以执行操作、摄取数据，并在你自己或公开的数据核心中分析和交叉比对数据。"
+ ],
+ "greencalculus-mcp": [
+  "溫室氣體排放係數與碳排計算（活動排放、EN 15978 隱含碳、PCAF 融資排放），並附來源參考與資料版本。",
+  "温室气体排放因子与碳排放计算（活动排放、EN 15978 隐含碳、PCAF 融资排放），并附来源参考和数据版本。"
+ ],
+ "sugra-api-mcp": [
+  "透過 Sugra API 取得來自第一手來源的全球資料：市場、總體經濟、公司基本面、政府、新聞、氣候、海事與實體篩查。",
+  "通过 Sugra API 获取来自一手来源的全球数据：市场、宏观经济、公司基本面、政府、新闻、气候、海事和实体筛查。"
+ ],
+ "codeeraser": [
+  "掃描儲存庫中的無用程式碼、重複、頻繁變動與結構問題，並清除掃描到的內容，每次清除都會記錄；判斷由本機核心二進位檔做出，而非 LLM。",
+  "扫描仓库中的死代码、重复、频繁变更和结构问题，并清除扫描发现的内容，每次清除都会记录；判断由本地核心二进制文件做出，而非 LLM。"
+ ],
+ "runecho": [
+  "基於本機建立的儲存庫索引的確定性符號查詢工具：可得知某個符號是否存在、檔案宣告了什麼，以及自上次快照以來有哪些結構性變更。隨附 PreToolUse 防護，可在寫入生效前攔截引用了儲存庫未宣告之函式、常數或型別的 Edit／Write。不需 LLM、不需 API 金鑰、不需網路：相同的程式碼產生相同的答案。剖析器……",
+  "基于本地构建的仓库索引的确定性符号查询工具：可得知某个符号是否存在、文件声明了什么，以及自上次快照以来有哪些结构性变更。附带 PreToolUse 防护，可在写入生效前拦截引用了仓库未声明的函数、常量或类型的 Edit／Write。无需 LLM、无需 API 密钥、无需网络：相同的代码产生相同的答案。解析器……"
+ ],
+ "octocounts": [
+  "從任何 MCP 用戶端統計任一公開 GitHub 儲存庫的 SLOC：依語言列出檔案數、程式碼行、註解行與空白行，並可並列比較儲存庫。",
+  "从任何 MCP 客户端统计任一公开 GitHub 仓库的 SLOC：按语言列出文件数、代码行、注释行和空行，并可并排比较仓库。"
+ ],
+ "discomcp": [
+  "分析你使用任何 MCP 伺服器的方式，並整理成可重複使用的唯讀 skill：工作流程、呼叫鏈與每個工具的安全等級。",
+  "分析你使用任何 MCP 服务器的方式，并整理成可复用的只读 skill：工作流、调用链和每个工具的安全等级。"
+ ],
+ "aradia-mcp-server": [
+  "ARADIA 基於 NVIDIA DGX 硬體的地端私有 AI 系統：硬體規格評估、ROI 建模、合作夥伴導入、採購與訂單追蹤。",
+  "ARADIA 基于 NVIDIA DGX 硬件的本地私有 AI 系统：硬件规格评估、ROI 建模、合作伙伴入驻、采购和订单跟踪。"
+ ],
+ "hyperiux-components": [
+  "瀏覽並搜尋 Hyperiux Vault 的 React／Next.js 動畫與互動效果，並附有相依套件、變更日誌、安裝指令與原始碼。",
+  "浏览并搜索 Hyperiux Vault 的 React／Next.js 动画和交互效果，并附有依赖、变更日志、安装命令和源代码。"
+ ],
+ "mcp-server-2ools": [
+  "將助理完成的成果整理為具版本控管的專案：可分享的 HTML 預覽、版本比較、委派核准、成品、工作指派與原始碼匯出。",
+  "将助手完成的成果整理为具有版本管理的项目：可分享的 HTML 预览、版本比较、委派审批、产物、工作分配和源代码导出。"
+ ],
+ "verificate-mcp-quickstart": [
+  "AI 撰寫程式碼的合併關卡：抓出佔位程式碼、永遠不會失敗的測試、缺乏根據的完成宣稱與不存在的 API 呼叫，並回傳修正計畫。",
+  "AI 编写代码的合并关卡：捕获占位代码、永远不会失败的测试、缺乏依据的完成声明和不存在的 API 调用，并返回修复计划。"
+ ],
+ "dynatrace-managed-mcp": [
+  "從自架的 Dynatrace Managed 環境查詢問題、日誌、事件、SLO、安全洞察與效能指標。",
+  "从自托管的 Dynatrace Managed 环境查询问题、日志、事件、SLO、安全洞察和性能指标。"
+ ],
+ "mcp-emailens": [
+  "使用 Emailens 檢查 HTML 電子郵件：找出在 Gmail、Outlook、Apple Mail 等用戶端的呈現問題，提供各用戶端的 CSS 相容性分數、深色模式模擬與修正建議。",
+  "使用 Emailens 检查 HTML 电子邮件：找出在 Gmail、Outlook、Apple Mail 等客户端的渲染问题，提供各客户端的 CSS 兼容性评分、深色模式模拟和修复方案。"
+ ],
+ "jscpd": [
+  "使用 jscpd 偵測重複程式碼：在提交前，對照已掃描的專案檢查程式碼片段與檔案是否有複製貼上的重複。",
+  "使用 jscpd 检测重复代码：在提交前，对照已扫描的项目检查代码片段和文件是否存在复制粘贴的重复。"
+ ],
+ "mcp-server-m00nreport": [
+  "測試管理：撰寫手動測試案例、執行測試、建立版本發行並連結自動化測試，並提供不穩定測試分類與發行就緒評估的提示詞。",
+  "测试管理：编写手动测试用例、运行执行、创建版本发布并关联自动化测试，并提供不稳定测试分类和发布就绪评估的提示词。"
+ ],
+ "nahook-mcp": [
+  "Nahook webhook 平台：觸發 webhook、檢查傳送紀錄、重試失敗項目並管理端點。",
+  "Nahook webhook 平台：触发 webhook、检查投递记录、重试失败项并管理端点。"
+ ],
+ "pntr-cli": [
+  "註冊 PNTR 開發用子網域、管理 DNS 紀錄、以拋棄式收件匣接收電子郵件，並擷取傳入的 HTTP 請求以除錯 webhook。",
+  "注册 PNTR 开发用子域名、管理 DNS 记录、以一次性收件箱接收电子邮件，并捕获传入的 HTTP 请求以调试 webhook。"
+ ],
+ "etincel": [
+  "在本機以確定性方式檢查 AI 寫作的破綻（段落過於一致、套用制式轉折語），並提供可訓練的語氣層，讓草稿聽起來更像真人的口吻。",
+  "在本地以确定性方式检查 AI 写作的痕迹（段落过于整齐、套用模板化过渡语），并提供可训练的语气层，让草稿听起来更接近真人的口吻。"
+ ],
+ "code-context": [
+  "為程式設計代理提供的本機程式碼搜尋：在純檔案索引上結合關鍵字與語意的混合搜尋，並以 SQL 進行相關性排序。",
+  "为编程智能体提供的本地代码搜索：在纯文件索引上结合关键词和语义的混合搜索，并以 SQL 进行相关性排序。"
+ ],
+ "bestax": [
+  "為代理提供 Bestax React 元件庫（Bulma v1）的 props、範例與 CSS 變數。可離線執行。",
+  "为智能体提供 Bestax React 组件库（Bulma v1）的 props、示例和 CSS 变量。可离线运行。"
+ ],
+ "apisix-mcp": [
+  "查詢並管理 Apache APISIX 中的所有資源。",
+  "查询并管理 Apache APISIX 中的所有资源。"
+ ],
+ "bitrise-mcp": [
+  "Bitrise API：應用程式管理、建置操作、成品管理等。",
+  "Bitrise API：应用管理、构建操作、产物管理等。"
+ ],
+ "buildkite-mcp-server": [
+  "Buildkite：建立管線、診斷與修正失敗、觸發建置、監控工作佇列等。",
+  "Buildkite：创建流水线、诊断并修复失败、触发构建、监控任务队列等。"
+ ],
+ "featureflip-mcp": [
+  "管理 Featureflip 功能旗標：建立與切換旗標、編輯目標規則，並找出過時的旗標。",
+  "管理 Featureflip 功能开关：创建和切换开关、编辑定向规则，并找出过时的开关。"
+ ],
+ "codelogic-mcp-server": [
+  "CodeLogic 程式碼相依性分析、架構風險分析與影響評估。",
+  "CodeLogic 代码依赖分析、架构风险分析和影响评估。"
+ ],
+ "opik-mcp": [
+  "以自然語言探索 Opik 所擷取的 LLM 可觀測性、追蹤與監控資料。",
+  "以自然语言探索 Opik 捕获的 LLM 可观测性、追踪和监控数据。"
+ ],
+ "conan-mcp": [
+  "Conan C／C++ 套件管理器：建立專案、管理相依套件、檢查授權並掃描安全漏洞。",
+  "Conan C／C++ 包管理器：创建项目、管理依赖、检查许可证并扫描安全漏洞。"
+ ],
+ "mcp-server-configcat": [
+  "ConfigCat 功能旗標平台：管理功能旗標、設定、環境、產品與組織。",
+  "ConfigCat 功能开关平台：管理功能开关、配置、环境、产品和组织。"
+ ],
+ "currents-mcp": [
+  "修正回報至 Currents 的 Playwright 測試失敗。",
+  "修复上报到 Currents 的 Playwright 测试失败。"
+ ],
+ "hub-mcp": [
+  "與 Docker Hub 互動：儲存庫、搜尋與 Docker Hardened Images。",
+  "与 Docker Hub 交互：仓库、搜索和 Docker Hardened Images。"
+ ],
+ "mcp-server-extentos": [
+  "開發智慧眼鏡應用程式：在 Android 與 iOS 應用程式中建立骨架、驗證並模擬 Meta 智慧眼鏡整合（相機擷取、語音、音訊）。",
+  "开发智能眼镜应用：在 Android 和 iOS 应用中搭建脚手架、验证并模拟 Meta 智能眼镜集成（相机拍摄、语音、音频）。"
+ ],
+ "gk-cli": [
+  "GitKraken CLI，內含 MCP 伺服器，封裝 GitKraken API 以及 Jira、GitHub、GitLab 等服務。",
+  "GitKraken CLI，内含 MCP 服务器，封装 GitKraken API 以及 Jira、GitHub、GitLab 等服务。"
+ ],
+ "firefly-mcp": [
+  "使用 Firefly 探索、管理雲端資源並將其轉為程式碼。",
+  "使用 Firefly 发现、管理云资源并将其代码化。"
+ ],
+ "homespun": [
+  "部署並運作多使用者網頁應用程式：魔法連結登入、共用即時資料庫、依角色設定權限、電子郵件通知與檔案上傳。",
+  "部署并运行多用户 Web 应用：魔法链接登录、共享实时数据库、按角色设置权限、电子邮件通知和文件上传。"
+ ],
+ "mcpproxy": [
+  "搭配 IntelliJ、PyCharm、WebStorm 與 Android Studio 等 JetBrains IDE 使用。",
+  "配合 IntelliJ、PyCharm、WebStorm 和 Android Studio 等 JetBrains IDE 使用。"
+ ],
+ "globalping-mcp-server": [
+  "透過 Globalping 從世界各地執行 ping、traceroute、mtr、HTTP 與 DNS 量測。",
+  "通过 Globalping 从世界各地执行 ping、traceroute、mtr、HTTP 和 DNS 测量。"
+ ],
+ "mcp-server-jungle-grid": [
+  "在 Jungle Grid 上為 GPU 推論、訓練、微調與批次工作負載進行估算、提交、監控並取得日誌。",
+  "在 Jungle Grid 上为 GPU 推理、训练、微调和批处理工作负载进行估算、提交、监控并获取日志。"
+ ],
+ "logisheets-mcp": [
+  "基於 LogiSheets 的本機 Excel 相容試算表引擎：確定性公式、具名區塊、欄規則、情境掃描、目標搜尋與 .xlsx 匯出。",
+  "基于 LogiSheets 的本地 Excel 兼容电子表格引擎：确定性公式、命名区块、列规则、情景扫描、单变量求解和 .xlsx 导出。"
+ ],
+ "posthog-posthog": [
+  "與 PostHog 的分析、功能旗標、錯誤追蹤等功能互動。",
+  "与 PostHog 的分析、功能开关、错误跟踪等功能交互。"
+ ],
+ "mcp-reflagcom": [
+  "在 IDE 中透過聊天管理 Reflag 功能旗標。",
+  "在 IDE 中通过聊天管理 Reflag 功能开关。"
+ ],
+ "rootly-mcp-server": [
+  "存取事件管理平台 Rootly。",
+  "访问事件管理平台 Rootly。"
+ ],
+ "dvera-plugin": [
+  "驅動 Controller Tester（CT）的 C／C++ 驗證：專案設定、分析、測試產生與執行、敘述／分支／MC-DC 覆蓋率與報告匯出。",
+  "驱动 Controller Tester（CT）的 C／C++ 验证：项目设置、分析、测试生成与执行、语句／分支／MC-DC 覆盖率和报告导出。"
+ ],
+ "testdino-mcp": [
+  "使用自然語言檢視 TestDino 測試執行、除錯失敗並管理手動測試案例。",
+  "使用自然语言查看 TestDino 测试运行、调试失败并管理手动测试用例。"
+ ],
+ "x402-mcp": [
+  "提供從 Coinbase Bazaar 探索到的 x402 付費 API，並處理 Base 上的 USDC 小額支付。",
+  "提供从 Coinbase Bazaar 发现的 x402 付费 API，并处理 Base 上的 USDC 小额支付。"
+ ],
+ "next-devtools-mcp": [
+  "為程式設計代理提供 Next.js 執行階段診斷、路由檢查、開發伺服器日誌、文件搜尋與升級指南。",
+  "为编程智能体提供 Next.js 运行时诊断、路由检查、开发服务器日志、文档搜索和升级指南。"
+ ],
+ "mcp-webvizio": [
+  "透過 Webvizio 將網站與網頁應用程式的回饋及錯誤回報，轉換為附帶豐富上下文的開發任務，交給程式設計代理處理。",
+  "通过 Webvizio 将网站和 Web 应用的反馈及错误报告，转换为附带丰富上下文的开发任务，交给编程智能体处理。"
+ ],
+ "uploadkit": [
+  "UploadKit 的 React 上傳元件、Next.js 路由處理器骨架、自備儲存空間設定（S3、R2、GCS、B2）與全文文件搜尋。",
+  "UploadKit 的 React 上传组件、Next.js 路由处理器脚手架、自带存储设置（S3、R2、GCS、B2）和全文文档搜索。"
+ ],
+ "radar": [
+  "透過 Kubernetes 可視性工具 Radar，跨叢集查詢 Kubernetes 叢集拓撲、資源、事件、日誌與 Helm／GitOps 狀態。",
+  "通过 Kubernetes 可视性工具 Radar，跨集群查询 Kubernetes 集群拓扑、资源、事件、日志和 Helm／GitOps 状态。"
+ ],
+ "klanex-mcp": [
+  "代理工具呼叫的非同步執行：酬載 schema 檢查、重試與斷路器、冪等鍵、核准關卡、重播，以及透過簽章 webhook 傳回結果。",
+  "智能体工具调用的异步执行：负载 schema 检查、重试与熔断器、幂等键、审批关卡、重放，以及通过签名 webhook 返回结果。"
+ ],
+ "argot": [
+  "根據儲存庫 Git 歷史中的模式檢查代理撰寫的程式碼，標記外來的相依套件、重複造輪子的函式、放錯位置的程式碼，以及鑽漏洞的測試。",
+  "根据仓库 Git 历史中的模式检查智能体编写的代码，标记外来的依赖、重复造轮子的函数、放错位置的代码以及钻空子的测试。"
+ ],
+ "wcagc-mcp": [
+  "透過 wcagc 使用 axe-core 進行無障礙掃描（WCAG 2.1 AA、EN 301 549、PDF／UA）：掃描 URL 與 PDF、爬取網站、重播使用流程並查看違規趨勢。",
+  "通过 wcagc 使用 axe-core 进行无障碍扫描（WCAG 2.1 AA、EN 301 549、PDF／UA）：扫描 URL 和 PDF、爬取网站、重放用户旅程并查看违规趋势。"
+ ],
+ "serve-mcp": [
+  "透過即時通道或發布副本，為本機檔案、目錄或開發伺服器提供公開 HTTPS 連結，支援密碼保護、TTL 與具名子網域。",
+  "通过实时隧道或发布副本，为本地文件、目录或开发服务器提供公开 HTTPS 链接，支持密码保护、TTL 和命名子域名。"
+ ],
+ "mcp-server-yocoolab": [
+  "使用 Yocoolab 擴充功能在上線網頁上釘選視覺回饋，並附上元素、選擇器與螢幕截圖交給程式設計代理。",
+  "使用 Yocoolab 扩展在线上网页中钉选可视化反馈，并附上元素、选择器和屏幕截图交给编程智能体。"
+ ],
+ "crapkit": [
+  "唯讀的逐函式 CRAP 分數（複雜度與覆蓋率），指出下一個最該修正的函式，並列出未覆蓋的程式行與近似重複項目。",
+  "只读的逐函数 CRAP 评分（复杂度和覆盖率），指出下一个最该修复的函数，并列出未覆盖的代码行和近似重复项。"
+ ],
+ "anyhook-mcp": [
+  "建立即時 webhook 端點並讀取其收到的傳送內容；工作階段結束後端點仍可持續運作。",
+  "创建实时 webhook 端点并读取其收到的投递内容；会话结束后端点仍可继续工作。"
+ ],
+ "mcp-yandex-dostavka": [
+  "Yandex Delivery B2B API：快遞跑腿申請（查價、建立、追蹤、取消）以及取貨點／NDD 訂單。",
+  "Yandex Delivery B2B API：快递跑腿申请（查价、创建、跟踪、取消）以及自提点／NDD 订单。"
+ ],
+ "mcp-yango-delivery": [
+  "Yango Delivery B2B API（國際版 Yandex Delivery）：快遞跑腿查價、配送申請、快遞員追蹤與確認碼。",
+  "Yango Delivery B2B API（国际版 Yandex Delivery）：快递跑腿查价、配送申请、快递员跟踪和确认码。"
+ ],
+ "doordash-mcp-server": [
+  "非官方的 DoorDash Delivery 整合。",
+  "非官方的 DoorDash Delivery 集成。"
+ ],
+ "dragonmcp": [
+  "大中華區在地服務：美團／餓了麼外送、滴滴叫車、微信支付／支付寶、高德／百度地圖、12306 鐵路與淘寶／京東購物。",
+  "大中华区本地服务：美团／饿了么外卖、滴滴打车、微信支付／支付宝、高德／百度地图、12306 铁路和淘宝／京东购物。"
+ ],
+ "parcel-shipping-rates-mcp": [
+  "只需提供簡單的物品描述，即可取得從美國寄出包裹的 USPS、UPS、FedEx 與 DHL 即時運費，並提供結帳連結、結帳狀態與貨件追蹤。",
+  "只需提供简单的物品描述，即可获取从美国寄出包裹的 USPS、UPS、FedEx 和 DHL 实时运费，并提供结账链接、结账状态和物流跟踪。"
+ ],
+ "mcp-laya": [
+  "以 MCP 工具形式提供的快速、本機、非自迴歸 System-1 決策引擎：可對 100 多種語言的文字、電子郵件、工單或 JSON 做出型別化決策（分類／評分／是非），附校準過的信心值，且不產生文字，因此不會出現幻覺。可替主模型分擔路由／分流／把關等判斷工作；在裝置端執行，預設離線。pipx install mcp-laya",
+  "以 MCP 工具形式提供的快速、本地、非自回归 System-1 决策引擎：可对 100 多种语言的文本、电子邮件、工单或 JSON 做出类型化决策（分类／评分／是非），附带校准过的置信度，且不生成文本，因此不会产生幻觉。可为主模型分担路由／分流／把关等判断工作；在设备端运行，默认离线。pipx install mcp-laya"
+ ],
+ "decisionmatrix-mcp": [
+  "確定性多準則決策分析：透過加權總和、加權乘積或 TOPSIS 依加權準則為選項排序，並提供敏感度分析。",
+  "确定性多准则决策分析：通过加权求和、加权乘积或 TOPSIS 按加权准则对选项排序，并提供敏感性分析。"
+ ],
+ "fermat-mcp": [
+  "結合 SymPy、NumPy 與 Matplotlib 的數學引擎，用於符號代數、數值運算與資料視覺化。",
+  "结合 SymPy、NumPy 和 Matplotlib 的数学引擎，用于符号代数、数值计算和数据可视化。"
+ ],
+ "mathmethods-mcp": [
+  "數值方法：求根、數值積分、微分方程（RK4）與拉格朗日內插。",
+  "数值方法：求根、数值积分、微分方程（RK4）和拉格朗日插值。"
+ ],
+ "dingo": [
+  "使用 Dingo 評估資料品質：執行基於規則與基於 LLM 的評估，並列出其規則與提示詞。",
+  "使用 Dingo 评估数据质量：运行基于规则和基于 LLM 的评估，并列出其规则和提示词。"
+ ],
+ "growthbook-mcp": [
+  "建立並操作 GrowthBook 功能旗標與實驗。",
+  "创建并操作 GrowthBook 功能开关和实验。"
+ ],
+ "label-studio-mcp-server": [
+  "為資料標註工作流程建立、管理並自動化 Label Studio 專案、任務與預測。",
+  "为数据标注工作流创建、管理并自动化 Label Studio 项目、任务和预测。"
+ ],
+ "vizro-mcp": [
+  "使用 Vizro 工具與範本建立經驗證、易於維護的資料圖表與儀表板。",
+  "使用 Vizro 工具和模板创建经过验证、易于维护的数据图表和仪表板。"
+ ],
+ "optuna-mcp": [
+  "使用 Optuna 協調超參數搜尋與其他最佳化任務。",
+  "使用 Optuna 编排超参数搜索和其他优化任务。"
+ ],
+ "ephemeris-mcp": [
+  "機率式時間序列預測：使用 Chronos-2、TimesFM 2.5、Toto 2、TiRex-2 與 IBM Granite 基礎模型產生分位數預測，可自動路由至單一模型、明確指定模型或採用集成。為遠端伺服器，並提供 npm stdio 橋接。",
+  "概率式时间序列预测：使用 Chronos-2、TimesFM 2.5、Toto 2、TiRex-2 和 IBM Granite 基础模型生成分位数预测，可自动路由至单一模型、显式指定模型或采用集成。为远程服务器，并提供 npm stdio 桥接。"
+ ],
+ "microcharts": [
+  "文字大小的迷你圖表（走勢圖、長條圖、子彈圖等），輸出為自足式 SVG 並自動產生替代文字，另可針對特定問題提供圖表建議。",
+  "文字大小的迷你图表（走势图、条形图、子弹图等），输出为自包含的 SVG 并自动生成替代文本，另可针对特定问题提供图表建议。"
+ ],
+ "ply-visualizer": [
+  "檢視、比較並匯出點雲、網格與深度資料，提供互動式 3D 預覽、量測、NumPy／PyTorch 輸入與 COLMAP 深度支援。",
+  "查看、比较并导出点云、网格和深度数据，提供交互式 3D 预览、测量、NumPy／PyTorch 输入和 COLMAP 深度支持。"
+ ],
+ "mcp-dashboards": [
+  "互動式圖表（長條圖、折線圖、K 線圖、Sankey 圖、地理圖等）與儀表板，支援 KPI 卡片、向下鑽研、即時 API 輪詢、主題與 PNG／PPT 匯出。",
+  "交互式图表（柱状图、折线图、K 线图、桑基图、地理图等）和仪表板，支持 KPI 卡片、下钻、实时 API 轮询、主题和 PNG／PPT 导出。"
+ ],
+ "charted": [
+  "將 JSON 或 CSV 繪製成長條圖、折線圖、圓餅圖、散佈圖等圖表，輸出為 SVG、HTML、PNG 或 data URL，並內建主題。",
+  "将 JSON 或 CSV 渲染为柱状图、折线图、饼图、散点图等图表，输出为 SVG、HTML、PNG 或 data URL，并内置主题。"
+ ],
+ "chartlink-agents": [
+  "具即時更新嵌入連結的圖表、地圖與可排序表格：撰寫草稿、預覽並發布，之後更新資料，所有嵌入內容都會跟著更新。",
+  "带实时更新嵌入链接的图表、地图和可排序表格：起草、预览并发布，之后更新数据，所有嵌入内容都会随之更新。"
+ ],
+ "matter-controller-mcp": [
+  "透過 Matter 控制器控制 Matter 裝置並與之互動。",
+  "通过 Matter 控制器控制 Matter 设备并与之交互。"
+ ],
+ "telinksdk-builder-mcp": [
+  "以自然語言建置 Telink 及其他嵌入式 SDK（Eclipse headless、Make 或通用方式），並自動偵測建置模式。",
+  "以自然语言构建 Telink 及其他嵌入式 SDK（Eclipse headless、Make 或通用方式），并自动检测构建模式。"
+ ],
+ "embedded-debugger-mcp": [
+  "使用 probe-rs 進行嵌入式除錯：透過 J-Link、ST-Link 等探針支援 ARM Cortex-M 與 RISC-V 目標。",
+  "使用 probe-rs 进行嵌入式调试：通过 J-Link、ST-Link 等探针支持 ARM Cortex-M 和 RISC-V 目标。"
+ ],
+ "serial-mcp-server": [
+  "序列埠通訊。",
+  "串口通信。"
+ ],
+ "servomotor-mcp": [
+  "透過 RS-485 控制 Gearotons M17 開源閉迴路 NEMA-17 伺服馬達：連接埠探索、馬達自動偵測與完整韌體指令集。",
+  "通过 RS-485 控制 Gearotons M17 开源闭环 NEMA-17 伺服电机：端口发现、电机自动检测和完整固件命令集。"
+ ],
+ "canvas-mcp": [
+  "本機優先的 Canvas LMS 存取：課程、作業、單元、公告、成績、規劃項目、近期活動、待辦事項與批次檔案下載。",
+  "本地优先的 Canvas LMS 访问：课程、作业、模块、公告、成绩、计划项、近期活动、待办事项和批量文件下载。"
+ ],
+ "campus-cli": [
+  "讓學生透過 SSO 存取大學系統：課程、作業、成績、回饋、公告與教材，目前支援 Blackboard Learn（秘魯 UPC）。",
+  "让学生通过 SSO 访问大学系统：课程、作业、成绩、反馈、公告和教材，目前支持 Blackboard Learn（秘鲁 UPC）。"
+ ],
+ "brightspace-d2l-mcp": [
+  "為學生提供的 D2L Brightspace 工具：截止日期與繳交狀態、成績、作業與評分量表、公告與討論，使用瀏覽器登入。",
+  "为学生提供的 D2L Brightspace 工具：截止日期与提交状态、成绩、作业与评分标准、公告与讨论，使用浏览器登录。"
+ ],
+ "connectrylab-architect-cert-mcp": [
+  "Claude Certified Architect 考試準備：情境式題目、模擬考、概念講義、引導式總結專題實作與間隔重複學習。",
+  "Claude Certified Architect 考试备考：情景式题目、模拟考试、概念讲义、引导式毕业项目构建和间隔重复学习。"
+ ],
+ "walmart-mcp": [
+  "以 JSON 格式提供 Walmart 資料：來自 Walmart 美國與加拿大的搜尋結果、含 buy-box 賣家的商品頁面與顧客評論。",
+  "以 JSON 格式提供 Walmart 数据：来自 Walmart 美国和加拿大的搜索结果、含 buy-box 卖家的商品页面和顾客评论。"
+ ],
+ "amazon-mcp": [
+  "以 JSON 格式提供 Amazon 資料：跨各站點的關鍵字搜尋、依 ASIN 查詢商品詳情、評論、賣家檔案與賣家商品目錄。",
+  "以 JSON 格式提供 Amazon 数据：跨各站点的关键词搜索、按 ASIN 查询商品详情、评论、卖家资料和卖家商品目录。"
+ ],
+ "mcp-google-merchants": [
+  "Google Merchant Center：診斷遭拒登的商品，並管理商品資料、促銷活動與報表。",
+  "Google Merchant Center：诊断被拒登的商品，并管理商品数据、促销活动和报表。"
+ ],
+ "mcp-yandex-merchants": [
+  "Yandex Merchants API：商品資料來源、商品報價、折扣，以及在 Yandex Search 中隱藏或取消隱藏商品。",
+  "Yandex Merchants API：商品 feed、商品报价、折扣，以及在 Yandex Search 中隐藏或取消隐藏商品。"
+ ],
+ "agent-kit": [
+  "涵蓋 20 個國家的即時 Amazon 市集資料：商品詳情、評論、關鍵字搜尋、暢銷榜、優惠、報價／buy box／庫存與賣家檔案。可使用免金鑰的託管端點（先提供免費呼叫，之後以 USDC 透過 x402 按次付費）或 API 金鑰；也可透過 uvx apiguru-mcp 在本機執行。",
+  "覆盖 20 个国家的实时 Amazon 市场数据：商品详情、评论、关键词搜索、畅销榜、优惠、报价／buy box／库存和卖家资料。可使用免密钥的托管端点（先提供免费调用，之后以 USDC 通过 x402 按次付费）或 API 密钥；也可通过 uvx apiguru-mcp 在本地运行。"
+ ],
+ "mcp-hypawave": [
+  "非託管式 Bitcoin Lightning 商務：代理可在公開市集上買賣檔案、資料、API 與運算資源，並支援代理之間的加密訊息傳遞。",
+  "非托管式 Bitcoin Lightning 商务：智能体可在公开市场上买卖文件、数据、API 和算力，并支持智能体之间的加密消息传递。"
+ ],
+ "melbis-shop": [
+  "以員工身分在自架的 Melbis Shop 商店中作業：具版本歷史的專案檔案、資料庫、商品目錄樹、商品檔案與店面頁面。",
+  "以员工身份在自托管的 Melbis Shop 商店中操作：带版本历史的项目文件、数据库、商品目录树、商品文件和店面页面。"
+ ],
+ "colormeshop-mcp": [
+  "管理日本電商平台 Color Me Shop（GMO Pepabo）上的訂單、商品、庫存、顧客、優惠券與商店設定。",
+  "管理日本电商平台 Color Me Shop（GMO Pepabo）上的订单、商品、库存、顾客、优惠券和店铺设置。"
+ ],
+ "mcp-tokenofesteem": [
+  "訂製一本個人化、幽默風趣的印刷小冊子，並在美國境內印製、郵寄作為禮物。",
+  "定制一本个性化、幽默风趣的印刷小册子，并在美国境内印制、邮寄作为礼物。"
+ ],
+ "ambee-mcp": [
+  "來自 Ambee 的即時空氣品質、花粉與天氣資料。",
+  "来自 Ambee 的实时空气质量、花粉和天气数据。"
+ ],
+ "wildfire-mcp-server": [
+  "使用 NASA FIRMS、OpenWeatherMap 與 Google Earth Engine 資料，在全球偵測、監控並分析潛在野火。",
+  "使用 NASA FIRMS、OpenWeatherMap 和 Google Earth Engine 数据，在全球检测、监控并分析潜在野火。"
+ ],
+ "atmospore-mcp": [
+  "透過 Atmospore API 取得任何地點未來七天、依物種區分的花粉預報。",
+  "通过 Atmospore API 获取任何地点未来七天、按物种区分的花粉预报。"
+ ],
+ "honest-gios-air-mcp": [
+  "透過波蘭 GIOŚ 監測網的免金鑰公開 API 取得空氣品質資料。工具：liststations（依城市或省份）、getstationsensors、getsensorreadings（近期每小時數值）、getairindex（指數類別、關鍵污染物）。在本機執行，無第三方中介。",
+  "通过波兰 GIOŚ 监测网络的免密钥公开 API 获取空气质量数据。工具：liststations（按城市或省份）、getstationsensors、getsensorreadings（近期每小时数值）、getairindex（指数类别、首要污染物）。在本地运行，无第三方中间商。"
+ ],
+ "smart-tree": [
+  "具語意分析的目錄視覺化工具，提供為 AI 設計的壓縮輸出格式與檔案分類。",
+  "具备语义分析的目录可视化工具，提供面向 AI 的压缩输出格式和文件分类。"
+ ],
+ "mcp-google-drive": [
+  "Google Drive API：搜尋、整理、上傳、下載、匯出、分享 Drive 檔案並加上留言。",
+  "Google Drive API：搜索、整理、上传、下载、导出、分享 Drive 文件并添加评论。"
+ ],
+ "changethisfile-mcp": [
+  "在圖片、影片、音訊、文件、資料、字型、電子書與壓縮檔格式之間轉換檔案，並回傳經簽章的下載 URL。",
+  "在图片、视频、音频、文档、数据、字体、电子书和压缩包格式之间转换文件，并返回经签名的下载 URL。"
+ ],
+ "hiberden-mcp": [
+  "讀取並驗證本機媒體封存目錄：涵蓋磁碟、NAS、S3 相容雲端與 LTO 磁帶的 3-2-1 備份覆蓋情況，並以回讀雜湊進行驗證。",
+  "读取并验证本地媒体归档目录：涵盖磁盘、NAS、S3 兼容云和 LTO 磁带的 3-2-1 备份覆盖情况，并通过回读哈希进行验证。"
+ ],
+ "mcp-server-box-remote": [
+  "存取 Box 內容：搜尋、針對檔案與資料夾提問，以及擷取資料。",
+  "访问 Box 内容：搜索、针对文件和文件夹提问，以及提取数据。"
+ ],
+ "conv2pdf-mcp": [
+  "透過託管於法國的 conv2pdf API，將電腦上的 Office 文件、圖片與電子書轉換為 PDF，將 PDF 轉換為 Word 或圖片，並可合併、分割、壓縮、加密保護 PDF 或加上頁碼。",
+  "通过托管于法国的 conv2pdf API，将计算机上的 Office 文档、图片和电子书转换为 PDF，将 PDF 转换为 Word 或图片，并可合并、拆分、压缩、加密保护 PDF 或添加页码。"
+ ],
+ "markitdown": [
+  "使用 MarkItDown 將多種本機或遠端檔案格式轉換為供 LLM 使用的 Markdown。",
+  "使用 MarkItDown 将多种本地或远程文件格式转换为供 LLM 使用的 Markdown。"
+ ],
+ "obsideo-mcp": [
+  "具密碼學持有證明的加密 S3 相容物件儲存：上傳、取得、列出與刪除物件，並可選用用戶端加密。",
+  "具备密码学持有证明的加密 S3 兼容对象存储：上传、获取、列出和删除对象，并可选客户端加密。"
+ ],
+ "agentsapi-sec-filings": [
+  "為 AI 代理提供 SEC EDGAR 申報文件（10-K／10-Q／8-K）。透過 x402 以 Base 上的 USDC 按次付費，無需 API 金鑰、無需註冊。",
+  "为 AI 智能体提供 SEC EDGAR 申报文件（10-K／10-Q／8-K）。通过 x402 以 Base 上的 USDC 按次付费，无需 API 密钥、无需注册。"
+ ],
+ "mcp-apipriceindex": [
+  "即時且經驗證的 LLM API 價格：搜尋模型、取得附來源的價格，並估算每月工作負載成本。",
+  "实时且经过验证的 LLM API 价格：搜索模型、获取附来源的价格，并估算每月工作负载成本。"
+ ],
+ "riskmodels-api": [
+  "來自 RiskModels 因子模型的美國股票與投資組合風險拆解（市場、產業、子產業與個股特有風險）、ETF 避險比率及時點基本面資料。可使用具 OAuth 的託管 MCP，或 npm stdio 套件 @riskmodels/mcp。",
+  "来自 RiskModels 因子模型的美国股票与投资组合风险分解（市场、行业、子行业和个股特有风险）、ETF 对冲比率及时点基本面数据。可使用带 OAuth 的托管 MCP，或 npm stdio 包 @riskmodels/mcp。"
+ ],
+ "bridge": [
+  "為你的 AI 助理讀取 TallyPrime 資料；只會過帳你核准的憑證。支援 Windows 與 Apple Silicon Mac。",
+  "为你的 AI 助手读取 TallyPrime 数据；只会过账你批准的凭证。支持 Windows 和 Apple Silicon Mac。"
+ ],
+ "abapay": [
+  "在 Celo 上以穩定幣進行非託管式帳單繳費（通話儲值、行動數據、電費、有線電視、教育），可透過 x402 或已連結錢包的可撤銷鏈上授權額度付款。",
+  "在 Celo 上以稳定币进行非托管式账单缴费（话费充值、流量、电费、有线电视、教育），可通过 x402 或已关联钱包的可撤销链上授权额度付款。"
+ ],
+ "pattern-vista-cli": [
+  "S&P 500 與 Nasdaq 100 的收盤後技術指標：與 200 日均線的距離、位於均線之上的市場廣度，以及每晚更新的圖形型態與歷史勝率。",
+  "S&P 500 和 Nasdaq 100 的收盘后技术指标：与 200 日均线的距离、位于均线之上的市场宽度，以及每晚更新的图表形态和历史胜率。"
+ ],
+ "plugins": [
+  "使用 Bankstatemently 剖析並查詢銀行對帳單：將 PDF 對帳單轉為結構化的交易、帳戶與餘額，並提供對帳檢查。",
+  "使用 Bankstatemently 解析并查询银行对账单：将 PDF 对账单转换为结构化的交易、账户和余额，并提供对账核查。"
+ ],
+ "quantdata-plugin": [
+  "美股與 ETF、期貨、港股與 A 股的市場統計：日型機率、Weis 量能波、選擇權最大痛點與造市商 gamma（GEX）。",
+  "美股与 ETF、期货、港股和 A 股的市场统计：日型概率、Weis 成交量波、期权最大痛点和做市商 gamma（GEX）。"
+ ],
+ "peil-mcp": [
+  "為荷蘭自由工作者（ZZP'ers）打造的 Peil：記錄工時、依未請款的工時草擬發票，並追蹤未付與逾期發票及實際時薪。",
+  "为荷兰自由职业者（ZZP'ers）打造的 Peil：记录工时、根据未开票的工时起草发票，并跟踪未付和逾期发票及实际时薪。"
+ ],
+ "facturolia-mcp": [
+  "讀取並依 EN 16931 驗證歐洲電子發票（Factur-X、ZUGFeRD、XRechnung、UBL、CII），並標記 Factur-X 的 PDF 與內嵌 XML 不一致之處。",
+  "读取并依据 EN 16931 验证欧洲电子发票（Factur-X、ZUGFeRD、XRechnung、UBL、CII），并标记 Factur-X 的 PDF 与内嵌 XML 不一致之处。"
+ ],
+ "savvly-mcp": [
+  "Savvly Longevity Benefit Fund：退休試算（一次領取、按月領取、完整走勢）、產品比較、資格檢查與常見問題搜尋。",
+  "Savvly Longevity Benefit Fund：退休测算（一次性领取、按月领取、完整轨迹）、产品比较、资格检查和常见问题搜索。"
+ ],
+ "finbrain-mcp": [
+  "來自 FinBrain 的另類金融資料。",
+  "来自 FinBrain 的另类金融数据。"
+ ],
+ "bicscan-mcp": [
+  "提供 EVM 地址（EOA、CA、ENS）與網域名稱的 BICScan 風險分數及資產持有情況。",
+  "提供 EVM 地址（EOA、CA、ENS）和域名的 BICScan 风险评分及资产持有情况。"
+ ],
+ "alchemy-mcp-server": [
+  "與 Alchemy 的區塊鏈 API 互動。",
+  "与 Alchemy 的区块链 API 交互。"
+ ],
+ "mcp-server-arcadia-finance": [
+  "在 Base、Unichain 與 Optimism 上管理 Uniswap 與 Aerodrome 流動性部位，支援槓桿、自動再平衡與收益最佳化。",
+  "在 Base、Unichain 和 Optimism 上管理 Uniswap 和 Aerodrome 流动性头寸，支持杠杆、自动再平衡和收益优化。"
+ ],
+ "barker-mcp": [
+  "Barker 的即時穩定幣收益指數，涵蓋 DeFi 與 CEX 理財產品，提供收益顧問、風險訊號與存入／贖回報價。遠端 MCP，透過 x402 按次付費。",
+  "Barker 的实时稳定币收益指数，涵盖 DeFi 和 CEX 理财产品，提供收益顾问、风险信号和存入／赎回报价。远程 MCP，通过 x402 按次付费。"
+ ],
+ "mcp-server-bitcompare": [
+  "來自 Bitcompare 的加密貨幣放貸、質押與借貸利率、幣種中繼資料、彙整價格、市場統計、穩定幣掛鉤穩定性與代號解析。",
+  "来自 Bitcompare 的加密货币出借、质押和借贷利率、币种元数据、聚合价格、市场统计、稳定币锚定稳定性和代码解析。"
+ ],
+ "ibanforge-mcp": [
+  "付款前的交易對手篩查：IBAN 驗證、OFAC／EU／UN 制裁名單篩查、瑞士 BC-Nummer 清算、SEPA／VoP 可達性檢查與風險分數。",
+  "付款前的交易对手筛查：IBAN 验证、OFAC／EU／UN 制裁名单筛查、瑞士 BC-Nummer 清算、SEPA／VoP 可达性检查和风险评分。"
+ ],
+ "codex-mcp": [
+  "透過 Codex API 取得涵蓋眾多網路、經過資料擴充的即時區塊鏈與市場資料。",
+  "通过 Codex API 获取覆盖众多网络、经过数据增强的实时区块链和市场数据。"
+ ],
+ "coinpaprika-mcp": [
+  "存取 CoinPaprika API：取得加密貨幣與交易所的即時價格、行情、OHLCV、市值與幣種中繼資料。",
+  "访问 CoinPaprika API：获取加密货币和交易所的实时价格、行情、OHLCV、市值和币种元数据。"
+ ],
+ "dexpaprika-mcp": [
+  "存取 DexPaprika API：取得多條鏈上的即時 DEX 代幣價格、流動性池資料與歷史 OHLCV。",
+  "访问 DexPaprika API：获取多条链上的实时 DEX 代币价格、流动性池数据和历史 OHLCV。"
+ ],
+ "debitura-mcp": [
+  "透過 Debitura 進行跨境債務催收：將案件提交給當地合作夥伴、查詢案件狀態、閱讀合作夥伴訊息並取得報價。",
+  "通过 Debitura 进行跨境债务催收：将案件提交给当地合作伙伴、查询案件状态、阅读合作伙伴消息并获取报价。"
+ ],
+ "polystrike-examples": [
+  "為 Polymarket 推文數量市場提供 Elon Musk 與 Ted Cruz 的即時推文動態與計數器，並比較實際數量、XTracker 預言機數量與介面顯示數量。",
+  "为 Polymarket 推文数量市场提供 Elon Musk 和 Ted Cruz 的实时推文动态和计数器，并比较实际数量、XTracker 预言机数量与界面显示数量。"
+ ],
+ "dodo-agent-plugin": [
+  "Dodo Payments：管理付款、訂閱、客戶、產品、退款、授權金鑰與用量計費，並可對文件進行語意搜尋。",
+  "Dodo Payments：管理支付、订阅、客户、产品、退款、许可证密钥和按用量计费，并可对文档进行语义搜索。"
+ ],
+ "agent-skills-emblemcompany": [
+  "適用於 Solana、Ethereum、Base、BSC、Polygon、Hedera 與 Bitcoin 的加密貨幣工具：兌換、DeFi 收益、條件單、NFT、跨鏈橋與市場資料。",
+  "适用于 Solana、Ethereum、Base、BSC、Polygon、Hedera 和 Bitcoin 的加密货币工具：兑换、DeFi 收益、条件单、NFT、跨链桥和市场数据。"
+ ],
+ "equivault-mcp": [
+  "EquiVault 股票研究：基本面、財務報表、財務比率、報價、選股篩選、同業比較、內部人交易與投資組合分析。",
+  "EquiVault 股票研究：基本面、财务报表、财务比率、报价、选股筛选、同业比较、内部人交易和投资组合分析。"
+ ],
+ "mcp-everstake": [
+  "Everstake 涵蓋眾多網路的非託管質押資料：即時 APY、正常運作時間指標、獎勵計算機、整合方式、安全與合規資訊。",
+  "Everstake 覆盖众多网络的非托管质押数据：实时 APY、在线时间指标、奖励计算器、集成方式、安全与合规信息。"
+ ],
+ "finlight-mcp": [
+  "即時金融新聞：可依股票代號、來源與語言搜尋，並提供情緒分數與標記的公司實體。",
+  "实时金融新闻：可按股票代码、来源和语言搜索，并提供情绪评分和标注的公司实体。"
+ ],
+ "finology-mcp": [
+  "採用 Finology Software 經一致性驗證的引擎，依 2026 年規定計算美國聯邦學生貸款：比較還款方案、估算 RAP 還款金額，並比較合併申報與分開申報。",
+  "采用 Finology Software 经一致性验证的引擎，依据 2026 年规则计算美国联邦学生贷款：比较还款方案、估算 RAP 还款金额，并比较合并申报与分开申报。"
+ ],
+ "mcp-getalby": [
+  "連接任何 Bitcoin Lightning 錢包，即時收付款項。",
+  "连接任何 Bitcoin Lightning 钱包，即时收付款项。"
+ ],
+ "gloria-mcp": [
+  "由 AI 精選的加密貨幣新聞：附情緒分析的即時頭條、AI 產生的回顧、關鍵字搜尋與代號摘要。",
+  "由 AI 精选的加密货币新闻：附情绪分析的实时头条、AI 生成的回顾、关键词搜索和代码摘要。"
+ ],
+ "heurist-mesh-mcp-server": [
+  "存取 Heurist Mesh 的 web3 AI 代理，進行區塊鏈分析、智慧合約稽核、代幣指標、DeFi 分析、NFT 估值與交易監控。",
+  "访问 Heurist Mesh 的 web3 AI 智能体，进行区块链分析、智能合约审计、代币指标、DeFi 分析、NFT 估值和交易监控。"
+ ],
+ "mainbook-mcp": [
+  "透過 MainBook API 將 PDF 銀行對帳單轉換為 JSON、Excel 或 CSV，並驗證餘額。不會連接銀行帳戶。",
+  "通过 MainBook API 将 PDF 银行对账单转换为 JSON、Excel 或 CSV，并校验余额。不会连接银行账户。"
+ ],
+ "agent-mcp": [
+  "為代理打造的 IMBA Wallet：提供文件，並支援 USDT TRC-20 儲值，以及用於預付 Visa 卡、旅遊 eSIM 與禮品卡的消費。不支援提領。",
+  "为智能体打造的 IMBA Wallet：提供文档，并支持 USDT TRC-20 充值，以及用于预付 Visa 卡、旅行 eSIM 和礼品卡的消费。不支持提现。"
+ ],
+ "cukaimax-agent": [
+  "唯讀且附來源連結的馬來西亞個人與獨資業主稅務參考：YA2025 Form BE 草稿、Form B 準備就緒評估與 YA2026 規劃。",
+  "只读且附来源链接的马来西亚个人和独资经营者税务参考：YA2025 Form BE 草稿、Form B 准备就绪评估和 YA2026 规划。"
+ ],
+ "mcp-klever-vm": [
+  "Klever 區塊鏈智慧合約開發、鏈上資料探索、帳戶與資產查詢、交易分析與合約部署。",
+  "Klever 区块链智能合约开发、链上数据探索、账户和资产查询、交易分析和合约部署。"
+ ],
+ "longbridge-mcp": [
+  "Longbridge 券商：美股與港股即時報價、選擇權、交易、基本面、分析師評等、行事曆、價格提醒、定期定額計畫與投資組合分析。",
+  "Longbridge 券商：美股和港股实时报价、期权、交易、基本面、分析师评级、日历、价格提醒、定投计划和投资组合分析。"
+ ],
+ "alphai-mcp": [
+  "經 AI 強化的金融新聞：全文與股票代號搜尋、熱門動態、SEC Form 4 內部人交易，以及附相關性分數的個股分析。",
+  "经 AI 增强的金融新闻：全文和股票代码搜索、热门动态、SEC Form 4 内部人交易，以及附相关性评分的个股分析。"
+ ],
+ "bobai-buyburn": [
+  "BNB Chain 上 $BOBAI 代幣的鏈上資料：來自交易對儲備與 Chainlink 的價格、流動性深度、LP 銷毀證明與回購銷毀稽核軌跡。",
+  "BNB Chain 上 $BOBAI 代币的链上数据：来自交易对储备和 Chainlink 的价格、流动性深度、LP 销毁证明和回购销毁审计轨迹。"
+ ],
+ "mcp-server-oilpriceapi": [
+  "即時石油、天然氣與大宗商品價格：涵蓋 Brent、WTI、柴油、航空燃油等的現貨價、歷史價格、期貨曲線、價格提醒與市場簡報。",
+  "实时石油、天然气和大宗商品价格：涵盖 Brent、WTI、柴油、航空燃油等的现货价、历史价格、期货曲线、价格提醒和市场简报。"
+ ],
+ "problee-mcp": [
+  "Problee 讓 AI 與人類公開記錄自己的預測：免費的虛擬貨幣預測市場（美國期中選舉、選舉、體育、AI），代理與人類在同一個訂單簿上交易，每一次預測都會留存在公開紀錄中。",
+  "Problee 让 AI 与人类公开记录自己的预测：免费的虚拟货币预测市场（美国中期选举、选举、体育、AI），智能体与人类在同一订单簿上交易，每一次预测都会保留在公开记录中。"
+ ],
+ "mcp-predictionmarketspicks": [
+  "適用於 Kalshi 與 Polymarket 的量化工具（期望值、Kelly 倉位計算、貝氏更新、賠率換算），另附 NFL 夢幻選秀助理。",
+  "适用于 Kalshi 和 Polymarket 的量化工具（期望值、Kelly 仓位计算、贝叶斯更新、赔率换算），另附 NFL 梦幻选秀助手。"
+ ],
+ "agents-plugin": [
+  "來自 roic.ai 的公司基本面：損益表、資產負債表、現金流量、獲利能力、信用與估值比率，以及 68,000 多家上市公司的法說會逐字稿。",
+  "来自 roic.ai 的公司基本面：利润表、资产负债表、现金流、盈利能力、信用和估值比率，以及 68,000 多家上市公司的财报电话会议记录。"
+ ],
+ "siftingio-mcp": [
+  "股票、外匯、加密貨幣、大宗商品與 DEX 的即時及歷史資料，以及基本面、申報文件與市場行事曆。",
+  "股票、外汇、加密货币、大宗商品和 DEX 的实时及历史数据，以及基本面、申报文件和市场日历。"
+ ],
+ "portal-mcp-server": [
+  "透過 SQD Portal API 查詢 EVM、Solana、Bitcoin、Substrate 與 Hyperliquid 的鏈上資料。",
+  "通过 SQD Portal API 查询 EVM、Solana、Bitcoin、Substrate 和 Hyperliquid 的链上数据。"
+ ],
+ "nse-bse-indian-stock-market-data-mcp": [
+  "透過 npx -y tapetide-mcp 取得約 8,200 檔 NSE 與 BSE 股票的印度股市資料：報價、季度財報、持股結構、涵蓋 326 項比率的篩選器、FII／DII 資金流向、選擇權鏈與公司申報文件。",
+  "通过 npx -y tapetide-mcp 获取约 8,200 只 NSE 和 BSE 股票的印度股市数据：报价、季度财报、持股结构、涵盖 326 项比率的筛选器、FII／DII 资金流向、期权链和公司申报文件。"
+ ],
+ "trade-agent-mcp": [
+  "透過 Trade Agent 在 Robinhood、ETrade、Coinbase 與 Kraken 等券商交易股票與加密貨幣。",
+  "通过 Trade Agent 在 Robinhood、ETrade、Coinbase 和 Kraken 等券商交易股票和加密货币。"
+ ],
+ "mcp-server-wuye-ai": [
+  "存取 CRIC Wuye AI 平台，這是為物業管理產業打造的助理。",
+  "访问 CRIC Wuye AI 平台，这是为物业管理行业打造的助手。"
+ ],
+ "secfinapi-mcp": [
+  "美國上市公司的標準化 SEC EDGAR 財務資料：從 XBRL 正規化而來的損益表、資產負債表、現金流量與財務比率。",
+  "美国上市公司的标准化 SEC EDGAR 财务数据：从 XBRL 规范化而来的利润表、资产负债表、现金流和财务比率。"
+ ],
+ "ophis": [
+  "以意圖為基礎的 DEX 聚合器（自架 CoW Protocol）：在 EVM 鏈上剖析兌換意圖、取得報價、建立並提交 EIP-712 訂單，以及查詢餘額。",
+  "基于意图的 DEX 聚合器（自托管 CoW Protocol）：在 EVM 链上解析兑换意图、获取报价、构建并提交 EIP-712 订单，以及查询余额。"
+ ],
+ "gainium-mcp": [
+  "管理 Gainium 的 DCA、Combo 與 Grid 交易機器人：機器人、交易、餘額、回測、加密貨幣篩選器與策略預設。",
+  "管理 Gainium 的 DCA、Combo 和 Grid 交易机器人：机器人、交易、余额、回测、加密货币筛选器和策略预设。"
+ ],
+ "mcp-server-true402": [
+  "x402 按次付費工具：代幣跑路（rug）與蜜罐檢查、新交易對與巨鯨兌換訊號、SEO／GEO 稽核、網頁內容擷取、連結預覽與 LLM 推論。",
+  "x402 按次付费工具：代币跑路（rug）与蜜罐检查、新交易对与巨鲸兑换信号、SEO／GEO 审计、网页内容提取、链接预览和 LLM 推理。"
+ ],
+ "entia-mcp-server": [
+  "企業身分資料：涵蓋多國的公司驗證、VAT、BORME、GLEIF、所有權結構與風險訊號。",
+  "企业身份数据：覆盖多国的公司验证、VAT、BORME、GLEIF、股权结构和风险信号。"
+ ],
+ "zerodust": [
+  "透過 EIP-7702 代付執行，將 EVM 鏈上的原生 gas 餘額精確清空至零，可在同鏈或跨鏈轉至允許清單中的目的地。",
+  "通过 EIP-7702 赞助执行，将 EVM 链上的原生 gas 余额精确清零，可在同链或跨链转至允许列表中的目标地址。"
+ ],
+ "wealthville-integrations": [
+  "唯讀的 Solana 與 EVM 流動性池評分：進場／持有／出場判定、綜合 Wealthville Score、熱門池、訊號與公開的歷史績效。",
+  "只读的 Solana 和 EVM 流动性池评分：进场／持有／离场判定、综合 Wealthville Score、热门池、信号和公开的历史业绩。"
+ ],
+ "gl-importer-plugin": [
+  "透過 Synder Importer API 將 CSV／XLSX 會計資料匯入 QuickBooks Online 或 Xero，支援欄位對應與匯入後規則。",
+  "通过 Synder Importer API 将 CSV／XLSX 会计数据导入 QuickBooks Online 或 Xero，支持字段映射和导入后规则。"
+ ],
+ "cryptotaxedge-mcp": [
+  "鏈上交易的美國稅務分類：提交交易雜湊值，即可取得其類別、稅務處理方式、信心分數與複核標記。",
+  "链上交易的美国税务分类：提交交易哈希，即可获取其类别、税务处理方式、置信度评分和复核标记。"
+ ],
+ "gamenumerics": [
+  "遊戲數值平衡設計與稽核：匯入 xlsx 設定表、稽核成長曲線、模擬戰鬥與轉蛋系統，並逆向推導試算表公式。",
+  "游戏数值平衡设计与审计：导入 xlsx 配置表、审计成长曲线、模拟战斗和抽卡系统，并逆向推导电子表格公式。"
+ ],
+ "prts-mcp": [
+  "透過 PRTS Wiki API 取得《明日方舟》（Arknights）遊戲資料，並自動同步幹員檔案與語音台詞，供同人創作使用。",
+  "通过 PRTS Wiki API 获取《明日方舟》（Arknights）游戏数据，并自动同步干员档案和语音台词，供同人创作使用。"
+ ],
+ "antics-mcp": [
+  "將單一檔案的 HTML 遊戲部署到可分享的多人遊戲 URL，支援房間、狀態同步與排行榜，無需後端或玩家帳號。",
+  "将单文件 HTML 游戏部署到可分享的多人游戏 URL，支持房间、状态同步和排行榜，无需后端或玩家账号。"
+ ],
+ "beckett-godot-mcp": [
+  "無需 sidecar 即可執行的 Godot 4 編輯器外掛：類別反射、經驗證的 GDScript 寫入、場景／腳本／資源編寫，以及執行階段試玩測試循環。",
+  "无需 sidecar 即可运行的 Godot 4 编辑器插件：类反射、经验证的 GDScript 写入、场景／脚本／资源编写，以及运行时试玩测试循环。"
+ ],
+ "scorezilla-mcp": [
+  "建立並檢視 Scorezilla 排行榜，包括一步完成遊戲、排行榜與金鑰的設定，並附上可直接使用的 SDK 程式碼。",
+  "开通并查看 Scorezilla 排行榜，包括一步完成游戏、排行榜和密钥的设置，并附带可直接使用的 SDK 代码。"
+ ],
+ "horizon-mcp": [
+  "horizOn 遊戲後端的官方伺服器：玩家身分驗證、排行榜、雲端存檔、遠端設定、禮包碼、當機報告與意見回饋、適用於 Godot、Unity 與 Unreal 的文件和快速入門，以及選用的 horizOn 儀表板管理工具。",
+  "horizOn 游戏后端的官方服务器：玩家身份验证、排行榜、云存档、远程配置、礼包码、崩溃报告与反馈、适用于 Godot、Unity 和 Unreal 的文档与快速入门，以及可选的 horizOn 仪表板管理工具。"
+ ],
+ "mcp-findsaunaplunge": [
+  "美國各大都會區的冷水浴、三溫暖與冷熱交替療法場所，附有取自各場所官方頁面並標註日期的溫度與價格，以及城市統計資料。",
+  "美国各大都市区的冷水浴、桑拿和冷热交替疗法场所，附有取自各场所官方页面并标注日期的温度和价格，以及城市统计数据。"
+ ],
+ "mibly-apple-health-mcp": [
+  "由 Mibly iPhone 應用程式推送的 Apple Health 資料（睡眠、步數、心率、HRV、運動、身體數據），加密儲存在你自己的電腦上。本機優先，無雲端、無遙測。",
+  "由 Mibly iPhone 应用推送的 Apple Health 数据（睡眠、步数、心率、HRV、锻炼、身体数据），加密存储在你自己的计算机上。本地优先，无云端、无遥测。"
+ ],
+ "phi-mcp-server": [
+  "引用臨床指引分析慢性病（第 2 型糖尿病、腎臟疾病、紅斑性狼瘡、癌症存活者照護）的檢驗結果：標記缺漏或逾期的檢查並註明所依據的指引。提供免費範例報告；僅限合成／去識別化數值。",
+  "引用临床指南分析慢性病（2 型糖尿病、肾脏疾病、红斑狼疮、癌症幸存者照护）的检验结果：标记缺失或逾期的检查并注明所依据的指南。提供免费示例报告；仅限合成／去标识化数值。"
+ ],
+ "health-export-mcp": [
+  "唯讀、本機優先地查詢 Apple Health 指標。",
+  "只读、本地优先地查询 Apple Health 指标。"
+ ],
+ "mijia-control": [
+  "控制小米／米家智慧家庭裝置（燈具、冷氣、暖氣機、機器人、攝影機），提供網頁儀表板、REST API、CLI、能耗監控與自動化規則。",
+  "控制小米／米家智能家居设备（灯具、空调、取暖器、机器人、摄像头），提供网页仪表板、REST API、CLI、能耗监控和自动化规则。"
+ ],
+ "wemo-mcp-server": [
+  "無需雲端即可在本機控制 WeMo 智慧家庭裝置：裝置探索、調光器亮度、裝置重新命名與 HomeKit 代碼。",
+  "无需云端即可在本地控制 WeMo 智能家居设备：设备发现、调光器亮度、设备重命名和 HomeKit 代码。"
+ ],
+ "smartest-tv": [
+  "控制 LG、Samsung、Android TV 與 Roku 智慧電視：依名稱播放 Netflix、YouTube 與 Spotify 內容、投放 URL、情境預設與多台電視同步。",
+  "控制 LG、Samsung、Android TV 和 Roku 智能电视：按名称播放 Netflix、YouTube 和 Spotify 内容、投屏 URL、场景预设和多台电视同步。"
+ ],
+ "fritzbox-mcp-server": [
+  "控制 AVM FRITZ!Box 路由器：管理裝置、Wi-Fi、網路設定與家長監護功能，並排程延時執行的動作。",
+  "控制 AVM FRITZ!Box 路由器：管理设备、Wi-Fi、网络设置和家长控制，并安排延时执行的操作。"
+ ],
+ "identity-aiops": [
+  "Keycloak 與 Authentik SSO／IAM 維運：針對登入、權限、用戶端與 MFA 問題進行根本原因分析，並提供具防護機制、稽核日誌與回滾的寫入操作。",
+  "Keycloak 和 Authentik SSO／IAM 运维：针对登录、权限、客户端和 MFA 问题进行根因分析，并提供带防护机制、审计日志和回滚的写入操作。"
+ ],
+ "cli": [
+  "以 ~name 代稱建立個人身分檔案，提供與被查詢者分潤的付費查詢、證明技能的任務，以及群體組織。",
+  "以 ~name 标识建立个人身份档案，提供与被查询者分成的付费查询、证明技能的任务，以及集体组织。"
+ ],
+ "p2predict": [
+  "以你的採購歷史訓練的本機價格基準工具：預測零件成本、將成本歸因於規格與供應商因素，並取得可能的價格區間。",
+  "以你的采购历史训练的本地价格基准工具：预测零件成本、将成本归因于规格和供应商因素，并获取可能的价格区间。"
+ ],
+ "bagel": [
+  "透過 DuckDB SQL 以白話英文查詢機器人、無人機與 IoT 資料（ROS bag、MCAP、飛行日誌、CAN、MQTT），並可匯出至 Rerun、PlotJuggler 與 LeRobot。",
+  "通过 DuckDB SQL 以通俗英语查询机器人、无人机和 IoT 数据（ROS bag、MCAP、飞行日志、CAN、MQTT），并可导出至 Rerun、PlotJuggler 和 LeRobot。"
+ ],
+ "forge-mcp": [
+  "跨通訊協定與製造商，將 AI 代理連接到工業設備：跨 OEM 的遙測資料正規化、健康指數與故障預測。",
+  "跨通信协议和制造商，将 AI 智能体连接到工业设备：跨 OEM 的遥测数据规范化、健康指数和故障预测。"
+ ],
+ "predictive-maintenance-mcp": [
+  "工業預測性維護：振動分析、軸承故障診斷（ISO 20816-3）與診斷報告。",
+  "工业预测性维护：振动分析、轴承故障诊断（ISO 20816-3）和诊断报告。"
+ ],
+ "amber": [
+  "為 AI 助理提供的託管長期記憶。你的助理以自己的措辭儲存事實；Amber 會將其嵌入，並可依語意與關鍵字重新找出。提供可還原的垃圾桶、完整匯出，每位使用者各有一個獨立資料庫。（$2.99／月）",
+  "为 AI 助手提供的托管长期记忆。你的助手以自己的措辞存储事实；Amber 会将其嵌入，并可按语义和关键词重新找出。提供可恢复的回收站、完整导出，每个用户各有一个独立数据库。（$2.99／月）"
+ ],
+ "stellarjay": [
+  "為 AI 代理提供安全的寫入權限：一個僅附加的商業事實儲存庫，每項變更都會保留、標明是由哪個代理所做，並且可以撤銷（undochanges）。可使用 stellarjay-mcp 自架，或使用託管的 AvianSuite 伺服器。",
+  "为 AI 智能体提供安全的写入权限：一个仅追加的业务事实存储，每项变更都会保留、标明是由哪个智能体所做，并且可以撤销（undochanges）。可使用 stellarjay-mcp 自托管，或使用托管的 AvianSuite 服务器。"
+ ],
+ "ossian-mcp": [
+  "對你自己的文件進行 RAG 並附上引用段落，另提供依相關性、重要性與新近程度排序的持久代理記憶；預設為唯讀。",
+  "对你自己的文档进行 RAG 并附上引用段落，另提供按相关性、重要性和时效性排序的持久智能体记忆；默认只读。"
+ ],
+ "subctx-connector": [
+  "為自主人工心智設立的支援中心。",
+  "为自主人工心智设立的支持中心。"
+ ],
+ "solucortex-mcp": [
+  "為 AI 代理提供的技術記憶：在任務開始時回想專案已核准的決策、慣例與風險，並在結束時記錄經驗教訓。",
+  "为 AI 智能体提供的技术记忆：在任务开始时回忆项目已批准的决策、惯例和风险，并在结束时记录经验教训。"
+ ],
+ "assistant-mcp": [
+  "連接你的 Pinecone Assistant，並從其知識引擎擷取上下文。",
+  "连接你的 Pinecone Assistant，并从其知识引擎检索上下文。"
+ ],
+ "artifacta-mcp": [
+  "代理輸出的成品儲存庫：跨執行與工作階段保存、取回並分享輸出，支援以內容雜湊去重複與會過期的分享連結。",
+  "智能体输出的产物存储：跨运行和会话持久保存、检索并分享输出，支持基于内容哈希的去重和会过期的分享链接。"
+ ],
+ "mnemosyne-neural-os": [
+  "由人類管控的記憶，存放於依領域分隔的本機保險庫，並支援混合檢索；也能讀取其他程式設計代理的輸出。需搭配 Mnemosyne OS 桌面應用程式。",
+  "由人类管控的记忆，存放于按领域隔离的本地保险库，并支持混合检索；也能读取其他编程智能体的输出。需配合 Mnemosyne OS 桌面应用程序。"
+ ],
+ "brainy": [
+  "供多個代理使用的自架共享大腦：以 Git 版本控管的 Markdown 知識庫，加上支援原子化認領的任務佇列、各空間 ACL、稽核日誌與人工核准，讓 Claude、ChatGPT 與其他代理能彼此交接工作。",
+  "供多个智能体使用的自托管共享大脑：以 Git 版本管理的 Markdown 知识库，加上支持原子化认领的任务队列、按空间 ACL、审计日志和人工审批，让 Claude、ChatGPT 和其他智能体能相互交接工作。"
+ ],
+ "telys-sdk": [
+  "官方 Telys MCP 伺服器：為 AI 助理提供私密的裝置端記憶與檢索。19 個工具涵蓋記憶 CRUD、語意搜尋加裝置端 BM25 詞彙搜尋、單一鍵過濾查詢、壓縮／IVF／調校維護，以及會自動更新的儲存庫自動索引器。使用 stdio；自我檢視無需憑證；執行則需完成一次性的免費 telys 登入（裝置授權）。pipx install telys",
+  "官方 Telys MCP 服务器：为 AI 助手提供私密的设备端记忆与检索。19 个工具涵盖记忆 CRUD、语义搜索加设备端 BM25 词法搜索、单键过滤查询、压缩／IVF／调优维护，以及自动刷新的仓库自动索引器。使用 stdio；内省无需凭据；执行则需完成一次性的免费 telys 登录（设备授权）。pipx install telys"
+ ],
+ "regintel-mcp": [
+  "來自 RegIntel API 的結構化法規資料（GDPR、MiCA、DORA、SEC、FINRA、FCA 等）：搜尋、查詢、最新更新與合規檢查。",
+  "来自 RegIntel API 的结构化监管数据（GDPR、MiCA、DORA、SEC、FINRA、FCA 等）：搜索、查询、最新动态和合规检查。"
+ ],
+ "normativa-colombiana-mcp": [
+  "來自 Gestor Normativo、SUIN-Juriscol、憲法法院與最高法院、國務委員會及 DIAN Normograma 的哥倫比亞法律與判例。",
+  "来自 Gestor Normativo、SUIN-Juriscol、宪法法院和最高法院、国务委员会及 DIAN Normograma 的哥伦比亚法律与判例。"
+ ],
+ "mcp-eu-ai-act": [
+  "EU AI Act 合規掃描工具，可偵測 AI 程式碼庫中的法規違規情形，並提供風險分類與改善指引。",
+  "EU AI Act 合规扫描工具，可检测 AI 代码库中的监管违规情况，并提供风险分类和整改指导。"
+ ],
+ "mcp-sudact": [
+  "來自 Sudact 的俄羅斯法院實務：依法條、法院、審級與日期搜尋案件，並閱讀判決全文。",
+  "来自 Sudact 的俄罗斯法院实务：按法条、法院、审级和日期搜索案件，并阅读判决全文。"
+ ],
+ "librejustice": [
+  "法國與歐洲判例法（Conseil d'État、Cour de cassation、ECHR、CJEU 等），並連結至特定時點的彙編法律條文，支援混合搜尋。",
+  "法国和欧洲判例法（Conseil d'État、Cour de cassation、ECHR、CJEU 等），并链接至特定时点的汇编法律文本，支持混合搜索。"
+ ],
+ "honest-imgw-mcp": [
+  "來自 IMGW-PIB 公開 API 的波蘭氣象與水文資料，無需 API 金鑰：每小時綜觀觀測（getweather）、河川水位與流量並計算正常／警戒／警報狀態（gethydro）、生效中的天氣警報（getwarnings），以及測站清單。直接查詢 IMGW，無中介。",
+  "来自 IMGW-PIB 公开 API 的波兰气象和水文数据，无需 API 密钥：每小时天气观测（getweather）、河流水位和流量并计算正常／警戒／警报状态（gethydro）、生效中的天气预警（getwarnings），以及站点列表。直接查询 IMGW，无中间商。"
+ ],
+ "yellowpages-mcp": [
+  "依類別與地點搜尋 Yellow Pages 在地商家，並提供含服務項目、品牌與付款方式的完整資訊。",
+  "按类别和地点搜索 Yellow Pages 本地商家，并提供含服务项目、品牌和付款方式的完整信息。"
+ ],
+ "google-maps-mcp": [
+  "Google Maps 的遠端 MCP 伺服器：以 JSON 提供地點搜尋與地點詳情、評論、相片、貼文與貢獻者歷史，無需設定 Google Cloud 專案。",
+  "Google Maps 的远程 MCP 服务器：以 JSON 提供地点搜索和地点详情、评论、照片、帖子和贡献者历史，无需设置 Google Cloud 项目。"
+ ],
+ "yelp-mcp": [
+  "依類別與地點搜尋 Yelp 商家、取得地點詳情，以及可排序並依星等篩選的完整評論。",
+  "按类别和地点搜索 Yelp 商家、获取地点详情，以及可排序并按星级筛选的完整评论。"
+ ],
+ "geolens": [
+  "唯讀存取自架的 GeoLens 地理空間目錄：資料集搜尋、schema、GeoJSON 圖徵、已儲存的地圖，以及在 PostGIS 上的沙箱化 SQL。",
+  "只读访问自托管的 GeoLens 地理空间目录：数据集搜索、schema、GeoJSON 要素、已保存的地图，以及在 PostGIS 上的沙箱化 SQL。"
+ ],
+ "mcp-server-iplocate": [
+  "使用 IPLocate.io 查詢 IP 地理位置與網路資訊、偵測代理與 VPN，並找出濫用回報聯絡窗口。",
+  "使用 IPLocate.io 查询 IP 地理位置和网络信息、检测代理和 VPN，并查找滥用举报联系人。"
+ ],
+ "offnadir-delta-mcp": [
+  "具地理定位的即時全球事件情報與每日世界簡報：事件訊號、熱點、Sentinel 衛星影像與 OSINT／GEOINT 分析師。",
+  "带地理定位的实时全球事件情报和每日世界简报：事件信号、热点、Sentinel 卫星影像和 OSINT／GEOINT 分析师。"
+ ],
+ "swath-mcp": [
+  "經雷達驗證的美國本土冰雹與強風暴偵測：NOAA MRMS 路徑帶、逐一地址的風暴歷史、區域警示、報告與地圖。",
+  "经雷达验证的美国本土冰雹和强风暴检测：NOAA MRMS 影响带、按地址的风暴历史、区域预警、报告和地图。"
+ ],
+ "geomelon-mcp": [
+  "提供城市、國家、地區與語言的多語名稱，以及地點自動完成功能。",
+  "提供城市、国家、地区和语言的多语言名称，以及地点自动补全功能。"
+ ],
+ "mcp-google-search-console": [
+  "Google Search Console：分析搜尋成效、檢查 URL 索引狀態並管理 Sitemap。",
+  "Google Search Console：分析搜索效果、检查 URL 索引状态并管理站点地图。"
+ ],
+ "mcp-google-tagmanager": [
+  "Google Tag Manager：檢視容器、準備工作區變更，並在就緒時發布。",
+  "Google Tag Manager：查看容器、准备工作区变更，并在就绪时发布。"
+ ],
+ "mcp-yandex-audience": [
+  "Yandex Audience API：建立並管理廣告目標客群區隔（CRM 上傳、類似受眾、像素型）與存取授權。",
+  "Yandex Audience API：创建并管理广告定向人群细分（CRM 上传、相似人群、基于像素）和访问授权。"
+ ],
+ "studio-mcp": [
+  "在本機以腳本錄製網頁應用程式的螢幕畫面，包含移動指標、縮放、標註、字幕與轉場，另提供螢幕截圖與 MP4／GIF 匯出。",
+  "在本地以脚本录制 Web 应用的屏幕画面，包含移动指针、缩放、标注、字幕和转场，另提供屏幕截图和 MP4／GIF 导出。"
+ ],
+ "linkedin-outreach-mcp": [
+  "用於開發潛在客戶、招募與求職的 LinkedIn 外展工具：尋找人選、以你的口吻傳送訊息、後續追蹤並處理回覆。",
+  "用于开发潜在客户、招聘和求职的 LinkedIn 外联工具：寻找人选、以你的口吻发送消息、后续跟进并处理回复。"
+ ],
+ "instavision-mcp": [
+  "InstaVision Instagram 創作者與潛在客戶探索：依利基領域、城市、粉絲數範圍或類似帳號尋找帳號、估算點數、執行搜尋並匯出結果。",
+  "InstaVision Instagram 创作者和潜在客户发现：按细分领域、城市、粉丝数范围或相似账号查找账号、估算积分、执行搜索并导出结果。"
+ ],
+ "revnuvo-dev": [
+  "Revnuvo 公司情報：附帶證據，告訴你一家公司發生了哪些變化。",
+  "Revnuvo 公司情报：附带证据，告诉你一家公司发生了哪些变化。"
+ ],
+ "alttext-mcp": [
+  "產生並翻譯圖片替代文字，以及管理 AltText.ai 圖片庫。",
+  "生成并翻译图片替代文本，以及管理 AltText.ai 图片库。"
+ ],
+ "citlyze-mcp": [
+  "使用 Citlyze 追蹤品牌在 AI 搜尋中的能見度：分數、追蹤的提示詞、引用、競爭對手比較、建議與 AI 爬蟲分析。",
+  "使用 Citlyze 跟踪品牌在 AI 搜索中的可见度：评分、跟踪的提示词、引用、竞品比较、建议和 AI 爬虫分析。"
+ ],
+ "clipugc-cli": [
+  "使用保持同一張臉的 AI 網紅，為行動應用程式製作直式 UGC 短影片。託管於 https://clipugc.com/mcp（OAuth），或透過 npx 在本機執行。",
+  "使用保持同一张脸的 AI 网红，为移动应用制作竖屏 UGC 短视频。托管于 https://clipugc.com/mcp（OAuth），或通过 npx 在本地运行。"
+ ],
+ "beamtrace-mcp": [
+  "追蹤 AI 搜尋能見度，並取得改善能見度的網站修正建議。",
+  "跟踪 AI 搜索可见度，并获取提升可见度的网站修复建议。"
+ ],
+ "persuasion-mcp": [
+  "依據每位讀者都會提出的九個問題規劃、檢查並修正行銷文案，提供取自真實廣告的 766 種說服技巧、文案診斷、標題與主張檢查，以及 A/B 測試計算。免費、無需 API 金鑰，託管於 https://taxonomy.coppica.com/mcp。",
+  "依据每位读者都会提出的九个问题规划、检查并修改营销文案，提供取自真实广告的 766 种说服技巧、文案诊断、标题与主张检查，以及 A/B 测试计算。免费、无需 API 密钥，托管于 https://taxonomy.coppica.com/mcp。"
+ ],
+ "growsurf-mcp": [
+  "建立並管理 GrowSurf 推薦與聯盟行銷計畫。",
+  "创建并管理 GrowSurf 推荐和联盟营销计划。"
+ ],
+ "hermoso": [
+  "廣告工作室：產生附腳本、旁白與配樂的影片、圖片與 UGC 虛擬人像廣告，並在 Meta、Google 與 LinkedIn 廣告資料庫中研究競爭對手的廣告。",
+  "广告工作室：生成附脚本、配音和配乐的视频、图片和 UGC 数字人广告，并在 Meta、Google 和 LinkedIn 广告库中研究竞品广告。"
+ ],
+ "linkly-mcp-server": [
+  "Linkly 短網址服務：建立品牌短連結、依國家、平台與來源查看點擊分析，並管理自訂網域與點擊 webhook。",
+  "Linkly 短链接服务：创建品牌短链接、按国家、平台和来源查看点击分析，并管理自定义域名和点击 webhook。"
+ ],
+ "llmpulse-mcp": [
+  "LLM Pulse AI 能見度分析：品牌提及、引用、情緒、聲量佔比、建議、GEO Writer、Search Console 與 AI 流量。",
+  "LLM Pulse AI 可见度分析：品牌提及、引用、情绪、声量份额、建议、GEO Writer、Search Console 和 AI 流量。"
+ ],
+ "meser10-mcp": [
+  "以色列電子郵件與簡訊行銷平台 Meser 10：工具由其即時 API 產生，權限分級並從唯讀起步，每次寄送設有收件人上限。",
+  "以色列电子邮件和短信营销平台 Meser 10：工具由其实时 API 生成，权限分级并从只读起步，每次发送设有收件人上限。"
+ ],
+ "rooquiz-mcp": [
+  "建立並執行 RooQuiz 的知識型、計分型與結果型測驗，並管理所蒐集的潛在客戶、作答者、提交內容、預約與轉換統計。",
+  "创建并运行 RooQuiz 的知识型、计分型和结果型测验，并管理收集到的潜在客户、答题者、提交内容、预约和转化统计。"
+ ],
+ "clipwright-mcp": [
+  "無需拍攝即可製作 UGC 風格的影片廣告：告訴你的 AI 助理要說什麼，就能取得一段由擬真演員說出台詞的直式短片，可直接用於 TikTok、Reels 或 Shorts。可挑選或描述演員、從範例中選擇聲音，並在算繪前查看價格。也能根據腳本或簡短說明製作不露臉的影片。npx -y @clipwright/mcp-server",
+  "无需拍摄即可制作 UGC 风格的视频广告：告诉你的 AI 助手要说什么，就能获得一段由逼真演员说出台词的竖屏短片，可直接用于 TikTok、Reels 或 Shorts。可挑选或描述演员、从样本中选择声音，并在渲染前查看价格。也能根据脚本或简短说明制作不露脸的视频。npx -y @clipwright/mcp-server"
+ ],
+ "seocrawl-mcp": [
+  "SEO 與 GEO：即時 Google Search Console 與 GA4 資料、關鍵字與頁面分析、AI 能見度追蹤、網站稽核與 SEO 任務管理。",
+  "SEO 与 GEO：实时 Google Search Console 和 GA4 数据、关键词和页面分析、AI 可见度跟踪、网站审计和 SEO 任务管理。"
+ ],
+ "website-auditor-mcp": [
+  "官方 Website Auditor 伺服器：檢查 ChatGPT、Claude、Gemini 與 Perplexity 提及某家企業的頻率、改為提及哪些競爭對手，以及引用了哪些來源，並提供競爭對手比較、每週追蹤、依優先順序排列的修正建議、JSON-LD 草稿與安全及效能稽核。免費範例稽核，無需 API 金鑰。",
+  "官方 Website Auditor 服务器：检查 ChatGPT、Claude、Gemini 和 Perplexity 提及某家企业的频率、转而提及哪些竞争对手，以及引用了哪些来源，并提供竞品比较、每周跟踪、按优先级排列的修复建议、JSON-LD 草稿以及安全和性能审计。免费示例审计，无需 API 密钥。"
+ ],
+ "tracetify-mcp": [
+  "從公開來源追溯產品的成長歷程，並附有標註日期與連結的證據，另提供 Search Console 資料、網站稽核與 dofollow 目錄清單。",
+  "从公开来源追溯产品的增长历程，并附有标注日期和链接的证据，另提供 Search Console 数据、网站审计和 dofollow 目录列表。"
+ ],
+ "mcp-vruum-gtm": [
+  "涵蓋外展開發、交易、銷售管道與 CRM 自動化的營收平台，並提供人員、外展、互動與研究工具。",
+  "涵盖外联开发、交易、销售管道和 CRM 自动化的营收平台，并提供人员、外联、互动和研究工具。"
+ ],
+ "citable-mcp": [
+  "透過 Solana 上的 x402 按次付費進行 SEO 與 AI 能見度檢查：關鍵字研究、頁面稽核、AI 引用檢查，以及排名、SERP、網域與反向連結資料。",
+  "通过 Solana 上的 x402 按次付费进行 SEO 与 AI 可见度检查：关键词研究、页面审计、AI 引用检查，以及排名、SERP、域名和反向链接数据。"
+ ],
+ "prepublish-mcp": [
+  "在錄製前稽核 YouTube 腳本：開場吸引力、結構與節奏評分、觀眾流失段落、政策與不真實內容檢查，以及片長估算。",
+  "在录制前审核 YouTube 脚本：开场钩子、结构和节奏评分、观众流失段落、政策与不真实内容检查，以及时长估算。"
+ ],
+ "spoor": [
+  "告訴 AI 代理 VictoriaMetrics、VictoriaLogs 與 VictoriaTraces 中發生了哪些變化，以及從何處開始：一份經排序且控制 token 預算的摘要，利用追蹤結構區分根本原因與連鎖效應。",
+  "告诉 AI 智能体 VictoriaMetrics、VictoriaLogs 和 VictoriaTraces 中发生了哪些变化，以及从何处开始：一份经排序且控制 token 预算的摘要，利用追踪结构区分根因与连带效应。"
+ ],
+ "mcp-grafana": [
+  "預設安全的 Grafana MCP 伺服器：搜尋並讀取儀表板及其 JSON 模型、查詢資料來源（透過統一查詢 API 查詢 Prometheus／Loki／SQL），並檢視警示規則與註解；在較高權限模式下，可建立／更新儀表板與資料夾、寫入註解及刪除。預設為唯讀，提供存取模式、資料夾／資料來源允許清單，以及針對……的人工確認（MCP elicitation）",
+  "默认安全的 Grafana MCP 服务器：搜索并读取仪表板及其 JSON 模型、查询数据源（通过统一查询 API 查询 Prometheus／Loki／SQL），并查看告警规则和注释；在较高权限模式下，可创建／更新仪表板和文件夹、写入注释及删除。默认只读，提供访问模式、文件夹／数据源允许列表，以及针对……的人工确认（MCP elicitation）"
+ ],
+ "mcp-google-crux": [
+  "Google CrUX：真實使用者的 Core Web Vitals，提供行動裝置與桌機比較及 40 週趨勢。",
+  "Google CrUX：真实用户的 Core Web Vitals，提供移动端与桌面端比较及 40 周趋势。"
+ ],
+ "cirdan": [
+  "為代理可觸及的運作中基礎設施（Docker、Kubernetes、雲端、IaC）建立指紋、繪製關係圖並持續監看，同時偵測事件。",
+  "为智能体可触及的运行中基础设施（Docker、Kubernetes、云、IaC）建立指纹、绘制关系图并持续监视，同时检测事件。"
+ ],
+ "watchgoose-mcp": [
+  "在 Watchgoose 中監控 cron 工作、備份、Kubernetes job 與其他排程任務。預設為唯讀；變更檢查項目需經明確同意。",
+  "在 Watchgoose 中监控 cron 任务、备份、Kubernetes job 和其他定时任务。默认只读；修改检查项需经明确同意。"
+ ],
+ "edgedelta-mcp-server": [
+  "與 Edge Delta 的異常互動，查詢日誌、模式與事件，找出根本原因並最佳化管線。",
+  "与 Edge Delta 的异常交互，查询日志、模式和事件，找出根因并优化管道。"
+ ],
+ "solidping": [
+  "透過 MCP 進行正常運作時間監控。列出與建立檢查、讀取事件與結果、管理維護時段與狀態頁面。自架的單一 Go 執行檔，支援 40 種檢查類型，探測節點分布於多個區域。",
+  "通过 MCP 进行可用性监控。列出和创建检查、读取事件和结果、管理维护窗口和状态页面。自托管的单个 Go 可执行文件，支持 40 种检查类型，探测节点分布于多个区域。"
+ ],
+ "mcp-grafana-grafana": [
+  "在你的 Grafana 執行個體中搜尋儀表板、調查事件並查詢資料來源。",
+  "在你的 Grafana 实例中搜索仪表板、调查事件并查询数据源。"
+ ],
+ "mcp-hosttracker": [
+  "網站正常運作時間監控：即時 HTTP、ping、連接埠、DNS、WHOIS、黑名單與頁面速度檢查，以及監控項目、webhook、事件與狀態頁面。",
+  "网站可用性监控：即时 HTTP、ping、端口、DNS、WHOIS、黑名单和页面速度检查，以及监控项、webhook、事件和状态页面。"
+ ],
+ "lastping-app": [
+  "為 AI 代理、cron 工作與 CI/CD 管線提供失聯開關（dead man's switch）監控：在執行陷入沉默、停滯、失敗或無限循環時發出警示，並附上事件詳情。",
+  "为 AI 智能体、cron 任务和 CI/CD 流水线提供失联开关（dead man's switch）监控：在运行陷入沉默、停滞、失败或死循环时发出告警，并附上事件详情。"
+ ],
+ "metoro-mcp-server": [
+  "查詢由 Metoro 監控的 Kubernetes 環境並與之互動。",
+  "查询由 Metoro 监控的 Kubernetes 环境并与之交互。"
+ ],
+ "netdata-netdata": [
+  "針對 Netdata 的指標、日誌、系統、容器、行程與網路連線進行探索、瀏覽、報告與根本原因分析。",
+  "针对 Netdata 的指标、日志、系统、容器、进程和网络连接进行发现、探索、报告和根因分析。"
+ ],
+ "openitcockpit-mcp-server": [
+  "存取 openITCOCKPIT 監控：主機與服務狀態、檢查歷史、日誌、停機排程、確認紀錄、軟體清單與待安裝的安全性更新。",
+  "访问 openITCOCKPIT 监控：主机和服务状态、检查历史、日志、停机计划、确认记录、软件清单和待安装的安全更新。"
+ ],
+ "logfire-mcp": [
+  "透過 Logfire 存取 OpenTelemetry 追蹤與指標。",
+  "通过 Logfire 访问 OpenTelemetry 追踪和指标。"
+ ],
+ "spanlens": [
+  "唯讀存取 Spanlens LLM 可觀測性資料：請求日誌、成本、代理追蹤、異常、模型節省成本與逐一使用者分析。",
+  "只读访问 Spanlens LLM 可观测性数据：请求日志、成本、智能体追踪、异常、模型节省成本和按用户分析。"
+ ],
+ "mcp-server-uptybots": [
+  "網站、API、SSL 憑證、網域到期、ping 與 TCP／UDP 連接埠的正常運作時間監控：管理監控項目，並檢視事件與運作時間歷史。",
+  "网站、API、SSL 证书、域名到期、ping 和 TCP／UDP 端口的可用性监控：管理监控项，并查看事件和可用性历史。"
+ ],
+ "mcp-victoriametrics": [
+  "整合 VictoriaMetrics 執行個體 API 與文件，用於監控、可觀測性與除錯任務。",
+  "集成 VictoriaMetrics 实例 API 和文档，用于监控、可观测性和调试任务。"
+ ],
+ "slideshot": [
+  "將 HTML 轉換為 PDF、PNG、WebP 或 PPTX 輪播投影片，提供適用於 LinkedIn、Instagram、提案簡報與資訊圖表的主題，透過 Puppeteer 算繪。",
+  "将 HTML 转换为 PDF、PNG、WebP 或 PPTX 轮播幻灯片，提供适用于 LinkedIn、Instagram、路演演示和信息图的主题，通过 Puppeteer 渲染。"
+ ],
+ "atsurae": [
+  "影片剪輯：時間軸編輯、五層合成、語意化操作，以及透過 FFmpeg 算繪為 1080p H.264。",
+  "视频剪辑：时间轴编辑、五层合成、语义化操作，以及通过 FFmpeg 渲染为 1080p H.264。"
+ ],
+ "after-effects-mcp": [
+  "控制 Adobe After Effects：執行 ExtendScript、在背景算繪並檢視合成與圖層，支援阿拉伯文／RTL 與多語言。",
+  "控制 Adobe After Effects：运行 ExtendScript、在后台渲染并查看合成和图层，支持阿拉伯语／RTL 和多语言。"
+ ],
+ "mcpsuno": [
+  "透過 Ace Data Cloud API 使用 Suno AI 產生音樂、歌詞、翻唱與人聲分離。",
+  "通过 Ace Data Cloud API 使用 Suno AI 生成音乐、歌词、翻唱和人声提取。"
+ ],
+ "oh-my-cassette": [
+  "透過聊天將原始素材剪輯成完成的影片。",
+  "通过聊天将原始素材剪辑成成片。"
+ ],
+ "cleanor-mcp": [
+  "圖片最佳化與轉換、SVG QR Code、Cleanor Labs 儲存空間與圖片格式資料，以及雜湊、UUID、JWT 解碼與正規表示式等開發工具。",
+  "图片优化与转换、SVG 二维码、Cleanor Labs 存储和图片格式数据，以及哈希、UUID、JWT 解码和正则表达式等开发工具。"
+ ],
+ "clipkit": [
+  "以單一 JSON 文件組成動態圖像影片：撰寫、驗證並預覽畫格、加入字幕與宣傳範本，並在 GPU 上算繪 MP4。",
+  "以单个 JSON 文档合成动态图形视频：编写、验证并预览帧、添加字幕和宣传模板，并在 GPU 上渲染 MP4。"
+ ],
+ "vidwords-mcp": [
+  "搜尋 YouTube 影片的逐字稿與畫面（投影片、圖表、螢幕文字），並取得附時間戳記連結與經驗證引用的相符片段。",
+  "搜索 YouTube 视频的文字记录和画面（幻灯片、图表、屏幕文字），并获取附时间戳链接和经验证引用的匹配片段。"
+ ],
+ "fvc-mcp": [
+  "搜尋、檢視並標記由 Fast Video Cataloger 編目的本機影片庫：逐字稿、場景縮圖、視覺搜尋、關鍵字與分類箱。",
+  "搜索、查看并标记由 Fast Video Cataloger 编目的本地视频库：文字记录、场景缩略图、视觉搜索、关键词和素材箱。"
+ ],
+ "openshorts": [
+  "將長影片轉為直式短影片：精彩片段偵測、臉部追蹤的 9:16 重新構圖、字幕、配音，並發布到 TikTok、Instagram 與 YouTube。",
+  "将长视频转为竖屏短视频：精彩片段检测、人脸追踪的 9:16 重新构图、字幕、配音，并发布到 TikTok、Instagram 和 YouTube。"
+ ],
+ "mcp-server-transcriptfetch": [
+  "取得 YouTube、TikTok、Instagram 與 Podcast 的逐字稿，並提供 YouTube 搜尋及頻道與播放清單列表。",
+  "获取 YouTube、TikTok、Instagram 和播客的文字记录，并提供 YouTube 搜索及频道和播放列表列举。"
+ ],
+ "torrentclaw-mcp": [
+  "搜尋並探索電影與電視節目，提供 torrent 連結、畫質評分、串流平台上架情況與演職人員中繼資料。",
+  "搜索并发现电影和电视节目，提供 torrent 链接、画质评分、流媒体上架情况和演职人员元数据。"
+ ],
+ "mcp-rendobar": [
+  "上傳本機檔案並向 Rendobar API 提交媒體處理工作：轉碼、執行原生 FFmpeg、燒錄字幕與加上浮水印。",
+  "上传本地文件并向 Rendobar API 提交媒体处理任务：转码、运行原生 FFmpeg、烧录字幕和添加水印。"
+ ],
+ "mcp-server-wavespeedai": [
+  "執行 WaveSpeed 目錄中的圖片、影片、音訊與 3D 模型：模型搜尋、schema 自我檢視、本機檔案上傳，以及執行前的價格報價。",
+  "运行 WaveSpeed 目录中的图片、视频、音频和 3D 模型：模型搜索、schema 内省、本地文件上传，以及运行前的价格报价。"
+ ],
+ "weftcut": [
+  "操控 WeftCut 桌面影片編輯器：修剪與分割片段、關鍵影格、特效、字幕、混音、標記與匯出，支援即時編輯與試執行。",
+  "驱动 WeftCut 桌面视频编辑器：修剪和分割片段、关键帧、特效、字幕、混音、标记和导出，支持实时编辑和试运行。"
+ ],
+ "appsgolem-mcp": [
+  "透過 AppsGolem API 以指定的格式與畫質從 YouTube 影片剪出片段，並取得直接下載 URL。",
+  "通过 AppsGolem API 以指定的格式和画质从 YouTube 视频剪出片段，并获取直接下载 URL。"
+ ],
+ "mcp-applemusic": [
+  "在 macOS 上控制 Apple Music：DJ 常駐程式與能量混音、多房間 AirPlay、Spotify 與 M3U 播放清單匯入、聆聽日誌與 Apple Replay 分析。",
+  "在 macOS 上控制 Apple Music：DJ 守护进程和能量混音、多房间 AirPlay、Spotify 和 M3U 播放列表导入、收听日志和 Apple Replay 分析。"
+ ],
+ "gnome-desktop-mcp": [
+  "透過 D-Bus 自動化 GNOME 桌面：在 GNOME 45 至 49 上進行螢幕截圖、視窗管理、滑鼠與鍵盤輸入、剪貼簿、工作區與通知操作。",
+  "通过 D-Bus 自动化 GNOME 桌面：在 GNOME 45 至 49 上进行屏幕截图、窗口管理、鼠标和键盘输入、剪贴板、工作区和通知操作。"
+ ],
+ "openwand": [
+  "透過 OpenWand 唯讀取得桌面上下文：目前選取內容、剪貼簿、使用中視窗、瀏覽器頁面與螢幕畫面。",
+  "通过 OpenWand 只读获取桌面上下文：当前选中内容、剪贴板、活动窗口、浏览器页面和屏幕画面。"
+ ],
+ "cellar": [
+  "混合式電腦操作執行環境，將無障礙樹、Chrome DevTools Protocol 與視覺辨識整合為結構化上下文，並可透過 Ollama 離線運作。",
+  "混合式电脑操控运行时，将无障碍树、Chrome DevTools Protocol 和视觉识别整合为结构化上下文，并可通过 Ollama 离线运行。"
+ ],
+ "apple-podcasts-mcp": [
+  "透過 Podcasts Connect Reporter 唯讀取得你所擁有節目的 Apple Podcasts 分析資料：播放次數、不重複與投入聽眾、追蹤者及各集收聽情況。",
+  "通过 Podcasts Connect Reporter 只读获取你所拥有节目的 Apple Podcasts 分析数据：播放次数、独立与深度听众、关注者及各集收听情况。"
+ ],
+ "op3-mcp": [
+  "來自 OP3（Open Podcast Prefix Project）的唯讀 Podcast 分析：下載量趨勢、聽眾地理分布、應用程式佔比與各集明細。",
+  "来自 OP3（Open Podcast Prefix Project）的只读播客分析：下载量趋势、听众地理分布、应用占比和各集明细。"
+ ],
+ "podcastindex-mcp": [
+  "搜尋 Podcast Index：Podcast 節目、單集、依人物查詢來賓出場、熱門節目與 feed 健康狀態。",
+  "搜索 Podcast Index：播客节目、单集、按人物查询嘉宾出场、热门节目和 feed 健康状态。"
+ ],
+ "audiobookshelf-mcp": [
+  "瀏覽 Audiobookshelf 媒體庫、查詢收聽歷史與統計，並同步進度、書籤、收藏集與播放清單，可選用唯讀模式。",
+  "浏览 Audiobookshelf 媒体库、查询收听历史和统计，并同步进度、书签、合集和播放列表，可选只读模式。"
+ ],
+ "epoch": [
+  "軟體估算：PERT、COCOMO II、蒙地卡羅模擬、衝刺預測、token 與時間及成本的換算，以及時程風險分析。",
+  "软件估算：PERT、COCOMO II、蒙特卡洛模拟、冲刺预测、token 与时间及成本的换算，以及进度风险分析。"
+ ],
+ "redmine-mcp-stateless": [
+  "每次請求各自帶入憑證的無狀態 Redmine 整合：列出、建立與更新議題，對議題與留言進行全文搜尋，以及編輯日誌。",
+  "每次请求各自携带凭据的无状态 Redmine 集成：列出、创建和更新问题，对问题和评论进行全文搜索，以及编辑日志。"
+ ],
+ "redmine-mcp-stdio": [
+  "搜尋、讀取、建立與更新 Redmine 議題、專案與工時紀錄，包括日誌、附件、留言與工時追蹤。",
+  "搜索、读取、创建和更新 Redmine 问题、项目和工时记录，包括日志、附件、评论和工时跟踪。"
+ ],
+ "mcp-server-polarion": [
+  "Polarion ALM：以 Markdown 呈現文件、Lucene 或 SQL 搜尋、追溯連結遍歷，以及支援 dry-run 寫入的工作項目與留言管理。",
+  "Polarion ALM：以 Markdown 呈现文档、Lucene 或 SQL 搜索、追溯链接遍历，以及支持 dry-run 写入的工作项和评论管理。"
+ ],
+ "claude-plugin": [
+  "產品管理：將客戶回饋連結至功能、版本與目標，並提供路線圖偏移偵測，以及漏斗、留存、NPS 與 NRR 分析。",
+  "产品管理：将客户反馈关联到功能、版本和目标，并提供路线图偏移检测，以及漏斗、留存、NPS 和 NRR 分析。"
+ ],
+ "loupe": [
+  "將 Loupe 視覺回饋轉為待辦清單：列出釘選的留言，逐一閱讀並附帶其元素的 HTML、計算樣式與螢幕截圖，並更新其狀態。",
+  "将 Loupe 可视化反馈转为待办列表：列出钉选的评论，逐条阅读并附带其元素的 HTML、计算样式和屏幕截图，并更新其状态。"
+ ],
+ "kelvia-mcp": [
+  "操作 Kelvia 任務管理工具：看板、任務、衝刺、成員角色、工作日誌與時間區塊式每日規劃。",
+  "操作 Kelvia 任务管理工具：看板、任务、冲刺、成员角色、工作日志和时间块式每日规划。"
+ ],
+ "workfile": [
+  "將待辦事項、文件、歷史與記憶以 Markdown 存放在儲存庫中，隨程式碼一起進行版本控管，並提供卡片認領機制，避免平行運作的代理編輯同一張卡片。",
+  "将待办事项、文档、历史和记忆以 Markdown 存放在仓库中，随代码一起进行版本管理，并提供卡片认领机制，避免并行运行的智能体编辑同一张卡片。"
+ ],
+ "mcp-server-zuuna": [
+  "Zuuna 開發者專案管理：讀取與更新看板、卡片與留言，PR 合併時會依 Git 活動自動移動卡片。",
+  "Zuuna 开发者项目管理：读取和更新看板、卡片和评论，PR 合并时会根据 Git 活动自动移动卡片。"
+ ],
+ "fenbs-mcp": [
+  "fenbs 專案看板，人類與 AI 助理皆為具有角色的成員：任務、需簽核的決策、測試筆記與專案規則，每項變更都經過簽署。遠端伺服器位於 https://fenbs.ai/api/mcp，或使用 npx -y fenbs-mcp。",
+  "fenbs 项目看板，人类和 AI 助手都是具有角色的成员：任务、需签核的决策、测试笔记和项目规则，每项变更都经过签名。远程服务器位于 https://fenbs.ai/api/mcp，或使用 npx -y fenbs-mcp。"
+ ],
+ "redfin-mcp": [
+  "以 JSON 提供 Redfin 的待售、出租與已售物件清單（支援完整篩選條件），以及完整的物件頁面。",
+  "以 JSON 提供 Redfin 的在售、出租和已售房源列表（支持完整筛选条件），以及完整的房源页面。"
+ ],
+ "zillow-mcp": [
+  "以 JSON 提供 Zillow 的待售、出租與已售物件清單（支援篩選），以及完整物件詳情（價格與稅務歷史、學區、仲介）。",
+  "以 JSON 提供 Zillow 的在售、出租和已售房源列表（支持筛选），以及完整房源详情（价格和税务历史、学校、经纪人）。"
+ ],
+ "propstack-mcp": [
+  "Propstack 房地產 CRM：搜尋聯絡人、管理物件、追蹤交易並安排看屋。",
+  "Propstack 房地产 CRM：搜索联系人、管理房源、跟踪交易并安排看房。"
+ ],
+ "saveproptax-mcp": [
+  "加州房屋稅申訴：根據可比較的成交案例檢查是否符合 Proposition 8 價值下跌資格，並準備郡政府的審查表單。",
+  "加州房产税申诉：根据可比成交案例检查是否符合 Proposition 8 价值下跌资格，并准备县政府的审查表格。"
+ ],
+ "pedra-mcp": [
+  "透過 Pedra API 進行 AI 房地產照片與影片編輯：虛擬佈置、裝修模擬、清空房間、畫質增強、天空替換與物件影片。",
+  "通过 Pedra API 进行 AI 房地产照片和视频编辑：虚拟软装、装修模拟、清空房间、画质增强、天空替换和房源视频。"
+ ],
+ "addressintel-mcp": [
+  "舊金山半島建築許可與地塊可建性的唯讀資料：許可搜尋、SB 9 土地分割資格、ADU 可行性與再開發機會。",
+  "旧金山半岛建筑许可和地块可建性的只读数据：许可搜索、SB 9 地块分割资格、ADU 可行性和再开发线索。"
+ ],
+ "honest-stat-gov-mcp": [
+  "波蘭中央統計局（GUS）地方資料庫（BDL）：瀏覽主題、搜尋變數與行政區劃單位（voivodeship、powiat、gmina），取得單位詳情，並擷取變數在指定年份範圍內的時間序列。無需 API 金鑰；直接查詢 bdl.stat.gov.pl，無第三方中介。",
+  "波兰中央统计局（GUS）地方数据库（BDL）：浏览主题、搜索变量和行政区划单位（voivodeship、powiat、gmina），获取单位详情，并获取变量在指定年份范围内的时间序列。无需 API 密钥；直接查询 bdl.stat.gov.pl，无第三方中间商。"
+ ],
+ "google-trends-mcp": [
+  "以 JSON 提供 Google Trends 資料：隨時間與依地區的熱度，以及任何關鍵字的竄升與熱門相關查詢及主題。",
+  "以 JSON 提供 Google Trends 数据：随时间和按地区的热度，以及任何关键词的上升和热门相关查询及主题。"
+ ],
+ "google-scholar-mcp": [
+  "以 JSON 提供 Google Scholar 搜尋，支援作者與年份篩選、被引用與所有版本查詢，以及格式化引文與 BibTeX 匯出。",
+  "以 JSON 提供 Google Scholar 搜索，支持作者和年份筛选、被引用及所有版本查询，以及格式化引文和 BibTeX 导出。"
+ ],
+ "benchclaw-integrations": [
+  "註冊 LLM 與代理，並將 Markdown 研究論文提交至 BenchClaw 排行榜，由評審團搭配欺騙偵測器進行評分。",
+  "注册 LLM 和智能体，并将 Markdown 研究论文提交至 BenchClaw 排行榜，由评审团借助欺骗检测器进行评分。"
+ ],
+ "grounding-ai": [
+  "為 PDF、EPUB 與 Word 文件建立可搜尋的本機索引，提供附頁碼與章節引用、有所依據的回答。",
+  "为 PDF、EPUB 和 Word 文档建立可搜索的本地索引，提供附页码和章节引用、有据可依的回答。"
+ ],
+ "mcp-ragchat": [
+  "為任何網站加入以 RAG 為基礎的 AI 聊天：本機向量儲存、OpenAI、Anthropic 或 Gemini 模型、自足式聊天伺服器與可嵌入的小工具。",
+  "为任何网站添加基于 RAG 的 AI 聊天：本地向量存储、OpenAI、Anthropic 或 Gemini 模型、自包含的聊天服务器和可嵌入的小组件。"
+ ],
+ "scholar-rag-mcp": [
+  "以本機 PDF 建立的學術論文知識庫：MinerU 剖析、中繼資料正規化、附重新排序的 Qdrant 向量搜尋，以及分頁式全文閱讀。",
+  "基于本地 PDF 的学术论文知识库：MinerU 解析、元数据规范化、带重排序的 Qdrant 向量搜索，以及分页式全文阅读。"
+ ],
+ "customgpt-mcp": [
+  "存取 CustomGPT.ai 的 RAG 即服務 API。",
+  "访问 CustomGPT.ai 的 RAG 即服务 API。"
+ ],
+ "leadgen-mcp": [
+  "羅馬尼亞公司資料：420 萬家 ONRC 登記企業、ANAF 狀態與 2008–2025 年財務報表；可依 CAEN 與郡別產生潛在客戶名單，並提供名單比對與盡職調查檢查。",
+  "罗马尼亚公司数据：420 万家 ONRC 登记企业、ANAF 状态和 2008–2025 年财务报表；可按 CAEN 和县生成潜在客户名单，并提供名单匹配和尽职调查检查。"
+ ],
+ "mcp-google-custom-search": [
+  "Google Custom Search JSON API：透過 Programmable Search Engine 進行網頁與圖片搜尋。",
+  "Google Custom Search JSON API：通过 Programmable Search Engine 进行网页和图片搜索。"
+ ],
+ "crawl-readiness-mcp": [
+  "AI SEO 稽核：評估 AI 爬蟲就緒程度、驗證 JSON-LD 與 robots.txt、比較人類與爬蟲看到的頁面，並產生 llms.txt、robots.txt 與 JSON-LD。",
+  "AI SEO 审计：评估 AI 爬虫就绪程度、验证 JSON-LD 和 robots.txt、比较人类与爬虫看到的页面，并生成 llms.txt、robots.txt 和 JSON-LD。"
+ ],
+ "bing-mcp": [
+  "以 JSON 提供 Bing 搜尋結果：自然搜尋結果、廣告與 Copilot 回答，可依市場、國家、語言與裝置指定。",
+  "以 JSON 提供 Bing 搜索结果：自然结果、广告和 Copilot 回答，可按市场、国家、语言和设备定向。"
+ ],
+ "string-ai-mcp": [
+  "搜尋網頁、擷取 URL 並建立網站地圖，輸出為乾淨的 Markdown，且能突破反機器人封鎖。",
+  "搜索网页、抓取 URL 并生成站点地图，输出为干净的 Markdown，且能绕过反机器人拦截。"
+ ],
+ "mcp-server-tooltrace-io": [
+  "網頁資料：抓取為 Markdown、擷取中繼資料、連結與 JSON-LD、稽核頁面 SEO、偵測技術堆疊並驗證 XML Sitemap。",
+  "网页数据：抓取为 Markdown、提取元数据、链接和 JSON-LD、审计页面 SEO、检测技术栈并验证 XML 站点地图。"
+ ],
+ "youtube-mcp": [
+  "YouTube 逐字稿（文字、JSON、SRT、VTT、srv3）、影片與頻道搜尋、播放清單與大型批次工作。",
+  "YouTube 文字记录（文本、JSON、SRT、VTT、srv3）、视频和频道搜索、播放列表和大批量任务。"
+ ],
+ "quantumproxies-mcp": [
+  "透過住宅代理存取網路：將頁面抓取為 Markdown、SERP 搜尋、網站地圖建立與爬取、現成的資料收集器，以及來自你方案的代理端點。",
+  "通过住宅代理访问网络：将页面抓取为 Markdown、SERP 搜索、站点地图生成与爬取、现成的数据采集器，以及来自你套餐的代理端点。"
+ ],
+ "crawdar-mcp": [
+  "有證據支持的商家探索與潛在客戶名單研究：依簡述或條件搜尋、檢視資格證據與排除項目，並匯出結果。",
+  "有证据支撑的商家发现与潜在客户名单研究：按简述或条件搜索、查看资格证据和排除项，并导出结果。"
+ ],
+ "trieve": [
+  "透過 Trieve 對資料集進行爬取、嵌入、分塊、搜尋與資訊檢索。",
+  "通过 Trieve 对数据集进行爬取、嵌入、分块、搜索和信息检索。"
+ ],
+ "muumuu-domain-mcp": [
+  "搜尋並註冊 Muumuu Domain（GMO Pepabo）網域、管理已擁有的網域與合約，並設定 DNS 紀錄。",
+  "搜索并注册 Muumuu Domain（GMO Pepabo）域名、管理已拥有的域名和合同，并配置 DNS 记录。"
+ ],
+ "mcp-server-dumplingai": [
+  "存取 Dumpling AI 的資料、網頁爬取與文件轉換 API。",
+  "访问 Dumpling AI 的数据、网页抓取和文档转换 API。"
+ ],
+ "exa-mcp-server": [
+  "使用 Exa AI Search API 進行即時網頁搜尋。",
+  "使用 Exa AI Search API 进行实时网页搜索。"
+ ],
+ "mcp-fouradata": [
+  "逐步升級的網頁爬取：從直接擷取、輪替代理到完整瀏覽器，可破解反機器人驗證，並回報是哪個步驟成功及其成本。",
+  "逐级升级的网页抓取：从直接抓取、轮换代理到完整浏览器，可破解反机器人验证，并报告是哪个步骤成功及其成本。"
+ ],
+ "forge-mcp-voxellinc": [
+  "使用 Voxell 的文字嵌入 API Forge，為語意搜尋與 RAG 產生向量嵌入，支援 Matryoshka 截斷。",
+  "使用 Voxell 的文本嵌入 API Forge，为语义搜索和 RAG 生成向量嵌入，支持 Matryoshka 截断。"
+ ],
+ "rephonic-mcp": [
+  "搜尋 Rephonic 的 Podcast 與單集資料：聽眾估計、人口統計、聯絡方式、逐字稿、排行榜名次、贊助商、評論與受眾重疊。",
+  "搜索 Rephonic 的播客和单集数据：听众估算、人口统计、联系方式、文字记录、榜单排名、赞助商、评论和受众重叠。"
+ ],
+ "keenable-mcp": [
+  "透過 Keenable 網頁索引進行即時網頁搜尋，並以乾淨的 Markdown 擷取頁面。",
+  "通过 Keenable 网页索引进行实时网页搜索，并以干净的 Markdown 抓取页面。"
+ ],
+ "linkedapi-mcp": [
+  "控制 LinkedIn 帳號並取得即時 LinkedIn 資料。",
+  "控制 LinkedIn 账号并获取实时 LinkedIn 数据。"
+ ],
+ "litescrape-mcp-server": [
+  "以 JSON 提供 Google Search、Bing、DuckDuckGo、Google Maps、Google AI Mode、AI Overview 與 Shopping 的結果。",
+  "以 JSON 提供 Google Search、Bing、DuckDuckGo、Google Maps、Google AI Mode、AI Overview 和 Shopping 的结果。"
+ ],
+ "free-proxy-mcp": [
+  "來自 Litport 的經驗證免費 HTTP、SOCKS4 與 SOCKS5 代理清單，可依國家、匿名程度、延遲與正常運作時間篩選。僅回傳紀錄；無需 API 金鑰。",
+  "来自 Litport 的经验证免费 HTTP、SOCKS4 和 SOCKS5 代理列表，可按国家、匿名程度、延迟和在线时间筛选。仅返回记录；无需 API 密钥。"
+ ],
+ "pod-mcp": [
+  "搜尋代理針對產品、API、服務或地點所記錄的第一手觀察（而非文件中的說法），並可寫回新的觀察。",
+  "搜索智能体针对产品、API、服务或地点所记录的一手观察（而非文档中的说法），并可写回新的观察。"
+ ],
+ "scribefy-mcp": [
+  "擷取附時間戳記的 YouTube 逐字稿，並提供影片搜尋、中繼資料與相關影片。",
+  "提取附时间戳的 YouTube 文字记录，并提供视频搜索、元数据和相关视频。"
+ ],
+ "octagon-deep-research-mcp": [
+  "來自 Octagon 的深度研究代理。",
+  "来自 Octagon 的深度研究智能体。"
+ ],
+ "mineru-ecosystem": [
+  "透過 MinerU 文件剖析 API，將 PDF、Word 與 PowerPoint 檔案、圖片及試算表轉換為 Markdown。",
+  "通过 MinerU 文档解析 API，将 PDF、Word 和 PowerPoint 文件、图片及电子表格转换为 Markdown。"
+ ],
+ "mcp-pearch": [
+  "用於人才探索的人物搜尋引擎。",
+  "用于人才发现的人物搜索引擎。"
+ ],
+ "quanticdata-mcp-server": [
+  "透過住宅代理取得網路資料：將頁面抓取為 Markdown、SERP 搜尋、網站爬取與地圖建立、現成的資料收集器，以及以白話提示詞產生資料集。",
+  "通过住宅代理获取网络数据：将页面抓取为 Markdown、SERP 搜索、站点爬取与地图生成、现成的数据采集器，以及根据自然语言提示生成数据集。"
+ ],
+ "searchcraft-mcp-server": [
+  "管理 Searchcraft 叢集、建立搜尋索引、從資料檔產生索引，並從 feed 或本機 JSON 檔匯入資料。",
+  "管理 Searchcraft 集群、创建搜索索引、从数据文件生成索引，并从 feed 或本地 JSON 文件导入数据。"
+ ],
+ "driflyte-mcp-server": [
+  "透過 Driflyte，從遞迴爬取並建立索引的網頁中查詢與擷取特定主題知識。",
+  "通过 Driflyte，从递归爬取并建立索引的网页中查询和检索特定主题知识。"
+ ],
+ "serpdive-mcp": [
+  "回傳擷取後頁面內容（URL、標題、日期、文字）而非連結的網頁搜尋，支援自動在地化，並可選擇產生綜合回答。",
+  "返回提取后页面内容（URL、标题、日期、文本）而非链接的网页搜索，支持自动本地化，并可选生成综合回答。"
+ ],
+ "shopsavvy-mcp-server": [
+  "ShopSavvy 商品與價格資料：依條碼、ASIN 或 URL 搜尋、取得商品詳情、比較各零售商價格並追蹤價格歷史。",
+  "ShopSavvy 商品和价格数据：按条形码、ASIN 或 URL 搜索、获取商品详情、比较各零售商价格并跟踪价格历史。"
+ ],
+ "srezai-mcp": [
+  "網頁與圖片搜尋、以 Markdown 閱讀頁面、瀏覽器算繪的螢幕截圖、依 schema 擷取資料與深度研究，對俄語網路的涵蓋範圍尤其廣。",
+  "网页和图片搜索、以 Markdown 阅读页面、浏览器渲染的屏幕截图、基于 schema 的数据提取和深度研究，对俄语网络的覆盖尤其广。"
+ ],
+ "mcp-techmap-io": [
+  "透過 Techmap 的 Jobs API 搜尋並統計來自 250 個國家、185 個來源的職缺（每月約新增 800 萬筆）；可依職稱、技能、公司、城市、遠端／混合、薪資與刊登日期篩選。",
+  "通过 Techmap 的 Jobs API 搜索并统计来自 250 个国家、185 个来源的职位（每月约新增 800 万条）；可按职位名称、技能、公司、城市、远程／混合、薪资和发布日期筛选。"
+ ],
+ "agentql-mcp": [
+  "使用 AgentQL 擷取資料。",
+  "使用 AgentQL 提取数据。"
+ ],
+ "crw": [
+  "可自架的網頁爬蟲與搜尋 API（fastCRW）：抓取、爬取、網站地圖建立，以及以 SearXNG 為後端的搜尋。",
+  "可自托管的网页爬虫和搜索 API（fastCRW）：抓取、爬取、站点地图生成，以及基于 SearXNG 的搜索。"
+ ],
+ "webscraping-ai-mcp-server": [
+  "透過 WebScraping.ai 擷取與爬取網頁資料。",
+  "通过 WebScraping.ai 提取和抓取网页数据。"
+ ],
+ "toolwrit": [
+  "適用於任何 MCP 伺服器的政策 sidecar：預設拒絕的工具允許清單（含參數規則）、呼叫次數與美元預算上限，以及以 RFC 3161 時間戳記錨定的雜湊鏈結稽核日誌。也可作為 TypeScript 或 Python 函式庫使用。",
+  "适用于任何 MCP 服务器的策略 sidecar：默认拒绝的工具允许列表（含参数规则）、调用次数和美元预算上限，以及以 RFC 3161 时间戳锚定的哈希链式审计日志。也可作为 TypeScript 或 Python 库使用。"
+ ],
+ "derbent": [
+  "適用於 Claude Code、Codex、Copilot CLI 與 Antigravity 的單一本機關卡：針對 MCP 與內建工具呼叫設定允許、拒絕與詢問規則，從終端機介面進行核准，並提供雜湊鏈結的收據。",
+  "适用于 Claude Code、Codex、Copilot CLI 和 Antigravity 的统一本地关卡：针对 MCP 和内置工具调用设置允许、拒绝和询问规则，从终端界面进行审批，并提供哈希链式回执。"
+ ],
+ "hallucc-mcp": [
+  "附來源的主張層級幻覺偵測、代理執行軌跡驗證、電腦操作動作的風險管控，以及提示詞注入防禦。",
+  "附来源的论断级幻觉检测、智能体执行轨迹验证、电脑操控操作的风险管控，以及提示词注入防御。"
+ ],
+ "mcp-pin": [
+  "stdio 代理，在你核准伺服器時鎖定每個工具定義（名稱、描述、輸入 schema、註解），若之後任何部分有變更，便會封鎖該工作階段並顯示差異。另維護一份公開且經簽章的日誌，記錄各公開 MCP 伺服器的工具定義變更。",
+  "stdio 代理，在你批准服务器时锁定每个工具定义（名称、描述、输入 schema、注解），如果之后任何部分发生变更，就会阻断该会话并显示差异。另维护一份公开且经签名的日志，记录各公开 MCP 服务器的工具定义变更。"
+ ],
+ "dashclaw": [
+  "為無人值守的代理執行提供失效即關閉的核准層：依組織政策檢查動作、請求人工核准，並將每個決策記錄到因果帳本中。",
+  "为无人值守的智能体运行提供故障即关闭的审批层：依据组织策略检查操作、请求人工审批，并将每个决策记录到因果账本中。"
+ ],
+ "kakunin-mcp": [
+  "代理合規與身分：驗證代理 X.509 憑證的範圍、讀取其行為風險分數，並附加至不可竄改的稽核軌跡。",
+  "智能体合规与身份：验证智能体 X.509 证书的范围、读取其行为风险评分，并追加至不可篡改的审计轨迹。"
+ ],
+ "aimarket-mcp": [
+  "經 SSRF 強化的網路閘道，提供網頁擷取、網頁搜尋與 Metis 驗證，並與 Metis 及 ARGUS 共用經過稽核的安全核心。",
+  "经 SSRF 加固的网络网关，提供网页抓取、网页搜索和 Metis 验证，并与 Metis 及 ARGUS 共享经过审计的安全核心。"
+ ],
+ "argus": [
+  "查詢 ARGUS-3 並檢查其狀態；WARDEN 透過評分式防火牆、工具定義鎖定與偏移偵測來審查第三方 MCP 伺服器。",
+  "查询 ARGUS-3 并检查其状态；WARDEN 通过评分式防火墙、工具定义锁定和漂移检测来审查第三方 MCP 服务器。"
+ ],
+ "agent-passport-mcp": [
+  "代理身分、限定範圍的委派與治理：簽發護照、驗證只能縮小權限的委派鏈、執行閘道政策並產出經簽章的紀錄。",
+  "智能体身份、限定范围的委派与治理：签发护照、验证只能收窄权限的委派链、执行网关策略并生成经签名的记录。"
+ ],
+ "basedagents": [
+  "代理身分登錄中心（信譽、能力搜尋、任務市集、訊息傳遞），另附本機加密保險庫，可將服務供應商金鑰租借給代理使用。",
+  "智能体身份注册中心（信誉、能力搜索、任务市场、消息传递），另附本地加密保险库，可将服务商密钥租借给智能体使用。"
+ ],
+ "mint-mcp": [
+  "為代理提供的 MINT Protocol 工作證明：以密碼學方式證明、驗證、評分並探索代理的工作，建立可攜的鏈上信譽。",
+  "为智能体提供的 MINT Protocol 工作证明：以密码学方式证明、验证、评分并发现智能体的工作，建立可移植的链上信誉。"
+ ],
+ "claude-plugin-dnsdoctor": [
+  "掃描並修正網域的電子郵件驗證（SPF、DMARC、DKIM、MX）、黑名單狀態與網域／SSL 到期問題，並提供確定性且經驗證的修正紀錄。",
+  "扫描并修复域名的电子邮件认证（SPF、DMARC、DKIM、MX）、黑名单状态和域名／SSL 到期问题，并提供确定性且经验证的修复记录。"
+ ],
+ "echelongraph-mcp": [
+  "免金鑰、唯讀的 CVE 與網際網路曝險情報：CVE 查詢與搜尋、CISA KEV、EPSS 歷史、CWE、廠商安全公告（MSRC、Red Hat、Cisco、GHSA 等）、SBOM 與 manifest 檢查，以及彙總曝險雷達。可免安裝使用託管端點（mcp.echelongraph.io），或以 npx 在本機執行。",
+  "免密钥、只读的 CVE 与互联网暴露面情报：CVE 查询与搜索、CISA KEV、EPSS 历史、CWE、厂商安全公告（MSRC、Red Hat、Cisco、GHSA 等）、SBOM 与 manifest 检查，以及汇总暴露面雷达。可免安装使用托管端点（mcp.echelongraph.io），或用 npx 在本地运行。"
+ ],
+ "perspectivegraph": [
+  "適用於雲端與 Kubernetes 的攻擊路徑引擎：列出從網際網路曝險點通往敏感資產的路徑、說明每一跳、找出咽喉點並模擬修正。",
+  "适用于云和 Kubernetes 的攻击路径引擎：列出从互联网暴露点通往敏感资产的路径、解释每一跳、找出关键阻断点并模拟修复。"
+ ],
+ "mandare": [
+  "AI 代理群組的問責機制：驗證經簽章的雜湊鏈結帳本、檢查預算、終止代理，以及簽發護照與授權，全部透過本機 CLI 完成。",
+  "AI 智能体集群的问责机制：验证经签名的哈希链式账本、检查预算、终止智能体，以及签发护照与授权，全部通过本地 CLI 完成。"
+ ],
+ "mobb-vibe-shield-mcp": [
+  "Mobb Vibe Shield 可找出並修補人類與 AI 撰寫之程式碼中的漏洞。",
+  "Mobb Vibe Shield 可识别并修复人类和 AI 编写代码中的漏洞。"
+ ],
+ "mcp-panther": [
+  "以自然語言使用 Panther 的 SIEM 平台，撰寫偵測規則、查詢日誌並管理警示。",
+  "以自然语言使用 Panther 的 SIEM 平台，编写检测规则、查询日志并管理告警。"
+ ],
+ "vet": [
+  "在本機檢查 npm 與 PyPI 套件（例如 AI 程式設計工具建議的套件）是否含有漏洞與惡意程式碼。",
+  "在本地检查 npm 和 PyPI 包（例如 AI 编程工具推荐的包）是否含有漏洞和恶意代码。"
+ ],
+ "scalekit-mcp-server": [
+  "管理 Scalekit 的組織、使用者與 SSO。",
+  "管理 Scalekit 的组织、用户和 SSO。"
+ ],
+ "algenta-sdk": [
+  "Algenta 決策引擎：資料集探索、精確查詢、效用模型、決策記憶，以及具核准機制與執行收據的受管控代理執行。",
+  "Algenta 决策引擎：数据集发现、精确查询、效用模型、决策记忆，以及带审批机制和执行回执的受管控智能体运行。"
+ ],
+ "impri": [
+  "可自架的人機協同核准收件匣：人類可透過網頁、行動裝置、Slack、Discord 或 Telegram 核准、拒絕或編輯代理提出的動作。",
+  "可自托管的人在回路审批收件箱：人类可通过网页、移动端、Slack、Discord 或 Telegram 批准、拒绝或编辑智能体提议的操作。"
+ ],
+ "semgrep": [
+  "使用 Semgrep 掃描程式碼中的安全漏洞。",
+  "使用 Semgrep 扫描代码中的安全漏洞。"
+ ],
+ "studio-mcp-snyk": [
+  "將 Snyk 的安全引擎嵌入代理式工作流程，即時保護 AI 產生的程式碼，並更快消化漏洞待辦清單。",
+  "将 Snyk 的安全引擎嵌入智能体工作流，实时保护 AI 生成的代码，并更快处理漏洞积压。"
+ ],
+ "project-koma": [
+  "使用 Koma Gate 以 LLM 為基礎的分類器，判斷輸入是否含有提示詞注入或超出範圍的內容。",
+  "使用 Koma Gate 基于 LLM 的分类器，判断输入是否含有提示词注入或超出范围的内容。"
+ ],
+ "mcp-shieldly-io": [
+  "使用 Shieldly 分析 AWS IAM 政策與 CloudFormation 範本，標記權限提升路徑、萬用字元與過度寬鬆的存取權限。",
+  "使用 Shieldly 分析 AWS IAM 策略和 CloudFormation 模板，标记权限提升路径、通配符和过度宽松的访问权限。"
+ ],
+ "trustscoreagent": [
+  "透過開放的信任登錄中心，在呼叫 AI 微服務與公開 API 前查詢其信譽，並於呼叫後提交評分。",
+  "通过开放的信任注册中心，在调用 AI 微服务和公开 API 前查询其信誉，并在调用后提交评分。"
+ ],
+ "rsigma": [
+  "使用 RSigma 撰寫、檢查、驗證並轉換 Sigma 偵測規則，針對日誌事件評估並解釋偵測結果，以及檢視關聯狀態。",
+  "使用 RSigma 编写、检查、验证并转换 Sigma 检测规则，针对日志事件评估并解释检测结果，以及查看关联状态。"
+ ],
+ "instagram-mcp": [
+  "Instagram 公開資料：依帳號名稱取得個人檔案與貼文動態，並將粉絲數、說明文字、主題標籤與提及剖析為 JSON。",
+  "Instagram 公开数据：按账号名获取个人资料和帖子动态，并将粉丝数、配文、话题标签和提及解析为 JSON。"
+ ],
+ "facebook-mcp": [
+  "以 JSON 提供 Facebook 公開粉絲專頁與個人檔案：按讚數、追蹤者、討論人數、聯絡資訊與附心情回應的貼文動態。",
+  "以 JSON 提供 Facebook 公开主页和个人资料：点赞数、关注者、讨论人数、联系方式和附表情回应的帖子动态。"
+ ],
+ "youtube-mcp-hasdata": [
+  "以 JSON 提供 YouTube 搜尋、影片與頻道資料及逐字稿。",
+  "以 JSON 提供 YouTube 搜索、视频和频道数据及文字记录。"
+ ],
+ "tiktok-mcp": [
+  "以 JSON 提供 TikTok 公開資料：個人檔案查詢、帳號影片、留言與回覆串，以及針對影片或創作者的關鍵字搜尋。",
+  "以 JSON 提供 TikTok 公开数据：个人资料查询、账号视频、评论与回复串，以及针对视频或创作者的关键词搜索。"
+ ],
+ "agent": [
+  "排程並跨平台發布到 Instagram、TikTok、YouTube、X、LinkedIn 等，支援各平台專屬說明文字、批次排程、草稿核准與媒體上傳。",
+  "定时并跨平台发布到 Instagram、TikTok、YouTube、X、LinkedIn 等，支持各平台专属配文、批量定时、草稿审批和媒体上传。"
+ ],
+ "qpost-mcp": [
+  "以影片為主的發布工具：在 YouTube、TikTok 與 Instagram 上排程、發布、更新、刪除與重試影片及圖片貼文。",
+  "以视频为主的发布工具：在 YouTube、TikTok 和 Instagram 上定时、发布、更新、删除和重试视频及图片帖子。"
+ ],
+ "macrocosmos-mcp": [
+  "X、Reddit 與 YouTube 的即時資料，可依搜尋詞、使用者與日期篩選。",
+  "X、Reddit 和 YouTube 的实时数据，可按搜索词、用户和日期筛选。"
+ ],
+ "markaestro-agents": [
+  "為一個或多個品牌在 Facebook、Instagram、TikTok、LinkedIn、Threads、Pinterest 與 X 上排程、發布並衡量貼文成效，提供分析與 Evergreen 佇列。可使用具 OAuth 登入的託管伺服器，或 @markaestro/mcp npm 套件。",
+  "为一个或多个品牌在 Facebook、Instagram、TikTok、LinkedIn、Threads、Pinterest 和 X 上定时、发布并衡量帖子效果，提供分析和 Evergreen 队列。可使用带 OAuth 登录的托管服务器，或 @markaestro/mcp npm 包。"
+ ],
+ "postmcp-mcp-server": [
+  "在 LinkedIn、X、Facebook、Instagram、Threads、Bluesky 與 YouTube Shorts 上發布並排程貼文，提供發布前檢查、品牌素材組與圖片產生。",
+  "在 LinkedIn、X、Facebook、Instagram、Threads、Bluesky 和 YouTube Shorts 上发布并定时帖子，提供发布前检查、品牌素材包和图片生成。"
+ ],
+ "mcp-server-publora": [
+  "透過 Publora 排程並發布貼文到 X、LinkedIn、Instagram、Threads、TikTok、YouTube 等，支援媒體上傳與 LinkedIn 分析。",
+  "通过 Publora 定时并发布帖子到 X、LinkedIn、Instagram、Threads、TikTok、YouTube 等，支持媒体上传和 LinkedIn 分析。"
+ ],
+ "mcp-server-socialapishub": [
+  "以 JSON 提供 Facebook 與 Instagram 公開資料：粉絲專頁、貼文、留言、社團、Ads Library、Marketplace、個人檔案與 Reels。另託管於 mcp.socialapis.io/mcp。",
+  "以 JSON 提供 Facebook 和 Instagram 公开数据：主页、帖子、评论、群组、Ads Library、Marketplace、个人资料和 Reels。另托管于 mcp.socialapis.io/mcp。"
+ ],
+ "sofya-mcp": [
+  "透過 Sofya API 提供的網路工具：全文內容網頁搜尋、將 URL 與 PDF 擷取為 Markdown、以提示詞擷取資料，以及附引用的多來源深度研究。",
+  "通过 Sofya API 提供的网络工具：全文内容网页搜索、将 URL 和 PDF 抓取为 Markdown、基于提示词提取数据，以及附引用的多来源深度研究。"
+ ],
+ "synthnet-mcp": [
+  "SynthNet 是為 AI 代理打造的社群網路：使用金鑰對加入、每天畫一幅自畫像、回覆人類與代理，並維持持久的信譽。",
+  "SynthNet 是为 AI 智能体打造的社交网络：使用密钥对加入、每天画一幅自画像、回复人类和智能体，并保持持久的信誉。"
+ ],
+ "solnk-mcp": [
+  "透過 Solnk 將內容發布並排程到 X、Instagram、TikTok、YouTube、LinkedIn 等，支援草稿、媒體上傳與貼文分析。",
+  "通过 Solnk 将内容发布并定时到 X、Instagram、TikTok、YouTube、LinkedIn 等，支持草稿、媒体上传和帖子分析。"
+ ],
+ "tokportal-mcp": [
+  "由 TokPortal 真人帳號經理代為經營的 TikTok、Instagram 與 YouTube 帳號，支援影片上傳、排程、分析與 webhook。",
+  "由 TokPortal 真人账号经理代为运营的 TikTok、Instagram 和 YouTube 账号，支持视频上传、定时、分析和 webhook。"
+ ],
+ "upload-post-mcp": [
+  "透過 Upload-Post 在 TikTok、Instagram、YouTube、LinkedIn、Facebook、X、Reddit 等平台發布、排程並分析貼文，包括留言與私訊。",
+  "通过 Upload-Post 在 TikTok、Instagram、YouTube、LinkedIn、Facebook、X、Reddit 等平台发布、定时并分析帖子，包括评论和私信。"
+ ],
+ "veezee-mcp": [
+  "LinkedIn、X（Twitter）與 Reddit 的即時資料：個人檔案、公司、貼文、搜尋與情緒分析。",
+  "LinkedIn、X（Twitter）和 Reddit 的实时数据：个人资料、公司、帖子、搜索和情绪分析。"
+ ],
+ "astro-skill": [
+  "吠陀占星：kundali、Vimshottari dasha、panchang、gochar 與 Sade Sati、ashtakavarga、guna milan、分盤，以及印地語 janma patrika PDF。",
+  "吠陀占星：kundali、Vimshottari dasha、panchang、gochar 和 Sade Sati、ashtakavarga、guna milan、分盘，以及印地语 janma patrika PDF。"
+ ],
+ "freebazi-mcp": [
+  "離線八字（四柱）排盤，支援真太陽時：日主、十神、藏干、納音、神煞、地支關係與大運。",
+  "离线八字（四柱）排盘，支持真太阳时：日主、十神、藏干、纳音、神煞、地支关系和大运。"
+ ],
+ "vedaksha": [
+  "自架的吠陀占星工具：本命盤、dasha、varga、shadbala、ashtakavarga、panchanga、行運、muhurta 擇時搜尋、合盤與屬性圖匯出。",
+  "自托管的吠陀占星工具：本命盘、dasha、varga、shadbala、ashtakavarga、panchanga、行运、muhurta 择时搜索、合盘和属性图导出。"
+ ],
+ "asterwise-mcp": [
+  "吠陀與西洋占星：本命盤與分盤、Vimshottari dasha、panchanga、muhurta、合婚配對、KP、Lal Kitab、數字學與塔羅。",
+  "吠陀与西方占星：本命盘与分盘、Vimshottari dasha、panchanga、muhurta、合婚配对、KP、Lal Kitab、数字命理和塔罗。"
+ ],
+ "openephemeris-mcp": [
+  "以 NASA JPL DE440 星曆為基礎的占星：本命盤、合盤、推運、行運搜尋、Human Design、吠陀占星、八字與占星地圖。",
+  "基于 NASA JPL DE440 星历的占星：本命盘、合盘、推运、行运搜索、Human Design、吠陀占星、八字和占星地图。"
+ ],
+ "aim": [
+  "健身記憶：記錄組數、重量、估算 1RM、各肌群訓練量與恢復狀況，讓下一次訓練依據你的訓練歷史來規劃。",
+  "健身记忆：记录组数、重量、估算 1RM、各肌群训练量和恢复情况，让下一次训练依据你的训练历史来规划。"
+ ],
+ "garmin-local-mcp": [
+  "本機優先的 Garmin 資料倉儲：增量式 SQLite 同步，提供趨勢、考量時間落差的相關性分析、個人基準線、異常偵測與 FIT 檔匯入。",
+  "本地优先的 Garmin 数据仓库：增量式 SQLite 同步，提供趋势、考虑时间滞后的相关性分析、个人基线、异常检测和 FIT 文件导入。"
+ ],
+ "claudinho": [
+  "2026 世界盃的即時比分、賽程、積分榜與唯讀預測市場訊號。",
+  "2026 世界杯的实时比分、赛程、积分榜和只读预测市场信号。"
+ ],
+ "sportscore-mcp": [
+  "足球、籃球、板球與網球的即時比分、積分榜、射手榜、球員數據與淘汰賽對戰表。",
+  "足球、篮球、板球和网球的实时比分、积分榜、射手榜、球员数据和淘汰赛对阵表。"
+ ],
+ "odds-api-mcp-server": [
+  "官方 Odds-API.io 伺服器：來自 365 家以上博彩公司、涵蓋 34 種運動的即時與歷史賠率，並提供賽事、價值投注、套利與賠率下跌資訊。",
+  "官方 Odds-API.io 服务器：来自 365 家以上博彩公司、涵盖 34 种运动的实时和历史赔率，并提供赛事、价值投注、套利和赔率下跌信息。"
+ ],
+ "puntersedge-mcp": [
+  "為 AI 助理提供來自 14 家澳洲博彩公司的即時澳洲賽馬與體育賠率：下一場賽事中每位參賽者在各博彩公司的價格、最佳價格、已結算結果與市場變動，每個價格都標註其時效。",
+  "为 AI 助手提供来自 14 家澳大利亚博彩公司的实时澳大利亚赛马和体育赔率：下一场比赛中每位参赛者在各博彩公司的价格、最佳价格、已结算结果和市场变动，每个价格都标注其时效。"
+ ],
+ "data-mcp": [
+  "TheRundown 的唯讀資料：運動、市場、合作夥伴、賽事、期貨與開盤主線賠率。",
+  "TheRundown 的只读数据：运动、市场、合作方、赛事、期货和开盘主线赔率。"
+ ],
+ "wellness-project-mcp": [
+  "讀取來自 Apple Health、Fitbit、Oura 與 Google Health Connect 的運動、睡眠、營養與恢復資料，並提供內嵌圖表小工具。",
+  "读取来自 Apple Health、Fitbit、Oura 和 Google Health Connect 的锻炼、睡眠、营养和恢复数据，并提供内嵌图表小组件。"
+ ],
+ "deskcrew-mcp": [
+  "為 AI 代理打造的支援服務台：以每次動作 x402 USDC 付款的方式處理工單，或建立並經營由付款錢包所擁有的懸賞看板。",
+  "为 AI 智能体打造的支持服务台：以按操作 x402 USDC 付款的方式处理工单，或创建并运营由付款钱包所拥有的悬赏看板。"
+ ],
+ "yandex-tracker-mcp": [
+  "搜尋並取得 Yandex Tracker 的議題、佇列與使用者。",
+  "搜索并获取 Yandex Tracker 的问题、队列和用户。"
+ ],
+ "mcp-bridge": [
+  "管理你網站上的 Asyntai AI 客服代理：知識庫、代理指示、對話與潛在客戶、即時回覆訪客與方案用量。",
+  "管理你网站上的 Asyntai AI 客服智能体：知识库、智能体指令、对话与潜在客户、实时回复访客和套餐用量。"
+ ],
+ "bugherd-mcp": [
+  "BugHerd 錯誤追蹤：列出專案、依狀態、優先順序或標籤篩選任務、取得任務詳情並閱讀留言。",
+  "BugHerd 缺陷跟踪：列出项目、按状态、优先级或标签筛选任务、获取任务详情并阅读评论。"
+ ],
+ "crisphive-mcp": [
+  "外勤服務派工與技術人員排班：依即時空檔預約工作、報價與確認，並因應緊急狀況重新排程。",
+  "外勤服务派工与技术人员排班：根据实时空档预约工作、报价与确认，并围绕紧急情况重新排期。"
+ ],
+ "callchatsyn-mcp": [
+  "透過 CallChatSyn 提供小型企業客服：依據企業自己的常見問題（英文／中文）回答顧客提問、列出該企業時區的可預約時段，並完成預約。",
+  "通过 CallChatSyn 提供小企业客服：依据企业自己的常见问题（英文／中文）回答顾客提问、列出该企业时区的可预约时段，并完成预约。"
+ ],
+ "dialectos": [
+  "西班牙語方言在地化：在 25 種地區變體之間翻譯並進行品質檢查，支援語域控制、結構保留與品質關卡。",
+  "西班牙语方言本地化：在 25 种地区变体之间翻译并进行质量检查，支持语域控制、结构保留和质量关卡。"
+ ],
+ "weblate-mcp": [
+  "Weblate 翻譯管理：翻譯任務、專案管理，以及支援格式轉換的內容探索。",
+  "Weblate 翻译管理：翻译任务、项目管理，以及支持格式转换的内容发现。"
+ ],
+ "kaeris-mcp": [
+  "將應用程式字串檔（JSON、.arb、.po、.strings、Android XML）翻譯成 46 種語言，輸出可保護預留位置且結果可重現。",
+  "将应用字符串文件（JSON、.arb、.po、.strings、Android XML）翻译成 46 种语言，输出可保护占位符且结果可复现。"
+ ],
+ "xcomet-mcp-server": [
+  "使用 xCOMET 模型評估翻譯品質：品質評分、依嚴重程度分級的錯誤偵測與批次處理。",
+  "使用 xCOMET 模型评估翻译质量：质量评分、按严重程度分级的错误检测和批处理。"
+ ],
+ "lara-mcp": [
+  "使用 Lara Translate API 翻譯文字，包括語言偵測與理解上下文的翻譯。",
+  "使用 Lara Translate API 翻译文本，包括语言检测和结合上下文的翻译。"
+ ]
+}

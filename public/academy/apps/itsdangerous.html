@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>itsdangerous · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="Safely pass trusted data to untrusted environments and back.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">itsdangerous</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>itsdangerous</h1><p class="sub">安全地將受信任的資料傳遞到不受信任的環境，再安全取回。</p><p class="sub">Safely pass trusted data to untrusted environments and back.</p><p><a href="https://github.com/pallets/itsdangerous" rel="noopener">https://github.com/pallets/itsdangerous</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"itsdangerous","name":"itsdangerous","repo":"https://github.com/pallets/itsdangerous","homepage":null,"forge":"github","cat":"security","catIcon":"🛡️","sub":"Cryptography","subIdx":277,"subN":["密碼學函式庫","密码学库"],"s":{"en":"Safely pass trusted data to untrusted environments and back.","zh":"安全地將受信任的資料傳遞到不受信任的環境，再安全取回。","cn":"安全地将受信任的数据传递到不受信任的环境，再安全取回。"},"platforms":["library","python"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["cryptography","cryptography"],["paramiko","paramiko"],["pynacl","pynacl"],["ghidra","Ghidra"],["rea","rea AI 逆向工程代理"],["maigret","Maigret 使用者名稱情報"]],"otherCats":["productivity","coding-agent","mcp"],"flags":128,"tags":["Cryptography"],"howT":[["readme"],["pip",{"name":"itsdangerous"}],["import"],["ask"]],"uc":[["加密敏感資料欄位","後端工程師用 cryptography 套件加密資料庫中的個資欄位，金鑰另外保存以降低外洩風險。","Encrypt sensitive fields","A backend engineer encrypts personal data fields in the database with the cryptography package, storing keys separately to reduce leak risk.","加密敏感数据字段","后端工程师用 cryptography 包加密数据库中的个人信息字段，密钥另外保存以降低泄露风险。"],["簡單安全的加密","開發者用 PyNaCl 以簡單 API 實作訊息簽章與加密，不必自行組合底層演算法。","Easy, safe encryption","A developer uses PyNaCl's simple, high-level API for message signing and encryption, avoiding the risks of combining low-level algorithms by hand.","简单安全的加密","开发者用 PyNaCl 以简单 API 实现消息签名与加密，不必自行组合底层算法。"],["自動化 SSH 作業","維運工程師用 paramiko 撰寫腳本透過 SSH 批次更新多台伺服器設定，並以金鑰驗證登入。","Automate SSH tasks","An ops engineer scripts batch config updates over SSH with paramiko, authenticating with keys across many servers.","自动化 SSH 作业","运维工程师用 paramiko 编写脚本通过 SSH 批量更新多台服务器配置，并以密钥验证登录。"]],"ucFrom":true,"srcList":["awesome-python","https://github.com/vinta/awesome-python"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

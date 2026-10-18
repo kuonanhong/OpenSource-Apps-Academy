@@ -1,0 +1,2067 @@
+[
+{
+"id": "dolphin",
+"name": "Dolphin",
+"en": "Powerful emulator for Nintendo GameCube and Wii games."
+},
+{
+"id": "openemu",
+"name": "OpenEmu",
+"en": "Retro video game emulation for macOS."
+},
+{
+"id": "openrct2",
+"name": "OpenRCT2",
+"en": "Re-implementation of RollerCoaster Tycoon 2."
+},
+{
+"id": "sabaki",
+"name": "Sabaki",
+"en": "An elegant Go/Baduk/Weiqi board and SGF editor for a more civilized age."
+},
+{
+"id": "screentendo",
+"name": "Screentendo",
+"en": "Turn your screen into a playable level of Mario."
+},
+{
+"id": "stockfish",
+"name": "Stockfish",
+"en": "Beautiful, powerful chess application."
+},
+{
+"id": "aseprite",
+"name": "Aseprite",
+"en": "Animated sprite editor & pixel art tool (Windows, macOS, Linux)."
+},
+{
+"id": "captuocrtoy",
+"name": "CaptuocrToy",
+"en": "Tool to capture screenshot and recognize text by online ocr apis."
+},
+{
+"id": "gifcapture",
+"name": "GifCapture",
+"en": "Gif capture app for macOS."
+},
+{
+"id": "gifcurry",
+"name": "Gifcurry",
+"en": "Video to GIF maker with a graphical interface capable of cropping, adding text, seeking, and trimming."
+},
+{
+"id": "gifski",
+"name": "Gifski",
+"en": "Convert videos to high-quality GIFs."
+},
+{
+"id": "infinitecanvas",
+"name": "InfiniteCanvas",
+"en": "Proof of concept Mac drawing application."
+},
+{
+"id": "macsvg",
+"name": "macSVG",
+"en": "macOS application for designing HTML5 SVG (Scalable Vector Graphics) art and animation with a WebKit web view."
+},
+{
+"id": "material-colors-native",
+"name": "Material Colors Native",
+"en": "Choose your Material colours and copy the hex code."
+},
+{
+"id": "pencil2d-animation",
+"name": "Pencil2D Animation",
+"en": "Pencil2D is an animation/drawing software for macOS, Windows, and Linux. It lets you create traditional hand-drawn animation (cartoon) using both bitmap and vector graphics."
+},
+{
+"id": "screentolayers-for-macos",
+"name": "ScreenToLayers for macOS",
+"en": "ScreenToLayers is a macOS application to easily capture your screen as a layered PSD file."
+},
+{
+"id": "gaphor",
+"name": "Gaphor",
+"en": "Gaphor is the simple modeling tool for UML and SysML."
+},
+{
+"id": "oni",
+"name": "Oni",
+"en": "Oni is a modern take on modal editing code editor focused on developer productivity."
+},
+{
+"id": "codeedit",
+"name": "CodeEdit",
+"en": "CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever."
+},
+{
+"id": "geany",
+"name": "Geany",
+"en": "Geany is a powerful, stable and lightweight programmer's text editor that provides tons of useful features without bogging down your workflow."
+},
+{
+"id": "vim",
+"name": "Vim",
+"en": "ubiquitous text editor"
+},
+{
+"id": "zerobranestudio",
+"name": "ZeroBraneStudio",
+"en": "ZeroBrane Studio is a lightweight cross-platform Lua IDE with code completion, syntax highlighting, remote debugger, code analyzer, live coding, and debugging support for various Lua engines."
+},
+{
+"id": "eclipse",
+"name": "Eclipse",
+"en": "Eclipse is an open-source integrated development environment (IDE) used in computer programming, featuring a base workspace and an extensible plug-in system for customizing the environment."
+},
+{
+"id": "apngb",
+"name": "APNGb",
+"en": "macOS app which assembles and disassembles animated png files."
+},
+{
+"id": "exifcleaner",
+"name": "ExifCleaner",
+"en": "Remove image metadata with drag and drop, multi-core batch processing, and dark mode."
+},
+{
+"id": "crunch",
+"name": "Crunch",
+"en": "Insane(ly slow but wicked good) PNG image optimization."
+},
+{
+"id": "freehand",
+"name": "Freehand",
+"en": "macOS Status Bar App for quick sketch."
+},
+{
+"id": "gimp-gnome",
+"name": "Gimp",
+"en": "Gimp is GNU Image Manipulation Program."
+},
+{
+"id": "iconology",
+"name": "Iconology",
+"en": "Edit icons and then export to Xcode, icns, ico, favicon, macOS iconset, or a custom collection."
+},
+{
+"id": "imagealpha",
+"name": "ImageAlpha",
+"en": "Mac GUI for pngquant, pngnq and posterizer."
+},
+{
+"id": "imagine",
+"name": "Imagine",
+"en": "Imagine is a desktop app for compression of PNG and JPEG, with a modern and friendly UI."
+},
+{
+"id": "katana",
+"name": "Katana",
+"en": "Katana is a simple screenshot utility for macOS that lives in your menubar."
+},
+{
+"id": "photominer",
+"name": "PhotoMiner",
+"en": "macOS app for finding and lost forgotten photos on your disks."
+},
+{
+"id": "screenbar",
+"name": "Screenbar",
+"en": "macOS menubar app for automating screenshots."
+},
+{
+"id": "webponize",
+"name": "WebPonize",
+"en": "WebPonize is a macOS App for converting PNG, JPEG, animated (or not) GIF images into WebP."
+},
+{
+"id": "annepro-mac",
+"name": "AnnePro-mac",
+"en": "macOS application for controlling AnnePro keyboard over bluetooth."
+},
+{
+"id": "fluor",
+"name": "Fluor",
+"en": "Handy tool for macOS allowing you to switch Fn keys' mode based on active application."
+},
+{
+"id": "gokurakujoudo",
+"name": "GokuRakuJoudo",
+"en": "Karabiner-Elements configuration manager, rescue to bloated karabiner.json"
+},
+{
+"id": "karabiner",
+"name": "Karabiner",
+"en": "Karabiner (KeyRemap4MacBook) is a powerful utility for keyboard customization."
+},
+{
+"id": "karabiner-elements",
+"name": "Karabiner-Elements",
+"en": "Karabiner-Elements is a powerful utility for keyboard customization on macOS Sierra (10.12) or later."
+},
+{
+"id": "kawa",
+"name": "Kawa",
+"en": "Better input source switcher for macOS."
+},
+{
+"id": "keycastr",
+"name": "Keycastr",
+"en": "Keystroke visualizer."
+},
+{
+"id": "thor",
+"name": "Thor",
+"en": "Switch the right application ASAP."
+},
+{
+"id": "unshaky",
+"name": "Unshaky",
+"en": "A software attempt to address the \"double key press\" issue on Apple's butterfly keyboard"
+},
+{
+"id": "correo",
+"name": "Correo",
+"en": "Menubar/taskbar Gmail App for Windows and macOS."
+},
+{
+"id": "dejalu",
+"name": "dejalu",
+"en": "Fast and Simple Email Client."
+},
+{
+"id": "mailspring",
+"name": "Mailspring",
+"en": "💌 A beautiful, fast and maintained fork of @nylas Mail by one of the original authors"
+},
+{
+"id": "rambox",
+"name": "Rambox",
+"en": "Cross Platform messaging and emailing app that combines common web applications into one."
+},
+{
+"id": "invesalius",
+"name": "InVesalius",
+"en": "3D medical imaging reconstruction software"
+},
+{
+"id": "airpass",
+"name": "Airpass",
+"en": "Status bar Mac application to overcome time constrained WiFi networks."
+},
+{
+"id": "akku",
+"name": "Akku",
+"en": "The missing macOS bluetooth headset battery indicator app."
+},
+{
+"id": "linkliar",
+"name": "LinkLiar",
+"en": "Keep your MAC address random for privacy (intuitive GUI for ifconfig)"
+},
+{
+"id": "anybar",
+"name": "AnyBar",
+"en": "macOS menubar status indicator."
+},
+{
+"id": "app-menu",
+"name": "app-menu",
+"en": "The missing Applications Menu for macOS."
+},
+{
+"id": "xbar",
+"name": "xbar",
+"en": "Put the output from any script or program into your macOS Menu Bar."
+},
+{
+"id": "cloudytabs",
+"name": "CloudyTabs",
+"en": "Simple menu bar macOS application for displaying lists of your iCloud Tabs and Reading List."
+},
+{
+"id": "datweatherdoe",
+"name": "DatWeatherDoe",
+"en": "Simple menu bar weather app for macOS written in Swift."
+},
+{
+"id": "displaymenu",
+"name": "DisplayMenu",
+"en": "Simple (bare-bones) macOS menubar extra to apply display presets."
+},
+{
+"id": "gswitch",
+"name": "gSwitch",
+"en": "macOS status bar app that allows control over the gpu on dual gpu macbooks."
+},
+{
+"id": "iglance",
+"name": "iGlance",
+"en": "macOS System Monitor (cpu, memory, network, fan and battery) for the Status Bar."
+},
+{
+"id": "kubecontext",
+"name": "KubeContext",
+"en": "import, manage and switch between your Kubernetes contexts on Mac."
+},
+{
+"id": "menubar-brightness",
+"name": "Menubar Brightness",
+"en": "macOS app to change the screen brightness on the menubar."
+},
+{
+"id": "menumeters",
+"name": "MenuMeters",
+"en": "CPU, memory, disk, and network monitoring tools for macOS."
+},
+{
+"id": "monitor-bar",
+"name": "Monitor Bar",
+"en": "Monitor Bar app supports three modes, compact, normal, extra. It monitors battery, Disk, Memory, CPU, Network bandwidth, Wi-Fi."
+},
+{
+"id": "night-shift-control",
+"name": "Night Shift Control",
+"en": "Night Shift Control is a simple macOS menubar app for controlling Night Shift. It's aim is to bring features from f.lux which are missing from Night Shift such as disabling Night Shift for certain apps."
+},
+{
+"id": "psibar",
+"name": "PSIBar",
+"en": "Quickly hacked up PSI macOS status bar app."
+},
+{
+"id": "quickeys",
+"name": "Quickeys",
+"en": "A mac menu bar app that provides note taking functionality though a quick dropdown menu."
+},
+{
+"id": "sensiblesidebuttons",
+"name": "SensibleSideButtons",
+"en": "Small menu bar utility that lets you use your third-party mouse's side buttons for navigation across a variety of apps."
+},
+{
+"id": "shifty",
+"name": "Shifty",
+"en": "macOS menu bar app that gives you more control over Night Shift."
+},
+{
+"id": "pika",
+"name": "Pika",
+"en": "Is an easy to use, open-source, native colour picker for macOS."
+},
+{
+"id": "pi-stats",
+"name": "Pi Stats",
+"en": "macOS app to visualize Pi-hole information."
+},
+{
+"id": "swiftbar",
+"name": "SwiftBar",
+"en": "Powerful macOS menu bar customization tool."
+},
+{
+"id": "carol",
+"name": "Carol",
+"en": "A minimal and beautiful lyrics app that stays in the menu bar of macOS."
+},
+{
+"id": "chorddetector",
+"name": "ChordDetector",
+"en": "Tiny menu bar app that listens iTunes and Spotify to detect chords of songs!"
+},
+{
+"id": "deezplayer",
+"name": "DeezPlayer",
+"en": "Deezer Desktop app for Windows, Linux and macOS."
+},
+{
+"id": "itunes-graphs",
+"name": "iTunes Graphs",
+"en": "macOS app to visualise your iTunes library as graphs."
+},
+{
+"id": "lyricsify",
+"name": "lyricsify",
+"en": "Simple Spotify lyrics viewer menu bar app for macOS in Swift."
+},
+{
+"id": "soundcleod",
+"name": "SoundCleod",
+"en": "SoundCloud for macOS and Windows."
+},
+{
+"id": "spicetify-cli",
+"name": "spicetify-cli",
+"en": "Command-line tool to customize the official Spotify client. Supports Windows, MacOS and Linux."
+},
+{
+"id": "utmapp",
+"name": "utmapp",
+"en": "Virtualization for other operating systems."
+},
+{
+"id": "spotify-cli-mac",
+"name": "Spotify-Cli-Mac",
+"en": "Control Spotify without leaving your terminal. :notes"
+},
+{
+"id": "youtube-music",
+"name": "YouTube-Music",
+"en": "macOS wrapper for music.youtube.com."
+},
+{
+"id": "diurna",
+"name": "Diurna",
+"en": "Basic/Classic Hacker News app, used as a Cocoa & Swift learning platform."
+},
+{
+"id": "hacker-menu",
+"name": "hacker-menu",
+"en": "Hacker News Delivered to Desktop."
+},
+{
+"id": "netnewswire",
+"name": "NetNewsWire",
+"en": "Feed reader for macOS."
+},
+{
+"id": "vienna",
+"name": "Vienna",
+"en": "Vienna is a RSS/Atom newsreader for macOS."
+},
+{
+"id": "boostnote",
+"name": "Boostnote",
+"en": "Note-taking application made for programmers just like you."
+},
+{
+"id": "fromscratch",
+"name": "FromScratch",
+"en": "Little app that you can use as a quick note taking or todo app."
+},
+{
+"id": "fsnotes",
+"name": "FSNotes",
+"en": "Notes manager for macOS/iOS: modern notational velocity (nvALT) on steroids."
+},
+{
+"id": "jupyter-notebook-viewer",
+"name": "Jupyter Notebook Viewer",
+"en": "Notebook viewer for macOS."
+},
+{
+"id": "notable",
+"name": "notable",
+"en": "Simple note taking application."
+},
+{
+"id": "notes",
+"name": "Notes",
+"en": "Notes is a macOS application built to create notes, using text amongst other formats: images, videos, contacts, and etc."
+},
+{
+"id": "notetaker",
+"name": "NoteTaker",
+"en": "Simple note taking app for macOS and iOS which uses Realm and CloudKit for syncing."
+},
+{
+"id": "simplenote",
+"name": "Simplenote",
+"en": "Simplest way to keep notes."
+},
+{
+"id": "tmpnote",
+"name": "tmpNote",
+"en": "Very simple macOS app to make temporary notes."
+},
+{
+"id": "tusk",
+"name": "Tusk",
+"en": "Unofficial, third-party, community driven Evernote app with a handful of useful features."
+},
+{
+"id": "qownnotes",
+"name": "QOwnNotes",
+"en": "Plain-text file notepad and todo-list manager with markdown support and ownCloud / Nextcloud integration."
+},
+{
+"id": "cakebrew",
+"name": "Cakebrew",
+"en": "Manage your Homebrew formulas with style using Cakebrew."
+},
+{
+"id": "devdocs-for-macos",
+"name": "DevDocs for macOS",
+"en": "An unofficial DevDocs API documentation viewer."
+},
+{
+"id": "gas-mask",
+"name": "Gas Mask",
+"en": "Hosts file manager for macOS."
+},
+{
+"id": "hosts",
+"name": "Hosts",
+"en": "Cocoa GUI for /etc/hosts."
+},
+{
+"id": "imageoptim",
+"name": "ImageOptim",
+"en": "GUI image optimizer for Mac."
+},
+{
+"id": "keyframes-player",
+"name": "Keyframes Player",
+"en": "Simple macOS app to preview animations created with Facebook's keyframes framework."
+},
+{
+"id": "lepton",
+"name": "Lepton",
+"en": "Democratizing Code Snippets Management (macOS/Win/Linux)."
+},
+{
+"id": "macgist",
+"name": "macGist",
+"en": "Simple app to send pasteboard items to GitHub's Gist."
+},
+{
+"id": "platypus",
+"name": "Platypus",
+"en": "Mac developer tool that creates application bundles from command line scripts."
+},
+{
+"id": "qorumlogs",
+"name": "QorumLogs",
+"en": "Swift Logging Utility for Xcode & Google Docs."
+},
+{
+"id": "react-native-debugger",
+"name": "React Native Debugger",
+"en": "Desktop app for inspecting your React Native projects. macOS, Linux, and Windows."
+},
+{
+"id": "reactotron",
+"name": "Reactotron",
+"en": "Desktop app for inspecting your React JS and React Native projects. macOS, Linux, and Windows."
+},
+{
+"id": "rktmachine",
+"name": "RktMachine",
+"en": "Menu bar macOS app for running rkt in a macOS hypervisor CoreOS VM."
+},
+{
+"id": "ruby-app",
+"name": "Ruby.app",
+"en": "macOS app that contains a full Ruby installation (for use with Ruby/Gosu)."
+},
+{
+"id": "shuttle",
+"name": "Shuttle",
+"en": "Simple SSH shortcut menu for macOS."
+},
+{
+"id": "switchshuttle",
+"name": "SwitchShuttle",
+"en": "Simple commands shortcut menu for macOS."
+},
+{
+"id": "swiftybeaver",
+"name": "SwiftyBeaver",
+"en": "Convenient logging during development & release in Swift."
+},
+{
+"id": "swifty",
+"name": "Swifty",
+"en": "Free and offline password manager."
+},
+{
+"id": "syncthing-macosx",
+"name": "syncthing-macosx",
+"en": "Frugal nativemacOS macOS Syncthing application bundle."
+},
+{
+"id": "chipmunk",
+"name": "ChipMunk",
+"en": "Log analysis tool."
+},
+{
+"id": "unused",
+"name": "Unused",
+"en": "Mac app for checking Xcode projects for unused resources."
+},
+{
+"id": "vagrant-manager",
+"name": "Vagrant Manager",
+"en": "Manage your vagrant machines in one place with Vagrant Manager for macOS."
+},
+{
+"id": "cumulonimbus",
+"name": "Cumulonimbus",
+"en": "Simple, beautiful podcast app."
+},
+{
+"id": "mkchromecast",
+"name": "mkchromecast",
+"en": "Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices."
+},
+{
+"id": "podcastmenu",
+"name": "PodcastMenu",
+"en": "PodcastMenu is a simple app which puts Overcast on your Mac's menu bar so you can listen to your favorite podcasts while you work."
+},
+{
+"id": "podlive-for-macos",
+"name": "Podlive for macOS",
+"en": "macOS client to listen to live streaming podcasts (only). It currently supports all livestreams broadcasting via Ultraschall with Studio Link On Air."
+},
+{
+"id": "doughnut",
+"name": "Doughnut",
+"en": "Podcast player and library for mac"
+},
+{
+"id": "ao",
+"name": "Ao",
+"en": "Elegant Microsoft To-Do desktop app."
+},
+{
+"id": "cerebro",
+"name": "Cerebro",
+"en": "Cross-platform launcher app."
+},
+{
+"id": "clipmenu",
+"name": "ClipMenu",
+"en": "Clipboard manager for macOS."
+},
+{
+"id": "clocker",
+"name": "Clocker",
+"en": "macOS app to plan and organize through timezones."
+},
+{
+"id": "controlplane",
+"name": "ControlPlane",
+"en": "Automate running tasks based on where you are or what you do."
+},
+{
+"id": "flycut",
+"name": "Flycut",
+"en": "Clean and simple clipboard manager for developers."
+},
+{
+"id": "espanso",
+"name": "espanso",
+"en": "Cross-platform Text Expander, a powerful replacement for Alfred Snippets"
+},
+{
+"id": "keyholder",
+"name": "KeyHolder",
+"en": "Record shortcuts in macOS, like Alfred.app."
+},
+{
+"id": "kiwix",
+"name": "Kiwix",
+"en": "Kiwix for iOS and macOS, build on Swift."
+},
+{
+"id": "linked-ideas",
+"name": "Linked Ideas",
+"en": "macOS application to write down and connect ideas."
+},
+{
+"id": "maccy",
+"name": "Maccy",
+"en": "Lightweight search-as-you-type clipboard manager."
+},
+{
+"id": "yippy",
+"name": "Yippy",
+"en": "macOS open source clipboard manager"
+},
+{
+"id": "macorganizer",
+"name": "macOrganizer",
+"en": "macOS app for organizing files or removing unnecessary files."
+},
+{
+"id": "manta",
+"name": "Manta",
+"en": "Flexible invoicing desktop app with beautiful & customizable templates."
+},
+{
+"id": "paperless-desktop",
+"name": "Paperless Desktop",
+"en": "Desktop app that uses the paperless API to manage your document scans."
+},
+{
+"id": "pdf-archiver",
+"name": "PDF Archiver",
+"en": "Nice tool for tagging and archiving tasks."
+},
+{
+"id": "quicksilver",
+"name": "Quicksilver",
+"en": "Quicksilver is a fast macOS productivity application that gives you the power to control your Mac quickly and elegantly."
+},
+{
+"id": "quickwords",
+"name": "Quickwords",
+"en": "Write anything in a matter of seconds. Create snippets that can substitute text, execute tedious tasks and more."
+},
+{
+"id": "selfcontrol",
+"name": "SelfControl",
+"en": "macOS app to block your own access to distracting websites etc for a predetermined period of time. It can not be undone by the app or by a restart – you must wait for the timer to run out."
+},
+{
+"id": "status-bar-todo",
+"name": "status-bar-todo",
+"en": "Simple macOS app to keep TODO-list in status bar."
+},
+{
+"id": "stretchly",
+"name": "stretchly",
+"en": "Cross-platform electron app that reminds you to take breaks when working with computer."
+},
+{
+"id": "thyme",
+"name": "Thyme",
+"en": "The task timer for OS X."
+},
+{
+"id": "timer",
+"name": "Timer",
+"en": "Simple Timer app for Mac."
+},
+{
+"id": "time-to-leave",
+"name": "Time to Leave",
+"en": "Log work hours and get notified when it's time to leave the office and start to live."
+},
+{
+"id": "toggl-desktop",
+"name": "Toggl Desktop",
+"en": "Toggl Desktop app for Windows, Mac and Linux."
+},
+{
+"id": "trelloapp",
+"name": "TrelloApp",
+"en": "Unofficial wrapper application for Trello.com written in Swift. This is almost a \"Hello World\" for a site specific browser."
+},
+{
+"id": "watson",
+"name": "Watson",
+"en": "A CLI application for time tracking."
+},
+{
+"id": "clipboard",
+"name": "Clipboard",
+"en": "An easy-to-use clipboard manager with time saving features that work across all terminals."
+},
+{
+"id": "whale",
+"name": "Whale",
+"en": "Unofficial Trello app."
+},
+{
+"id": "yomu",
+"name": "Yomu",
+"en": "Manga reader app for macOS."
+},
+{
+"id": "brooklyn",
+"name": "Brooklyn",
+"en": "Screensaver inspired by Apple's Event on October 30, 2018."
+},
+{
+"id": "aerial",
+"name": "Aerial",
+"en": "Apple TV Aerial Screensaver for macOS."
+},
+{
+"id": "image-as-wallpaper",
+"name": "Image-As-Wallpaper",
+"en": "Utility application helps with selection of images for using as desktop wallpaper or in screensaver on Mac computers."
+},
+{
+"id": "irvue",
+"name": "Irvue",
+"en": "Screensaver for macOS."
+},
+{
+"id": "musaicfm",
+"name": "MusaicFM",
+"en": "iTunes Screensaver Clone for Spotify and Last.fm"
+},
+{
+"id": "the-github-matrix-screensaver",
+"name": "The GitHub Matrix Screensaver",
+"en": "The GitHub Matrix Screensaver for macOS."
+},
+{
+"id": "lulu",
+"name": "LuLu",
+"en": "LuLu is macOS firewall application that aims to block unauthorized (outgoing) network traffic."
+},
+{
+"id": "stronghold",
+"name": "stronghold",
+"en": "Easily configure macOS security settings from the terminal."
+},
+{
+"id": "deluge-deluge-torrent",
+"name": "Deluge",
+"en": "Lightweight cross-platform BitTorrent client."
+},
+{
+"id": "mac2imgur",
+"name": "mac2imgur",
+"en": "Simple Mac app designed to make uploading images and screenshots to Imgur quick and effortless."
+},
+{
+"id": "nitroshare",
+"name": "NitroShare",
+"en": "Transferring files from one device to another"
+},
+{
+"id": "rhea",
+"name": "Rhea",
+"en": "macOS status bar app for quickly sharing files and URLs."
+},
+{
+"id": "tribler",
+"name": "Tribler",
+"en": "Privacy enhanced BitTorrent client with P2P content discovery."
+},
+{
+"id": "caprine",
+"name": "Caprine",
+"en": "Elegant Facebook Messenger desktop app."
+},
+{
+"id": "goofy",
+"name": "Goofy",
+"en": "Unofficial Facebook Messenger client."
+},
+{
+"id": "leviathan",
+"name": "Leviathan",
+"en": "Leviathan is a iOS and macOS client application for the Mastodon social network."
+},
+{
+"id": "messenger",
+"name": "Messenger",
+"en": "macOS app wrapping Facebook's Messenger for desktop."
+},
+{
+"id": "product-hunt",
+"name": "Product Hunt",
+"en": "share and discover your favorite new products and applications."
+},
+{
+"id": "quail",
+"name": "Quail",
+"en": "Unofficial esa app."
+},
+{
+"id": "ramme",
+"name": "Ramme",
+"en": "Unofficial Instagram Desktop App."
+},
+{
+"id": "simpo",
+"name": "Simpo",
+"en": "macOS menubar app to post status quickly."
+},
+{
+"id": "redditos",
+"name": "RedditOS",
+"en": "A SwiftUI Reddit client for macOS."
+},
+{
+"id": "galeri",
+"name": "Galeri",
+"en": "Perpetual artwork streaming app."
+},
+{
+"id": "apple-juice",
+"name": "Apple Juice",
+"en": "Advanced battery gauge for macOS."
+},
+{
+"id": "apppolice",
+"name": "AppPolice",
+"en": "App for macOS with a minimalistic UI which lets you quickly throttle down the CPU usage of any running process."
+},
+{
+"id": "clean-me",
+"name": "Clean-Me",
+"en": "Small macOS app that acts as a system cleaner (logs, cache, ...)."
+},
+{
+"id": "diagnostics",
+"name": "Diagnostics",
+"en": "Diagnostics is an application displaying the diagnostic reports from applications on macOS."
+},
+{
+"id": "disablemonitor",
+"name": "DisableMonitor",
+"en": "Easily disable or enable a monitor on your Mac."
+},
+{
+"id": "far2l",
+"name": "far2l",
+"en": "Linux/Mac fork of FAR Manager v2"
+},
+{
+"id": "fanny",
+"name": "Fanny",
+"en": "Monitor your Mac's fan speed and CPU temperature from your Notification Center."
+},
+{
+"id": "horndis",
+"name": "HoRNDIS",
+"en": "Android USB tethering driver for macOS."
+},
+{
+"id": "open-mtp",
+"name": "Open mtp",
+"en": "Free Advanced Android File Transfer Application for macOS"
+},
+{
+"id": "juice",
+"name": "Juice",
+"en": "Make your battery information a bit more interesting."
+},
+{
+"id": "keepingyouawake",
+"name": "KeepingYouAwake",
+"en": "Prevents your Mac from going to sleep."
+},
+{
+"id": "latest",
+"name": "Latest",
+"en": "Small utility app for macOS that makes sure you know about all the latest updates to the apps you use."
+},
+{
+"id": "loading",
+"name": "Loading",
+"en": "Simple network activity monitor for macOS."
+},
+{
+"id": "overkill",
+"name": "Overkill",
+"en": "Stop iTunes from opening when you connect your iPhone."
+},
+{
+"id": "profilecreator",
+"name": "ProfileCreator",
+"en": "macOS Application to create standard or customized configuration profiles."
+},
+{
+"id": "sloth",
+"name": "Sloth",
+"en": "Sloth is an macOS application that displays a list of all open files and sockets in use by all running applications on your system."
+},
+{
+"id": "turbo-boost-switcher",
+"name": "Turbo Boost Switcher",
+"en": "Turbo Boost Switcher is a little application for Mac computers that allows to enable and/or disable the Turbo Boost feature."
+},
+{
+"id": "verticalbar",
+"name": "VerticalBar",
+"en": "macOS application to add a vertical bar to Dock."
+},
+{
+"id": "alacritty",
+"name": "Alacritty",
+"en": "Cross-platform, GPU-accelerated terminal emulator."
+},
+{
+"id": "terminator",
+"name": "Terminator",
+"en": "Terminal emulator that lets you open multiple GNOME terminals in one window."
+},
+{
+"id": "bifrost",
+"name": "Bifrost",
+"en": "A tiny terminal emulator for serial port communication (macOS/Linux)."
+},
+{
+"id": "console",
+"name": "Console",
+"en": "macOS console application."
+},
+{
+"id": "hyper",
+"name": "Hyper",
+"en": "Terminal built on web technologies."
+},
+{
+"id": "iterm-2",
+"name": "iTerm 2",
+"en": "Terminal emulator for macOS that does amazing things."
+},
+{
+"id": "kitty",
+"name": "Kitty",
+"en": "Cross-platform, fast, feature full, GPU based terminal emulator."
+},
+{
+"id": "openterminal",
+"name": "OpenTerminal",
+"en": "App for macOS that opens a new Finder window and changes the current directory to the folder launched by the app."
+},
+{
+"id": "tabby",
+"name": "Tabby",
+"en": "Powerful cross-platform terminal emulator, featuring a modern GUI, and offering SSH, serial, Telnet, and SCP client support."
+},
+{
+"id": "wallpapper",
+"name": "wallpapper",
+"en": "wallpapper is a console application for creating dynamic wallpapers for Mojave."
+},
+{
+"id": "android-tool-for-mac",
+"name": "Android tool for Mac",
+"en": "One-click screenshots, video recordings, app installation for iOS and Android"
+},
+{
+"id": "beardedspice",
+"name": "BeardedSpice",
+"en": "Control web based media players with the media keys found on Mac keyboards."
+},
+{
+"id": "buttercup-desktop",
+"name": "Buttercup Desktop",
+"en": "Secure password manager for mac and other platforms."
+},
+{
+"id": "catch",
+"name": "Catch",
+"en": "Catch: Broadcatching made easy."
+},
+{
+"id": "cornercal",
+"name": "CornerCal",
+"en": "Simple, clean calendar and clock app for macOS."
+},
+{
+"id": "crypter",
+"name": "Crypter",
+"en": "Crypter is an innovative, convenient and secure cross-platform crypto app that simplifies secure password generation and management by requiring you to only remember one bit, the MasterPass."
+},
+{
+"id": "echeck",
+"name": "ECheck",
+"en": "Small tool to validate epub files for macOS."
+},
+{
+"id": "gray",
+"name": "Gray",
+"en": "Pick between the light appearance and the dark appearance on a per-app basis with the click of a button"
+},
+{
+"id": "ioscanx",
+"name": "iOScanX",
+"en": "Cocoa application for semi-automated iOS app analysis and evaluation."
+},
+{
+"id": "kap",
+"name": "Kap",
+"en": "Screen recorder application built with web technology."
+},
+{
+"id": "keeweb",
+"name": "KeeWeb",
+"en": "Cross-platform password manager compatible with KeePass."
+},
+{
+"id": "kyapchar",
+"name": "Kyapchar",
+"en": "Simple screen and microphone audio recorder for macOS."
+},
+{
+"id": "lunar",
+"name": "Lunar",
+"en": "Intelligent adaptive brightness for your external displays."
+},
+{
+"id": "macpass",
+"name": "MacPass",
+"en": "Native macOS KeePass client."
+},
+{
+"id": "mac-sound-fix",
+"name": "mac-sound-fix",
+"en": "Mac Sound Re-Enabler."
+},
+{
+"id": "maria",
+"name": "Maria",
+"en": "macOS native app/widget for aria2 download tool."
+},
+{
+"id": "meme-maker",
+"name": "Meme Maker",
+"en": "Meme Maker macOS application for meme creation."
+},
+{
+"id": "monolingual",
+"name": "Monolingual",
+"en": "Remove unnecessary language resources from macOS"
+},
+{
+"id": "mos",
+"name": "Mos",
+"en": "Smooth your mouse's scrolling and reverse the mouse scroll direction"
+},
+{
+"id": "noti",
+"name": "Noti",
+"en": "Receive Android notifications on your mac (with PushBullet)."
+},
+{
+"id": "padlock",
+"name": "Padlock",
+"en": "A minimal, open source password manager for macOS."
+},
+{
+"id": "bitwarden-bitwarden",
+"name": "Bitwarden",
+"en": "Cross-platform password management solutions for individuals, teams, and business organizations."
+},
+{
+"id": "bitwarden-menu",
+"name": "Bitwarden Menu",
+"en": "Bitwarden Password Manager in your menu bar"
+},
+{
+"id": "pb-for-desktop",
+"name": "PB for Desktop",
+"en": "Receive native push notifications on macOS, Windows and Linux."
+},
+{
+"id": "percentcalculator",
+"name": "PercentCalculator",
+"en": "A menu bar application that calculates percents."
+},
+{
+"id": "screencat",
+"name": "ScreenCat",
+"en": "ScreenCat is a screen sharing + remote collaboration application."
+},
+{
+"id": "slowquitapps",
+"name": "SlowQuitApps",
+"en": "Add a global delay to Command-Q to stop accidental app quits."
+},
+{
+"id": "telephone",
+"name": "Telephone",
+"en": "SIP softphone for macOS."
+},
+{
+"id": "the-blockstack-browser",
+"name": "The Blockstack Browser",
+"en": "Blockstack is an internet for decentralized apps where users own their data. The Blockstack Browser allows you to explore the Blockstack internet."
+},
+{
+"id": "tothetop",
+"name": "ToTheTop",
+"en": "Small macOS application to help you scroll to the top."
+},
+{
+"id": "bersicht",
+"name": "Übersicht",
+"en": "Keep an eye on what's happening on your machine and in the world."
+},
+{
+"id": "balena-etcher",
+"name": "Balena Etcher",
+"en": "Flash OS images to SD cards & USB drives, safely and easily."
+},
+{
+"id": "nmap",
+"name": "Nmap",
+"en": "Nmap - the Network Mapper."
+},
+{
+"id": "wireshark-wireshark",
+"name": "Wireshark",
+"en": "Wireshark is the world’s foremost and widely-used network protocol analyzer. It lets you see what’s happening on your network at a microscopic level and is the de facto (and often de jure) standard across many commercial and non-profit enterprises, government agencies, and educational institutions."
+},
+{
+"id": "nvm",
+"name": "NVM",
+"en": "Node Version Manager."
+},
+{
+"id": "clashx",
+"name": "clashX",
+"en": "A rule based custom proxy with GUI for Mac base on clash."
+},
+{
+"id": "rvc-mac",
+"name": "rvc-mac",
+"en": "Ribose VPN Client macOS Menu App."
+},
+{
+"id": "shadowsocksx-ng",
+"name": "ShadowsocksX-NG",
+"en": "Next Generation of ShadowsocksX."
+},
+{
+"id": "specht",
+"name": "Specht",
+"en": "Rule-based proxy app built with Network Extension for macOS."
+},
+{
+"id": "spechtlite",
+"name": "SpechtLite",
+"en": "Rule-based proxy app for macOS."
+},
+{
+"id": "tunnelblick",
+"name": "Tunnelblick",
+"en": "Tunnelblick is a graphic user interface for OpenVPN on macOS."
+},
+{
+"id": "acid-cam-v2-osx",
+"name": "Acid.Cam.v2.OSX",
+"en": "Acid Cam v2 for macOS distorts video to create art."
+},
+{
+"id": "appleevents",
+"name": "AppleEvents",
+"en": "Unofficial Apple Events app for macOS."
+},
+{
+"id": "datamosh",
+"name": "Datamosh",
+"en": "Datamosh your videos on macOS."
+},
+{
+"id": "face-data",
+"name": "Face Data",
+"en": "macOS application used to auto-annotate landmarks from a video."
+},
+{
+"id": "gnu-gatekeeper",
+"name": "GNU Gatekeeper",
+"en": "Video conferencing server for H.323 terminals."
+},
+{
+"id": "gifted",
+"name": "Gifted",
+"en": "Turn any short video into an animated GIF quickly and easily."
+},
+{
+"id": "vlc",
+"name": "VLC",
+"en": "VLC is a free and open source cross-platform multimedia player"
+},
+{
+"id": "menutube",
+"name": "MenuTube",
+"en": "Catch YouTube into your macOS menu bar!"
+},
+{
+"id": "openshot",
+"name": "OpenShot",
+"en": "Easy to use, quick to learn, and surprisingly powerful video editor."
+},
+{
+"id": "quicklook-video",
+"name": "QuickLook Video",
+"en": "This package allows macOS Finder to display thumbnails, static QuickLook previews, cover art and metadata for most types of video files."
+},
+{
+"id": "subler",
+"name": "Subler",
+"en": "Subler is an macOS app created to mux and tag mp4 files."
+},
+{
+"id": "vid-quiz-creator",
+"name": "Vid Quiz Creator",
+"en": "macOS application to insert quizzes within video playback and play those videos to receiving devices using the LISNR API."
+},
+{
+"id": "webtorrent-desktop",
+"name": "WebTorrent Desktop",
+"en": "Streaming torrent app. For Mac, Windows, and Linux."
+},
+{
+"id": "yoda",
+"name": "Yoda",
+"en": "Nifty macOS application which enables you to browse and download videos from YouTube."
+},
+{
+"id": "iina",
+"name": "IINA",
+"en": "The modern video player for macOS."
+},
+{
+"id": "macmorpheus",
+"name": "MacMorpheus",
+"en": "3D 180/360 video player for macOS for PSVR with head tracking."
+},
+{
+"id": "movie-monad",
+"name": "Movie Monad",
+"en": "Desktop video player built with Haskell that uses GStreamer and GTK+."
+},
+{
+"id": "mplayerx",
+"name": "MPlayerX",
+"en": "Media player on macOS."
+},
+{
+"id": "caption",
+"name": "Caption",
+"en": "Caption takes the effort out of finding and setting up the right subtitles."
+},
+{
+"id": "sub-it",
+"name": "Sub-It",
+"en": "Small macOS application to download subtitles."
+},
+{
+"id": "subtitlr",
+"name": "Subtitlr",
+"en": "Subtitlr is macOS application used to find and download subtitles easily."
+},
+{
+"id": "equinox",
+"name": "Equinox",
+"en": "Equinox is an application that allows you to create macOS dynamic wallpapers."
+},
+{
+"id": "500-mac-wallpaper",
+"name": "500-mac-wallpaper",
+"en": "Simple macOS app for the status bar to automatically download photos from 500px.com to a local folder that can be set as a source of wallpapers."
+},
+{
+"id": "artify",
+"name": "Artify",
+"en": "A macOS application for bringing dedicatedly 18th century Arts to everyone"
+},
+{
+"id": "artwall",
+"name": "ArtWall",
+"en": "ArtStation set as wallpapers from artwork.rss"
+},
+{
+"id": "bingpaper",
+"name": "BingPaper",
+"en": "Use Bing daily photo as your wallpaper on macOS."
+},
+{
+"id": "desktop-wallpaper-switcher",
+"name": "Desktop Wallpaper Switcher",
+"en": "Win / Linux / macOS tool for managing and cycling desktop wallpapers."
+},
+{
+"id": "pydailychanger",
+"name": "pyDailyChanger",
+"en": "pyDailyChanger is a program that changes your wallpaper daily."
+},
+{
+"id": "muzei",
+"name": "Muzei",
+"en": "Muzei wallpaper app for macOS."
+},
+{
+"id": "satellite-eyes",
+"name": "Satellite Eyes",
+"en": "macOS app to automatically set your desktop wallpaper to the satellite view overhead."
+},
+{
+"id": "sunscreen",
+"name": "Sunscreen",
+"en": "Sunscreen is a fun, lightweight application that changes your desktop wallpaper based on sunrise and sunset."
+},
+{
+"id": "wallpapermenu",
+"name": "WallpaperMenu",
+"en": "macOS menubar application for navigation through beautiful pictures on the web and set them up as your desktop image."
+},
+{
+"id": "amethyst",
+"name": "Amethyst",
+"en": "Automatic tiling window manager for macOS."
+},
+{
+"id": "appgrid",
+"name": "AppGrid",
+"en": "Grid-based keyboard window manager for macOS."
+},
+{
+"id": "desktop-profiles",
+"name": "Desktop Profiles",
+"en": "An innovative desktop/window manager for macOS"
+},
+{
+"id": "hammerspoon",
+"name": "Hammerspoon",
+"en": "Staggeringly powerful macOS desktop automation with Lua."
+},
+{
+"id": "phoenix",
+"name": "Phoenix",
+"en": "Lightweight macOS window and app manager scriptable with JavaScript."
+},
+{
+"id": "shiftit",
+"name": "ShiftIt",
+"en": "Managing windows size and position."
+},
+{
+"id": "slate",
+"name": "Slate",
+"en": "Slate is a window management application similar to Divvy and SizeUp"
+},
+{
+"id": "spectacle",
+"name": "Spectacle",
+"en": "Spectacle allows you to organize your windows without using a mouse."
+},
+{
+"id": "yabai",
+"name": "Yabai",
+"en": "A tiling window manager for macOS based on binary space partitioning."
+},
+{
+"id": "alttab",
+"name": "AltTab",
+"en": "AltTab brings the power of Windows alt-tab to macOS."
+},
+{
+"id": "letters",
+"name": "Letters",
+"en": "Teach your kids the alphabet and how to type."
+},
+{
+"id": "funky",
+"name": "Funky",
+"en": "Easily toggle the function key on your Mac on a per app basis."
+},
+{
+"id": "subethaedit",
+"name": "SubEthaEdit",
+"en": "General purpose plain text editor for macOS. Widely known for its live collaboration feature."
+},
+{
+"id": "conferences-digital",
+"name": "Conferences.digital",
+"en": "Best way to watch the latest and greatest videos from your favourite developer conferences for free on your Mac."
+},
+{
+"id": "electronmail",
+"name": "ElectronMail",
+"en": "Unofficial desktop app for ProtonMail and Tutanota end-to-end encrypted email providers."
+},
+{
+"id": "medis",
+"name": "Medis",
+"en": "💻 Medis is a beautiful, easy-to-use Mac database management application for Redis."
+},
+{
+"id": "touch-emoji",
+"name": "Touch Emoji",
+"en": "Emoji picker for MacBook Pro Touch Bar."
+},
+{
+"id": "clear-clipboard-text-format",
+"name": "Clear Clipboard Text Format",
+"en": "Easily clear the format of your clipboard text with Clear Clipboard Text Format."
+},
+{
+"id": "openinterminal",
+"name": "OpenInTerminal",
+"en": "Finder Toolbar app for macOS to open the current directory in Terminal, iTerm, Hyper or Alacritty."
+},
+{
+"id": "cd-to",
+"name": "cd to... ",
+"en": "Finder Toolbar app to open the current directory in the Terminal"
+},
+{
+"id": "quick-look-plugins",
+"name": "Quick Look plugins",
+"en": "List of useful Quick Look plugins for developers."
+},
+{
+"id": "pock",
+"name": "Pock",
+"en": "Display macOS Dock in Touch Bar."
+},
+{
+"id": "notarize",
+"name": "Notarize",
+"en": "Notarization status monitoring tool for macOS, supporting multiple developer accounts"
+},
+{
+"id": "predator",
+"name": "Predator",
+"en": "A predator-inspired clock screensaver for macOS"
+},
+{
+"id": "life-saver",
+"name": "Life Saver",
+"en": "An abstract screensaver based on Conway's Game of Life implemented with SpriteKit"
+},
+{
+"id": "quick-caption",
+"name": "Quick Caption",
+"en": "Transcribe and generate caption files (SRT, ASS and FCPXML) without manually entering time codes."
+},
+{
+"id": "speed-reader",
+"name": "Speed Reader",
+"en": "Read faster with the power of silencing vocalization with SpeedReader."
+},
+{
+"id": "rectangle",
+"name": "Rectangle",
+"en": "Rectangle is a window manager heavily based on Spectacle, written in Swift."
+},
+{
+"id": "dozer",
+"name": "Dozer",
+"en": "Hide MacOS menubar items."
+},
+{
+"id": "lilypond-ui",
+"name": "Lilypond UI",
+"en": "Create beautiful musical scores with LilyPond."
+},
+{
+"id": "pageextender",
+"name": "PageExtender",
+"en": "Extend pages with your own CSS and JS files."
+},
+{
+"id": "automute",
+"name": "AutoMute",
+"en": "Automatically mute the sound when headphones disconnect / Mac awake from sleep."
+},
+{
+"id": "blackhole",
+"name": "BlackHole",
+"en": "BlackHole is a modern macOS virtual audio driver that allows applications to pass audio to other applications with zero additional latency."
+},
+{
+"id": "cog",
+"name": "Cog",
+"en": "Cog is an open source audio player for macOS. The basic layout is a single-paned playlist interface with two retractable drawers, one for navigating the user's music folders and another for viewing audio file properties, like bitrate."
+},
+{
+"id": "fselect",
+"name": "fselect",
+"en": "Command-line tool to search files with SQL syntax."
+},
+{
+"id": "livecode",
+"name": "LiveCode",
+"en": "Cross-platform development IDE."
+},
+{
+"id": "tomatobar",
+"name": "TomatoBar",
+"en": "Pomodoro Technique Timer for macOS with Touch Bar support."
+},
+{
+"id": "archivemounter",
+"name": "ArchiveMounter",
+"en": "Mounts archives like disk images."
+},
+{
+"id": "grandperspective",
+"name": "GrandPerspective",
+"en": "Small utility for visualizing disk usage using tree maps."
+},
+{
+"id": "powershell",
+"name": "PowerShell",
+"en": "PowerShell is a cross-platform automation and configuration tool/framework that works well with your existing tools."
+},
+{
+"id": "vercel-deployment-menu-bar",
+"name": "Vercel Deployment Menu Bar",
+"en": "Open-source macOS menu bar app to monitor Vercel deployment status in real time."
+},
+{
+"id": "super-productivity-johannesjo",
+"name": "Super Productivity",
+"en": "Free to do list & time tracker for programmers & designers with Jira integration."
+},
+{
+"id": "spotter",
+"name": "Spotter",
+"en": "Productivity tool, the main function is to search and launch external application actions and applications themselves, so you can stay focused on your current task. Kind of spotlight or alfred alternative."
+},
+{
+"id": "calculeta",
+"name": "Calculeta",
+"en": "Calculator for macOS which working on statusbar."
+},
+{
+"id": "strategr",
+"name": "Strategr",
+"en": "No-fuss time management."
+},
+{
+"id": "mongohub",
+"name": "MongoHub",
+"en": "Add another lightweight Mac Native MongoDB client."
+},
+{
+"id": "sessions",
+"name": "Sessions",
+"en": "Safari extension to save your working sessions"
+},
+{
+"id": "plash",
+"name": "Plash",
+"en": "Make any website your desktop wallpaper."
+},
+{
+"id": "pennywise",
+"name": "Pennywise",
+"en": "Pennywise opens any website or media in a small floating window that remains on top of all other applications. It's a great alternative to Helium."
+},
+{
+"id": "dnote",
+"name": "Dnote",
+"en": "A simple command line notebook with multi-device sync and web interface."
+},
+{
+"id": "middleclick",
+"name": "Middleclick",
+"en": "Emulate a scroll wheel click with three finger Click or Tap on MacBook trackpad and Magic Mouse"
+},
+{
+"id": "pomodoro-cycle",
+"name": "Pomodoro Cycle",
+"en": "Pomodoro Cycle for macOS"
+},
+{
+"id": "grayscale-mode",
+"name": "Grayscale Mode",
+"en": "Manage grayscale mode from menu bar."
+},
+{
+"id": "mqttx",
+"name": "MQTTX",
+"en": "An elegant Cross-platform MQTT 5.0 desktop client."
+},
+{
+"id": "boop",
+"name": "Boop",
+"en": "A scriptable scratchpad for developers."
+},
+{
+"id": "slimhud-cyanocitta",
+"name": "SlimHUD - Cyanocitta",
+"en": "Replacement for MacOS' volume, brightness and keyboard backlight HUDs."
+},
+{
+"id": "corona-tracker",
+"name": "Corona Tracker",
+"en": "Coronavirus tracker app for iOS & macOS with maps & charts."
+},
+{
+"id": "mac-screenshot-tracker",
+"name": "Mac Screenshot Tracker",
+"en": "An open source, free and hackable screenshot tracker. Re-watch what you've been working on!"
+},
+{
+"id": "tuner",
+"name": "Tuner",
+"en": "Musical Instrument Tuner"
+},
+{
+"id": "corelocationcli",
+"name": "CoreLocationCLI",
+"en": "Get the physical location of your device and prints it to standard output"
+},
+{
+"id": "nocturnal",
+"name": "Nocturnal",
+"en": "Menu bar app featuring darker than dark dimming, Night Shift fine tuning, and the ability to turn off TouchBar on MacBook Pro."
+},
+{
+"id": "meetingbar",
+"name": "MeetingBar",
+"en": "Menu bar app for your calendar meetings"
+},
+{
+"id": "gitify",
+"name": "Gitify",
+"en": "Your GitHub notifications on your menu bar."
+},
+{
+"id": "scope",
+"name": "Scope",
+"en": "Audio Oscilloscope"
+},
+{
+"id": "simplelogin-simple-login",
+"name": "SimpleLogin",
+"en": "Email Alias solution: protect your real email address."
+},
+{
+"id": "layout-designer-for-uicollectionview",
+"name": "Layout Designer for UICollectionView",
+"en": "A simple but powerful tool that helps you make complex layouts for UICollectionView."
+},
+{
+"id": "gitblamepr",
+"name": "GitBlamePR",
+"en": "Mac app that shows pull request last modified each line of a file"
+},
+{
+"id": "macos-gatekeeper-helper",
+"name": "macOS GateKeeper Helper",
+"en": "Simple macOS GateKeeper script. It helps you to control your GateKeeper."
+},
+{
+"id": "noisebuddy",
+"name": "NoiseBuddy",
+"en": "Control the listening mode on your AirPods Pro in the Touch Bar or Menu Bar."
+},
+{
+"id": "itsycal",
+"name": "Itsycal",
+"en": "A tiny calendar for that lives in the Mac menu bar."
+},
+{
+"id": "is-it-private",
+"name": "Is It Private?",
+"en": "A Safari Extension providing a toolbar icon that changes its visual appearance if Private Browsing is enabled."
+},
+{
+"id": "hidden-bar",
+"name": "Hidden Bar",
+"en": "An ultra-light MacOS utility that helps hide menu bar icons"
+},
+{
+"id": "ice",
+"name": "Ice",
+"en": "Powerful menu bar manager for macOS"
+},
+{
+"id": "seashore",
+"name": "Seashore",
+"en": "Easy to use macOS image editing application for the rest of us."
+},
+{
+"id": "colorset",
+"name": "ColorSet",
+"en": "ColorSet is a macOS utility and framework allowing developers to manage custom interface colors with ease."
+},
+{
+"id": "rocketchat",
+"name": "RocketChat",
+"en": "Free open source chat system for teams. An alternative to Slack that can also be self hosted."
+},
+{
+"id": "beekeeper-studio",
+"name": "Beekeeper Studio",
+"en": "SQL editor and manager with support for SQLite, MySQL, MariaDB, Postgres, CockroachDB, SQL Server, and Amazon Redshift."
+},
+{
+"id": "plain-pasta",
+"name": "Plain Pasta",
+"en": "Plaintextify your clipboard"
+},
+{
+"id": "extream-download-manager",
+"name": "Extream Download Manager",
+"en": "a powerful tool to increase download speeds up to 500%"
+},
+{
+"id": "duplicate-finder",
+"name": "Duplicate Finder",
+"en": "It's a useful tool that would help you to find all duplicate files which have the same names in the specific folder."
+},
+{
+"id": "devutils-app",
+"name": "DevUtils.app",
+"en": "Developer Utilities for macOS, helps you with your tiny daily tasks with just a single click! i.e., JSON Formatter, UUID Generator..."
+},
+{
+"id": "redis-desktop-manager",
+"name": "Redis Desktop Manager",
+"en": "Cross-platform open source database management tool for Redis ®"
+},
+{
+"id": "monitorcontrol",
+"name": "MonitorControl",
+"en": "Control your external monitor brightness, contrast or volume directly from a menulet or with keyboard native keys."
+},
+{
+"id": "chromium",
+"name": "Chromium",
+"en": "Chromium is an open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web."
+},
+{
+"id": "osagitfilter",
+"name": "osagitfilter",
+"en": "Filter to put OSA languages (AppleScript, JavaScript) into git, as if they where plain text-files."
+},
+{
+"id": "mpv",
+"name": "MPV",
+"en": "Lightweight, highly configurable media player."
+},
+{
+"id": "xcodes-app",
+"name": "Xcodes.app",
+"en": "The easiest way to install and switch between multiple versions of Xcode."
+},
+{
+"id": "reventlou",
+"name": "reventlou",
+"en": "Personal database as an information management system."
+},
+{
+"id": "sqlectron",
+"name": "sqlectron",
+"en": "A simple and lightweight SQL client desktop/terminal with cross database and platform support."
+},
+{
+"id": "barss-menu-bar-rss-reader",
+"name": "baRSS – Menu Bar RSS Reader",
+"en": "RSS & Atom feed reader that lives in the system status bar."
+},
+{
+"id": "stats",
+"name": "Stats",
+"en": "macOS system monitor in your menu bar"
+},
+{
+"id": "thengenerator",
+"name": "ThenGenerator",
+"en": "Xcode Source Editor Extension for 'Then'"
+},
+{
+"id": "notenik",
+"name": "Notenik",
+"en": "Note-taking app with many organizational options."
+},
+{
+"id": "linked",
+"name": "linked",
+"en": "🧾 Your daily journal app, diary or anything else to unclutter your mind. Let linked help you get focused by writing down what is in your mind on a daily basis."
+},
+{
+"id": "spotify4bigsur",
+"name": "Spotify4BigSur",
+"en": "Spotify widget for Notification Center."
+},
+{
+"id": "0-a-d-public",
+"name": "0 A.D.",
+"en": "Real-time strategy game of ancient warfare"
+},
+{
+"id": "ueli",
+"name": "Ueli",
+"en": "A keystroke launcher for macOS (and Windows) like Spotlight or Alfred."
+},
+{
+"id": "plug",
+"name": "Plug",
+"en": "Discover and listen to music from Hype Machine."
+},
+{
+"id": "pareto-security",
+"name": "Pareto Security",
+"en": "A MenuBar app to automatically audit your Mac for basic security hygiene."
+},
+{
+"id": "privacy-redirect-for-safari",
+"name": "Privacy Redirect for Safari",
+"en": "Redirect Twitter, YouTube, Reddit, Google Maps, Google Search, and Google Translate to privacy friendly alternatives."
+},
+{
+"id": "winds",
+"name": "Winds",
+"en": "A Beautiful Open Source RSS & Podcast App Powered by Getstream.io"
+},
+{
+"id": "soduto",
+"name": "Soduto",
+"en": "Soduto is a KDEConnect compatible application for macOS. It gives AirDrop like integration and allows file and clipboard sharing between your phones, desktops and tablets."
+},
+{
+"id": "eul",
+"name": "eul",
+"en": "macOS status monitoring app written in SwiftUI."
+},
+{
+"id": "tincta",
+"name": "Tincta",
+"en": "One-window text editor with syntax highlighting."
+},
+{
+"id": "redis-pro",
+"name": "redis-pro",
+"en": "Redis management with SwiftUI."
+},
+{
+"id": "epoch-flip-clock-screensaver",
+"name": "Epoch Flip Clock Screensaver",
+"en": "Unix epoch timestamp flip clock screensaver."
+},
+{
+"id": "condution",
+"name": "Condution",
+"en": "Create tasks, manage due dates, and filter with powerful perspectives."
+},
+{
+"id": "losslesscut",
+"name": "LosslessCut",
+"en": "The swiss army knife of lossless video/audio editing without re-encoding."
+},
+{
+"id": "pasteboard-viewer",
+"name": "Pasteboard Viewer",
+"en": "Inspect the system pasteboards."
+},
+{
+"id": "chess",
+"name": "Chess",
+"en": "The chess app that comes with macOS."
+},
+{
+"id": "adguard-for-safari",
+"name": "AdGuard for Safari",
+"en": "The most advanced ad blocking extension for Safari"
+},
+{
+"id": "dynamic-dark-mode",
+"name": "Dynamic Dark Mode",
+"en": "Dynamic Dark Mode is the app you are looking for to power up Dark Mode on macOS Mojave and beyond."
+},
+{
+"id": "onlyswitch",
+"name": "OnlySwitch",
+"en": "All-in-One status bar button, hide MacBook Pro's notch, dark mode, AirPods, Shortcuts"
+},
+{
+"id": "rugby",
+"name": "Rugby",
+"en": "🏈 Cache CocoaPods for faster rebuild and indexing Xcode project."
+},
+{
+"id": "blender-open-source-mac-os-apps",
+"name": "Blender",
+"en": "Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline: modeling, rigging, animation, simulation, rendering, compositing, motion tracking, and video editing."
+},
+{
+"id": "droppoint",
+"name": "DropPoint",
+"en": "Make drag-and-drop easier using DropPoint. Helps to drag content without having to open side-by-side windows."
+},
+{
+"id": "bibdesk",
+"name": "BibDesk",
+"en": "Use BibDesk to edit and manage your bibliography"
+},
+{
+"id": "intellij-idea-community-edition",
+"name": "IntelliJ IDEA Community Edition",
+"en": "IntelliJ IDEA is an integrated development environment written in Java for developing computer software"
+},
+{
+"id": "dupeguru",
+"name": "dupeGuru",
+"en": "dupeGuru is a tool to find duplicate files on your computer. It can scan using file names and file contents."
+},
+{
+"id": "openrocket",
+"name": "OpenRocket",
+"en": "OpenRocket is a cross-platform utility tool to model and simulate model rockets and their flight characteristics."
+},
+{
+"id": "cyberduck",
+"name": "Cyberduck",
+"en": "Cyberduck is a libre server and cloud storage browser for Mac and Windows with support for FTP, SFTP, WebDAV, Amazon S3, OpenStack Swift, Backblaze B2, Microsoft Azure & OneDrive, Google Drive and Dropbox."
+},
+{
+"id": "slime",
+"name": "Slime",
+"en": "App icon assets generator written in SwiftUI"
+},
+{
+"id": "clendar",
+"name": "Clendar",
+"en": "Clendar is an universal calendar app. Written in SwiftUI."
+},
+{
+"id": "numi",
+"name": "Numi",
+"en": "Beautiful calculator app for macOS"
+},
+{
+"id": "locationsimulator",
+"name": "LocationSimulator",
+"en": "Application to spoof your iOS or iPhoneSimulator location."
+},
+{
+"id": "m-courtyard",
+"name": "M-Courtyard",
+"en": "Desktop app for fine-tuning LLMs on Apple Silicon Macs with zero code. Import documents, generate training datasets with AI, LoRA fine-tune, test, and export to Ollama — entirely offline."
+},
+{
+"id": "bdash",
+"name": "Bdash",
+"en": "Simple SQL Client for lightweight data analysis."
+},
+{
+"id": "brackets",
+"name": "Brackets",
+"en": "Modern open-source code editor for HTML, CSS and JavaScript that's built in HTML, CSS and JavaScript."
+},
+{
+"id": "betaflight-configurator",
+"name": "Betaflight Configurator",
+"en": "Cross platform configuration tool for the Betaflight firmware."
+},
+{
+"id": "flameshot",
+"name": "Flameshot",
+"en": "Powerful yet simple to use screenshot software."
+},
+{
+"id": "gitahead",
+"name": "GitAhead",
+"en": "A graphical Git client designed to help you understand and manage your source code history."
+},
+{
+"id": "nix-package-manager",
+"name": "nix-package-manager",
+"en": "Nix is a reproducible package manager alternative to Homebrew, with over 80,000 packages."
+},
+{
+"id": "wireshark-2",
+"name": "Wireshark",
+"en": "Wireshark is the world’s foremost and widely-used network protocol analyzer. It lets you see what’s happening on your network at a microscopic level and is the de facto (and often de jure) standard across many commercial and non-profit enterprises, government agencies, and educational institutions."
+},
+{
+"id": "zoxide",
+"name": "zoxide",
+"en": "zoxide is a smarter cd command for your terminal."
+},
+{
+"id": "widelands",
+"name": "Widelands",
+"en": "Widelands is a free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers II™ (© Bluebyte) but has significantly more variety and depth to it."
+}
+]

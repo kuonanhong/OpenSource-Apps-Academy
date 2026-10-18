@@ -1,0 +1,1392 @@
+[
+{
+"id": "airllm",
+"name": "AirLLM 低顯存跑大模型",
+"category": "ai-chat",
+"repo": "https://github.com/lyogavin/airllm",
+"summary_zh": "逐層載入讓 4GB 顯存也能跑 70B 模型（慢但可行）。",
+"summary_en": "Layer-by-layer loading lets a 4 GB GPU run 70B models (slow but possible).",
+"how_to_use": [
+"pip install airllm",
+"from airllm import AutoModel; m=AutoModel.from_pretrained('meta-llama/Llama-3-70B')",
+"m.generate(...)",
+"本頁一鍵版：瀏覽器 CPU 小模型（wllama）體驗"
+],
+"demo_kind": "wllama"
+},
+{
+"id": "colibri",
+"name": "colibri 消費級硬體跑 MoE 大模型",
+"category": "ai-chat",
+"repo": "https://github.com/JustVugg/colibri",
+"summary_zh": "在消費級與異構硬體（CPU+GPU 混合）跑最新 MoE 超大模型的推理引擎。",
+"summary_en": "An inference engine running cutting-edge MoE models on consumer and heterogeneous hardware.",
+"how_to_use": [
+"git clone https://github.com/JustVugg/colibri && make",
+"./colibri-server -m model.gguf --port 8080",
+"OpenAI 相容：http://localhost:8080/v1",
+"本頁一鍵版：直連該端點對話"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "deepspec",
+"name": "DeepSpec — DeepSeek 推理加速",
+"category": "ai-chat",
+"repo": "https://github.com/deepseek-ai/DeepSpec",
+"summary_zh": "DeepSeek 開源的推測解碼推理加速框架。",
+"summary_en": "DeepSeek's open-source speculative-decoding inference acceleration framework.",
+"how_to_use": [
+"git clone https://github.com/deepseek-ai/DeepSpec",
+"pip install -e .（需 CUDA）",
+"python -m deepspec.serve --model deepseek-ai/DeepSeek-V3",
+"應用改打 OpenAI 相容端點"
+],
+"demo_kind": "cli"
+},
+{
+"id": "heretic",
+"name": "Heretic 大模型解禁工具",
+"category": "ai-chat",
+"repo": "https://github.com/p-e-w/heretic",
+"summary_zh": "自動移除開源大模型的拒答限制（abliteration）的研究工具；請遵守各地法規與模型授權。",
+"summary_en": "A research tool that automatically removes refusal behaviour from open LLMs (abliteration); respect local law and model licences.",
+"how_to_use": [
+"pip install heretic-llm",
+"heretic Qwen/Qwen3-4B  # 需 GPU",
+"輸出的模型可轉 GGUF 用 llama.cpp 跑",
+"本頁僅做介紹；不提供線上執行"
+],
+"demo_kind": "link"
+},
+{
+"id": "jan",
+"name": "Jan",
+"category": "ai-chat",
+"repo": "https://github.com/janhq/jan",
+"summary_zh": "離線可用的開源 ChatGPT 桌面替代品（Windows/macOS/Linux），內建 OpenAI 相容本機伺服器。",
+"summary_en": "Open-source offline ChatGPT alternative for desktop with a built-in OpenAI-compatible local server.",
+"how_to_use": [
+"從 https://jan.ai 下載安裝檔",
+"在 Hub 下載 GGUF 模型（例如 Qwen3 4B）",
+"Settings > Local API Server > Start Server（預設 port 1337）",
+"勾選 CORS 後網頁即可呼叫 http://localhost:1337/v1/chat/completions"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "librechat",
+"name": "LibreChat",
+"category": "ai-chat",
+"repo": "https://github.com/danny-avila/LibreChat",
+"summary_zh": "功能齊全的多模型聊天介面（OpenAI/Anthropic/Gemini/Ollama），支援 Agents、檔案、MCP、多使用者。",
+"summary_en": "Feature-rich multi-provider chat UI (OpenAI/Anthropic/Gemini/Ollama) with agents, files, MCP and multi-user.",
+"how_to_use": [
+"git clone https://github.com/danny-avila/LibreChat.git && cd LibreChat",
+"cp .env.example .env 並填入 API key",
+"docker compose up -d",
+"開 http://localhost:3080"
+],
+"demo_kind": "docker"
+},
+{
+"id": "llama-cpp",
+"name": "llama.cpp",
+"category": "ai-chat",
+"repo": "https://github.com/ggml-org/llama.cpp",
+"summary_zh": "純 C/C++ 的 LLM 推論引擎，內附 llama-server（含網頁聊天 UI 與 OpenAI 相容 API）。",
+"summary_en": "C/C++ LLM inference engine; ships llama-server with a built-in web chat UI and OpenAI-compatible API.",
+"how_to_use": [
+"brew install llama.cpp  或從 Releases 下載預編譯檔",
+"llama-server -hf ggml-org/Qwen3-4B-GGUF --port 8080",
+"瀏覽器開 http://localhost:8080 即有聊天 UI",
+"網頁 fetch http://localhost:8080/v1/chat/completions"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "localai",
+"name": "LocalAI",
+"category": "ai-chat",
+"repo": "https://github.com/mudler/LocalAI",
+"summary_zh": "OpenAI API 的免費本機替代品，單一服務同時提供 LLM、圖像、語音（TTS/STT）、嵌入等端點。",
+"summary_en": "Free local drop-in replacement for the OpenAI API serving LLMs, images, TTS/STT and embeddings from one binary.",
+"how_to_use": [
+"curl https://localai.io/install.sh | sh  或用 docker",
+"docker run -p 8080:8080 --name local-ai -ti localai/localai:latest",
+"開 http://localhost:8080 的 WebUI 從模型庫安裝模型",
+"網頁以 OpenAI 格式呼叫 http://localhost:8080/v1/chat/completions"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "needle",
+"name": "needle 端側小模型",
+"category": "ai-chat",
+"repo": "https://github.com/cactus-compute/needle",
+"summary_zh": "極小的工具呼叫（function calling）模型，專為手機／邊緣裝置設計。",
+"summary_en": "A very small tool-calling model designed for phones and edge devices.",
+"how_to_use": [
+"pip install cactus-needle",
+"from needle import Needle; n=Needle(); n.call(tools, prompt)",
+"可匯出 GGUF 用 llama.cpp／wllama 跑",
+"本頁一鍵版：瀏覽器 CPU 執行小型 GGUF（wllama）"
+],
+"demo_kind": "wllama"
+},
+{
+"id": "ollama",
+"name": "Ollama 本地大模型",
+"category": "ai-chat",
+"repo": "https://github.com/ollama/ollama",
+"summary_zh": "一行命令在本機跑 Llama、Qwen、Gemma、DeepSeek 等模型，提供 REST 與 OpenAI 相容 API。",
+"summary_en": "Run Llama, Qwen, Gemma, DeepSeek and more locally with one command; REST and OpenAI-compatible APIs.",
+"how_to_use": [
+"安裝：https://ollama.com/download（或 curl -fsSL https://ollama.com/install.sh | sh）",
+"ollama pull qwen3:4b",
+"OLLAMA_ORIGINS=* ollama serve  （允許網頁呼叫）",
+"本頁一鍵版：直接對 http://localhost:11434 對話"
+],
+"demo_kind": "ollama"
+},
+{
+"id": "omlx",
+"name": "omlx — Mac 本地推理",
+"category": "ai-chat",
+"repo": "https://github.com/jundot/omlx",
+"summary_zh": "針對 Apple Silicon 最佳化的本地大模型推理伺服器（MLX），提供 OpenAI 相容 API。",
+"summary_en": "An Apple-Silicon-optimised local LLM server on MLX exposing an OpenAI-compatible API.",
+"how_to_use": [
+"pip install omlx",
+"omlx serve --model mlx-community/Qwen3-4B-4bit --port 8000",
+"curl http://localhost:8000/v1/models",
+"本頁一鍵版：下方對話框直接呼叫 localhost:8000/v1"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "open-webui",
+"name": "Open WebUI",
+"category": "ai-chat",
+"repo": "https://github.com/open-webui/open-webui",
+"summary_zh": "最流行的自架 ChatGPT 式介面：接 Ollama／OpenAI 相容 API、RAG、多用戶。",
+"summary_en": "The most popular self-hosted ChatGPT-style UI for Ollama/OpenAI-compatible APIs with RAG and multi-user.",
+"how_to_use": [
+"docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main",
+"瀏覽器開 http://localhost:3000 建立帳號",
+"設定 → 連線 → Ollama 或 OpenAI 相容端點",
+"上傳文件啟用 RAG"
+],
+"demo_kind": "docker"
+},
+{
+"id": "web-llm",
+"name": "WebLLM",
+"category": "ai-chat",
+"repo": "https://github.com/mlc-ai/web-llm",
+"summary_zh": "以 WebGPU 在瀏覽器內直接執行 Llama/Qwen/Phi 等模型的推論引擎，提供 OpenAI 風格 JS API。",
+"summary_en": "In-browser LLM inference engine on WebGPU with an OpenAI-style JavaScript API, no server needed.",
+"how_to_use": [
+"在 HTML 以 <script type=module> import * as webllm from 'https://esm.run/@mlc-ai/web-llm'",
+"const engine = await webllm.CreateMLCEngine('Qwen3-0.6B-q4f16_1-MLC')",
+"await engine.chat.completions.create({messages:[{role:'user',content:'Hi'}]})",
+"需支援 WebGPU 的瀏覽器（Chrome/Edge 113+）"
+],
+"demo_kind": "webllm"
+},
+{
+"id": "kimi-code",
+"name": "Kimi Code (Kimi K3 CLI)",
+"category": "coding-agent",
+"repo": "https://github.com/MoonshotAI/kimi-code",
+"summary_zh": "Moonshot 把 Kimi K3 帶進終端機與真實專案的開源編程代理，可讀寫檔案、執行命令、接 MCP。",
+"summary_en": "Moonshot's open-source coding agent that brings Kimi K3 into the terminal and real projects, with file edits, shell and MCP.",
+"how_to_use": [
+"npm install -g @moonshotai/kimi-code  (或 pip install kimi-code)",
+"kimi login  # 取得 API key 後登入",
+"cd 專案 && kimi  # 互動模式",
+"kimi \"幫我加上單元測試\"  # 單次任務"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "agent-skills",
+"name": "agent-skills (Addy Osmani)",
+"category": "coding-agent",
+"repo": "https://github.com/addyosmani/agent-skills",
+"summary_zh": "Google Chrome 團隊 Addy Osmani 整理的生產級工程 Agent Skill 包：測試、效能、審查、部署。",
+"summary_en": "Production-grade engineering agent skills curated by Addy Osmani: testing, performance, review and deployment.",
+"how_to_use": [
+"git clone https://github.com/addyosmani/agent-skills",
+"cp -r skills/* ~/.claude/skills/",
+"在 Claude Code／Codex 以 /skill 呼叫",
+"依 README 調整團隊規範"
+],
+"demo_kind": "skills"
+},
+{
+"id": "aider",
+"name": "Aider",
+"category": "coding-agent",
+"repo": "https://github.com/Aider-AI/aider",
+"summary_zh": "終端機裡的 AI 配對程式設計工具，直接編輯 git 專案並自動 commit。",
+"summary_en": "AI pair programming in your terminal that edits files in your git repo and commits automatically.",
+"how_to_use": [
+"python -m pip install aider-install && aider-install",
+"cd your-project",
+"aider --model ollama/qwen3:8b  (或 --model gpt-4o)",
+"aider --browser 可開啟實驗性網頁 UI"
+],
+"demo_kind": "cli"
+},
+{
+"id": "claude-code",
+"name": "Claude Code",
+"category": "coding-agent",
+"repo": "https://github.com/anthropics/claude-code",
+"summary_zh": "Anthropic 的終端編程代理：讀寫專案、跑測試、MCP、Skills、Hooks。",
+"summary_en": "Anthropic's terminal coding agent: edits projects, runs tests, MCP, skills and hooks.",
+"how_to_use": [
+"npm install -g @anthropic-ai/claude-code",
+"cd 專案 && claude",
+"/init 產生 CLAUDE.md",
+"加入 skills 與 MCP"
+],
+"demo_kind": "cli"
+},
+{
+"id": "cline",
+"name": "Cline",
+"category": "coding-agent",
+"repo": "https://github.com/cline/cline",
+"summary_zh": "VS Code 內的自主編程代理，可建立/編輯檔案、執行終端命令、操作瀏覽器，支援 MCP。",
+"summary_en": "Autonomous coding agent in VS Code that edits files, runs terminal commands and uses the browser, with MCP support.",
+"how_to_use": [
+"VS Code 擴充商店搜尋 Cline 並安裝",
+"側欄開啟 Cline，選擇 provider（OpenRouter/Anthropic/Ollama…）",
+"輸入任務，逐步核准代理操作",
+"可在 MCP Marketplace 加入工具"
+],
+"demo_kind": "monaco"
+},
+{
+"id": "codebase-memory-mcp",
+"name": "codebase-memory-mcp",
+"category": "coding-agent",
+"repo": "https://github.com/DeusData/codebase-memory-mcp",
+"summary_zh": "把程式庫轉成知識圖譜的 MCP server，讓 Claude Code／Codex 看懂大型程式碼。",
+"summary_en": "An MCP server that turns repositories into knowledge graphs so Claude Code/Codex understand large codebases.",
+"how_to_use": [
+"npm install -g codebase-memory-mcp",
+"在 Claude Code：claude mcp add codebase-memory -- codebase-memory-mcp",
+"首次會索引專案",
+"之後問：這個函式被誰呼叫？"
+],
+"demo_kind": "cli"
+},
+{
+"id": "continue",
+"name": "Continue",
+"category": "coding-agent",
+"repo": "https://github.com/continuedev/continue",
+"summary_zh": "開源 AI 程式助手（VS Code/JetBrains 擴充 + CLI），可接任何模型，支援自訂 agents 與 rules。",
+"summary_en": "Open-source AI code assistant (VS Code/JetBrains + CLI) that works with any model, with custom agents and rules.",
+"how_to_use": [
+"VS Code 擴充商店安裝 Continue",
+"或 npm i -g @continuedev/cli 後執行 cn",
+"設定 config.yaml 指向 Ollama 或雲端模型",
+"Chat/Edit/Agent 模式使用"
+],
+"demo_kind": "monaco"
+},
+{
+"id": "deepseek-harness",
+"name": "deepseek-harness",
+"category": "coding-agent",
+"repo": "https://github.com/deepseek-ai/deepseek-harness",
+"summary_zh": "DeepSeek 官方開源的 Agent harness：工具、沙盒、評測一套。",
+"summary_en": "DeepSeek's official open-source agent harness: tools, sandbox and evaluation.",
+"how_to_use": [
+"pip install deepseek-harness",
+"export DEEPSEEK_API_KEY=...",
+"dsh run --task '修復測試'",
+"本頁一鍵版：直連 DeepSeek API 對話"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "deepseek-reasonix",
+"name": "DeepSeek-Reasonix 終端編程代理",
+"category": "coding-agent",
+"repo": "https://github.com/esengine/DeepSeek-Reasonix",
+"summary_zh": "原生為 DeepSeek 模型打造的超省錢終端編程代理。",
+"summary_en": "A low-cost native terminal coding agent built around DeepSeek models.",
+"how_to_use": [
+"npm install -g deepseek-reasonix",
+"export DEEPSEEK_API_KEY=...",
+"reasonix  # 進入專案後互動",
+"本頁一鍵版：下方對話框直連 DeepSeek（OpenAI 相容）"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "ecc",
+"name": "ECC (Everything Claude Code)",
+"category": "coding-agent",
+"repo": "https://github.com/affaan-m/ECC",
+"summary_zh": "Claude Code 的設定、hooks、skills 與工作流大全。",
+"summary_en": "A comprehensive collection of Claude Code configs, hooks, skills and workflows.",
+"how_to_use": [
+"git clone https://github.com/affaan-m/ECC",
+"依 README 複製 .claude/ 設定",
+"重新啟動 Claude Code",
+"本頁一鍵版：即時載入 README"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "gemini-cli",
+"name": "Gemini CLI",
+"category": "coding-agent",
+"repo": "https://github.com/google-gemini/gemini-cli",
+"summary_zh": "Google 開源的終端 AI 代理，個人 Google 帳號可享免費額度（每日 1000 次請求）。",
+"summary_en": "Google's open-source terminal AI agent with a generous free tier for personal Google accounts.",
+"how_to_use": [
+"npm install -g @google/gemini-cli  或 npx @google/gemini-cli",
+"gemini  並用 Google 帳號登入",
+"輸入任務；支援 MCP 與 extensions"
+],
+"demo_kind": "cli"
+},
+{
+"id": "goose",
+"name": "Goose",
+"category": "coding-agent",
+"repo": "https://github.com/block/goose",
+"summary_zh": "Block 開源的本機 AI 代理（CLI + 桌面 App），可接任何 LLM 與 MCP 擴充，執行完整工程任務。",
+"summary_en": "Block's open-source local AI agent (CLI + desktop app) that works with any LLM and MCP extensions to complete engineering tasks.",
+"how_to_use": [
+"curl -fsSL https://github.com/block/goose/releases/download/stable/download_cli.sh | bash",
+"goose configure  選擇 provider",
+"goose session  開始互動",
+"或下載 Goose Desktop"
+],
+"demo_kind": "cli"
+},
+{
+"id": "i-have-adhd",
+"name": "i-have-adhd — 讓 Agent 少說廢話",
+"category": "coding-agent",
+"repo": "https://github.com/ayghri/i-have-adhd",
+"summary_zh": "一份讓 AI 編程助理回答更直接、少鋪陳的系統提示／Skill。",
+"summary_en": "A system prompt/skill that makes AI coding assistants answer directly with less filler.",
+"how_to_use": [
+"複製 PROMPT.md 內容到 CLAUDE.md／AGENTS.md",
+"或放到 ~/.claude/skills/i-have-adhd",
+"重新開啟 Agent 即生效",
+"本頁一鍵版：把它套在 AI 師傅上試試"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "kimi-cli",
+"name": "Kimi Code CLI",
+"category": "coding-agent",
+"repo": "https://github.com/MoonshotAI/kimi-cli",
+"summary_zh": "Moonshot AI 開源的終端編程代理，支援 Kimi K2/K3 模型與 ACP/Zed 整合。",
+"summary_en": "Moonshot AI's open-source terminal coding agent for Kimi K2/K3 models with ACP/Zed integration.",
+"how_to_use": [
+"uv tool install --python 3.13 kimi-cli",
+"kimi  (首次執行會引導登入 Kimi 帳號或設定 API key)",
+"/setup 切換模型與供應商",
+"另有 MoonshotAI/kimi-code 作為新版 CLI 起點"
+],
+"demo_kind": "cli"
+},
+{
+"id": "openai-codex",
+"name": "OpenAI Codex CLI",
+"category": "coding-agent",
+"repo": "https://github.com/openai/codex",
+"summary_zh": "OpenAI 開源的終端編程代理：讀寫檔案、跑測試、沙盒執行，可接自備模型。",
+"summary_en": "OpenAI's open-source terminal coding agent: edits files, runs tests in a sandbox, supports custom model providers.",
+"how_to_use": [
+"npm install -g @openai/codex",
+"codex login（或 export OPENAI_API_KEY）",
+"cd 專案 && codex",
+"codex --provider ollama 使用本機模型"
+],
+"demo_kind": "cli"
+},
+{
+"id": "opencode",
+"name": "OpenCode",
+"category": "coding-agent",
+"repo": "https://github.com/anomalyco/opencode",
+"summary_zh": "供應商無關的開源終端編程代理，含完整 TUI、Client/Server 架構與 75+ 模型供應商。",
+"summary_en": "Provider-agnostic open-source terminal coding agent with a full TUI, client/server architecture and 75+ providers.",
+"how_to_use": [
+"curl -fsSL https://opencode.ai/install | bash  或 npm i -g opencode-ai",
+"cd your-project && opencode",
+"/connect 選擇供應商（支援 Ollama 本機免費模型）",
+"opencode serve 可啟動 HTTP server 供其他前端連線"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "openhands",
+"name": "OpenHands",
+"category": "coding-agent",
+"repo": "https://github.com/OpenHands/OpenHands",
+"summary_zh": "在沙盒中自主寫程式、跑指令、瀏覽網頁的開源軟體工程代理（前身 OpenDevin）。",
+"summary_en": "Autonomous software-engineering agent that codes, runs commands and browses the web inside a sandbox.",
+"how_to_use": [
+"docker pull docker.openhands.dev/openhands/runtime:latest-nikolaik",
+"docker run -it --rm -p 3000:3000 -v /var/run/docker.sock:/var/run/docker.sock -v ~/.openhands:/.openhands docker.openhands.dev/openhands/openhands:latest",
+"開 http://localhost:3000，設定 LLM provider 與 API key",
+"輸入任務，代理在沙盒中執行"
+],
+"demo_kind": "docker"
+},
+{
+"id": "planning-with-files",
+"name": "Planning-with-Files Skill",
+"category": "coding-agent",
+"repo": "https://github.com/OthmanAdi/planning-with-files",
+"summary_zh": "讓 Agent 把計畫寫進檔案（task_plan.md 等）持久化，跨對話不失憶。",
+"summary_en": "A skill that makes agents persist plans in files so long tasks survive across sessions.",
+"how_to_use": [
+"git clone https://github.com/OthmanAdi/planning-with-files",
+"複製到 ~/.claude/skills/planning-with-files",
+"在 Claude Code 說：use planning-with-files",
+"檢視 task_plan.md／findings.md 進度"
+],
+"demo_kind": "skills"
+},
+{
+"id": "prime-agent",
+"name": "prime-agent 自進化編程 Agent",
+"category": "coding-agent",
+"repo": "https://github.com/PrimeIntellect-ai/prime-agent",
+"summary_zh": "Prime Intellect 的開源自進化 RLM 編程／研究 Agent。",
+"summary_en": "Prime Intellect's open-source self-evolving RLM agent for coding and research.",
+"how_to_use": [
+"pip install prime-agent",
+"prime-agent init",
+"prime-agent run --task '...'",
+"觀察 evolve/ 目錄的策略演化"
+],
+"demo_kind": "cli"
+},
+{
+"id": "hindsight",
+"name": "Hindsight Agent 長期記憶",
+"category": "agent-framework",
+"repo": "https://github.com/vectorize-io/hindsight",
+"summary_zh": "一週漲 7,000+ star 的 Agent 長期記憶系統：事件、實體、反思三層記憶。",
+"summary_en": "An agent long-term memory system (7k+ stars in a week): episodic, entity and reflective memory layers.",
+"how_to_use": [
+"pip install hindsight-memory",
+"from hindsight import Memory; m=Memory(store='sqlite')",
+"m.observe(conversation); m.recall('user goal')",
+"搭配任何 Agent 框架"
+],
+"demo_kind": "cli"
+},
+{
+"id": "orca",
+"name": "Orca 並行 Agent 工作台",
+"category": "agent-framework",
+"repo": "https://github.com/stablyai/orca",
+"summary_zh": "同時跑多個編程 Agent（Claude Code、Codex、Gemini CLI）的並行工作台，各自 git worktree。",
+"summary_en": "A workbench that runs several coding agents (Claude Code, Codex, Gemini CLI) in parallel, each in its own git worktree.",
+"how_to_use": [
+"npm install -g @stablyai/orca",
+"orca  # 在專案根目錄",
+"新增任務並選擇 Agent",
+"比較各分支結果後合併"
+],
+"demo_kind": "cli"
+},
+{
+"id": "paperclip",
+"name": "Paperclip — 給 Agent 開家公司",
+"category": "agent-framework",
+"repo": "https://github.com/paperclipai/paperclip",
+"summary_zh": "管理一整個 AI Agent 團隊的工作空間：職位、任務、預算、審核，像經營公司一樣指揮 Agent。",
+"summary_en": "A workspace for running a whole team of AI agents: roles, tasks, budgets and approvals, like running a company.",
+"how_to_use": [
+"npx paperclip@latest init my-company",
+"設定 LLM provider（OpenAI／Anthropic／Ollama）",
+"npx paperclip dev → http://localhost:3100",
+"建立 Agent 職位並指派任務"
+],
+"demo_kind": "docker"
+},
+{
+"id": "apache-maka",
+"name": "Apache Maka 本地 Agent 工作台",
+"category": "agent-framework",
+"repo": "https://github.com/apache/maka",
+"summary_zh": "Apache 基金會的本地優先 AI Agent 工作台。",
+"summary_en": "Apache's local-first AI agent workbench.",
+"how_to_use": [
+"git clone https://github.com/apache/maka",
+"./mvnw package 或 docker compose up",
+"http://localhost:8080",
+"建立工作流並接本機模型"
+],
+"demo_kind": "docker"
+},
+{
+"id": "autogen",
+"name": "AutoGen",
+"category": "agent-framework",
+"repo": "https://github.com/microsoft/autogen",
+"summary_zh": "微軟的多代理對話框架，附 AutoGen Studio 無程式碼網頁介面。",
+"summary_en": "Microsoft's multi-agent conversation framework with the no-code AutoGen Studio web UI.",
+"how_to_use": [
+"pip install -U \"autogen-agentchat\" \"autogen-ext[openai]\"",
+"pip install -U autogenstudio",
+"autogenstudio ui --port 8081",
+"瀏覽器開 http://localhost:8081 拖拉建構團隊"
+],
+"demo_kind": "cli"
+},
+{
+"id": "buzz",
+"name": "Buzz (Block) 人與 Agent 協作台",
+"category": "agent-framework",
+"repo": "https://github.com/block/buzz",
+"summary_zh": "Block 開源的人機協作工作台：人與多個 Agent 在同一看板分工。",
+"summary_en": "Block's open-source workspace where people and multiple agents share one board.",
+"how_to_use": [
+"git clone https://github.com/block/buzz",
+"npm install && npm run dev",
+"設定 goose／Claude 等 Agent 後端",
+"在看板指派任務"
+],
+"demo_kind": "docker"
+},
+{
+"id": "crewai",
+"name": "CrewAI",
+"category": "agent-framework",
+"repo": "https://github.com/crewAIInc/crewAI",
+"summary_zh": "以角色分工的多代理協作框架（Crews + Flows），Python 實作、獨立於 LangChain。",
+"summary_en": "Role-based multi-agent orchestration framework (Crews + Flows) in Python, independent of LangChain.",
+"how_to_use": [
+"pip install crewai",
+"crewai create crew my_crew",
+"編輯 agents.yaml / tasks.yaml",
+"crewai run"
+],
+"demo_kind": "cli"
+},
+{
+"id": "dify",
+"name": "Dify LLM 應用平台",
+"category": "agent-framework",
+"repo": "https://github.com/langgenius/dify",
+"summary_zh": "視覺化搭 Agent／RAG／工作流的開源 LLMOps 平台，可一鍵發布成 API 與網頁。",
+"summary_en": "A visual open-source LLMOps platform for agents, RAG and workflows that publishes as APIs and web apps.",
+"how_to_use": [
+"git clone https://github.com/langgenius/dify && cd dify/docker",
+"cp .env.example .env && docker compose up -d",
+"http://localhost/install 建立管理員",
+"建立應用 → 發布 → 取得 API"
+],
+"demo_kind": "docker"
+},
+{
+"id": "everos",
+"name": "EverOS — Agent 記憶作業系統",
+"category": "agent-framework",
+"repo": "https://github.com/EverMind-AI/EverOS",
+"summary_zh": "為 AI Agent 管理長期記憶的系統：儲存、檢索、遺忘與衝突處理。",
+"summary_en": "A memory operating system for AI agents: store, retrieve, forget and resolve conflicts.",
+"how_to_use": [
+"pip install everos",
+"from everos import Memory; m=Memory(); m.add('user likes tea'); m.search('drink')",
+"可接 Ollama 本地嵌入模型",
+"搭配 LangGraph／CrewAI 使用"
+],
+"demo_kind": "cli"
+},
+{
+"id": "flowise",
+"name": "Flowise",
+"category": "agent-framework",
+"repo": "https://github.com/FlowiseAI/Flowise",
+"summary_zh": "拖拉式 LLM/Agent 流程建構器，每個 Chatflow 都可用 API 或嵌入式聊天小工具放進網頁。",
+"summary_en": "Drag-and-drop LLM/agent flow builder; every chatflow exposes an API and an embeddable chat widget.",
+"how_to_use": [
+"npm install -g flowise && npx flowise start  (或 docker)",
+"開 http://localhost:3000",
+"建立 Chatflow 並儲存",
+"點 API Endpoint → Embed 取得 <script> 嵌入碼或 /api/v1/prediction/<id>"
+],
+"demo_kind": "docker"
+},
+{
+"id": "google-ax",
+"name": "Google AX Agent 編排器",
+"category": "agent-framework",
+"repo": "https://github.com/google/ax",
+"summary_zh": "Google 開源的 Agent 工作負載編排器（Agent 的 Kubernetes）。",
+"summary_en": "Google's open-source orchestrator for agent workloads (Kubernetes for agents).",
+"how_to_use": [
+"go install github.com/google/ax/cmd/ax@latest",
+"ax init && ax apply -f agents.yaml",
+"ax status",
+"ax logs agent/researcher"
+],
+"demo_kind": "cli"
+},
+{
+"id": "langgraph",
+"name": "LangGraph",
+"category": "agent-framework",
+"repo": "https://github.com/langchain-ai/langgraph",
+"summary_zh": "以圖結構建構有狀態、可控、可持久化的多步驟代理工作流（Python/JS）。",
+"summary_en": "Graph-based framework for stateful, controllable, durable multi-step agent workflows (Python/JS).",
+"how_to_use": [
+"pip install -U langgraph langchain",
+"定義 StateGraph、節點與邊，compile() 後 invoke()",
+"pip install langgraph-cli 後 langgraph dev 可啟動本機 API server（port 2024）與 Studio",
+"JS 版：npm i @langchain/langgraph"
+],
+"demo_kind": "cli"
+},
+{
+"id": "laya",
+"name": "Laya 結構化決策模型",
+"category": "agent-framework",
+"repo": "https://github.com/NandhaKishorM/laya",
+"summary_zh": "為結構化決策打造的開源模型與框架。",
+"summary_en": "An open-source model and framework built for structured decision-making.",
+"how_to_use": [
+"pip install laya",
+"from laya import Decide",
+"Decide(options, criteria).run()",
+"可接本機 Ollama"
+],
+"demo_kind": "cli"
+},
+{
+"id": "letta",
+"name": "Letta",
+"category": "agent-framework",
+"repo": "https://github.com/letta-ai/letta",
+"summary_zh": "前身 MemGPT：具自我編輯記憶的有狀態代理伺服器，附 Agent Development Environment。",
+"summary_en": "Formerly MemGPT: stateful agents with self-editing memory, served via REST with an Agent Development Environment.",
+"how_to_use": [
+"docker run -v ~/.letta/.persist/pgdata:/var/lib/postgresql/data -p 8283:8283 -e OPENAI_API_KEY=... letta/letta:latest",
+"開 https://app.letta.com 連到 http://localhost:8283 的 ADE",
+"pip install letta-client 建立 agent",
+"REST: POST /v1/agents/{id}/messages"
+],
+"demo_kind": "docker"
+},
+{
+"id": "macro",
+"name": "macro 團隊工作台（團隊記憶）",
+"category": "agent-framework",
+"repo": "https://github.com/macro-inc/macro",
+"summary_zh": "開源團隊工作台，內建團隊層級記憶系統供 Agent 與人共用。",
+"summary_en": "An open-source team workspace with a team-level memory system shared by agents and people.",
+"how_to_use": [
+"docker compose up -d",
+"http://localhost:3000 建立工作區",
+"連接 Slack／GitHub",
+"Agent 自動讀寫團隊記憶"
+],
+"demo_kind": "docker"
+},
+{
+"id": "mem0",
+"name": "Mem0",
+"category": "agent-framework",
+"repo": "https://github.com/mem0ai/mem0",
+"summary_zh": "AI 應用的通用記憶層，一行 add()/search() 為代理加入長期記憶；另有 OpenMemory MCP 本機服務。",
+"summary_en": "Universal memory layer for AI apps: add()/search() long-term memory, plus the self-hosted OpenMemory MCP server.",
+"how_to_use": [
+"pip install mem0ai",
+"from mem0 import Memory; m = Memory(); m.add('...', user_id='alice'); m.search('...', user_id='alice')",
+"OpenMemory: curl -sL https://raw.githubusercontent.com/mem0ai/mem0/main/openmemory/run.sh | bash",
+"OpenMemory UI http://localhost:3000，API http://localhost:8765"
+],
+"demo_kind": "cli"
+},
+{
+"id": "munder-difflin",
+"name": "munder-difflin Agent 辦公室",
+"category": "agent-framework",
+"repo": "https://github.com/chaitanyagiri/munder-difflin",
+"summary_zh": "一間由 AI Agent 組成的虛擬辦公室模擬：各部門 Agent 協作完成業務。",
+"summary_en": "A virtual office of AI agents where departmental agents collaborate on business tasks.",
+"how_to_use": [
+"git clone https://github.com/chaitanyagiri/munder-difflin",
+"pip install -r requirements.txt",
+"python office.py",
+"觀察各 Agent 日誌"
+],
+"demo_kind": "cli"
+},
+{
+"id": "switchyard",
+"name": "NVIDIA Switchyard 模型路由",
+"category": "agent-framework",
+"repo": "https://github.com/NVIDIA-NeMo/Switchyard",
+"summary_zh": "依任務難度把請求智慧路由到不同大小模型，省成本又保品質。",
+"summary_en": "Routes each request to the right-sized model by difficulty to save cost without losing quality.",
+"how_to_use": [
+"pip install switchyard",
+"撰寫 routes.yaml 指定小／大模型端點",
+"switchyard serve --port 8010",
+"應用改打 http://localhost:8010/v1（OpenAI 相容）"
+],
+"demo_kind": "openai-compat"
+},
+{
+"id": "tencentdb-agent-memory",
+"name": "TencentDB-Agent-Memory",
+"category": "agent-framework",
+"repo": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+"summary_zh": "騰訊雲開源的團隊級 Agent 記憶系統：多 Agent 共享、權限與版本。",
+"summary_en": "Tencent Cloud's team-level agent memory system: shared across agents with permissions and versions.",
+"how_to_use": [
+"docker compose up -d",
+"pip install tencentdb-agent-memory",
+"client.remember(agent='a1', text='...')",
+"client.recall('...')"
+],
+"demo_kind": "cli"
+},
+{
+"id": "affine",
+"name": "AFFiNE",
+"category": "knowledge",
+"repo": "https://github.com/toeverything/AFFiNE",
+"summary_zh": "Notion + Miro 的開源替代品：文件、白板、資料庫一體，本機優先且可自架。",
+"summary_en": "Open-source Notion + Miro alternative combining docs, whiteboard and databases; local-first and self-hostable.",
+"how_to_use": [
+"線上：https://app.affine.pro",
+"桌面：官網下載",
+"自架：docker compose 參考 repo /.docker/selfhost",
+"開 http://localhost:3010"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "anything-llm",
+"name": "AnythingLLM",
+"category": "knowledge",
+"repo": "https://github.com/Mintplex-Labs/anything-llm",
+"summary_zh": "桌面與 Docker 皆可的全功能 AI 文件助理：拖入文件即可 RAG 對話，支援 Ollama 與多向量庫。",
+"summary_en": "All-in-one AI document assistant (desktop or Docker): drop in documents and chat with RAG, supports Ollama and many vector DBs.",
+"how_to_use": [
+"桌面：從官網下載安裝",
+"Docker: docker run -d -p 3001:3001 --cap-add SYS_ADMIN -v ~/anythingllm:/app/server/storage -e STORAGE_DIR=/app/server/storage mintplexlabs/anythingllm",
+"開 http://localhost:3001 建 Workspace 上傳文件",
+"設定 > API Keys 產生金鑰，用 /api/v1/workspace/{slug}/chat"
+],
+"demo_kind": "docker"
+},
+{
+"id": "khoj",
+"name": "Khoj",
+"category": "knowledge",
+"repo": "https://github.com/khoj-ai/khoj",
+"summary_zh": "可自架的個人 AI 第二大腦：索引筆記/文件、網頁搜尋、自訂 agents，Obsidian/Emacs 外掛。",
+"summary_en": "Self-hostable personal AI second brain that indexes notes/docs, searches the web and runs custom agents, with Obsidian/Emacs plugins.",
+"how_to_use": [
+"mkdir khoj && cd khoj && wget https://raw.githubusercontent.com/khoj-ai/khoj/master/docker-compose.yml",
+"docker compose up",
+"開 http://localhost:42110",
+"設定 > 模型 選 Ollama/OpenAI；上傳文件後對話"
+],
+"demo_kind": "docker"
+},
+{
+"id": "logseq",
+"name": "Logseq",
+"category": "knowledge",
+"repo": "https://github.com/logseq/logseq",
+"summary_zh": "隱私優先的大綱式知識管理工具（本機 Markdown/Org 檔），有網頁版 demo。",
+"summary_en": "Privacy-first outliner for knowledge management on local Markdown/Org files, with a web demo.",
+"how_to_use": [
+"桌面 App 從官網下載",
+"或直接開網頁版 https://demo.logseq.com",
+"選擇本機資料夾作為 Graph",
+"用 [[雙向連結]] 與每日日誌記錄"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "ragflow",
+"name": "RAGFlow",
+"category": "knowledge",
+"repo": "https://github.com/infiniflow/ragflow",
+"summary_zh": "基於深度文件理解的 RAG 引擎，含知識庫、Agent 工作流與可嵌入網頁的聊天小工具。",
+"summary_en": "RAG engine based on deep document understanding with knowledge bases, agent workflows and embeddable chat widgets.",
+"how_to_use": [
+"git clone https://github.com/infiniflow/ragflow.git && cd ragflow/docker",
+"docker compose -f docker-compose.yml up -d",
+"開 http://localhost （預設 80）",
+"建立知識庫、Chat Assistant，取得 API key 與 /api/v1/chats/{id}/completions"
+],
+"demo_kind": "docker"
+},
+{
+"id": "semantica",
+"name": "semantica 可審計語義圖譜",
+"category": "knowledge",
+"repo": "https://github.com/semantica-agi/semantica",
+"summary_zh": "為可審計 AI 系統打造的語義知識圖譜基礎設施。",
+"summary_en": "Semantic knowledge-graph infrastructure for auditable AI systems.",
+"how_to_use": [
+"pip install semantica",
+"semantica ingest ./docs",
+"semantica query '...'",
+"匯出圖譜為 JSON／Mermaid"
+],
+"demo_kind": "mermaid"
+},
+{
+"id": "tolaria",
+"name": "Tolaria Markdown 知識庫",
+"category": "knowledge",
+"repo": "https://github.com/refactoringhq/tolaria",
+"summary_zh": "Markdown 知識庫桌面應用：雙鏈、圖譜、AI 問答，本地優先。",
+"summary_en": "A local-first Markdown knowledge-base desktop app with backlinks, graph view and AI Q&A.",
+"how_to_use": [
+"從 Releases 下載安裝",
+"開啟資料夾作為 vault",
+"用 [[雙鏈]] 連結筆記",
+"本頁一鍵版：瀏覽器 Markdown 編輯＋即時預覽（marked）"
+],
+"demo_kind": "markdown"
+},
+{
+"id": "weknora",
+"name": "WeKnora（騰訊 RAG 知識庫）",
+"category": "knowledge",
+"repo": "https://github.com/Tencent/WeKnora",
+"summary_zh": "騰訊開源的文件理解與 RAG 知識庫框架，微信對話開放平台同源。",
+"summary_en": "Tencent's open-source document-understanding and RAG knowledge-base framework.",
+"how_to_use": [
+"git clone https://github.com/Tencent/WeKnora",
+"cp .env.example .env && docker compose up -d",
+"http://localhost:8080 上傳文件",
+"用 API 問答"
+],
+"demo_kind": "docker"
+},
+{
+"id": "hyperframes",
+"name": "HyperFrames — 寫 HTML 輸出影片",
+"category": "image-video",
+"repo": "https://github.com/heygen-com/hyperframes",
+"summary_zh": "HeyGen 開源：用 HTML/CSS 動畫逐幀渲染成影片，讓 Agent 直接「寫網頁變影片」。",
+"summary_en": "From HeyGen: render HTML/CSS animations frame by frame into video so agents can write a page and get a video.",
+"how_to_use": [
+"npm install -g hyperframes",
+"hyperframes render scene.html --out out.mp4",
+"用 AI 師傅生成 scene.html（含 CSS 動畫）",
+"本頁一鍵版：瀏覽器 MediaRecorder 直接把 HTML 動畫錄成 WebM"
+],
+"demo_kind": "html2video"
+},
+{
+"id": "openmontage",
+"name": "OpenMontage Agent 影片生產",
+"category": "image-video",
+"repo": "https://github.com/calesthio/OpenMontage",
+"summary_zh": "開源的 Agent 式影片生產系統：腳本、素材、剪輯、配音自動串起來。",
+"summary_en": "An open-source agentic video production system: script, assets, editing and voice-over chained automatically.",
+"how_to_use": [
+"git clone https://github.com/calesthio/OpenMontage",
+"pip install -r requirements.txt（需 ffmpeg）",
+"設定 LLM／TTS key 後 python main.py --topic '...'",
+"輸出 mp4 於 output/"
+],
+"demo_kind": "ffmpeg"
+},
+{
+"id": "awesome-gpt-image-2",
+"name": "awesome-gpt-image-2 提示詞集",
+"category": "image-video",
+"repo": "https://github.com/freestylefly/awesome-gpt-image-2",
+"summary_zh": "GPT-Image-2 提示詞範例、模板與 Agent Skill 大全。",
+"summary_en": "Prompt examples, templates and an agent skill for GPT-Image-2.",
+"how_to_use": [
+"瀏覽 README 的分類提示詞",
+"複製模板替換你的主題",
+"本頁一鍵版：即時載入清單"
+],
+"demo_kind": "github-book"
+},
+{
+"id": "comfyui",
+"name": "ComfyUI 節點式圖像／影片生成",
+"category": "image-video",
+"repo": "https://github.com/comfyanonymous/ComfyUI",
+"summary_zh": "最流行的節點式 Stable Diffusion／Flux／影片模型工作流介面，有完整 HTTP API。",
+"summary_en": "The most popular node-based workflow UI for Stable Diffusion/Flux/video models, with a full HTTP API.",
+"how_to_use": [
+"git clone https://github.com/comfyanonymous/ComfyUI && pip install -r requirements.txt",
+"把模型放 models/checkpoints/",
+"python main.py --listen --enable-cors-header  → http://localhost:8188",
+"本頁一鍵版：直接把工作流 JSON 送到 /prompt 並顯示結果"
+],
+"demo_kind": "comfyui"
+},
+{
+"id": "fooocus",
+"name": "Fooocus",
+"category": "image-video",
+"repo": "https://github.com/lllyasviel/Fooocus",
+"summary_zh": "Midjourney 式極簡 SDXL 生圖介面，離線、免調參、一鍵安裝。",
+"summary_en": "Midjourney-style minimal SDXL image generator: offline, no tuning, one-click install.",
+"how_to_use": [
+"Windows 下載 Fooocus_win64 壓縮包解壓執行 run.bat",
+"Linux: git clone 後 conda env create -f environment.yaml && python entry_with_update.py",
+"瀏覽器自動開 http://localhost:7865",
+"輸入 prompt 生成"
+],
+"demo_kind": "docker"
+},
+{
+"id": "img2threejs",
+"name": "img2threejs",
+"category": "image-video",
+"repo": "https://github.com/img2threejs/img2threejs",
+"summary_zh": "從一張參考圖生成 Three.js 3D 場景程式碼。",
+"summary_en": "Generates a Three.js 3D scene from a single reference image.",
+"how_to_use": [
+"git clone https://github.com/img2threejs/img2threejs && npm install",
+"設定視覺模型 API key",
+"npm run dev → 上傳圖片 → 取得 three.js 程式碼",
+"本頁一鍵版：three.js 即時沙盒，可貼上生成的程式碼預覽"
+],
+"demo_kind": "threejs"
+},
+{
+"id": "invokeai",
+"name": "InvokeAI",
+"category": "image-video",
+"repo": "https://github.com/invoke-ai/InvokeAI",
+"summary_zh": "專業向的 Stable Diffusion/FLUX 創作引擎，含統一畫布、ControlNet 與 REST API。",
+"summary_en": "Professional creative engine for Stable Diffusion/FLUX with a unified canvas, ControlNet and a REST API.",
+"how_to_use": [
+"下載 Invoke Community Edition 安裝器",
+"或 pip install invokeai 後 invokeai-web",
+"開 http://localhost:9090",
+"API 文件在 /docs"
+],
+"demo_kind": "docker"
+},
+{
+"id": "minimax-h3",
+"name": "MiniMax-H3 全模態音視頻模型",
+"category": "image-video",
+"repo": "https://github.com/MiniMax-AI/MiniMax-H3",
+"summary_zh": "MiniMax 開源的全模態音視頻生成模型（文字→有聲影片）。",
+"summary_en": "MiniMax's open-source omni-modal audio-video generation model (text → video with sound).",
+"how_to_use": [
+"git clone https://github.com/MiniMax-AI/MiniMax-H3",
+"從 Hugging Face 下載權重（需大顯存 GPU）",
+"python generate.py --prompt '...'",
+"本頁提供官方 Space 入口"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "nvidia-cosmos",
+"name": "NVIDIA Cosmos 物理 AI 世界模型",
+"category": "image-video",
+"repo": "https://github.com/NVIDIA/cosmos",
+"summary_zh": "NVIDIA 的物理 AI 世界模型平台：生成符合物理的影片以訓練機器人與自駕。",
+"summary_en": "NVIDIA's physical-AI world-model platform generating physics-consistent video to train robots and autonomous vehicles.",
+"how_to_use": [
+"git clone https://github.com/NVIDIA/cosmos",
+"需 NVIDIA GPU；pip install -e .",
+"從 Hugging Face 下載 Cosmos 權重",
+"python examples/text2world.py --prompt '...'"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "opencut",
+"name": "OpenCut 開源影片剪輯",
+"category": "image-video",
+"repo": "https://github.com/OpenCut-app/OpenCut",
+"summary_zh": "CapCut 的免費開源替代：瀏覽器內時間軸剪輯、多軌、字幕，不用上傳伺服器。",
+"summary_en": "A free open-source CapCut alternative: in-browser timeline editing, multi-track and captions, nothing uploaded.",
+"how_to_use": [
+"直接用 https://opencut.app",
+"自架：git clone … && bun install && bun dev",
+"瀏覽器開 http://localhost:3000",
+"本頁可直接載入線上版"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "remotion",
+"name": "Remotion",
+"category": "image-video",
+"repo": "https://github.com/remotion-dev/remotion",
+"summary_zh": "用 React 程式化製作影片；Player 元件可直接嵌入網頁播放預覽。",
+"summary_en": "Make videos programmatically with React; the Player component embeds live previews in any web page.",
+"how_to_use": [
+"npx create-video@latest",
+"npm run dev 開啟 Remotion Studio",
+"編輯 src/Composition.tsx",
+"npx remotion render 輸出 mp4"
+],
+"demo_kind": "html2video"
+},
+{
+"id": "stable-diffusion-webui",
+"name": "Stable Diffusion WebUI (AUTOMATIC1111)",
+"category": "image-video",
+"repo": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+"summary_zh": "最廣為使用的 Stable Diffusion Gradio 介面，--api 開啟 REST API。",
+"summary_en": "The most widely used Gradio web UI for Stable Diffusion; --api exposes a REST API.",
+"how_to_use": [
+"git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+"放入模型到 models/Stable-diffusion/",
+"./webui.sh --api --cors-allow-origins=*",
+"開 http://localhost:7860 或 POST /sdapi/v1/txt2img"
+],
+"demo_kind": "sdwebui"
+},
+{
+"id": "video-use",
+"name": "video-use (browser-use)",
+"category": "image-video",
+"repo": "https://github.com/browser-use/video-use",
+"summary_zh": "browser-use 團隊的開源影片剪輯 Skill：讓 Agent 用自然語言剪輯影片。",
+"summary_en": "An open-source video-editing skill from the browser-use team: agents cut and edit video from natural language.",
+"how_to_use": [
+"pip install video-use",
+"from video_use import Agent; Agent(task='把前 10 秒剪掉並加字幕').run('in.mp4')",
+"需要 ffmpeg 在 PATH",
+"本頁一鍵版：ffmpeg.wasm 直接在瀏覽器剪輯／轉檔"
+],
+"demo_kind": "ffmpeg"
+},
+{
+"id": "cosyvoice",
+"name": "CosyVoice",
+"category": "voice",
+"repo": "https://github.com/QwenAudio/CosyVoice",
+"summary_zh": "阿里通義多語言語音生成大模型（CosyVoice 2/3），支援零樣本克隆與跨語言合成。",
+"summary_en": "Alibaba's multilingual speech generation model family (CosyVoice 2/3) with zero-shot cloning and cross-lingual synthesis.",
+"how_to_use": [
+"git clone --recursive https://github.com/QwenAudio/CosyVoice.git",
+"conda create -n cosyvoice python=3.10 && pip install -r requirements.txt",
+"下載模型到 pretrained_models/",
+"python3 webui.py --port 50000 --model_dir pretrained_models/CosyVoice2-0.5B"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "f5-tts",
+"name": "F5-TTS",
+"category": "voice",
+"repo": "https://github.com/SWivid/F5-TTS",
+"summary_zh": "零樣本聲音克隆 TTS（Flow Matching），附 Gradio 介面與 CLI。",
+"summary_en": "Zero-shot voice cloning TTS based on flow matching, with a Gradio app and CLI.",
+"how_to_use": [
+"pip install f5-tts",
+"f5-tts_infer-gradio  (開 http://localhost:7860)",
+"或 f5-tts_infer-cli --ref_audio ref.wav --ref_text '...' --gen_text '...'"
+],
+"demo_kind": "iframe"
+},
+{
+"id": "gpt-sovits",
+"name": "GPT-SoVITS",
+"category": "voice",
+"repo": "https://github.com/RVC-Boss/GPT-SoVITS",
+"summary_zh": "1 分鐘語音即可微調的少樣本聲音克隆 TTS，附完整 WebUI 與 api.py。",
+"summary_en": "Few-shot voice cloning TTS trainable from one minute of audio, with a full WebUI and api.py.",
+"how_to_use": [
+"下載整合包（Windows）或 git clone 後 bash install.sh",
+"python webui.py 開 http://localhost:9874",
+"python api_v2.py -a 127.0.0.1 -p 9880",
+"GET /tts?text=...&text_lang=zh&ref_audio_path=...&prompt_lang=zh"
+],
+"demo_kind": "docker"
+},
+{
+"id": "kokoro",
+"name": "Kokoro TTS",
+"category": "voice",
+"repo": "https://github.com/hexgrad/kokoro",
+"summary_zh": "僅 82M 參數卻品質極高的開源 TTS，支援中英日法等語言，可在 CPU 與瀏覽器執行。",
+"summary_en": "82M-parameter open TTS with high quality across English, Chinese, Japanese and more; runs on CPU and in the browser.",
+"how_to_use": [
+"pip install kokoro soundfile",
+"from kokoro import KPipeline; p = KPipeline(lang_code='z'); for _,_,audio in p('你好'): ...",
+"伺服器：docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu",
+"OpenAI 相容 /v1/audio/speech"
+],
+"demo_kind": "kokoro"
+},
+{
+"id": "moss-transcribe-diarize",
+"name": "MOSS-Transcribe-Diarize 多說話人 ASR",
+"category": "voice",
+"repo": "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize",
+"summary_zh": "復旦 MOSS 團隊的長音訊多說話人轉寫與分離模型。",
+"summary_en": "Fudan MOSS's long-audio transcription with speaker diarization.",
+"how_to_use": [
+"pip install moss-transcribe",
+"moss-transcribe meeting.wav --diarize",
+"輸出帶說話人標記的字幕",
+"本頁一鍵版：瀏覽器 Whisper（transformers.js）即時轉寫"
+],
+"demo_kind": "transformers"
+},
+{
+"id": "piper",
+"name": "Piper TTS",
+"category": "voice",
+"repo": "https://github.com/OHF-Voice/piper1-gpl",
+"summary_zh": "快速、本機的神經網路 TTS（Raspberry Pi 可跑），多語言含中文，附 HTTP server。",
+"summary_en": "Fast local neural TTS (runs on a Raspberry Pi) with many languages including Chinese; ships an HTTP server.",
+"how_to_use": [
+"pip install piper-tts",
+"python -m piper.download_voices zh_CN-huayan-medium",
+"echo '你好' | piper -m zh_CN-huayan-medium -f out.wav",
+"python -m piper.http_server -m zh_CN-huayan-medium  (預設 port 5000)"
+],
+"demo_kind": "kokoro"
+},
+{
+"id": "voicestudio",
+"name": "VoiceStudio 本地語音工作台",
+"category": "voice",
+"repo": "https://github.com/debpalash/VoiceStudio",
+"summary_zh": "本地 AI 語音工作台：TTS、聲音克隆、ASR 一站式，資料不出本機。",
+"summary_en": "A local AI voice workstation: TTS, voice cloning and ASR in one app, nothing leaves your machine.",
+"how_to_use": [
+"git clone https://github.com/debpalash/VoiceStudio",
+"pip install -r requirements.txt",
+"python app.py → http://localhost:7860",
+"本頁一鍵版：瀏覽器內 Kokoro TTS（真實開源權重，無需伺服器）"
+],
+"demo_kind": "kokoro"
+},
+{
+"id": "whisper",
+"name": "Whisper",
+"category": "voice",
+"repo": "https://github.com/openai/whisper",
+"summary_zh": "OpenAI 開源的多語言語音辨識模型，pip 安裝即可轉錄與翻譯。",
+"summary_en": "OpenAI's open-source multilingual speech recognition model; pip install to transcribe and translate.",
+"how_to_use": [
+"pip install -U openai-whisper",
+"brew install ffmpeg",
+"whisper audio.mp3 --model turbo --language zh",
+"Python: whisper.load_model('turbo').transcribe('audio.mp3')"
+],
+"demo_kind": "transformers"
+},
+{
+"id": "whisper-cpp",
+"name": "whisper.cpp",
+"category": "voice",
+"repo": "https://github.com/ggml-org/whisper.cpp",
+"summary_zh": "Whisper 的 C/C++ 移植，CPU 即可即時轉錄，附 whisper-server HTTP 服務與 WASM 範例。",
+"summary_en": "C/C++ port of Whisper for fast CPU transcription, with an HTTP whisper-server and WebAssembly examples.",
+"how_to_use": [
+"git clone https://github.com/ggml-org/whisper.cpp && cd whisper.cpp",
+"sh ./models/download-ggml-model.sh base",
+"cmake -B build && cmake --build build -j",
+"./build/bin/whisper-server -m models/ggml-base.bin --port 8080 --convert"
+],
+"demo_kind": "whispercpp"
+},
+{
+"id": "docling",
+"name": "Docling",
+"category": "ocr-docs",
+"repo": "https://github.com/docling-project/docling",
+"summary_zh": "IBM 開源文件解析：PDF/DOCX/PPTX/圖片 → 結構化 DoclingDocument/Markdown，RAG 友善。",
+"summary_en": "IBM's document parser converting PDF/DOCX/PPTX/images into structured DoclingDocument/Markdown for RAG.",
+"how_to_use": [
+"pip install docling",
+"docling https://arxiv.org/pdf/2408.09869  (輸出 md)",
+"服務：pip install docling-serve && docling-serve run",
+"POST http://localhost:5001/v1/convert/source"
+],
+"demo_kind": "pdfjs"
+},
+{
+"id": "marker",
+"name": "Marker",
+"category": "ocr-docs",
+"repo": "https://github.com/datalab-to/marker",
+"summary_zh": "PDF/EPUB/DOCX 快速轉 Markdown/JSON，支援表格、公式、可選 LLM 增強。",
+"summary_en": "Fast PDF/EPUB/DOCX to Markdown/JSON with tables, equations and optional LLM enhancement.",
+"how_to_use": [
+"pip install marker-pdf",
+"marker_single doc.pdf --output_dir out",
+"marker_server --port 8001",
+"POST /marker 送檔案路徑"
+],
+"demo_kind": "pdfjs"
+},
+{
+"id": "mineru",
+"name": "MinerU",
+"category": "ocr-docs",
+"repo": "https://github.com/opendatalab/MinerU",
+"summary_zh": "上海 AI Lab 開源的 PDF/Office 轉 Markdown/JSON 工具，公式表格表現佳，中文支援強。",
+"summary_en": "Shanghai AI Lab's PDF/Office-to-Markdown/JSON converter with strong formula, table and CJK handling.",
+"how_to_use": [
+"pip install -U \"mineru[core]\"",
+"mineru -p doc.pdf -o out/",
+"mineru-gradio --server-name 0.0.0.0 --server-port 7860  (網頁 UI)",
+"mineru-api --host 0.0.0.0 --port 8000  (REST)"
+],
+"demo_kind": "pdfjs"
+},
+{
+"id": "paddleocr",
+"name": "PaddleOCR",
+"category": "ocr-docs",
+"repo": "https://github.com/PaddlePaddle/PaddleOCR",
+"summary_zh": "百度開源的多語言 OCR 與文件解析工具（PP-OCRv5、PP-StructureV3），支援 100+ 語言。",
+"summary_en": "Baidu's open-source OCR and document parsing toolkit (PP-OCRv5, PP-StructureV3) supporting 100+ languages.",
+"how_to_use": [
+"pip install paddlepaddle paddleocr",
+"paddleocr ocr -i img.png --use_doc_orientation_classify False",
+"python: PaddleOCR().predict('img.png')",
+"服務化：paddlex --serve --pipeline OCR --port 8080"
+],
+"demo_kind": "tesseract"
+},
+{
+"id": "pdf-inspector",
+"name": "pdf-inspector (Firecrawl)",
+"category": "ocr-docs",
+"repo": "https://github.com/firecrawl/pdf-inspector",
+"summary_zh": "Firecrawl 開源的快速 PDF 分類與抽取工具：判斷是否掃描檔、抽文字／表格。",
+"summary_en": "Firecrawl's fast PDF classification and extraction: detects scans, extracts text and tables.",
+"how_to_use": [
+"npm install pdf-inspector",
+"const r = await inspect('file.pdf')",
+"r.kind / r.text / r.tables",
+"本頁一鍵版：PDF.js 在瀏覽器抽文字與檢視"
+],
+"demo_kind": "pdfjs"
+},
+{
+"id": "ppt-master",
+"name": "ppt-master AI 生成原生 PPT",
+"category": "ocr-docs",
+"repo": "https://github.com/hugohe3/ppt-master",
+"summary_zh": "用 AI 生成「原生可編輯」PowerPoint 的工具／Skill。",
+"summary_en": "Generates native, editable PowerPoint decks with AI.",
+"how_to_use": [
+"npx ppt-master '主題' --out deck.pptx",
+"或作為 Claude Code skill：/ppt-master",
+"本頁一鍵版：AI 師傅產生大綱 → PptxGenJS 在瀏覽器生成 .pptx 下載"
+],
+"demo_kind": "pptx"
+},
+{
+"id": "stirling-pdf",
+"name": "Stirling-PDF",
+"category": "ocr-docs",
+"repo": "https://github.com/Stirling-Tools/Stirling-PDF",
+"summary_zh": "自架的瀏覽器 PDF 瑞士刀：合併、拆分、OCR、壓縮、簽名等 50+ 操作，全有 REST API。",
+"summary_en": "Self-hosted browser PDF toolbox: merge, split, OCR, compress, sign and 50+ operations, all exposed via REST API.",
+"how_to_use": [
+"docker run -d -p 8080:8080 -v ./StirlingPDF/trainingData:/usr/share/tessdata --name stirling-pdf docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest",
+"開 http://localhost:8080",
+"API 文件 http://localhost:8080/swagger-ui/index.html",
+"POST /api/v1/general/merge-pdfs"
+],
+"demo_kind": "stirling"
+},
+{
+"id": "umi-ocr",
+"name": "Umi-OCR",
+"category": "ocr-docs",
+"repo": "https://github.com/hiroi-sora/Umi-OCR",
+"summary_zh": "免費離線的 Windows/Linux OCR 軟體：截圖、批次、PDF、二維碼，內建 HTTP API。",
+"summary_en": "Free offline OCR desktop app (Windows/Linux) with screenshot, batch, PDF and QR support and a built-in HTTP API.",
+"how_to_use": [
+"Releases 下載 Umi-OCR_Paddle 版解壓執行",
+"全域設定 > 服務 啟用 HTTP（預設 port 1224）",
+"POST http://127.0.0.1:1224/api/ocr"
+],
+"demo_kind": "tesseract"
+},
+{
+"id": "univer",
+"name": "Univer 開源 Office SDK",
+"category": "ocr-docs",
+"repo": "https://github.com/dream-num/univer",
+"summary_zh": "可擴充的開源 Office SDK：在網頁內嵌入試算表、文件、簡報，相容 Excel 公式。",
+"summary_en": "An extensible open-source office SDK embedding spreadsheets, docs and slides in the browser with Excel-compatible formulas.",
+"how_to_use": [
+"npm install @univerjs/presets",
+"import { createUniver } from '@univerjs/presets'",
+"createUniver({...}).createUnit(UniverInstanceType.UNIVER_SHEET)",
+"本頁一鍵版：CDN 直接載入真實 Univer 試算表"
+],
+"demo_kind": "univer"
+},
+{
+"id": "design-md",
+"name": "DESIGN.md (Google Labs)",
+"category": "design",
+"repo": "https://github.com/google-labs-code/design.md",
+"summary_zh": "Google Labs 提出的設計系統記憶格式：把品牌色、字體、元件規範寫進 DESIGN.md 給 AI 編程代理讀。",
+"summary_en": "Google Labs' design-system memory format: brand colours, type and component rules in DESIGN.md for AI coding agents.",
+"how_to_use": [
+"在專案根目錄建立 DESIGN.md",
+"依模板填色票、字體、間距、元件",
+"Claude Code／Codex 生成 UI 時會遵守",
+"本頁一鍵版：請 AI 師傅依本站配色生成 DESIGN.md"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "impeccable",
+"name": "impeccable 去 AI 味設計語言",
+"category": "design",
+"repo": "https://github.com/pbakaus/impeccable",
+"summary_zh": "Paul Bakaus 的設計語言 Skill：移除介面的「AI 感」，提升 AI 前端設計能力。",
+"summary_en": "Paul Bakaus' design-language skill that removes the generic AI look and raises AI front-end design quality.",
+"how_to_use": [
+"npx impeccable init",
+"Claude Code／Codex 自動載入 skill",
+"生成 UI 時說：make it impeccable",
+"本頁一鍵版：請 AI 師傅用 impeccable 原則改寫你的 CSS"
+],
+"demo_kind": "ai-task"
+},
+{
+"id": "archify",
+"name": "archify 可信架構圖 Skill",
+"category": "design",
+"repo": "https://github.com/tt-a1i/archify",
+"summary_zh": "讓 AI 讀真實程式碼後產生「可信」的架構圖（Mermaid／SVG），不是憑想像畫圖。",
+"summary_en": "A skill that makes the AI read real code before drawing trustworthy architecture diagrams (Mermaid/SVG).",
+"how_to_use": [
+"把 archify 的 SKILL.md 放到 ~/.claude/skills/archify/",
+"在 Claude Code 輸入：/archify 畫出本專案架構",
+"產出 Mermaid 原始碼 → 本頁可直接貼上即時渲染",
+"導出 SVG/PNG 放進文件"
+],
+"demo_kind": "mermaid"
+}
+]

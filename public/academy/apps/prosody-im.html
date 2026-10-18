@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Prosody IM · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="Feature-rich and easy to configure XMPP server.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">Prosody IM</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>Prosody IM</h1><p class="sub">功能豐富且易於設定的 XMPP 伺服器。</p><p class="sub">Feature-rich and easy to configure XMPP server.</p><p><a href="https://hg.prosody.im" rel="noopener">https://hg.prosody.im</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"prosody-im","name":"Prosody IM","repo":"https://hg.prosody.im","homepage":"https://prosody.im/","forge":"other","cat":"communication","catIcon":"📨","sub":"XMPP servers","subIdx":181,"subN":["XMPP 伺服器","XMPP 服务器"],"s":{"en":"Feature-rich and easy to configure XMPP server.","zh":"功能豐富且易於設定的 XMPP 伺服器。","cn":"功能丰富且易于配置的 XMPP 服务器。"},"platforms":["selfhost","lua"],"license":"MIT","stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["ejabberd","ejabberd"],["openfire","Openfire"],["mongooseim","MongooseIM"],["snikket","Snikket"],["tigase","Tigase"]],"otherCats":["wasm-browser","voice","free-ai"],"flags":2,"tags":["Communication - XMPP - Servers"],"howT":[["readme"],["selfhost"],["selfhostOpen"],["ask"]],"uc":[["企業建立內部即時通訊","製造業 IT 部門用 Openfire 架設內部即時通訊，整合公司帳號目錄，員工訊息不經過外部雲端。","Enterprise runs internal IM","A manufacturer's IT department sets up internal messaging with Openfire, linked to the company directory so chats never pass through outside clouds.","企业建立内部即时通讯","制造业 IT 部门用 Openfire 搭建内部即时通讯，集成公司账号目录，员工消息不经过外部云端。"],["社群架設聊天伺服器","開源社群用 ejabberd 自架 XMPP 伺服器，成員可用各種用戶端互通，並與其他伺服器聯邦連線。","Community hosts a chat server","An open-source community self-hosts ejabberd so members chat from any XMPP client and federate with other servers.","社区搭建聊天服务器","开源社区用 ejabberd 自建 XMPP 服务器，成员可用各种客户端互通，并与其他服务器联邦互联。"],["應用程式加入聊天功能","行動應用程式團隊以 MongooseIM 作為聊天後端，支援大量同時連線，讓使用者在 App 內互傳訊息。","App adds in-app chat","A mobile app team uses MongooseIM as its chat backend, handling many concurrent connections so users can message each other inside the app.","应用程序加入聊天功能","移动应用团队以 MongooseIM 作为聊天后端，支持大量并发连接，让用户在 App 内互发消息。"]],"ucFrom":true,"srcList":["awesome-selfhosted","https://github.com/awesome-selfhosted/awesome-selfhosted-data"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

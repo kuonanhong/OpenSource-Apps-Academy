@@ -1,0 +1,1654 @@
+{
+"supysonic": [
+"Subsonic 伺服器 API 的 Python 實作。",
+"Subsonic 服务器 API 的 Python 实现。"
+],
+"sure": [
+"適合所有人的個人財務應用程式（Maybe 的分支）。",
+"适合所有人的个人财务应用程序（Maybe 的分支）。"
+],
+"surfer": [
+"簡單的靜態檔案伺服器，附可管理檔案的網頁介面。",
+"简单的静态文件服务器，附可管理文件的网页界面。"
+],
+"surmai": [
+"協作式的個人與家庭旅遊規劃工具。",
+"协作式的个人与家庭旅行规划工具。"
+],
+"suroi": [
+"受 surviv.io 啟發的 2D 大逃殺遊戲。",
+"受 surviv.io 启发的 2D 大逃杀游戏。"
+],
+"svix": [
+"Webhook 即服務，讓 API 供應商能非常輕鬆地發送 webhook。",
+"Webhook 即服务，让 API 提供商能非常轻松地发送 webhook。"
+],
+"swag-secure-web-application-gateway": [
+"支援 PHP 的 Nginx 網頁伺服器與反向代理，內建 Certbot（Let's Encrypt）用戶端並整合 fail2ban。",
+"支持 PHP 的 Nginx 网页服务器与反向代理，内置 Certbot（Let's Encrypt）客户端并集成 fail2ban。"
+],
+"swetrix": [
+"網站分析工具，可追蹤網站流量、監控網站速度、分析使用者工作階段與頁面流向、檢視使用者流程等（Google Analytics 替代方案）。",
+"网站分析工具，可追踪网站流量、监控网站速度、分析用户会话与页面流向、查看用户流程等（Google Analytics 替代方案）。"
+],
+"swingmusic": [
+"Swing Music 是美觀的自架音樂播放器與串流伺服器，用於播放你的本機音訊檔案。就像更酷的 Spotify……但音樂要自備。",
+"Swing Music 是美观的自托管音乐播放器与流媒体服务器，用于播放你的本地音频文件。就像更酷的 Spotify……但音乐要自备。"
+],
+"sylius": [
+"以 Symfony2 驅動的開源全端電子商務平台。",
+"由 Symfony2 驱动的开源全栈电子商务平台。"
+],
+"sympa": [
+"郵件清單管理工具。",
+"邮件列表管理工具。"
+],
+"synapse": [
+"Matrix 的伺服器，Matrix 是用於去中心化持久通訊的開放標準。",
+"Matrix 的服务器，Matrix 是用于去中心化持久通讯的开放标准。"
+],
+"sync-in": [
+"檔案儲存、同步、分享與協作，具備即時編輯、權限管理與桌面／CLI 用戶端。",
+"文件存储、同步、分享与协作，具备实时编辑、权限管理与桌面／CLI 客户端。"
+],
+"syncloud": [
+"內建應用程式商店的作業系統，可自動更新 Nextcloud、Jellyfin、Bitwarden 與 Paperless 等應用程式，並提供 HTTPS、網域名稱與無需公開 IP 的遠端存取。",
+"内置应用商店的操作系统，可自动更新 Nextcloud、Jellyfin、Bitwarden 与 Paperless 等应用程序，并提供 HTTPS、域名与无需公网 IP 的远程访问。"
+],
+"syncmarks": [
+"同步並管理 Edge、Firefox 與 Chromium 的瀏覽器書籤。",
+"同步并管理 Edge、Firefox 与 Chromium 的浏览器书签。"
+],
+"syncthing": [
+"Syncthing 是開源的點對點檔案同步工具。",
+"Syncthing 是开源的点对点文件同步工具。"
+],
+"synctube": [
+"輕量且架設非常簡單的 CyTube 替代方案，可與朋友一起看影片並聊天。",
+"轻量且搭建非常简单的 CyTube 替代方案，可与朋友一起看视频并聊天。"
+],
+"tagspaces": [
+"TagSpaces 是離線、跨平台的檔案管理與整理工具，也能當作筆記應用程式使用。其 WebDAV 版本可安裝在 Nextcloud 或 ownCloud 等 WebDAV 伺服器上。",
+"TagSpaces 是离线、跨平台的文件管理与整理工具，也能当作笔记应用程序使用。其 WebDAV 版本可安装在 Nextcloud 或 ownCloud 等 WebDAV 服务器上。"
+],
+"taiga": [
+"基於 Kanban 與 Scrum 方法的敏捷專案管理工具。",
+"基于 Kanban 与 Scrum 方法的敏捷项目管理工具。"
+],
+"talkyard": [
+"建立社群，讓使用者提出想法、獲得問題解答，並進行友善的開放式討論與聊天（Slack/StackOverflow/Discourse/Reddit/Disqus 的混合體）。",
+"建立社区，让用户提出想法、获得问题解答，并进行友好的开放式讨论与聊天（Slack/StackOverflow/Discourse/Reddit/Disqus 的混合体）。"
+],
+"tamari": [
+"內建食譜集的食譜管理網頁應用程式，可依最愛與分類整理、建立購物清單並規劃餐點。",
+"内置食谱集的食谱管理网页应用程序，可按收藏与分类整理、创建购物清单并规划餐食。"
+],
+"tandoor-recipes": [
+"Django 應用程式，可管理、標記與搜尋食譜，使用內建模型或託管 PDF、圖片與其他檔案的外部儲存服務。",
+"Django 应用程序，可管理、标记与搜索食谱，使用内置模型或托管 PDF、图片与其他文件的外部存储服务。"
+],
+"task-keeper": [
+"為進階使用者打造的清單編輯器，由自架伺服器提供支撐。",
+"为高级用户打造的清单编辑器，由自托管服务器提供支撑。"
+],
+"tasks-md": [
+"自架、以檔案為基礎的任務管理看板，支援 Markdown 語法。",
+"自托管、以文件为基础的任务管理看板，支持 Markdown 语法。"
+],
+"taskwarrior": [
+"Taskwarrior 是自由開源軟體，可在命令列管理你的待辦清單。它彈性、快速、高效且不打擾，完成工作後就不礙事。",
+"Taskwarrior 是自由开源软件，可在命令行管理你的待办清单。它灵活、快速、高效且不打扰，完成工作后就不碍事。"
+],
+"tasmota": [
+"ESP 裝置的開源韌體，完全本機控制，設定與更新快速。可透過 MQTT、Web UI、HTTP 或序列埠控制，以計時器、規則或腳本自動化，並可與居家自動化方案整合。",
+"ESP 设备的开源固件，完全本地控制，配置与更新快速。可通过 MQTT、Web UI、HTTP 或串口控制，以定时器、规则或脚本自动化，并可与家庭自动化方案集成。"
+],
+"teammapper": [
+"託管並建立你自己的心智圖，與團隊分享心智圖工作階段並即時協作。",
+"托管并创建你自己的思维导图，与团队分享思维导图会话并实时协作。"
+],
+"teampass": [
+"專為協作管理密碼設計的密碼管理工具。所有共享／團隊密碼以一把對稱金鑰加密，金鑰儲存在伺服器端的檔案與資料庫中。可在任何具備 Apache、MySQL 與 PHP 的伺服器上執行。",
+"专为协作管理密码设计的密码管理工具。所有共享／团队密码以一把对称密钥加密，密钥存储在服务器端的文件与数据库中。可在任何具备 Apache、MySQL 与 PHP 的服务器上运行。"
+],
+"technitium-dns-server": [
+"具備廣告阻擋功能的權威／遞迴 DNS 伺服器。",
+"具备广告拦截功能的权威／递归 DNS 服务器。"
+],
+"teikei": [
+"依據群眾外包資料繪製社區支持型農業地圖的網頁應用程式。",
+"依据众包数据绘制社区支持型农业地图的网页应用程序。"
+],
+"telebugs": [
+"無需訂閱的輕量錯誤追蹤工具（Sentry 替代方案）。",
+"无需订阅的轻量错误追踪工具（Sentry 替代方案）。"
+],
+"teleport": [
+"適用 SSH、Kubernetes、網頁應用程式與資料庫的憑證授權中心與存取平面。",
+"适用 SSH、Kubernetes、网页应用程序与数据库的证书颁发机构与访问平面。"
+],
+"tellor": [
+"極簡的單一使用者看板待辦應用程式，介面乾淨、簡化且精簡，可從 Trello 匯入看板。",
+"极简的单用户看板待办应用程序，界面干净、简化且紧凑，可从 Trello 导入看板。"
+],
+"termix": [
+"無需用戶端的網頁版伺服器管理平台，具備 SSH 終端機、通道與檔案編輯功能。",
+"无需客户端的网页版服务器管理平台，具备 SSH 终端、隧道与文件编辑功能。"
+],
+"teslamate": [
+"強大的 Tesla 車輛資料記錄工具。",
+"强大的 Tesla 车辆数据记录工具。"
+],
+"textpattern": [
+"彈性、優雅且易於使用的 CMS。",
+"灵活、优雅且易于使用的 CMS。"
+],
+"the-battle-for-wesnoth": [
+"The Battle for Wesnoth 是開源的高奇幻主題回合制戰術策略遊戲，提供單人模式及線上／同機輪流的多人對戰。",
+"The Battle for Wesnoth 是开源的高奇幻主题回合制战术策略游戏，提供单人模式及在线／同机轮流的多人对战。"
+],
+"the-lounge": [
+"自架的網頁版 IRC 用戶端。",
+"自托管的网页版 IRC 客户端。"
+],
+"thelia": [
+"Thelia 是開源且彈性的電子商務方案。",
+"Thelia 是开源且灵活的电子商务方案。"
+],
+"thingsboard": [
+"IoT 平台：裝置管理、資料收集、處理與視覺化。",
+"IoT 平台：设备管理、数据采集、处理与可视化。"
+],
+"this-week-in-past": [
+"彙整往年本週拍攝的照片，並在網頁上以簡單的投影片播放呈現。",
+"汇总往年本周拍摄的照片，并在网页上以简单的幻灯片播放呈现。"
+],
+"thumbor": [
+"智慧影像服務，可依需求裁切、縮放、套用濾鏡並最佳化圖片。",
+"智能图像服务，可按需裁剪、缩放、应用滤镜并优化图片。"
+],
+"tiddlywiki": [
+"可重複使用的非線性個人網頁筆記本。",
+"可重复使用的非线性个人网页笔记本。"
+],
+"tigase": [
+"以 Java 實作的 XMPP 伺服器。",
+"以 Java 实现的 XMPP 服务器。"
+],
+"tiki": [
+"內建功能最多的 Wiki CMS 群組軟體。",
+"内置功能最多的 Wiki CMS 群件。"
+],
+"tiledesk": [
+"一站式客戶互動平台，從潛在客戶開發到售後服務、從 WhatsApp 到你的網站，具備全通路真人客服與 AI 驅動的聊天機器人（Intercom、Zendesk、Tawk.to 與 Tidio 替代方案）。",
+"一站式客户互动平台，从潜在客户开发到售后服务、从 WhatsApp 到你的网站，具备全渠道人工客服与 AI 驱动的聊天机器人（Intercom、Zendesk、Tawk.to 与 Tidio 替代方案）。"
+],
+"tileserver-gl": [
+"採用 GL 樣式的向量與點陣地圖，由 Mapbox GL Native 進行伺服器端算繪。是適用 Mapbox GL JS、Android、iOS、Leaflet、OpenLayers、透過 WMTS 的 GIS 等的地圖圖磚伺服器。",
+"采用 GL 样式的矢量与栅格地图，由 Mapbox GL Native 进行服务端渲染。是适用 Mapbox GL JS、Android、iOS、Leaflet、OpenLayers、通过 WMTS 的 GIS 等的地图瓦片服务器。"
+],
+"timetagger": [
+"基於互動式時間軸與強大報表的開源時間追蹤工具。",
+"基于交互式时间线与强大报表的开源时间追踪工具。"
+],
+"timetracker": [
+"跨專案與客戶追蹤時間，具備計時器、看板任務、CRM、支出追蹤、多幣別開立發票（PDF、Peppol/ZugFerd 電子發票）、報表、OIDC/SSO 與 REST API。",
+"跨项目与客户追踪时间，具备计时器、看板任务、CRM、支出追踪、多币种开具发票（PDF、Peppol/ZugFerd 电子发票）、报表、OIDC/SSO 与 REST API。"
+],
+"tine": [
+"企業與組織的數位協作軟體，從強大的群組軟體功能到巧妙的附加元件，tine 整合一切，讓日常團隊協作更輕鬆。",
+"企业与组织的数字协作软件，从强大的群件功能到巧妙的附加组件，tine 整合一切，让日常团队协作更轻松。"
+],
+"tinode": [
+"即時通訊平台，後端以 Go 撰寫。用戶端：Swift iOS、Java Android、JS 網頁應用程式、可腳本化的命令列；以及聊天機器人。",
+"即时通讯平台，后端以 Go 编写。客户端：Swift iOS、Java Android、JS 网页应用、可脚本化的命令行；以及聊天机器人。"
+],
+"tiny-file-manager": [
+"以 PHP 撰寫的網頁版檔案管理工具，簡單、快速、小巧，僅需單一檔案。",
+"以 PHP 编写的网页版文件管理工具，简单、快速、小巧，仅需单一文件。"
+],
+"tiny-tiny-rss": [
+"網頁版新聞訂閱源（RSS/Atom）閱讀器與聚合器。",
+"网页版新闻订阅源（RSS/Atom）阅读器与聚合器。"
+],
+"tinyfeed": [
+"以簡單的 CLI 將一組訂閱源產生為靜態 HTML 頁面。",
+"以简单的 CLI 将一组订阅源生成为静态 HTML 页面。"
+],
+"tinyproxy": [
+"輕量的 HTTP/HTTPS 代理常駐程式。",
+"轻量的 HTTP/HTTPS 代理守护进程。"
+],
+"tipi": [
+"家用伺服器管理工具，一道指令完成設定，一鍵安裝你喜愛的自架應用程式。",
+"家用服务器管理工具，一条命令完成配置，一键安装你喜爱的自托管应用程序。"
+],
+"tiramisu": [
+"具備 FUSE 虛擬檔案系統的 BitTorrent 引擎，無需下載即可將 torrent 即時串流到 Plex/Jellyfin（Real-Debrid 替代方案）。",
+"具备 FUSE 虚拟文件系统的 BitTorrent 引擎，无需下载即可将 torrent 实时串流到 Plex/Jellyfin（Real-Debrid 替代方案）。"
+],
+"titra": [
+"為自由工作者與小型團隊打造的時間追蹤方案。",
+"为自由职业者与小型团队打造的时间追踪方案。"
+],
+"tolgee": [
+"對開發者與譯者友善的網頁版在地化平台，讓使用者直接在所開發的應用程式中翻譯。",
+"对开发者与译者友好的网页版本地化平台，让用户直接在所开发的应用程序中翻译。"
+],
+"tooljet": [
+"低程式碼框架，以最少的工程投入建立並部署內部工具（Retool 與 Mendix 替代方案）。",
+"低代码框架，以最少的工程投入构建并部署内部工具（Retool 与 Mendix 替代方案）。"
+],
+"tox": [
+"分散式、安全的即時通訊軟體，具備語音與視訊聊天功能。",
+"分布式、安全的即时通讯软件，具备语音与视频聊天功能。"
+],
+"trac": [
+"Trac 是用於軟體開發專案的增強型 wiki 與議題追蹤系統。",
+"Trac 是用于软件开发项目的增强型 wiki 与问题跟踪系统。"
+],
+"traccar": [
+"追蹤 GPS 位置的 Java 應用程式，支援大量追蹤裝置與協定，提供 Android 與 iOS 應用程式，並有可檢視行程的網頁介面。",
+"追踪 GPS 位置的 Java 应用程序，支持大量追踪设备与协议，提供 Android 与 iOS 应用，并有可查看行程的网页界面。"
+],
+"tracim": [
+"團隊協作平台：檔案、討論串、筆記、行事曆等。",
+"团队协作平台：文件、讨论串、笔记、日程等。"
+],
+"tracks": [
+"網頁版應用程式，協助你實踐 David Allen 的 Getting Things Done™ 方法。",
+"网页版应用程序，帮助你实践 David Allen 的 Getting Things Done™ 方法。"
+],
+"trackwatch": [
+"Spotify 自動化新曲發行追蹤工具，具備電子郵件通知、專輯目錄產生器與幽靈曲目清理功能（Release Radar 替代方案）。",
+"Spotify 自动化新曲发行追踪工具，具备电子邮件通知、唱片目录生成器与幽灵曲目清理功能（Release Radar 替代方案）。"
+],
+"traduora": [
+"為團隊打造的翻譯管理平台。",
+"为团队打造的翻译管理平台。"
+],
+"traefik": [
+"HTTP 反向代理與負載平衡器，讓部署微服務更輕鬆。",
+"HTTP 反向代理与负载均衡器，让部署微服务更轻松。"
+],
+"traggo": [
+"Traggo 是基於標籤的時間追蹤工具，在 Traggo 中沒有任務，只有加上標籤的時間區段。",
+"Traggo 是基于标签的时间追踪工具，在 Traggo 中没有任务，只有加上标签的时间段。"
+],
+"trailbase": [
+"開放、次毫秒級、單一執行檔的 FireBase 替代方案，具備型別安全的 REST 與即時 API、內建 JS/TS 執行環境、身分驗證與管理介面。",
+"开放、亚毫秒级、单一可执行文件的 FireBase 替代方案，具备类型安全的 REST 与实时 API、内置 JS/TS 运行时、身份认证与管理界面。"
+],
+"transfer-sh": [
+"從命令列輕鬆分享檔案。",
+"从命令行轻松分享文件。"
+],
+"transmission": [
+"快速、簡單、免費的 Bittorrent 用戶端。",
+"快速、简单、免费的 Bittorrent 客户端。"
+],
+"transmute": [
+"適用圖片、影片、音訊、json、excel 等的檔案轉換工具，支援超過 2,000 種轉換！",
+"适用图片、视频、音频、json、excel 等的文件转换工具，支持超过 2,000 种转换！"
+],
+"traq": [
+"以 PHP 撰寫的專案管理與議題追蹤系統。",
+"以 PHP 编写的项目管理与问题跟踪系统。"
+],
+"trek": [
+"協作式旅遊規劃工具，具備互動地圖、每日行程、預算、行李清單、預訂、旅程日誌與 PWA 支援。",
+"协作式旅行规划工具，具备交互地图、每日行程、预算、行李清单、预订、旅程日志与 PWA 支持。"
+],
+"triliumnext-notes": [
+"跨平台的階層式筆記應用程式，著重於建立大型個人知識庫（Trilium Notes 的分支）。",
+"跨平台的层级式笔记应用程序，注重于构建大型个人知识库（Trilium Notes 的分支）。"
+],
+"trip": [
+"極簡的 POI 地圖追蹤與旅遊規劃工具。",
+"极简的 POI 地图追踪与旅行规划工具。"
+],
+"trueconf": [
+"企業通訊平台，基於先進架構，支援 UltraHD 視訊會議、內建具個人與群組聊天的即時通訊，並提供最多 1,000 位使用者的免費版本。",
+"企业通讯平台，基于先进架构，支持 UltraHD 视频会议、内置具个人与群组聊天的即时通讯，并提供最多 1,000 位用户的免费版本。"
+],
+"tryton": [
+"免費開源的商業解決方案。",
+"免费开源的商业解决方案。"
+],
+"tube-archivist": [
+"整理、搜尋並享受你的 YouTube 收藏，透過中繼資料索引與易用介面訂閱、下載並追蹤已看過的內容。",
+"整理、搜索并享受你的 YouTube 收藏，通过元数据索引与易用界面订阅、下载并跟踪已看过的内容。"
+],
+"tube": [
+"以 Go 撰寫、類似 Youtube（但沒有審查與你不需要的功能！）的影片分享應用程式，也支援自動轉碼為 MP4 H.265 AAC、多個收藏集與 RSS 訂閱源。",
+"以 Go 编写、类似 Youtube（但没有审查与你不需要的功能！）的视频分享应用程序，也支持自动转码为 MP4 H.265 AAC、多个收藏集与 RSS 订阅源。"
+],
+"tubesync": [
+"將 YouTube 頻道與播放清單同步到本機託管的媒體伺服器。",
+"将 YouTube 频道与播放列表同步到本地托管的媒体服务器。"
+],
+"tududi": [
+"任務管理工具，具備階層式結構、智慧週期性任務與無縫的 Telegram 整合。",
+"任务管理工具，具备层级式结构、智能周期性任务与无缝的 Telegram 集成。"
+],
+"tuleap": [
+"Tuleap 是自由的軟體專案套件，用於規劃、追蹤、寫程式與協作。",
+"Tuleap 是自由的软件项目套件，用于规划、跟踪、编码与协作。"
+],
+"turtl": [
+"完全私密的個人資料庫與筆記應用程式。",
+"完全私密的个人数据库与笔记应用程序。"
+],
+"tuwunel": [
+"高效能且功能豐富的 Matrix 聊天伺服器，是 conduwuit 的後繼者（Conduit 的分支）。",
+"高性能且功能丰富的 Matrix 聊天服务器，是 conduwuit 的后继者（Conduit 的分支）。"
+],
+"twenty": [
+"現代化的 CRM，兼具開源的彈性、進階功能與俐落的設計。",
+"现代化的 CRM，兼具开源的灵活性、高级功能与简洁的设计。"
+],
+"tyk": [
+"快速且可擴展的開源 API Gateway，開箱即提供 API 管理平台，包含 API Gateway、API 分析、開發者入口網站與 API 管理儀表板。",
+"快速且可扩展的开源 API Gateway，开箱即提供 API 管理平台，包含 API Gateway、API 分析、开发者门户与 API 管理仪表盘。"
+],
+"typebot": [
+"對話式應用程式建構工具（Typeform 與 Landbot 替代方案）。",
+"对话式应用构建工具（Typeform 与 Landbot 替代方案）。"
+],
+"typemill": [
+"對作者友善的平面檔案 CMS，具備基於 vue.js 的視覺化 markdown 編輯器。",
+"对作者友好的平面文件 CMS，具备基于 vue.js 的可视化 markdown 编辑器。"
+],
+"typesense": [
+"極速、容錯拼字的開源搜尋引擎，為開發者的愉悅與易用性最佳化。",
+"极速、容错拼写的开源搜索引擎，为开发者的愉悦与易用性优化。"
+],
+"typo3": [
+"強大且進階的 CMS，擁有龐大的社群。",
+"强大且高级的 CMS，拥有庞大的社区。"
+],
+"ubooquity": [
+"免費使用、多功能、輕量、跨平台且安全的家用伺服器，用於你的漫畫與電子書庫。",
+"免费使用、多功能、轻量、跨平台且安全的家用服务器，用于你的漫画与电子书库。"
+],
+"ubos": [
+"在獨立設備（個人伺服器與 IoT 裝置）上執行的 Linux 發行版，以單一指令安裝與管理 Jenkins、Mediawiki、Owncloud、WordPress 等應用程式，並具備其他功能。",
+"在独立设备（个人服务器与 IoT 设备）上运行的 Linux 发行版，以单一命令安装与管理 Jenkins、Mediawiki、Owncloud、WordPress 等应用程序，并具备其他功能。"
+],
+"uguu": [
+"儲存檔案並在一段時間後刪除。",
+"存储文件并在一段时间后删除。"
+],
+"ui-bakery": [
+"快速建立內部工具、客戶入口網站與 CRUD 應用程式，可設定排程工作與 webhook，並透過圖形介面建立結構與管理資料。",
+"快速构建内部工具、客户门户与 CRUD 应用，可配置定时任务与 webhook，并通过图形界面创建结构与管理数据。"
+],
+"umami": [
+"簡單、快速、注重隱私的 Google Analytics 替代方案。",
+"简单、快速、注重隐私的 Google Analytics 替代方案。"
+],
+"umbraco": [
+"友善的 CMS，免費開源，擁有很棒的社群。",
+"友好的 CMS，免费开源，拥有很棒的社区。"
+],
+"umbrel": [
+"美觀的自架個人伺服器作業系統，可安裝在 Raspberry Pi 4 或 Ubuntu/Debian 上。",
+"美观的自托管个人服务器操作系统，可安装在 Raspberry Pi 4 或 Ubuntu/Debian 上。"
+],
+"unison": [
+"Unison 是適用 OSX、Unix 與 Windows 的檔案同步工具。",
+"Unison 是适用 OSX、Unix 与 Windows 的文件同步工具。"
+],
+"unraid": [
+"基於 Linux 的作業系統，專為家用媒體伺服器環境設計。",
+"基于 Linux 的操作系统，专为家用媒体服务器环境设计。"
+],
+"unrealircd": [
+"以 C 撰寫的模組化、進階且高度可設定的 IRC 伺服器，適用 Linux、BSD、Windows 與 macOS。",
+"以 C 编写的模块化、高级且高度可配置的 IRC 服务器，适用 Linux、BSD、Windows 与 macOS。"
+],
+"upsnap": [
+"簡單的網路喚醒（WOL）儀表板應用程式，可喚醒網路上的裝置並查看目前狀態。",
+"简单的网络唤醒（WOL）仪表盘应用程序，可唤醒网络上的设备并查看当前状态。"
+],
+"upvote-rss": [
+"從 Reddit、Hacker News、Lemmy、Mbin 等產生內容豐富的 RSS 訂閱源。",
+"从 Reddit、Hacker News、Lemmy、Mbin 等生成内容丰富的 RSS 订阅源。"
+],
+"url-to-png": [
+"URL 轉 PNG 工具，使用 Playwright 平行算繪截圖，並可透過本機、S3 或 CouchDB 進行儲存快取。",
+"URL 转 PNG 工具，使用 Playwright 并行渲染截图，并可通过本地、S3 或 CouchDB 进行存储缓存。"
+],
+"usertour": [
+"使用者引導平台，讓你在幾分鐘內輕鬆建立應用程式內的產品導覽、檢查清單與問卷。",
+"用户引导平台，让你在几分钟内轻松创建应用内的产品导览、检查清单与问卷。"
+],
+"uusec-waf": [
+"業界領先的高效能網頁應用程式防火牆與 API 安全閘道，採用 AI 與語意技術（nginx 的分支）。",
+"业界领先的高性能网页应用防火墙与 API 安全网关，采用 AI 与语义技术（nginx 的分支）。"
+],
+"vane": [
+"AI 驅動的搜尋引擎（Perplexity AI 替代方案）。",
+"AI 驱动的搜索引擎（Perplexity AI 替代方案）。"
+],
+"vanilla-cookbook": [
+"食譜管理工具，將複雜性藏在底層，讓使用者體驗盡可能簡潔、純粹。",
+"食谱管理工具，将复杂性藏在底层，让用户体验尽可能简洁、纯粹。"
+],
+"vaultwarden": [
+"以 Rust 撰寫的輕量 Bitwarden 伺服器 API 實作。",
+"以 Rust 编写的轻量 Bitwarden 服务器 API 实现。"
+],
+"veloren": [
+"多人 RPG，靈感來自 Cube World、Legend of Zelda、Dwarf Fortress 與 Minecraft。",
+"多人 RPG，灵感来自 Cube World、Legend of Zelda、Dwarf Fortress 与 Minecraft。"
+],
+"vendure": [
+"Headless 電子商務框架。",
+"Headless 电子商务框架。"
+],
+"vikunja": [
+"整理生活的待辦清單應用程式。",
+"整理生活的待办清单应用程序。"
+],
+"vinyl-cache": [
+"網頁應用程式加速器／快取 HTTP 反向代理（前身為 Varnish）。",
+"网页应用加速器／缓存 HTTP 反向代理（前身为 Varnish）。"
+],
+"virola-messenger": [
+"即時通訊與協作工具，具備私人與群組聊天室、常駐語音與視訊會議、檔案分享，以及整合任務看板的議題追蹤（Slack 替代方案）。",
+"即时通讯与协作工具，具备私人与群组聊天室、常驻语音与视频会议、文件分享，以及集成任务看板的问题跟踪（Slack 替代方案）。"
+],
+"virtual-timeclock": [
+"強大且易於使用的時間追蹤軟體。",
+"强大且易于使用的时间追踪软件。"
+],
+"viseron": [
+"自架、僅限本機的 NVR 與 AI 電腦視覺軟體，具備物件偵測、移動偵測、人臉辨識等功能，讓你能看顧家中、辦公室或任何想監控的地方。",
+"自托管、仅限本地的 NVR 与 AI 计算机视觉软件，具备物体检测、移动侦测、人脸识别等功能，让你能看护家中、办公室或任何想监控的地方。"
+],
+"vod2pod-rss": [
+"將 YouTube 與 Twitch 頻道轉成 Podcast，無需儲存空間。即時將 VoD 轉碼為 MP3 192k，並產生可在 Podcast 用戶端使用的 RSS 訂閱源。",
+"将 YouTube 与 Twitch 频道转成 Podcast，无需存储空间。实时将 VoD 转码为 MP3 192k，并生成可在 Podcast 客户端使用的 RSS 订阅源。"
+],
+"vouchervault": [
+"以數位方式儲存與管理禮券、優惠券、會員卡與禮物卡，支援到期通知、交易紀錄、檔案上傳與 OIDC SSO。",
+"以数字方式存储与管理代金券、优惠券、会员卡与礼品卡，支持到期通知、交易记录、文件上传与 OIDC SSO。"
+],
+"vvveb-cms": [
+"強大且易於使用的 CMS，可建立網站、部落格或電子商務商店。",
+"强大且易于使用的 CMS，可构建网站、博客或电子商务商店。"
+],
+"v-in": [
+"適用 Raspberry Pi 的高傳真音樂伺服器，附 iOS 與 Android 配套應用程式。",
+"适用 Raspberry Pi 的高保真音乐服务器，附 iOS 与 Android 配套应用。"
+],
+"w": [
+"輕量、多使用者、平面檔案資料庫的 Wiki 引擎，可快速建立頁面並在網頁瀏覽器中以 Markdown/HTML/CSS/JS 編輯。與其他 wiki 的主要差異在於鼓勵你個別自訂每個頁面的樣式。",
+"轻量、多用户、平面文件数据库的 Wiki 引擎，可快速创建页面并在网页浏览器中以 Markdown/HTML/CSS/JS 编辑。与其他 wiki 的主要区别在于鼓励你单独自定义每个页面的样式。"
+],
+"wackowiki": [
+"WackoWiki 是輕量且易於安裝的多語言 Wiki 引擎。",
+"WackoWiki 是轻量且易于安装的多语言 Wiki 引擎。"
+],
+"wagtail": [
+"著重彈性與使用者體驗的 Django 內容管理系統。",
+"注重灵活性与用户体验的 Django 内容管理系统。"
+],
+"wakapi": [
+"程式撰寫統計追蹤工具，相容 WakaTime。",
+"编程统计追踪工具，兼容 WakaTime。"
+],
+"wakupator": [
+"依據網路流量運作的網路喚醒（Wake On LAN）機器管理工具。",
+"基于网络流量运作的网络唤醒（Wake On LAN）机器管理工具。"
+],
+"wallabag": [
+"Wallabag（前身為 Poche）是網頁應用程式，讓你儲存文章以便稍後以更佳的可讀性閱讀。",
+"Wallabag（前身为 Poche）是网页应用程序，让你保存文章以便稍后以更佳的可读性阅读。"
+],
+"wallos": [
+"輕量的個人訂閱追蹤工具，具備統計與可選的通知。",
+"轻量的个人订阅追踪工具，具备统计与可选的通知。"
+],
+"wanderer": [
+"步道資料庫，可上傳你記錄的軌跡或建立新軌跡，並加入各種中繼資料，打造易於搜尋的目錄。",
+"步道数据库，可上传你记录的轨迹或创建新轨迹，并加入各种元数据，打造易于搜索的目录。"
+],
+"warpgate": [
+"完全透明的 SSH、HTTPS、Kubernetes、MySQL 與 Postgres 跳板機／PAM，無需額外的用戶端軟體。",
+"完全透明的 SSH、HTTPS、Kubernetes、MySQL 与 Postgres 堡垒机／PAM，无需额外的客户端软件。"
+],
+"warracker": [
+"保固追蹤工具，可監控到期日、上傳收據／檔案，並在保固到期前收到警示。",
+"保修追踪工具，可监控到期日、上传收据／文件，并在保修到期前收到提醒。"
+],
+"wastebin": [
+"輕量、極簡且快速的 pastebin，以 SQLite 為後端。",
+"轻量、极简且快速的 pastebin，以 SQLite 为后端。"
+],
+"watcharr": [
+"新增並追蹤你正在看的所有節目與電影，具備使用者驗證、現代簡潔的介面與非常簡單的架設方式。",
+"添加并追踪你正在看的所有节目与电影，具备用户认证、现代简洁的界面与非常简单的搭建方式。"
+],
+"wavelog": [
+"業餘無線電愛好者的網頁版日誌軟體，在瀏覽器中提供增強的 QSO 紀錄、統計與地圖。",
+"业余无线电爱好者的网页版日志软件，在浏览器中提供增强的 QSO 记录、统计与地图。"
+],
+"wayback": [
+"自架工具組，可將網頁歸檔到 Internet Archive、archive.today、IPFS 與本機檔案系統。",
+"自托管工具集，可将网页归档到 Internet Archive、archive.today、IPFS 与本地文件系统。"
+],
+"wazo": [
+"建構於 Asterisk 之上的功能完整 IPBX 方案，整合網頁管理介面與 RESTful API。",
+"构建于 Asterisk 之上的功能完整 IPBX 方案，集成网页管理界面与 RESTful API。"
+],
+"wbo": [
+"網頁白板，可即時協作繪製圖表、圖畫與筆記。",
+"网页白板，可实时协作绘制图表、图画与笔记。"
+],
+"webhook-tester": [
+"測試 WebHook 等的強大工具。",
+"测试 WebHook 等的强大工具。"
+],
+"weblate": [
+"網頁版翻譯工具，與版本控制緊密整合。",
+"网页版翻译工具，与版本控制紧密集成。"
+],
+"websoft9": [
+"以 GitOps 驅動的多應用程式託管，適用雲端伺服器與家用伺服器，可一鍵部署 200 多個開源應用程式。",
+"由 GitOps 驱动的多应用托管，适用云服务器与家用服务器，可一键部署 200 多个开源应用程序。"
+],
+"websurfx": [
+"彙整其他搜尋引擎的結果（後設搜尋引擎），無廣告且兼顧隱私與安全，速度極快並提供高度自訂（SearX 替代方案）。",
+"汇总其他搜索引擎的结果（元搜索引擎），无广告且兼顾隐私与安全，速度极快并提供高度自定义（SearX 替代方案）。"
+],
+"webthings-gateway": [
+"WebThings 是 Web of Things 的開源實作，包含 WebThings Gateway 與 WebThings Framework。",
+"WebThings 是 Web of Things 的开源实现，包含 WebThings Gateway 与 WebThings Framework。"
+],
+"webtor": [
+"網頁版 torrent 用戶端，可即時串流音訊／影片。",
+"网页版 torrent 客户端，可实时串流音频／视频。"
+],
+"webtrees": [
+"Webtrees 是網路上領先的線上協作族譜應用程式。",
+"Webtrees 是网络上领先的在线协作家谱应用程序。"
+],
+"weechat": [
+"快速、輕量且可擴充的聊天用戶端。",
+"快速、轻量且可扩展的聊天客户端。"
+],
+"weewx": [
+"適用於你的氣象站的開源軟體。",
+"适用于你的气象站的开源软件。"
+],
+"wekan": [
+"類似 Trello 的看板。",
+"类似 Trello 的看板。"
+],
+"wetty": [
+"透過 http/https 在瀏覽器中使用終端機。",
+"通过 http/https 在浏览器中使用终端。"
+],
+"wger": [
+"網頁版個人訓練、健身與體重記錄／追蹤工具，也可作為簡單的健身房管理工具，並提供完整的 REST API。",
+"网页版个人训练、健身与体重记录／追踪工具，也可作为简单的健身房管理工具，并提供完整的 REST API。"
+],
+"what-to-cook": [
+"依據你家中現有的食材，取得今天可以煮的食譜。",
+"根据你家中现有的食材，获取今天可以做的食谱。"
+],
+"whois": [
+"適用網域、IP 位址、CIDR 前綴與 ASN 的 WHOIS/RDAP 查詢 API，具備統一的 JSON 輸出、快取、API 金鑰驗證、批次查詢，並支援供 AI 助理使用的 MCP。",
+"适用域名、IP 地址、CIDR 前缀与 ASN 的 WHOIS/RDAP 查询 API，具备统一的 JSON 输出、缓存、API 密钥认证、批量查询，并支持供 AI 助手使用的 MCP。"
+],
+"wiki-go": [
+"現代化、功能豐富、無需資料庫的平面檔案 wiki 平台。",
+"现代化、功能丰富、无需数据库的平面文件 wiki 平台。"
+],
+"wiki-js": [
+"使用 Git 與 Markdown 的現代化、輕量且強大的 wiki 應用程式。",
+"使用 Git 与 Markdown 的现代化、轻量且强大的 wiki 应用程序。"
+],
+"wikidocs": [
+"無需資料庫的 markdown 平面檔案 wiki 引擎。",
+"无需数据库的 markdown 平面文件 wiki 引擎。"
+],
+"wikiss": [
+"易於使用與安裝的 Wiki。",
+"易于使用与安装的 Wiki。"
+],
+"wikisuite": [
+"最全面且高度整合的自由／開源企業軟體套件。",
+"最全面且高度集成的自由／开源企业软件套件。"
+],
+"wildduck": [
+"可擴展、無單點故障的 IMAP/POP3 郵件伺服器。",
+"可扩展、无单点故障的 IMAP/POP3 邮件服务器。"
+],
+"will-be-done": [
+"離線優先的任務管理工具，具備每週規劃、專案看板、即時同步、Vim 快捷鍵、桌面快速新增，並可從熱門任務管理工具匯入（TickTick、Todoist 替代方案）。",
+"离线优先的任务管理工具，具备每周规划、项目看板、实时同步、Vim 快捷键、桌面快速添加，并可从热门任务管理工具导入（TickTick、Todoist 替代方案）。"
+],
+"wintercms": [
+"基於 Laravel PHP 框架、快速且安全的內容管理系統。",
+"基于 Laravel PHP 框架、快速且安全的内容管理系统。"
+],
+"wishlist": [
+"可與親友分享的願望清單應用程式。",
+"可与亲友分享的愿望清单应用程序。"
+],
+"wiznote": [
+"以文件管理你的知識，支援資料夾、markdown、全文搜尋與網頁收藏。",
+"以文档管理你的知识，支持文件夹、markdown、全文搜索与网页收藏。"
+],
+"wondercms": [
+"WonderCMS 是自 2008 年以來最小的平面檔案 CMS。",
+"WonderCMS 是自 2008 年以来最小的平面文件 CMS。"
+],
+"woocommerce": [
+"基於 WordPress 的電子商務方案。",
+"基于 WordPress 的电子商务方案。"
+],
+"wordpress": [
+"全球使用最廣的部落格與 CMS 引擎。",
+"全球使用最广的博客与 CMS 引擎。"
+],
+"workadventure": [
+"以 16 位元 RPG 電玩形式呈現的虛擬辦公室／虛擬會議應用程式。",
+"以 16 位 RPG 电子游戏形式呈现的虚拟办公室／虚拟会议应用程序。"
+],
+"writefreely": [
+"寫作軟體，可用來開設極簡的聯邦式部落格，甚至整個社群。",
+"写作软件，可用来开设极简的联邦式博客，甚至整个社区。"
+],
+"writing": [
+"輕量、無干擾的瀏覽器文字編輯器（支援 Markdown 與 LaTeX），寫作時毫無延遲。",
+"轻量、无干扰的浏览器文本编辑器（支持 Markdown 与 LaTeX），写作时毫无延迟。"
+],
+"wygiwyh": [
+"簡單而強大的財務追蹤工具。",
+"简单而强大的财务追踪工具。"
+],
+"xandikos": [
+"開源的 CardDAV 與 CalDAV 伺服器，管理負擔極低，以 Git 儲存庫作為後端。",
+"开源的 CardDAV 与 CalDAV 服务器，管理负担极低，以 Git 仓库作为后端。"
+],
+"xbackbone": [
+"簡單、快速且輕量的檔案管理工具，整合 ShareX 等即時分享工具。",
+"简单、快速且轻量的文件管理工具，集成 ShareX 等即时分享工具。"
+],
+"xsrv": [
+"在你自己的伺服器上安裝與管理自架服務／應用程式。",
+"在你自己的服务器上安装与管理自托管服务／应用程序。"
+],
+"xwiki": [
+"第二代 wiki，讓使用者透過強大的擴充架構延伸其功能。",
+"第二代 wiki，让用户通过强大的扩展架构扩展其功能。"
+],
+"yacy": [
+"基於對等節點的去中心化搜尋引擎伺服器。",
+"基于对等节点的去中心化搜索引擎服务器。"
+],
+"yaffa": [
+"個人財務網頁應用程式，可追蹤你的金錢、支出、預算與投資，也有助於長期財務規劃。",
+"个人财务网页应用程序，可追踪你的资金、支出、预算与投资，也有助于长期财务规划。"
+],
+"yamtrack": [
+"電影、電視節目、動畫、漫畫、電子遊戲與書籍的媒體追蹤工具。",
+"电影、电视节目、动画、漫画、电子游戏与书籍的媒体追踪工具。"
+],
+"yarn-social": [
+"自架、類似 Twitter™ 的去中心化微日誌平台，沒有廣告、沒有追蹤，你的內容、你的資料。",
+"自托管、类似 Twitter™ 的去中心化微日志平台，没有广告、没有追踪，你的内容、你的数据。"
+],
+"yarr": [
+"Yarr（yet another rss reader）是網頁版訂閱源聚合器，可作為桌面應用程式，也可作為個人自架伺服器。",
+"Yarr（yet another rss reader）是网页版订阅源聚合器，可作为桌面应用程序，也可作为个人自托管服务器。"
+],
+"ydl-api-ng": [
+"簡單的 youtube-dl REST API，可在遠端伺服器上啟動下載。",
+"简单的 youtube-dl REST API，可在远程服务器上启动下载。"
+],
+"yeti-switch": [
+"轉接用 class4 軟交換機（SBC），整合計費與路由引擎及 REST API。",
+"转接用 class4 软交换（SBC），集成计费与路由引擎及 REST API。"
+],
+"yetishare": [
+"強大的檔案託管腳本，支援 Amazon S3、Wasabi、Backblaze、本機、直接與 SFTP 儲存。",
+"强大的文件托管脚本，支持 Amazon S3、Wasabi、Backblaze、本地、直接与 SFTP 存储。"
+],
+"yopass": [
+"安全分享機密、密碼與檔案。",
+"安全分享机密、密码与文件。"
+],
+"your-spotify": [
+"記錄你的 Spotify 收聽活動，並透過網頁應用程式提供相關統計。",
+"记录你的 Spotify 收听活动，并通过网页应用程序提供相关统计。"
+],
+"yourls": [
+"YOURLS 是一組 PHP 腳本，讓你架設自己的短網址服務，功能包括密碼保護、網址自訂、書籤小程式、統計、API、外掛與 jsonp。",
+"YOURLS 是一组 PHP 脚本，让你搭建自己的短链接服务，功能包括密码保护、网址自定义、书签小工具、统计、API、插件与 jsonp。"
+],
+"youtarr": [
+"透過 yt-dlp 依排程下載 YouTube 頻道的影片，提供網頁介面瀏覽並選擇性下載影片，可與 Plex Media Server 整合，並為 Jellyfin、Kodi 與 Emby 產生 NFO 中繼資料。",
+"通过 yt-dlp 按计划下载 YouTube 频道的视频，提供网页界面浏览并选择性下载视频，可与 Plex Media Server 集成，并为 Jellyfin、Kodi 与 Emby 生成 NFO 元数据。"
+],
+"youtube-dl-nas": [
+"需驗證的 yt-dlp 下載佇列，支援影片、音訊與字幕，具備歷史紀錄、行動裝置分享與 NAS 檔案管理（youtube-dl-server 的分支）。",
+"需认证的 yt-dlp 下载队列，支持视频、音频与字幕，具备历史记录、移动设备分享与 NAS 文件管理（youtube-dl-server 的分支）。"
+],
+"youtubedl-server": [
+"Youtube-DL 的網頁與 REST 介面，可將影片下載到伺服器上。",
+"Youtube-DL 的网页与 REST 接口，可将视频下载到服务器上。"
+],
+"yunohost": [
+"伺服器作業系統，旨在讓每個人都能自架服務。",
+"服务器操作系统，旨在让每个人都能自托管服务。"
+],
+"zammad": [
+"易於使用但功能強大的支援與工單系統。",
+"易于使用但功能强大的支持与工单系统。"
+],
+"zenko-cloudserver": [
+"前端實作 Amazon S3 協定，後端提供連接 Azure 與 Google 等多個雲端的儲存能力。",
+"前端实现 Amazon S3 协议，后端提供连接 Azure 与 Google 等多个云的存储能力。"
+],
+"zenphoto": [
+"相簿與 CMS 專案。",
+"相册与 CMS 项目。"
+],
+"zentao": [
+"敏捷（scrum）專案管理系統／工具。",
+"敏捷（scrum）项目管理系统／工具。"
+],
+"zero-k": [
+"基於 Springrts 引擎的開源遊戲。Zero-K 是傳統即時戰略遊戲，著重透過地形改造、物理效果與大量獨特單位發揮玩家創意，同時保持平衡以支援競技對戰。",
+"基于 Springrts 引擎的开源游戏。Zero-K 是传统即时战略游戏，注重通过地形改造、物理效果与大量独特单位发挥玩家创意，同时保持平衡以支持竞技对战。"
+],
+"zero-totp": [
+"完整、可靠、安全且零信任的網頁應用程式，以零知識加密儲存你的 TOTP 驗證碼。",
+"完整、可靠、安全且零信任的网页应用程序，以零知识加密存储你的 TOTP 验证码。"
+],
+"ziit": [
+"程式撰寫時間追蹤的瑞士刀（WakaTime 替代方案）。",
+"编程时间追踪的瑞士军刀（WakaTime 替代方案）。"
+],
+"zim": [
+"用於維護 wiki 頁面集的圖形化文字編輯器，每個頁面可包含連到其他頁面的連結、簡單格式與圖片。",
+"用于维护 wiki 页面集的图形化文本编辑器，每个页面可包含指向其他页面的链接、简单格式与图片。"
+],
+"zimbra-collaboration": [
+"電子郵件、行事曆與協作伺服器，附網頁介面與大量整合。",
+"电子邮件、日历与协作服务器，附网页界面与大量集成。"
+],
+"zipline": [
+"輕量、快速且可靠的檔案分享伺服器，常與 ShareX 搭配使用，提供基於 react 的網頁介面與快速的 API。",
+"轻量、快速且可靠的文件分享服务器，常与 ShareX 搭配使用，提供基于 react 的网页界面与快速的 API。"
+],
+"znc": [
+"進階的 IRC 跳板（bouncer）。",
+"高级的 IRC 中转（bouncer）。"
+],
+"zoneminder": [
+"閉路電視（CCTV）軟體，支援 IP、USB 與類比攝影機。",
+"闭路电视（CCTV）软件，支持 IP、USB 与模拟摄像头。"
+],
+"zoraxy": [
+"通用的 HTTP 反向代理與轉送工具。",
+"通用的 HTTP 反向代理与转发工具。"
+],
+"zot-oci-registry": [
+"可用於正式環境、中立於廠商的原生 OCI 容器映像檔倉庫。",
+"可用于生产环境、厂商中立的原生 OCI 容器镜像仓库。"
+],
+"zulip": [
+"Zulip 是強大的開源群組聊天應用程式。",
+"Zulip 是强大的开源群组聊天应用程序。"
+],
+"streamer": [
+"輕量且非常快速的伺服器，可將任何 V4L2 裝置的 MJPEG 影片串流到網路上。",
+"轻量且非常快速的服务器，可将任何 V4L2 设备的 MJPEG 视频串流到网络上。"
+],
+"task": [
+"自動化引擎，可建模並執行以 yaml 宣告的業務流程。",
+"自动化引擎，可建模并执行以 yaml 声明的业务流程。"
+],
+"wave": [
+"自架的協作收聽平台，使用者輪流播放來自 YouTube、SoundCloud 等多種媒體來源的媒體，如歌曲、演講、遊戲影片或其他任何內容。",
+"自托管的协作收听平台，用户轮流播放来自 YouTube、SoundCloud 等多种媒体来源的媒体，如歌曲、演讲、游戏视频或其他任何内容。"
+],
+"clipflow": [
+"macOS 剪貼簿歷史管理工具，具備終端機風格的導覽、圖片預覽與跟隨游標的彈出視窗。",
+"macOS 剪贴板历史管理工具，具备终端风格的导航、图片预览与跟随光标的弹出窗口。"
+],
+"vpn-bypass": [
+"讓特定網域與服務繞過公司 VPN，同時讓其餘流量維持受保護。",
+"让特定域名与服务绕过公司 VPN，同时让其余流量保持受保护。"
+],
+"blink-eye": [
+"開源、極簡的護眼提醒與休息計時應用程式，適用 Windows、macOS 與 Linux。",
+"开源、极简的护眼提醒与休息计时应用程序，适用 Windows、macOS 与 Linux。"
+],
+"rustcast": [
+"極速、可自訂的多功能工具與應用程式啟動器。",
+"极速、可自定义的多功能工具与应用程序启动器。"
+],
+"middledrag": [
+"以三指觸控板手勢執行中鍵點擊與中鍵拖曳。",
+"以三指触控板手势执行中键点击与中键拖拽。"
+],
+"xournal": [
+"輕鬆做手寫筆記。",
+"轻松做手写笔记。"
+],
+"mxmarkedit": [
+"Markdown 文件、任務與表格的視覺化編輯器。",
+"Markdown 文档、任务与表格的可视化编辑器。"
+],
+"plugnplaymac": [
+"在 Mac 連接裝置時自動執行任務的腳本。",
+"在 Mac 连接设备时自动执行任务的脚本。"
+],
+"amazing-tic-tac-toe": [
+"有趣的圈圈叉叉遊戲，具備多人模式（本機與線上）與分級單人模式，可在 App Store 取得。",
+"有趣的井字棋游戏，具备多人模式（本地与在线）与分级单人模式，可在 App Store 获取。"
+],
+"quick-weather": [
+"簡單優雅的選單列天氣應用程式，可在 App Store 取得。",
+"简单优雅的菜单栏天气应用程序，可在 App Store 获取。"
+],
+"easy-share-uploader": [
+"讓使用者透過多種服務輕鬆將本機圖片託管到網路上，可在 App Store 取得。",
+"让用户通过多种服务轻松将本地图片托管到网络上，可在 App Store 获取。"
+],
+"bartranslate": [
+"方便的（原生）選單列翻譯應用程式，支援 Google Translate。",
+"方便的（原生）菜单栏翻译应用程序，支持 Google Translate。"
+],
+"bye-appquit": [
+"極簡的原生 macOS 應用程式，可快速檢視並批次結束執行中的處理程序。",
+"极简的原生 macOS 应用程序，可快速查看并批量结束运行中的进程。"
+],
+"claudeusagebar": [
+"在 macOS 選單列即時查看你的 Claude.ai 與 ChatGPT 使用額度。",
+"在 macOS 菜单栏实时查看你的 Claude.ai 与 ChatGPT 使用额度。"
+],
+"keka": [
+"Keka 是功能完整的檔案壓縮工具，使用起來盡可能簡單。",
+"Keka 是功能完整的文件压缩工具，使用起来尽可能简单。"
+],
+"peazip": [
+"免費的檔案壓縮工具，也是開源的檔案壓縮與加密工具，支援 200 多種格式。",
+"免费的文件压缩工具，也是开源的文件压缩与加密工具，支持 200 多种格式。"
+],
+"opencore-legacy-patcher": [
+"OpenCore Legacy Patcher 是在舊款 Mac 上安裝新版 MacOS 的工具。",
+"OpenCore Legacy Patcher 是在旧款 Mac 上安装新版 MacOS 的工具。"
+],
+"app-fair": [
+"從 Homebrew Cask 與 Fairground App 目錄尋找並安裝 macOS 應用程式。",
+"从 Homebrew Cask 与 Fairground App 目录查找并安装 macOS 应用程序。"
+],
+"swiftcord": [
+"以 Swift 與 SwiftUI 打造的原生 Discord 用戶端，對 RAM 與 CPU 負擔很輕。",
+"以 Swift 与 SwiftUI 打造的原生 Discord 客户端，对 RAM 与 CPU 负担很轻。"
+],
+"stringz": [
+"輕量而強大的編輯器，用於 iOS、macOS、tvOS 與 watchOS 應用程式的在地化。",
+"轻量而强大的编辑器，用于 iOS、macOS、tvOS 与 watchOS 应用程序的本地化。"
+],
+"min-browser": [
+"快速高效的極簡網頁瀏覽器。",
+"快速高效的极简网页浏览器。"
+],
+"borgbase-vorta": [
+"簡單且安全的異地備份。",
+"简单且安全的异地备份。"
+],
+"market-bar": [
+"選單列上的小巧股票觀察工具。",
+"菜单栏上的小巧股票观察工具。"
+],
+"apache-netbeans": [
+"Apache NetBeans 是 IDE、工具平台與應用程式框架，適合以 Java、JavaScript、PHP、HTML5、CSS 等進行開發。",
+"Apache NetBeans 是 IDE、工具平台与应用程序框架，适合以 Java、JavaScript、PHP、HTML5、CSS 等进行开发。"
+],
+"playstatus": [
+"PlayStatus 是 macOS 應用程式，可從選單列控制 Spotify 與 iTunes 的音樂播放。",
+"PlayStatus 是 macOS 应用程序，可从菜单栏控制 Spotify 与 iTunes 的音乐播放。"
+],
+"ultra-tabsaver": [
+"Ultra TabSaver 是適用 Safari 的開源分頁管理工具。",
+"Ultra TabSaver 是适用 Safari 的开源标签页管理工具。"
+],
+"cloaker": [
+"簡單的拖放式、以密碼為基礎的檔案加密。",
+"简单的拖放式、基于密码的文件加密。"
+],
+"minimalclock": [
+"顯示時間的簡單優雅螢幕保護程式。",
+"显示时间的简单优雅屏幕保护程序。"
+],
+"flying-carpet": [
+"透過臨時 wifi 進行跨平台檔案傳輸，就像 AirDrop，但適用 Mac/Windows/Linux。",
+"通过临时 wifi 进行跨平台文件传输，就像 AirDrop，但适用 Mac/Windows/Linux。"
+],
+"wechsel": [
+"用鍵盤管理藍牙連線。",
+"用键盘管理蓝牙连接。"
+],
+"homebrew-cask": [
+"以 CLI 工作流程管理以二進位檔發布的 macOS 應用程式。",
+"以 CLI 工作流程管理以二进制文件发布的 macOS 应用程序。"
+],
+"auhost": [
+"使用 AVFoundation API 承載 AudioUnits v3 的應用程式。",
+"使用 AVFoundation API 承载 AudioUnits v3 的应用程序。"
+],
+"pulp": [
+"音訊取樣管理工具。",
+"音频采样管理工具。"
+],
+"simplelocalize-cli": [
+"管理軟體專案中 i18n 鍵值的開源工具。",
+"管理软件项目中 i18n 键值的开源工具。"
+],
+"clementine": [
+"Clementine 是適用 Windows、Linux 與 macOS 的現代化音樂播放器與音樂庫整理工具。",
+"Clementine 是适用 Windows、Linux 与 macOS 的现代化音乐播放器与音乐库整理工具。"
+],
+"aural-player": [
+"Aural Player 是 macOS 平台的音訊播放應用程式，靈感來自 Windows 的經典 Winamp 播放器，設計上簡潔直接且易於使用。",
+"Aural Player 是 macOS 平台的音频播放应用程序，灵感来自 Windows 的经典 Winamp 播放器，设计上简洁直接且易于使用。"
+],
+"background-music": [
+"Background Music 是 macOS 音訊工具：自動暫停你的音樂、設定個別應用程式的音量，並錄製系統音訊。",
+"Background Music 是 macOS 音频工具：自动暂停你的音乐、设置单个应用程序的音量，并录制系统音频。"
+],
+"cam": [
+"使用 ffmpeg 在 macOS 上錄製攝影機畫面。",
+"使用 ffmpeg 在 macOS 上录制摄像头画面。"
+],
+"eqmac2": [
+"Mac 的全系統等化器。",
+"Mac 的全系统均衡器。"
+],
+"fre-ac": [
+"fre:ac 音訊轉檔專案。",
+"fre:ac 音频转换项目。"
+],
+"jmc": [
+"jmc 是新的 macOS 媒體整理工具。",
+"jmc 是新的 macOS 媒体整理工具。"
+],
+"itunes-volume-control": [
+"讓你使用音量增減快速鍵控制 iTunes 音量的應用程式。",
+"让你使用音量增减快捷键控制 iTunes 音量的应用程序。"
+],
+"localradio": [
+"LocalRadio 是在 Mac 與行動裝置上收聽「軟體定義無線電」的軟體。",
+"LocalRadio 是在 Mac 与移动设备上收听「软件定义无线电」的软件。"
+],
+"lyricism": [
+"顯示 iTunes 或 Spotify 目前播放歌曲歌詞的 macOS 應用程式。",
+"显示 iTunes 或 Spotify 当前播放歌曲歌词的 macOS 应用程序。"
+],
+"lyricglow": [
+"為 Spotify、Apple Music 與 YouTube Music 顯示同步歌詞的 macOS 應用程式，具備逐字發光動畫效果。",
+"为 Spotify、Apple Music 与 YouTube Music 显示同步歌词的 macOS 应用程序，具备逐字发光动画效果。"
+],
+"macoslucidagrande": [
+"將 Mac 的系統介面字型設為 Lucida Grande 的小工具。",
+"将 Mac 的系统界面字体设为 Lucida Grande 的小工具。"
+],
+"lyricsx": [
+"適用 iTunes、Spotify 與 Vox 的歌詞。",
+"适用 iTunes、Spotify 与 Vox 的歌词。"
+],
+"mous-player": [
+"簡單而強大的音訊播放器，適用 BSD/Linux/macOS。",
+"简单而强大的音频播放器，适用 BSD/Linux/macOS。"
+],
+"muse": [
+"支援 TouchBar 的 Spotify 控制器。",
+"支持 TouchBar 的 Spotify 控制器。"
+],
+"shazamscrobbler": [
+"將黑膠、廣播、電影 scrobble 到 Last.fm。",
+"将黑胶、广播、电影 scrobble 到 Last.fm。"
+],
+"sonora": [
+"極簡且設計精美的 macOS 音樂播放器。",
+"极简且设计精美的 macOS 音乐播放器。"
+],
+"spotmenu": [
+"選單列中的 Spotify 與 iTunes。",
+"菜单栏中的 Spotify 与 iTunes。"
+],
+"spotspot": [
+"macOS 的 Spotify 迷你播放器。",
+"macOS 的 Spotify 迷你播放器。"
+],
+"suohai": [
+"macOS 的音訊輸入／輸出來源鎖定工具。",
+"macOS 的音频输入／输出源锁定工具。"
+],
+"tickeys": [
+"打字時的即時音效回饋，macOS 版本。",
+"打字时的即时音效反馈，macOS 版本。"
+],
+"un-mutemic": [
+"將麥克風輸入音量靜音與取消靜音的 macOS 應用程式，非常適合 Podcast 主持人。",
+"将麦克风输入音量静音与取消静音的 macOS 应用程序，非常适合 Podcast 主播。"
+],
+"wavesdr": [
+"使用 RTL-SDR USB 裝置的 macOS 原生桌面軟體定義無線電應用程式。",
+"使用 RTL-SDR USB 设备的 macOS 原生桌面软件定义无线电应用程序。"
+],
+"shairport-sync": [
+"macOS/Linux/FreeBSD/OpenBSD 的 Airplay 音訊接收器。",
+"macOS/Linux/FreeBSD/OpenBSD 的 Airplay 音频接收器。"
+],
+"mackup": [
+"讓你的應用程式設定保持同步（macOS/Linux）。",
+"让你的应用程序设置保持同步（macOS/Linux）。"
+],
+"syncalicious": [
+"讓多台 macOS 的偏好設定保持同步可能很麻煩，但不該如此。",
+"让多台 macOS 的偏好设置保持同步可能很麻烦，但不该如此。"
+],
+"shallow-backup": [
+"輕鬆為已安裝的應用程式、dotfiles 等建立輕量的紀錄文件。",
+"轻松为已安装的应用程序、dotfiles 等创建轻量的记录文档。"
+],
+"urbackup": [
+"UrBackup 是適用 Windows、macOS 與 Linux 的主從式網路備份工具。",
+"UrBackup 是适用 Windows、macOS 与 Linux 的客户端／服务器网络备份工具。"
+],
+"backy": [
+"用於檔案備份的小型多處理程序工具。",
+"用于文件备份的小型多进程工具。"
+],
+"beaker-browser": [
+"Beaker 是實驗性的點對點網頁瀏覽器。",
+"Beaker 是实验性的点对点网页浏览器。"
+],
+"browserosaurus": [
+"開啟連結時提示你選擇瀏覽器的 macOS 工具。",
+"打开链接时提示你选择浏览器的 macOS 工具。"
+],
+"helium-jadengeller": [
+"macOS 的浮動瀏覽器視窗。",
+"macOS 的浮动浏览器窗口。"
+],
+"finicky": [
+"總是開啟正確的瀏覽器。",
+"总是打开正确的浏览器。"
+],
+"firefox-mozilla-central": [
+"由非營利組織推出、快速且重視隱私的瀏覽器，可在 Windows、macOS 與 Linux 上執行。",
+"由非营利组织推出、快速且重视隐私的浏览器，可在 Windows、macOS 与 Linux 上运行。"
+],
+"otter-browser": [
+"Otter Browser 旨在使用 Qt5 重現經典 Opera（12.x）介面的最佳特色。",
+"Otter Browser 旨在使用 Qt5 重现经典 Opera（12.x）界面的最佳特色。"
+],
+"seb-mac": [
+"適用 macOS 與 iOS 的 Safe Exam Browser。",
+"适用 macOS 与 iOS 的 Safe Exam Browser。"
+],
+"beagle-im": [
+"強大的 XMPP 用戶端，支援檔案傳輸、VoIP 與端對端加密。",
+"强大的 XMPP 客户端，支持文件传输、VoIP 与端到端加密。"
+],
+"chitchat": [
+"WhatsApp Web 的原生 Mac 應用程式封裝。",
+"WhatsApp Web 的原生 Mac 应用程序封装。"
+],
+"electronic-wechat": [
+"在 macOS 與 Linux 上更好用的 WeChat。",
+"在 macOS 与 Linux 上更好用的 WeChat。"
+],
+"stickynotes": [
+"以 AppKit 實作、類似 Windows 10 的便利貼應用程式。",
+"以 AppKit 实现、类似 Windows 10 的便笺应用程序。"
+],
+"franz": [
+"Franz 是整合 WhatsApp、Slack、Messenger 等多種服務的通訊應用程式。",
+"Franz 是集成 WhatsApp、Slack、Messenger 等多种服务的通讯应用程序。"
+],
+"google-allo-for-desktop": [
+"Google Allo 的原生 macOS 與 Windows 桌面應用程式。",
+"Google Allo 的原生 macOS 与 Windows 桌面应用程序。"
+],
+"groupme": [
+"非官方的 GroupMe 應用程式。",
+"非官方的 GroupMe 应用程序。"
+],
+"element": [
+"Element 是適用 Matrix 協定的協作應用程式（目前以 Electron 打造）。",
+"Element 是适用 Matrix 协议的协作应用程序（目前以 Electron 打造）。"
+],
+"seaglass": [
+"真正原生的 macOS Matrix 用戶端。",
+"真正原生的 macOS Matrix 客户端。"
+],
+"telegram": [
+"以 Swift 撰寫的 Telegram for macOS 原始碼。",
+"以 Swift 编写的 Telegram for macOS 源代码。"
+],
+"telegram-desktop": [
+"Telegram Desktop 通訊應用程式。",
+"Telegram Desktop 通讯应用程序。"
+],
+"textual": [
+"Textual 是 macOS 的 IRC 用戶端。",
+"Textual 是 macOS 的 IRC 客户端。"
+],
+"torchat-mac": [
+"TorChat for Mac 是 torchat 的 macOS 原生非官方移植版。",
+"TorChat for Mac 是 torchat 的 macOS 原生非官方移植版。"
+],
+"whatsappbar": [
+"從選單列傳送 WhatsApp 訊息。",
+"从菜单栏发送 WhatsApp 消息。"
+],
+"wire-desktop": [
+"聊天應用程式 Wire 的獨立 Electron 應用程式。",
+"聊天应用程序 Wire 的独立 Electron 应用程序。"
+],
+"bitcoin-core": [
+"官方 Bitcoin Core 軟體，用於執行完整的 Bitcoin 節點。",
+"官方 Bitcoin Core 软件，用于运行完整的 Bitcoin 节点。"
+],
+"coinbar": [
+"追蹤加密貨幣價格的 macOS 選單列應用程式。",
+"追踪加密货币价格的 macOS 菜单栏应用程序。"
+],
+"copay": [
+"適用桌面與行動裝置的安全 bitcoin 錢包平台。",
+"适用桌面与移动设备的安全 bitcoin 钱包平台。"
+],
+"crypto-bar": [
+"以 Electron 打造的 macOS 選單列應用程式。",
+"以 Electron 打造的 macOS 菜单栏应用程序。"
+],
+"float-coin": [
+"原生選單列應用程式，具備浮動視窗並支援多家交易所。",
+"原生菜单栏应用程序，具备浮动窗口并支持多家交易所。"
+],
+"dbeaver": [
+"通用資料庫工具與 SQL 用戶端。",
+"通用数据库工具与 SQL 客户端。"
+],
+"db-browser-for-sqlite": [
+"SQLite 資料庫管理圖形介面。",
+"SQLite 数据库管理图形界面。"
+],
+"mongodb-app": [
+"在 Mac 上開始使用 mongoDB 的最簡單方式。",
+"在 Mac 上开始使用 mongoDB 的最简单方式。"
+],
+"postbird": [
+"macOS 的 PostgreSQL 圖形化用戶端。",
+"macOS 的 PostgreSQL 图形化客户端。"
+],
+"postgres-app": [
+"在 Mac 上開始使用 PostgreSQL 的最簡單方式。",
+"在 Mac 上开始使用 PostgreSQL 的最简单方式。"
+],
+"redis-app": [
+"在 Mac 上開始使用 Redis 的最簡單方式。",
+"在 Mac 上开始使用 Redis 的最简单方式。"
+],
+"sequel-pro": [
+"macOS 的 MySQL/MariaDB 資料庫管理工具。",
+"macOS 的 MySQL/MariaDB 数据库管理工具。"
+],
+"sequel-ace": [
+"Sequel Ace 是快速、易用的 Mac 資料庫管理應用程式，用於操作 MySQL 與 MariaDB 資料庫。",
+"Sequel Ace 是快速、易用的 Mac 数据库管理应用程序，用于操作 MySQL 与 MariaDB 数据库。"
+],
+"robo-3t": [
+"Robo 3T（前身為 Robomongo）是為 MongoDB 愛好者打造的免費輕量圖形介面。",
+"Robo 3T（前身为 Robomongo）是为 MongoDB 爱好者打造的免费轻量图形界面。"
+],
+"cashew": [
+"Cashew：macOS 的 Github 議題追蹤工具。",
+"Cashew：macOS 的 Github 问题跟踪工具。"
+],
+"gitee": [
+"Gitee：適用 Github 的 macOS 狀態列應用程式。",
+"Gitee：适用 Github 的 macOS 状态栏应用程序。"
+],
+"github-contributions": [
+"GitHub 貢獻紀錄應用程式，適用 iOS、WatchOS 與 macOS。",
+"GitHub 贡献记录应用程序，适用 iOS、WatchOS 与 macOS。"
+],
+"github-desktop": [
+"在桌面上輕鬆協作。",
+"在桌面上轻松协作。"
+],
+"githublistener": [
+"簡單的應用程式，會在關注的儲存庫有新提交時通知你。",
+"简单的应用程序，会在关注的仓库有新提交时通知你。"
+],
+"githubnotify": [
+"簡單的 macOS 應用程式，在你有未讀 GitHub 通知時提醒你。",
+"简单的 macOS 应用程序，在你有未读 GitHub 通知时提醒你。"
+],
+"gitsync": [
+"極簡的 Mac Git 用戶端。",
+"极简的 Mac Git 客户端。"
+],
+"gitup": [
+"你一直以來缺少的 Git 介面終於來了。",
+"你一直以来缺少的 Git 界面终于来了。"
+],
+"gitx": [
+"git 版本控制系統的圖形化用戶端。",
+"git 版本控制系统的图形化客户端。"
+],
+"gpm": [
+"輕鬆操作 GitHub Projects 的 macOS 應用程式。",
+"轻松操作 GitHub Projects 的 macOS 应用程序。"
+],
+"messageshistorybrowser": [
+"舒適地瀏覽與搜尋 Messages.app 歷史紀錄的 macOS 應用程式。",
+"舒适地浏览与搜索 Messages.app 历史记录的 macOS 应用程序。"
+],
+"streaker": [
+"追蹤 GitHub 連續貢獻天數的選單列應用程式。",
+"追踪 GitHub 连续贡献天数的菜单栏应用程序。"
+],
+"teamstatus-for-github": [
+"追蹤團隊內程式碼審查流程的 macOS 狀態列應用程式。",
+"追踪团队内代码审查流程的 macOS 状态栏应用程序。"
+],
+"trailer": [
+"管理 GitHub 與 GitHub Enterprise 的 Pull Request 與 Issue。",
+"管理 GitHub 与 GitHub Enterprise 的 Pull Request 与 Issue。"
+],
+"xit": [
+"Xit 是操作 git 儲存庫的圖形化工具。",
+"Xit 是操作 git 仓库的图形化工具。"
+],
+"git-interactive-rebase-tool": [
+"功能完整、基於終端機的互動式 rebase 序列編輯器。",
+"功能完整、基于终端的交互式 rebase 序列编辑器。"
+],
+"appbox": [
+"iOS 開發者工具，可建置 Development、Ad-Hoc 與 In-house（Enterprise）應用程式，並從你的 Dropbox 帳號直接部署到裝置上。",
+"iOS 开发者工具，可构建 Development、Ad-Hoc 与 In-house（Enterprise）应用程序，并从你的 Dropbox 账号直接部署到设备上。"
+],
+"appicons": [
+"依 macOS 與 iOS 應用程式需求產生各種尺寸圖示的工具。",
+"按 macOS 与 iOS 应用程序需求生成各种尺寸图标的工具。"
+],
+"appstorereviewtimes": [
+"提供 iOS／macOS 應用程式商店平均審核時間的參考。",
+"提供 iOS／macOS 应用商店平均审核时间的参考。"
+],
+"asset-catalog-tinkerer": [
+"可開啟 .car 檔案並瀏覽／擷取其中圖片的應用程式。",
+"可打开 .car 文件并浏览／提取其中图片的应用程序。"
+],
+"assets-e7711bbear": [
+"Assets 是為你的開發專案（Xcode、網頁等）管理資源的 macOS 應用程式。",
+"Assets 是为你的开发项目（Xcode、网页等）管理资源的 macOS 应用程序。"
+],
+"attabench": [
+"Attabench 是 macOS 的微基準測試應用程式，用於測量並視覺化 Swift 程式碼的效能。",
+"Attabench 是 macOS 的微基准测试应用程序，用于测量并可视化 Swift 代码的性能。"
+],
+"avxcassets-generator": [
+"指定資源圖片路徑後，只要一鍵即可為你建立 appiconset 與 imageset。",
+"指定资源图片路径后，只要一键即可为你创建 appiconset 与 imageset。"
+],
+"board-for-github": [
+"在原生 macOS 應用程式中監看你的 GitHub 專案網頁的小程式 :octocat:！",
+"在原生 macOS 应用程序中监看你的 GitHub 项目网页的小程序 :octocat:！"
+],
+"brisk": [
+"用來提交 radar 的 macOS 應用程式。",
+"用来提交 radar 的 macOS 应用程序。"
+],
+"calabash-launcher": [
+"iOS Calabash Launcher 是協助你在 Mac 上執行與管理 Calabash 測試的 macOS 應用程式。",
+"iOS Calabash Launcher 是帮助你在 Mac 上运行与管理 Calabash 测试的 macOS 应用程序。"
+],
+"cleaner-for-xcode": [
+"以 react-native-macOS 打造的 Xcode.app 清理工具。",
+"以 react-native-macOS 打造的 Xcode.app 清理工具。"
+],
+"cocoarestclient": [
+"測試 HTTP/REST 端點的原生 Apple macOS 應用程式。",
+"测试 HTTP/REST 端点的原生 Apple macOS 应用程序。"
+],
+"filtershop": [
+"探索 CoreImage 濾鏡的 macOS 應用程式。",
+"探索 CoreImage 滤镜的 macOS 应用程序。"
+],
+"icongenerator": [
+"產生應用程式圖示的 macOS 應用程式。",
+"生成应用程序图标的 macOS 应用程序。"
+],
+"iconizer": [
+"即時建立 Xcode 圖片目錄（xcassets）。",
+"即时创建 Xcode 图片目录（xcassets）。"
+],
+"icons-app": [
+"macOS 應用程式，可為現有應用程式產生尺寸一致、呈現各種狀態（如抖動）等的圖示。",
+"macOS 应用程序，可为现有应用程序生成尺寸一致、呈现各种状态（如抖动）等的图标。"
+],
+"injectioniii": [
+"遲來的 Injection Swift 重寫版。",
+"迟来的 Injection Swift 重写版。"
+],
+"ios-images-extractor": [
+"iOS Images Extractor 是從 iOS 應用程式正規化、解碼並擷取圖片的 Mac 應用程式。",
+"iOS Images Extractor 是从 iOS 应用程序规范化、解码并提取图片的 Mac 应用程序。"
+],
+"isimulator": [
+"iSimulator 是控制模擬器並管理模擬器上已安裝應用程式的圖形化工具。",
+"iSimulator 是控制模拟器并管理模拟器上已安装应用程序的图形化工具。"
+],
+"knuff": [
+"Apple Push Notification Service（APNs）的除錯應用程式。",
+"Apple Push Notification Service（APNs）的调试应用程序。"
+],
+"layerx": [
+"在螢幕上顯示透明圖片的直覺應用程式。",
+"在屏幕上显示透明图片的直观应用程序。"
+],
+"localizable-strings": [
+"為你的 iOS 與 macOS 專案進行在地化的 Mac 應用程式。",
+"为你的 iOS 与 macOS 项目进行本地化的 Mac 应用程序。"
+],
+"localizations": [
+"Localizations 是管理 Xcode 專案在地化檔案（.strings）的 macOS 應用程式。",
+"Localizations 是管理 Xcode 项目本地化文件（.strings）的 macOS 应用程序。"
+],
+"localization-editor": [
+"簡單的 macOS 編輯器應用程式，可並排編輯所有翻譯，協助你管理 iOS 應用程式的在地化。",
+"简单的 macOS 编辑器应用程序，可并排编辑所有翻译，帮助你管理 iOS 应用程序的本地化。"
+],
+"menubar-colors": [
+"方便存取系統顏色面板的 macOS 應用程式。",
+"方便访问系统颜色面板的 macOS 应用程序。"
+],
+"mytouchbarmyrules": [
+"依你的喜好自訂 Touch Bar 的應用程式。",
+"按你的喜好自定义 Touch Bar 的应用程序。"
+],
+"podsupdater": [
+"協助你管理 Podfile 中相依套件版本的 macOS 應用程式。",
+"帮助你管理 Podfile 中依赖版本的 macOS 应用程序。"
+],
+"profilesmanager": [
+"Mac 上的 Apple iOS/macOS 佈建描述檔管理工具，可管理 .provisionprofile 與 .mobileprovision 檔案。",
+"Mac 上的 Apple iOS/macOS 描述文件管理工具，可管理 .provisionprofile 与 .mobileprovision 文件。"
+],
+"pushnotifications": [
+"在 iOS 與 Android 上測試推播通知的 macOS 應用程式。",
+"在 iOS 与 Android 上测试推送通知的 macOS 应用程序。"
+],
+"resigntool": [
+"macOS 應用程式，可（重新）簽署應用程式並打包成可直接安裝到 iOS 裝置的 ipa 檔案。",
+"macOS 应用程序，可（重新）签名应用程序并打包成可直接安装到 iOS 设备的 ipa 文件。"
+],
+"resizr": [
+"為 iOS 與 Android 應用程式建立 AppIcon 的 MacOS 應用程式。",
+"为 iOS 与 Android 应用程序创建 AppIcon 的 MacOS 应用程序。"
+],
+"smartpush": [
+"iOS 推播通知除錯應用程式。",
+"iOS 推送通知调试应用程序。"
+],
+"touch-bar-preview": [
+"在新款 MacBook Pro 的 Touch Bar 上顯示你的設計的小程式。",
+"在新款 MacBook Pro 的 Touch Bar 上显示你的设计的小程序。"
+],
+"touch-bar-simulator": [
+"在任何 Mac 上使用 Touch Bar。",
+"在任何 Mac 上使用 Touch Bar。"
+],
+"transporterpad": [
+"macOS 的 iOS/Android 應用程式部署工具。",
+"macOS 的 iOS/Android 应用程序部署工具。"
+],
+"wwdc": [
+"非官方的 macOS WWDC 應用程式。",
+"非官方的 macOS WWDC 应用程序。"
+],
+"wwdc-srt": [
+"強大的應用程式，可下載 2013 年以來每場 WWDC 議程影片的字幕（srt 格式）。",
+"强大的应用程序，可下载 2013 年以来每场 WWDC 会议视频的字幕（srt 格式）。"
+],
+"xib2storyboard": [
+"將 Xcode .xib 轉換為 .storyboard 檔案的工具。",
+"将 Xcode .xib 转换为 .storyboard 文件的工具。"
+],
+"j2s": [
+"將 JSON 物件轉換為 Swift 結構的 macOS 應用程式（目前支援 Swift 4 與 Codable）。",
+"将 JSON 对象转换为 Swift 结构体的 macOS 应用程序（目前支持 Swift 4 与 Codable）。"
+],
+"json-mapper": [
+"從 JSON 產生 Swift Object Mapper 類別的簡單 macOS 應用程式。",
+"从 JSON 生成 Swift Object Mapper 类的简单 macOS 应用程序。"
+],
+"jsonexport": [
+"macOS 桌面應用程式，可將 JSON 物件以你喜愛的語言匯出為模型類別，並附帶相關建構函式、工具方法、setter 與 getter。",
+"macOS 桌面应用程序，可将 JSON 对象以你喜爱的语言导出为模型类，并附带相关构造函数、工具方法、setter 与 getter。"
+],
+"json-to-model-class": [
+"基於樣板、高度可自訂的 macOS 應用程式，可從 JSON 字串產生類別，支援多種語言。",
+"基于模板、高度可自定义的 macOS 应用程序，可从 JSON 字符串生成类，支持多种语言。"
+],
+"aws-s3-uploader": [
+"將檔案上傳到 Amazon Web Services 的簡單 macOS 應用程式。",
+"将文件上传到 Amazon Web Services 的简单 macOS 应用程序。"
+],
+"corectl-app-for-macos": [
+"Corectl App 是 macOS 狀態列應用程式，作為 corectl 命令列工具 corectld 的封裝，用來控制伺服器執行處理程序。",
+"Corectl App 是 macOS 状态栏应用程序，作为 corectl 命令行工具 corectld 的封装，用来控制服务器运行进程。"
+],
+"coreos-vm": [
+"CoreOS VM 是 macOS 狀態列應用程式，可輕鬆控制 Mac 上的 CoreOS 虛擬機器。",
+"CoreOS VM 是 macOS 状态栏应用程序，可轻松控制 Mac 上的 CoreOS 虚拟机。"
+],
+"http-toolkit": [
+"HTTP Toolkit 是跨平台工具，可攔截、除錯與模擬 HTTP。",
+"HTTP Toolkit 是跨平台工具，可拦截、调试与模拟 HTTP。"
+],
+"requestly": [
+"輕量的開源 API 開發、測試與模擬平台。",
+"轻量的开源 API 开发、测试与模拟平台。"
+],
+"insomnia": [
+"Insomnia 是以 Electron 打造的跨平台 REST 用戶端。",
+"Insomnia 是以 Electron 打造的跨平台 REST 客户端。"
+],
+"itunesconnect": [
+"讓你存取 iTunesConnect 的 macOS 應用程式。",
+"让你访问 iTunesConnect 的 macOS 应用程序。"
+],
+"kubemonitor": [
+"KubeMonitor 是在選單列顯示你目前 Kubernetes 叢集資訊的 macOS 應用程式。",
+"KubeMonitor 是在菜单栏显示你当前 Kubernetes 集群信息的 macOS 应用程序。"
+],
+"kubeswitch": [
+"KubeSwitch 會在 Mac 的選單列中列出可用的 kubernetes 叢集 context。",
+"KubeSwitch 会在 Mac 的菜单栏中列出可用的 kubernetes 集群 context。"
+],
+"lantern": [
+"專門用於網站稽核與爬取的 Mac 應用程式。",
+"专门用于网站审计与爬取的 Mac 应用程序。"
+],
+"localsites": [
+"簡單的 macOS 選單列（狀態列）應用程式，列出本機 Bonjour 網站（因 Safari 11 已不再提供 Bonjour 書籤）。",
+"简单的 macOS 菜单栏（状态栏）应用程序，列出本地 Bonjour 网站（因 Safari 11 已不再提供 Bonjour 书签）。"
+],
+"nodescratchpad": [
+"從選單列執行 Nodejs/JS 程式碼片段。",
+"从菜单栏运行 Nodejs/JS 代码片段。"
+],
+"stts": [
+"監控雲端服務狀態的 macOS 應用程式。",
+"监控云服务状态的 macOS 应用程序。"
+],
+"chefinspector": [
+"Chef 的節點與屬性檢視器。",
+"Chef 的节点与属性查看器。"
+],
+"macho-browser": [
+"macOS Mach-O 二進位檔的瀏覽工具。",
+"macOS Mach-O 二进制文件的浏览工具。"
+],
+"vegvisir": [
+"基於瀏覽器的 LLDB 除錯器圖形介面。",
+"基于浏览器的 LLDB 调试器图形界面。"
+],
+"app-downloader": [
+"從龐大的 homebrew cask 應用程式目錄輕鬆搜尋並下載 macOS 應用程式。",
+"从庞大的 homebrew cask 应用程序目录轻松搜索并下载 macOS 应用程序。"
+],
+"get-it": [
+"原生 macOS 影音下載工具，可視為適用於許多網站的 youtube 下載器。",
+"原生 macOS 音视频下载工具，可视为适用于许多网站的 youtube 下载器。"
+],
+"motrix": [
+"功能完整的下載管理工具。",
+"功能完整的下载管理工具。"
+],
+"pillager": [
+"以 Swift 與 Objective-C 撰寫的 macOS 影片下載工具。",
+"以 Swift 与 Objective-C 编写的 macOS 视频下载工具。"
+],
+"udemy-downloader-gui": [
+"下載 Udemy 課程的桌面應用程式。",
+"下载 Udemy 课程的桌面应用程序。"
+],
+"youtube-downloader-for-macos": [
+"在 Mac 上下載 YouTube 影片的簡單選單列應用程式。作者撰寫這個測試專案，是為了深入學習 macOS 應用程式開發。",
+"在 Mac 上下载 YouTube 视频的简单菜单栏应用程序。作者编写这个测试项目，是为了深入学习 macOS 应用程序开发。"
+],
+"tabletool": [
+"簡單的 macOS CSV 編輯器。",
+"简单的 macOS CSV 编辑器。"
+],
+"json-splora": [
+"用於編輯、視覺化與操作 JSON 資料的圖形介面。",
+"用于编辑、可视化与操作 JSON 数据的图形界面。"
+],
+"json-editor": [
+"使用 josdejong/jsoneditor 的超簡單 JSON 編輯器。",
+"使用 josdejong/jsoneditor 的超简单 JSON 编辑器。"
+],
+"gingko": [
+"適用 macOS、Windows 與 Linux 的樹狀結構 markdown 編輯器。",
+"适用 macOS、Windows 与 Linux 的树状结构 markdown 编辑器。"
+],
+"macdown": [
+"macOS 的 Markdown 編輯器。",
+"macOS 的 Markdown 编辑器。"
+],
+"mark-text": [
+"適用 macOS、Windows 與 Linux 的即時預覽 markdown 編輯器。",
+"适用 macOS、Windows 与 Linux 的实时预览 markdown 编辑器。"
+],
+"pine": [
+"現代化的 MacOS markdown 編輯器。",
+"现代化的 MacOS markdown 编辑器。"
+],
+"obsidian-plugins-themes": [
+"Obsidian 的社群外掛清單、主題清單與版本發布。",
+"Obsidian 的社区插件列表、主题列表与版本发布。"
+],
+"markedit": [
+"MarkEdit 是免費開源的 macOS Markdown 編輯器，就像 Mac 上的 TextEdit，但專為 Markdown 打造。",
+"MarkEdit 是免费开源的 macOS Markdown 编辑器，就像 Mac 上的 TextEdit，但专为 Markdown 打造。"
+],
+"markout": [
+"原生 Markdown 編輯器，具備即時預覽、離線 KaTeX 數學式、Mermaid 圖表，以及 HTML/PDF 匯出。",
+"原生 Markdown 编辑器，具备实时预览、离线 KaTeX 数学公式、Mermaid 图表，以及 HTML/PDF 导出。"
+],
+"qilin-editor": [
+"為精確科學打造的文字編輯器，內建 KaTeX/AsciiMath 支援。",
+"为精确科学打造的文本编辑器，内置 KaTeX/AsciiMath 支持。"
+],
+"coteditor": [
+"macOS 的輕量純文字編輯器。",
+"macOS 的轻量纯文本编辑器。"
+],
+"auroraeditor": [
+"macOS 的輕量程式碼編輯器（IDE）。",
+"macOS 的轻量代码编辑器（IDE）。"
+],
+"macvim": [
+"macOS 的文字編輯器。",
+"macOS 的文本编辑器。"
+],
+"micro": [
+"基於終端機的文字編輯器，力求易用且直覺，同時善用現代終端機的能力。",
+"基于终端的文本编辑器，力求易用且直观，同时善用现代终端的能力。"
+],
+"noto": [
+"可自訂主題的 macOS 純文字編輯器。",
+"可自定义主题的 macOS 纯文本编辑器。"
+],
+"textmate": [
+"TextMate 是 macOS 的圖形化文字編輯器。",
+"TextMate 是 macOS 的图形化文本编辑器。"
+],
+"vimr": [
+"macOS 上精緻的 Neovim 體驗。",
+"macOS 上精致的 Neovim 体验。"
+],
+"betterpip": [
+"在 Google Chrome 等瀏覽器中，對 HTML5 影片使用原生子母畫面。",
+"在 Google Chrome 等浏览器中，对 HTML5 视频使用原生画中画。"
+],
+"pipifier": [
+"PiPifier 是原生 macOS 10.12 Safari 擴充功能，讓每部 HTML5 影片都能以子母畫面模式播放。",
+"PiPifier 是原生 macOS 10.12 Safari 扩展，让每个 HTML5 视频都能以画中画模式播放。"
+],
+"piptool": [
+"在 macOS 上為 YouTube、Netflix、Plex 等影片播送服務加入子母畫面功能。",
+"在 macOS 上为 YouTube、Netflix、Plex 等视频播放服务加入画中画功能。"
+],
+"nef": [
+"這個 Xcode 擴充功能可讓你選取程式碼並匯出成程式碼片段，可在 Mac AppStore 取得。",
+"这个 Xcode 扩展可让你选取代码并导出成代码片段，可在 Mac AppStore 获取。"
+],
+"swimat": [
+"Swimat 是格式化 Swift 程式碼的 Xcode 外掛。",
+"Swimat 是格式化 Swift 代码的 Xcode 插件。"
+],
+"clipy": [
+"Clipy 是 macOS 的剪貼簿擴充應用程式。",
+"Clipy 是 macOS 的剪贴板扩展应用程序。"
+],
+"copyq": [
+"具備進階功能的剪貼簿管理工具。",
+"具备高级功能的剪贴板管理工具。"
+],
+"finder-go": [
+"macOS 應用程式與 Finder Sync 擴充功能，可從 Finder 開啟 Terminal、iTerm、Hyper。",
+"macOS 应用程序与 Finder Sync 扩展，可从 Finder 打开 Terminal、iTerm、Hyper。"
+],
+"fiscript": [
+"從 MacOS Finder 的右鍵選單（CTRL+點擊）執行自訂腳本。",
+"从 MacOS Finder 的右键菜单（CTRL+点击）运行自定义脚本。"
+],
+"openincode": [
+"Finder 工具列應用程式，可在 Visual Studio Code 中開啟目前的資料夾。",
+"Finder 工具栏应用程序，可在 Visual Studio Code 中打开当前的文件夹。"
+],
+"boxer": [
+"適合你的 Mac 的 DOS 遊戲模擬器。",
+"适合你的 Mac 的 DOS 游戏模拟器。"
+]
+}

@@ -1,0 +1,1654 @@
+{
+ "dolphin": [
+  "功能強大的 Nintendo GameCube 與 Wii 遊戲模擬器。",
+  "功能强大的 Nintendo GameCube 与 Wii 游戏模拟器。"
+ ],
+ "openemu": [
+  "適用於 macOS 的復古電子遊戲模擬器。",
+  "适用于 macOS 的复古电子游戏模拟器。"
+ ],
+ "openrct2": [
+  "RollerCoaster Tycoon 2 的重新實作版本。",
+  "RollerCoaster Tycoon 2 的重新实现版本。"
+ ],
+ "sabaki": [
+  "為更文明的時代打造的優雅圍棋（Go/Baduk/Weiqi）棋盤與 SGF 編輯器。",
+  "为更文明的时代打造的优雅围棋（Go/Baduk/Weiqi）棋盘与 SGF 编辑器。"
+ ],
+ "screentendo": [
+  "把你的螢幕變成可遊玩的 Mario 關卡。",
+  "把你的屏幕变成可游玩的 Mario 关卡。"
+ ],
+ "stockfish": [
+  "美觀且強大的西洋棋應用程式。",
+  "美观且强大的国际象棋应用程序。"
+ ],
+ "aseprite": [
+  "動畫精靈圖編輯器與像素藝術工具（Windows、macOS、Linux）。",
+  "动画精灵图编辑器与像素艺术工具（Windows、macOS、Linux）。"
+ ],
+ "captuocrtoy": [
+  "擷取螢幕截圖並透過線上 OCR API 辨識文字的工具。",
+  "截取屏幕截图并通过在线 OCR API 识别文字的工具。"
+ ],
+ "gifcapture": [
+  "適用於 macOS 的 GIF 錄製應用程式。",
+  "适用于 macOS 的 GIF 录制应用程序。"
+ ],
+ "gifcurry": [
+  "具圖形介面的影片轉 GIF 工具，可裁切、加入文字、跳轉及修剪。",
+  "带图形界面的视频转 GIF 工具，可裁剪、添加文字、跳转及修剪。"
+ ],
+ "gifski": [
+  "將影片轉換成高品質的 GIF。",
+  "将视频转换为高质量的 GIF。"
+ ],
+ "infinitecanvas": [
+  "概念驗證性質的 Mac 繪圖應用程式。",
+  "概念验证性质的 Mac 绘图应用程序。"
+ ],
+ "macsvg": [
+  "用於設計 HTML5 SVG（可縮放向量圖形）藝術與動畫的 macOS 應用程式，內建 WebKit 網頁檢視。",
+  "用于设计 HTML5 SVG（可缩放矢量图形）艺术与动画的 macOS 应用程序，内置 WebKit 网页视图。"
+ ],
+ "material-colors-native": [
+  "挑選 Material 色彩並複製其十六進位色碼。",
+  "挑选 Material 颜色并复制其十六进制色码。"
+ ],
+ "pencil2d-animation": [
+  "Pencil2D 是適用於 macOS、Windows 與 Linux 的動畫／繪圖軟體，可同時使用點陣與向量圖形製作傳統手繪動畫（卡通）。",
+  "Pencil2D 是适用于 macOS、Windows 与 Linux 的动画／绘图软件，可同时使用位图与矢量图形制作传统手绘动画（卡通）。"
+ ],
+ "screentolayers-for-macos": [
+  "ScreenToLayers 是一款 macOS 應用程式，可輕鬆將螢幕擷取為分層的 PSD 檔案。",
+  "ScreenToLayers 是一款 macOS 应用程序，可轻松将屏幕截取为分层的 PSD 文件。"
+ ],
+ "gaphor": [
+  "Gaphor 是簡單易用的 UML 與 SysML 建模工具。",
+  "Gaphor 是简单易用的 UML 与 SysML 建模工具。"
+ ],
+ "oni": [
+  "Oni 是以現代手法重新詮釋模式編輯的程式碼編輯器，專注於提升開發者生產力。",
+  "Oni 是以现代方式重新诠释模式编辑的代码编辑器，专注于提升开发者生产力。"
+ ],
+ "codeedit": [
+  "適用於 macOS 的 CodeEdit 應用程式，提升你的程式碼編輯體驗；開放原始碼，永久免費。",
+  "适用于 macOS 的 CodeEdit 应用程序，提升你的代码编辑体验；开源，永久免费。"
+ ],
+ "geany": [
+  "Geany 是強大、穩定又輕量的程式設計師文字編輯器，提供大量實用功能，又不會拖慢你的工作流程。",
+  "Geany 是强大、稳定又轻量的程序员文本编辑器，提供大量实用功能，又不会拖慢你的工作流程。"
+ ],
+ "vim": [
+  "無所不在的文字編輯器。",
+  "无处不在的文本编辑器。"
+ ],
+ "zerobranestudio": [
+  "ZeroBrane Studio 是輕量的跨平台 Lua IDE，具備程式碼補全、語法突顯、遠端除錯器、程式碼分析器與即時編碼，並支援多種 Lua 引擎的除錯。",
+  "ZeroBrane Studio 是轻量的跨平台 Lua IDE，具备代码补全、语法高亮、远程调试器、代码分析器与实时编码，并支持多种 Lua 引擎的调试。"
+ ],
+ "eclipse": [
+  "Eclipse 是用於電腦程式設計的開放原始碼整合開發環境（IDE），具備基礎工作區與可擴充的外掛系統，可用來自訂環境。",
+  "Eclipse 是用于计算机编程的开源集成开发环境（IDE），具备基础工作区与可扩展的插件系统，可用来自定义环境。"
+ ],
+ "apngb": [
+  "可組合與拆解動態 PNG 檔案的 macOS 應用程式。",
+  "可组合与拆解动态 PNG 文件的 macOS 应用程序。"
+ ],
+ "exifcleaner": [
+  "以拖放方式移除圖片中繼資料，支援多核心批次處理與深色模式。",
+  "以拖放方式移除图片元数据，支持多核批量处理与深色模式。"
+ ],
+ "crunch": [
+  "慢得瘋狂但效果極佳的 PNG 圖片最佳化工具。",
+  "慢得疯狂但效果极佳的 PNG 图片优化工具。"
+ ],
+ "freehand": [
+  "用於快速素描的 macOS 狀態列應用程式。",
+  "用于快速素描的 macOS 状态栏应用程序。"
+ ],
+ "gimp-gnome": [
+  "Gimp 即 GNU 影像處理程式（GNU Image Manipulation Program）。",
+  "Gimp 即 GNU 图像处理程序（GNU Image Manipulation Program）。"
+ ],
+ "iconology": [
+  "編輯圖示並匯出至 Xcode、icns、ico、favicon、macOS iconset 或自訂集合。",
+  "编辑图标并导出到 Xcode、icns、ico、favicon、macOS iconset 或自定义集合。"
+ ],
+ "imagealpha": [
+  "pngquant、pngnq 與 posterizer 的 Mac 圖形介面。",
+  "pngquant、pngnq 与 posterizer 的 Mac 图形界面。"
+ ],
+ "imagine": [
+  "Imagine 是用於壓縮 PNG 與 JPEG 的桌面應用程式，介面現代且友善。",
+  "Imagine 是用于压缩 PNG 与 JPEG 的桌面应用程序，界面现代且友好。"
+ ],
+ "katana": [
+  "Katana 是常駐於選單列的簡易 macOS 螢幕截圖工具。",
+  "Katana 是常驻于菜单栏的简易 macOS 屏幕截图工具。"
+ ],
+ "photominer": [
+  "在磁碟中尋找遺失及被遺忘照片的 macOS 應用程式。",
+  "在磁盘中查找丢失及被遗忘照片的 macOS 应用程序。"
+ ],
+ "screenbar": [
+  "自動化螢幕截圖的 macOS 選單列應用程式。",
+  "自动化屏幕截图的 macOS 菜单栏应用程序。"
+ ],
+ "webponize": [
+  "WebPonize 是一款 macOS 應用程式，可將 PNG、JPEG 及（動態或靜態）GIF 圖片轉換為 WebP。",
+  "WebPonize 是一款 macOS 应用程序，可将 PNG、JPEG 及（动态或静态）GIF 图片转换为 WebP。"
+ ],
+ "annepro-mac": [
+  "透過藍牙控制 AnnePro 鍵盤的 macOS 應用程式。",
+  "通过蓝牙控制 AnnePro 键盘的 macOS 应用程序。"
+ ],
+ "fluor": [
+  "好用的 macOS 工具，可依目前使用中的應用程式切換 Fn 鍵模式。",
+  "好用的 macOS 工具，可根据当前活动的应用程序切换 Fn 键模式。"
+ ],
+ "gokurakujoudo": [
+  "Karabiner-Elements 設定管理工具，拯救臃腫的 karabiner.json。",
+  "Karabiner-Elements 配置管理工具，拯救臃肿的 karabiner.json。"
+ ],
+ "karabiner": [
+  "Karabiner（KeyRemap4MacBook）是強大的鍵盤自訂工具。",
+  "Karabiner（KeyRemap4MacBook）是强大的键盘自定义工具。"
+ ],
+ "karabiner-elements": [
+  "Karabiner-Elements 是適用於 macOS Sierra（10.12）或更新版本的強大鍵盤自訂工具。",
+  "Karabiner-Elements 是适用于 macOS Sierra（10.12）或更高版本的强大键盘自定义工具。"
+ ],
+ "kawa": [
+  "更好用的 macOS 輸入來源切換工具。",
+  "更好用的 macOS 输入源切换工具。"
+ ],
+ "keycastr": [
+  "按鍵視覺化顯示工具。",
+  "按键可视化显示工具。"
+ ],
+ "thor": [
+  "以最快速度切換到正確的應用程式。",
+  "以最快速度切换到正确的应用程序。"
+ ],
+ "unshaky": [
+  "嘗試以軟體解決 Apple 蝴蝶鍵盤「重複按鍵」問題的工具。",
+  "尝试以软件解决 Apple 蝴蝶键盘“重复按键”问题的工具。"
+ ],
+ "correo": [
+  "適用於 Windows 與 macOS 的選單列／工作列 Gmail 應用程式。",
+  "适用于 Windows 与 macOS 的菜单栏／任务栏 Gmail 应用程序。"
+ ],
+ "dejalu": [
+  "快速又簡單的電子郵件用戶端。",
+  "快速又简单的电子邮件客户端。"
+ ],
+ "mailspring": [
+  "由原作者之一維護、美觀又快速的 @nylas Mail 分支版本。",
+  "由原作者之一维护、美观又快速的 @nylas Mail 分支版本。"
+ ],
+ "rambox": [
+  "跨平台的訊息與電子郵件應用程式，將常用的網頁應用程式整合在一起。",
+  "跨平台的消息与电子邮件应用程序，将常用的网页应用程序整合在一起。"
+ ],
+ "invesalius": [
+  "3D 醫學影像重建軟體。",
+  "3D 医学影像重建软件。"
+ ],
+ "airpass": [
+  "用於突破限時 WiFi 網路的 Mac 狀態列應用程式。",
+  "用于突破限时 WiFi 网络的 Mac 状态栏应用程序。"
+ ],
+ "akku": [
+  "macOS 一直缺少的藍牙耳機電量指示應用程式。",
+  "macOS 一直缺少的蓝牙耳机电量指示应用程序。"
+ ],
+ "linkliar": [
+  "讓你的 MAC 位址保持隨機以保護隱私（ifconfig 的直覺式圖形介面）。",
+  "让你的 MAC 地址保持随机以保护隐私（ifconfig 的直观图形界面）。"
+ ],
+ "anybar": [
+  "macOS 選單列狀態指示器。",
+  "macOS 菜单栏状态指示器。"
+ ],
+ "app-menu": [
+  "macOS 一直缺少的應用程式選單。",
+  "macOS 一直缺少的应用程序菜单。"
+ ],
+ "xbar": [
+  "將任何腳本或程式的輸出放進 macOS 選單列。",
+  "将任何脚本或程序的输出放进 macOS 菜单栏。"
+ ],
+ "cloudytabs": [
+  "簡易的 macOS 選單列應用程式，以列表顯示你的 iCloud Tabs 與閱讀列表。",
+  "简易的 macOS 菜单栏应用程序，以列表显示你的 iCloud Tabs 与阅读列表。"
+ ],
+ "datweatherdoe": [
+  "以 Swift 撰寫的簡易 macOS 選單列天氣應用程式。",
+  "用 Swift 编写的简易 macOS 菜单栏天气应用程序。"
+ ],
+ "displaymenu": [
+  "簡易（極簡）的 macOS 選單列附加工具，用於套用顯示器預設組合。",
+  "简易（极简）的 macOS 菜单栏附加工具，用于应用显示器预设。"
+ ],
+ "gswitch": [
+  "macOS 狀態列應用程式，可在雙 GPU 的 MacBook 上控制 GPU 的使用。",
+  "macOS 状态栏应用程序，可在双 GPU 的 MacBook 上控制 GPU 的使用。"
+ ],
+ "iglance": [
+  "顯示於狀態列的 macOS 系統監控工具（CPU、記憶體、網路、風扇與電池）。",
+  "显示于状态栏的 macOS 系统监控工具（CPU、内存、网络、风扇与电池）。"
+ ],
+ "kubecontext": [
+  "在 Mac 上匯入、管理並切換你的 Kubernetes context。",
+  "在 Mac 上导入、管理并切换你的 Kubernetes context。"
+ ],
+ "menubar-brightness": [
+  "在選單列調整螢幕亮度的 macOS 應用程式。",
+  "在菜单栏调整屏幕亮度的 macOS 应用程序。"
+ ],
+ "menumeters": [
+  "適用於 macOS 的 CPU、記憶體、磁碟與網路監控工具。",
+  "适用于 macOS 的 CPU、内存、磁盘与网络监控工具。"
+ ],
+ "monitor-bar": [
+  "Monitor Bar 支援精簡、一般、加大三種模式，可監控電池、磁碟、記憶體、CPU、網路頻寬與 Wi-Fi。",
+  "Monitor Bar 支持紧凑、普通、扩展三种模式，可监控电池、磁盘、内存、CPU、网络带宽与 Wi-Fi。"
+ ],
+ "night-shift-control": [
+  "Night Shift Control 是控制 Night Shift 的簡易 macOS 選單列應用程式，旨在補上 f.lux 有而 Night Shift 缺少的功能，例如針對特定應用程式停用 Night Shift。",
+  "Night Shift Control 是控制 Night Shift 的简易 macOS 菜单栏应用程序，旨在补上 f.lux 有而 Night Shift 缺少的功能，例如针对特定应用程序禁用 Night Shift。"
+ ],
+ "psibar": [
+  "快速拼湊出來的 PSI macOS 狀態列應用程式。",
+  "快速拼凑出来的 PSI macOS 状态栏应用程序。"
+ ],
+ "quickeys": [
+  "Mac 選單列應用程式，透過快速下拉選單提供筆記功能。",
+  "Mac 菜单栏应用程序，通过快速下拉菜单提供笔记功能。"
+ ],
+ "sensiblesidebuttons": [
+  "小巧的選單列工具，讓你在多種應用程式中使用第三方滑鼠的側鍵進行導覽。",
+  "小巧的菜单栏工具，让你在多种应用程序中使用第三方鼠标的侧键进行导航。"
+ ],
+ "shifty": [
+  "讓你更能掌控 Night Shift 的 macOS 選單列應用程式。",
+  "让你更能掌控 Night Shift 的 macOS 菜单栏应用程序。"
+ ],
+ "pika": [
+  "簡單易用、開放原始碼的 macOS 原生取色器。",
+  "简单易用、开源的 macOS 原生取色器。"
+ ],
+ "pi-stats": [
+  "視覺化呈現 Pi-hole 資訊的 macOS 應用程式。",
+  "可视化呈现 Pi-hole 信息的 macOS 应用程序。"
+ ],
+ "swiftbar": [
+  "強大的 macOS 選單列自訂工具。",
+  "强大的 macOS 菜单栏自定义工具。"
+ ],
+ "carol": [
+  "常駐於 macOS 選單列、簡約美觀的歌詞應用程式。",
+  "常驻于 macOS 菜单栏、简约美观的歌词应用程序。"
+ ],
+ "chorddetector": [
+  "小巧的選單列應用程式，可聆聽 iTunes 與 Spotify 並偵測歌曲的和弦！",
+  "小巧的菜单栏应用程序，可聆听 iTunes 与 Spotify 并检测歌曲的和弦！"
+ ],
+ "deezplayer": [
+  "適用於 Windows、Linux 與 macOS 的 Deezer 桌面應用程式。",
+  "适用于 Windows、Linux 与 macOS 的 Deezer 桌面应用程序。"
+ ],
+ "itunes-graphs": [
+  "以圖表視覺化呈現 iTunes 音樂庫的 macOS 應用程式。",
+  "以图表可视化呈现 iTunes 音乐库的 macOS 应用程序。"
+ ],
+ "lyricsify": [
+  "以 Swift 撰寫的簡易 macOS 選單列 Spotify 歌詞檢視工具。",
+  "用 Swift 编写的简易 macOS 菜单栏 Spotify 歌词查看工具。"
+ ],
+ "soundcleod": [
+  "適用於 macOS 與 Windows 的 SoundCloud。",
+  "适用于 macOS 与 Windows 的 SoundCloud。"
+ ],
+ "spicetify-cli": [
+  "用於自訂官方 Spotify 用戶端的命令列工具，支援 Windows、MacOS 與 Linux。",
+  "用于自定义官方 Spotify 客户端的命令行工具，支持 Windows、MacOS 与 Linux。"
+ ],
+ "utmapp": [
+  "針對其他作業系統的虛擬化工具。",
+  "针对其他操作系统的虚拟化工具。"
+ ],
+ "spotify-cli-mac": [
+  "不必離開終端機就能控制 Spotify。",
+  "无需离开终端即可控制 Spotify。"
+ ],
+ "youtube-music": [
+  "music.youtube.com 的 macOS 包裝應用程式。",
+  "music.youtube.com 的 macOS 封装应用程序。"
+ ],
+ "diurna": [
+  "基本／經典的 Hacker News 應用程式，作為學習 Cocoa 與 Swift 的平台。",
+  "基础／经典的 Hacker News 应用程序，作为学习 Cocoa 与 Swift 的平台。"
+ ],
+ "hacker-menu": [
+  "將 Hacker News 送到你的桌面。",
+  "将 Hacker News 送到你的桌面。"
+ ],
+ "netnewswire": [
+  "適用於 macOS 的訂閱源閱讀器。",
+  "适用于 macOS 的订阅源阅读器。"
+ ],
+ "vienna": [
+  "Vienna 是適用於 macOS 的 RSS/Atom 新聞閱讀器。",
+  "Vienna 是适用于 macOS 的 RSS/Atom 新闻阅读器。"
+ ],
+ "boostnote": [
+  "專為像你一樣的程式設計師打造的筆記應用程式。",
+  "专为像你一样的程序员打造的笔记应用程序。"
+ ],
+ "fromscratch": [
+  "可用來快速記筆記或當作待辦清單的小型應用程式。",
+  "可用来快速记笔记或当作待办清单的小型应用程序。"
+ ],
+ "fsnotes": [
+  "適用於 macOS/iOS 的筆記管理工具：現代化且全面強化的 Notational Velocity（nvALT）。",
+  "适用于 macOS/iOS 的笔记管理工具：现代化且全面增强的 Notational Velocity（nvALT）。"
+ ],
+ "jupyter-notebook-viewer": [
+  "適用於 macOS 的 Notebook 檢視器。",
+  "适用于 macOS 的 Notebook 查看器。"
+ ],
+ "notable": [
+  "簡易的筆記應用程式。",
+  "简易的笔记应用程序。"
+ ],
+ "notes": [
+  "Notes 是用於建立筆記的 macOS 應用程式，除了文字外也支援圖片、影片、聯絡人等其他格式。",
+  "Notes 是用于创建笔记的 macOS 应用程序，除了文字外也支持图片、视频、联系人等其他格式。"
+ ],
+ "notetaker": [
+  "適用於 macOS 與 iOS 的簡易筆記應用程式，使用 Realm 與 CloudKit 進行同步。",
+  "适用于 macOS 与 iOS 的简易笔记应用程序，使用 Realm 与 CloudKit 进行同步。"
+ ],
+ "simplenote": [
+  "最簡單的筆記方式。",
+  "最简单的笔记方式。"
+ ],
+ "tmpnote": [
+  "用來寫臨時筆記的極簡 macOS 應用程式。",
+  "用来写临时笔记的极简 macOS 应用程序。"
+ ],
+ "tusk": [
+  "非官方、第三方、由社群推動的 Evernote 應用程式，具備多項實用功能。",
+  "非官方、第三方、由社区推动的 Evernote 应用程序，具备多项实用功能。"
+ ],
+ "qownnotes": [
+  "純文字檔案記事本與待辦清單管理工具，支援 Markdown，並整合 ownCloud／Nextcloud。",
+  "纯文本文件记事本与待办清单管理工具，支持 Markdown，并集成 ownCloud／Nextcloud。"
+ ],
+ "cakebrew": [
+  "使用 Cakebrew 優雅地管理你的 Homebrew formula。",
+  "使用 Cakebrew 优雅地管理你的 Homebrew formula。"
+ ],
+ "devdocs-for-macos": [
+  "非官方的 DevDocs API 文件檢視器。",
+  "非官方的 DevDocs API 文档查看器。"
+ ],
+ "gas-mask": [
+  "適用於 macOS 的 hosts 檔案管理工具。",
+  "适用于 macOS 的 hosts 文件管理工具。"
+ ],
+ "hosts": [
+  "/etc/hosts 的 Cocoa 圖形介面。",
+  "/etc/hosts 的 Cocoa 图形界面。"
+ ],
+ "imageoptim": [
+  "Mac 上的圖形介面圖片最佳化工具。",
+  "Mac 上的图形界面图片优化工具。"
+ ],
+ "keyframes-player": [
+  "簡易的 macOS 應用程式，用來預覽以 Facebook keyframes 框架製作的動畫。",
+  "简易的 macOS 应用程序，用来预览以 Facebook keyframes 框架制作的动画。"
+ ],
+ "lepton": [
+  "讓程式碼片段管理普及化（macOS/Win/Linux）。",
+  "让代码片段管理大众化（macOS/Win/Linux）。"
+ ],
+ "macgist": [
+  "將剪貼簿項目傳送到 GitHub Gist 的簡易應用程式。",
+  "将剪贴板项目发送到 GitHub Gist 的简易应用程序。"
+ ],
+ "platypus": [
+  "可將命令列腳本打包成應用程式套件（bundle）的 Mac 開發者工具。",
+  "可将命令行脚本打包成应用程序包（bundle）的 Mac 开发者工具。"
+ ],
+ "qorumlogs": [
+  "適用於 Xcode 與 Google Docs 的 Swift 日誌工具。",
+  "适用于 Xcode 与 Google Docs 的 Swift 日志工具。"
+ ],
+ "react-native-debugger": [
+  "用於檢查 React Native 專案的桌面應用程式，支援 macOS、Linux 與 Windows。",
+  "用于检查 React Native 项目的桌面应用程序，支持 macOS、Linux 与 Windows。"
+ ],
+ "reactotron": [
+  "用於檢查 React JS 與 React Native 專案的桌面應用程式，支援 macOS、Linux 與 Windows。",
+  "用于检查 React JS 与 React Native 项目的桌面应用程序，支持 macOS、Linux 与 Windows。"
+ ],
+ "rktmachine": [
+  "在 macOS hypervisor 的 CoreOS 虛擬機器中執行 rkt 的 macOS 選單列應用程式。",
+  "在 macOS hypervisor 的 CoreOS 虚拟机中运行 rkt 的 macOS 菜单栏应用程序。"
+ ],
+ "ruby-app": [
+  "內含完整 Ruby 安裝的 macOS 應用程式（搭配 Ruby/Gosu 使用）。",
+  "内含完整 Ruby 安装的 macOS 应用程序（搭配 Ruby/Gosu 使用）。"
+ ],
+ "shuttle": [
+  "簡易的 macOS SSH 捷徑選單。",
+  "简易的 macOS SSH 快捷菜单。"
+ ],
+ "switchshuttle": [
+  "簡易的 macOS 指令捷徑選單。",
+  "简易的 macOS 命令快捷菜单。"
+ ],
+ "swiftybeaver": [
+  "在 Swift 開發與發布期間便利地記錄日誌。",
+  "在 Swift 开发与发布期间便捷地记录日志。"
+ ],
+ "swifty": [
+  "免費且可離線使用的密碼管理工具。",
+  "免费且可离线使用的密码管理器。"
+ ],
+ "syncthing-macosx": [
+  "精簡的原生 macOS Syncthing 應用程式套件。",
+  "精简的原生 macOS Syncthing 应用程序包。"
+ ],
+ "chipmunk": [
+  "日誌分析工具。",
+  "日志分析工具。"
+ ],
+ "unused": [
+  "檢查 Xcode 專案中未使用資源的 Mac 應用程式。",
+  "检查 Xcode 项目中未使用资源的 Mac 应用程序。"
+ ],
+ "vagrant-manager": [
+  "透過適用於 macOS 的 Vagrant Manager，在同一處管理你的 Vagrant 機器。",
+  "通过适用于 macOS 的 Vagrant Manager，在同一处管理你的 Vagrant 机器。"
+ ],
+ "cumulonimbus": [
+  "簡單美觀的 Podcast 應用程式。",
+  "简单美观的播客应用程序。"
+ ],
+ "mkchromecast": [
+  "將 macOS 與 Linux 的音訊／影片投放到 Google Cast 與 Sonos 裝置。",
+  "将 macOS 与 Linux 的音频／视频投放到 Google Cast 与 Sonos 设备。"
+ ],
+ "podcastmenu": [
+  "PodcastMenu 是一款簡易應用程式，將 Overcast 放進 Mac 選單列，讓你邊工作邊收聽喜愛的 Podcast。",
+  "PodcastMenu 是一款简易应用程序，将 Overcast 放进 Mac 菜单栏，让你边工作边收听喜爱的播客。"
+ ],
+ "podlive-for-macos": [
+  "僅用於收聽 Podcast 直播的 macOS 用戶端，目前支援所有透過 Ultraschall 搭配 Studio Link On Air 播出的直播。",
+  "仅用于收听播客直播的 macOS 客户端，目前支持所有通过 Ultraschall 搭配 Studio Link On Air 播出的直播。"
+ ],
+ "doughnut": [
+  "適用於 Mac 的 Podcast 播放器與媒體庫。",
+  "适用于 Mac 的播客播放器与媒体库。"
+ ],
+ "ao": [
+  "優雅的 Microsoft To-Do 桌面應用程式。",
+  "优雅的 Microsoft To-Do 桌面应用程序。"
+ ],
+ "cerebro": [
+  "跨平台的啟動器應用程式。",
+  "跨平台的启动器应用程序。"
+ ],
+ "clipmenu": [
+  "適用於 macOS 的剪貼簿管理工具。",
+  "适用于 macOS 的剪贴板管理器。"
+ ],
+ "clocker": [
+  "跨時區規劃與安排行程的 macOS 應用程式。",
+  "跨时区规划与安排日程的 macOS 应用程序。"
+ ],
+ "controlplane": [
+  "根據你所在的位置或正在做的事自動執行任務。",
+  "根据你所在的位置或正在做的事自动执行任务。"
+ ],
+ "flycut": [
+  "為開發者打造、乾淨簡單的剪貼簿管理工具。",
+  "为开发者打造、简洁的剪贴板管理器。"
+ ],
+ "espanso": [
+  "跨平台的文字擴展工具，可強力取代 Alfred Snippets。",
+  "跨平台的文本扩展工具，可强力替代 Alfred Snippets。"
+ ],
+ "keyholder": [
+  "在 macOS 中錄製快捷鍵，就像 Alfred.app 一樣。",
+  "在 macOS 中录制快捷键，就像 Alfred.app 一样。"
+ ],
+ "kiwix": [
+  "以 Swift 打造、適用於 iOS 與 macOS 的 Kiwix。",
+  "用 Swift 打造、适用于 iOS 与 macOS 的 Kiwix。"
+ ],
+ "linked-ideas": [
+  "記下並串連想法的 macOS 應用程式。",
+  "记下并串联想法的 macOS 应用程序。"
+ ],
+ "maccy": [
+  "輕量、邊打字邊搜尋的剪貼簿管理工具。",
+  "轻量、边输入边搜索的剪贴板管理器。"
+ ],
+ "yippy": [
+  "開放原始碼的 macOS 剪貼簿管理工具。",
+  "开源的 macOS 剪贴板管理器。"
+ ],
+ "macorganizer": [
+  "用於整理檔案或移除不必要檔案的 macOS 應用程式。",
+  "用于整理文件或删除不必要文件的 macOS 应用程序。"
+ ],
+ "manta": [
+  "彈性的開立發票桌面應用程式，提供美觀且可自訂的範本。",
+  "灵活的开票桌面应用程序，提供美观且可自定义的模板。"
+ ],
+ "paperless-desktop": [
+  "使用 paperless API 管理文件掃描檔的桌面應用程式。",
+  "使用 paperless API 管理文档扫描件的桌面应用程序。"
+ ],
+ "pdf-archiver": [
+  "處理標籤與歸檔工作的好用工具。",
+  "处理标签与归档任务的好用工具。"
+ ],
+ "quicksilver": [
+  "Quicksilver 是快速的 macOS 生產力應用程式，讓你能快速又優雅地操控 Mac。",
+  "Quicksilver 是快速的 macOS 生产力应用程序，让你能快速又优雅地操控 Mac。"
+ ],
+ "quickwords": [
+  "幾秒內寫出任何內容。建立可替換文字、執行繁瑣任務等功能的程式碼片段。",
+  "几秒内写出任何内容。创建可替换文本、执行繁琐任务等功能的代码片段。"
+ ],
+ "selfcontrol": [
+  "可在預先設定的時間內封鎖自己存取令人分心的網站等內容的 macOS 應用程式。無法透過應用程式或重新開機解除，必須等到計時結束。",
+  "可在预先设定的时间内屏蔽自己访问令人分心的网站等内容的 macOS 应用程序。无法通过应用程序或重启解除，必须等到计时结束。"
+ ],
+ "status-bar-todo": [
+  "在狀態列中保存待辦清單的簡易 macOS 應用程式。",
+  "在状态栏中保存待办清单的简易 macOS 应用程序。"
+ ],
+ "stretchly": [
+  "跨平台的 Electron 應用程式，在你使用電腦工作時提醒你休息。",
+  "跨平台的 Electron 应用程序，在你使用电脑工作时提醒你休息。"
+ ],
+ "thyme": [
+  "適用於 OS X 的任務計時器。",
+  "适用于 OS X 的任务计时器。"
+ ],
+ "timer": [
+  "簡易的 Mac 計時器應用程式。",
+  "简易的 Mac 计时器应用程序。"
+ ],
+ "time-to-leave": [
+  "記錄工時，並在該下班、開始生活的時候通知你。",
+  "记录工时，并在该下班、开始生活的时候通知你。"
+ ],
+ "toggl-desktop": [
+  "適用於 Windows、Mac 與 Linux 的 Toggl 桌面應用程式。",
+  "适用于 Windows、Mac 与 Linux 的 Toggl 桌面应用程序。"
+ ],
+ "trelloapp": [
+  "以 Swift 撰寫的非官方 Trello.com 包裝應用程式，幾乎可說是特定網站瀏覽器的「Hello World」。",
+  "用 Swift 编写的非官方 Trello.com 封装应用程序，几乎可说是特定网站浏览器的“Hello World”。"
+ ],
+ "watson": [
+  "用於時間追蹤的 CLI 應用程式。",
+  "用于时间追踪的 CLI 应用程序。"
+ ],
+ "clipboard": [
+  "簡單易用的剪貼簿管理工具，提供可在所有終端機中使用的省時功能。",
+  "简单易用的剪贴板管理器，提供可在所有终端中使用的省时功能。"
+ ],
+ "whale": [
+  "非官方的 Trello 應用程式。",
+  "非官方的 Trello 应用程序。"
+ ],
+ "yomu": [
+  "適用於 macOS 的漫畫閱讀應用程式。",
+  "适用于 macOS 的漫画阅读应用程序。"
+ ],
+ "brooklyn": [
+  "靈感來自 Apple 2018 年 10 月 30 日發表會的螢幕保護程式。",
+  "灵感来自 Apple 2018 年 10 月 30 日发布会的屏幕保护程序。"
+ ],
+ "aerial": [
+  "適用於 macOS 的 Apple TV Aerial 螢幕保護程式。",
+  "适用于 macOS 的 Apple TV Aerial 屏幕保护程序。"
+ ],
+ "image-as-wallpaper": [
+  "協助在 Mac 電腦上挑選圖片作為桌面桌布或螢幕保護程式的工具應用程式。",
+  "协助在 Mac 电脑上挑选图片作为桌面壁纸或屏幕保护程序的工具应用程序。"
+ ],
+ "irvue": [
+  "適用於 macOS 的螢幕保護程式。",
+  "适用于 macOS 的屏幕保护程序。"
+ ],
+ "musaicfm": [
+  "為 Spotify 與 Last.fm 打造的 iTunes 螢幕保護程式仿製版。",
+  "为 Spotify 与 Last.fm 打造的 iTunes 屏幕保护程序仿制版。"
+ ],
+ "the-github-matrix-screensaver": [
+  "適用於 macOS 的 GitHub Matrix 螢幕保護程式。",
+  "适用于 macOS 的 GitHub Matrix 屏幕保护程序。"
+ ],
+ "lulu": [
+  "LuLu 是 macOS 防火牆應用程式，旨在阻擋未經授權的（對外）網路流量。",
+  "LuLu 是 macOS 防火墙应用程序，旨在阻止未经授权的（出站）网络流量。"
+ ],
+ "stronghold": [
+  "從終端機輕鬆設定 macOS 的安全性設定。",
+  "从终端轻松配置 macOS 的安全设置。"
+ ],
+ "deluge-deluge-torrent": [
+  "輕量的跨平台 BitTorrent 用戶端。",
+  "轻量的跨平台 BitTorrent 客户端。"
+ ],
+ "mac2imgur": [
+  "簡易的 Mac 應用程式，讓你快速又輕鬆地將圖片與螢幕截圖上傳至 Imgur。",
+  "简易的 Mac 应用程序，让你快速又轻松地将图片与屏幕截图上传到 Imgur。"
+ ],
+ "nitroshare": [
+  "在裝置之間傳輸檔案。",
+  "在设备之间传输文件。"
+ ],
+ "rhea": [
+  "用於快速分享檔案與 URL 的 macOS 狀態列應用程式。",
+  "用于快速分享文件与 URL 的 macOS 状态栏应用程序。"
+ ],
+ "tribler": [
+  "強化隱私的 BitTorrent 用戶端，具備 P2P 內容探索功能。",
+  "增强隐私的 BitTorrent 客户端，具备 P2P 内容发现功能。"
+ ],
+ "caprine": [
+  "優雅的 Facebook Messenger 桌面應用程式。",
+  "优雅的 Facebook Messenger 桌面应用程序。"
+ ],
+ "goofy": [
+  "非官方的 Facebook Messenger 用戶端。",
+  "非官方的 Facebook Messenger 客户端。"
+ ],
+ "leviathan": [
+  "Leviathan 是 Mastodon 社群網路的 iOS 與 macOS 用戶端應用程式。",
+  "Leviathan 是 Mastodon 社交网络的 iOS 与 macOS 客户端应用程序。"
+ ],
+ "messenger": [
+  "將 Facebook Messenger 包裝成桌面版的 macOS 應用程式。",
+  "将 Facebook Messenger 封装成桌面版的 macOS 应用程序。"
+ ],
+ "product-hunt": [
+  "分享並探索你最愛的新產品與應用程式。",
+  "分享并发现你最爱的新产品与应用程序。"
+ ],
+ "quail": [
+  "非官方的 esa 應用程式。",
+  "非官方的 esa 应用程序。"
+ ],
+ "ramme": [
+  "非官方的 Instagram 桌面應用程式。",
+  "非官方的 Instagram 桌面应用程序。"
+ ],
+ "simpo": [
+  "可快速發布狀態的 macOS 選單列應用程式。",
+  "可快速发布状态的 macOS 菜单栏应用程序。"
+ ],
+ "redditos": [
+  "以 SwiftUI 打造的 macOS Reddit 用戶端。",
+  "用 SwiftUI 打造的 macOS Reddit 客户端。"
+ ],
+ "galeri": [
+  "持續不斷串流藝術作品的應用程式。",
+  "持续不断流式播放艺术作品的应用程序。"
+ ],
+ "apple-juice": [
+  "適用於 macOS 的進階電池電量計。",
+  "适用于 macOS 的高级电池电量计。"
+ ],
+ "apppolice": [
+  "介面極簡的 macOS 應用程式，可快速降低任何執行中程序的 CPU 使用率。",
+  "界面极简的 macOS 应用程序，可快速降低任何运行中进程的 CPU 使用率。"
+ ],
+ "clean-me": [
+  "小巧的 macOS 系統清理應用程式（日誌、快取等）。",
+  "小巧的 macOS 系统清理应用程序（日志、缓存等）。"
+ ],
+ "diagnostics": [
+  "Diagnostics 是用來顯示 macOS 上各應用程式診斷報告的應用程式。",
+  "Diagnostics 是用来显示 macOS 上各应用程序诊断报告的应用程序。"
+ ],
+ "disablemonitor": [
+  "輕鬆在 Mac 上停用或啟用顯示器。",
+  "轻松在 Mac 上禁用或启用显示器。"
+ ],
+ "far2l": [
+  "FAR Manager v2 的 Linux/Mac 分支版本。",
+  "FAR Manager v2 的 Linux/Mac 分支版本。"
+ ],
+ "fanny": [
+  "從通知中心監看 Mac 的風扇轉速與 CPU 溫度。",
+  "从通知中心监控 Mac 的风扇转速与 CPU 温度。"
+ ],
+ "horndis": [
+  "適用於 macOS 的 Android USB 網路共用驅動程式。",
+  "适用于 macOS 的 Android USB 网络共享驱动程序。"
+ ],
+ "open-mtp": [
+  "免費的進階 macOS Android 檔案傳輸應用程式。",
+  "免费的高级 macOS Android 文件传输应用程序。"
+ ],
+ "juice": [
+  "讓你的電池資訊變得更有趣一些。",
+  "让你的电池信息变得更有趣一些。"
+ ],
+ "keepingyouawake": [
+  "防止你的 Mac 進入睡眠。",
+  "防止你的 Mac 进入睡眠。"
+ ],
+ "latest": [
+  "小巧的 macOS 工具應用程式，確保你掌握所用應用程式的所有最新更新。",
+  "小巧的 macOS 工具应用程序，确保你掌握所用应用程序的所有最新更新。"
+ ],
+ "loading": [
+  "簡易的 macOS 網路活動監控工具。",
+  "简易的 macOS 网络活动监控工具。"
+ ],
+ "overkill": [
+  "阻止 iTunes 在你連接 iPhone 時自動開啟。",
+  "阻止 iTunes 在你连接 iPhone 时自动打开。"
+ ],
+ "profilecreator": [
+  "用於建立標準或自訂設定描述檔的 macOS 應用程式。",
+  "用于创建标准或自定义配置描述文件的 macOS 应用程序。"
+ ],
+ "sloth": [
+  "Sloth 是一款 macOS 應用程式，可列出系統上所有執行中應用程式所開啟的檔案與使用中的 socket。",
+  "Sloth 是一款 macOS 应用程序，可列出系统上所有运行中应用程序所打开的文件与使用中的 socket。"
+ ],
+ "turbo-boost-switcher": [
+  "Turbo Boost Switcher 是適用於 Mac 電腦的小工具，可啟用及／或停用 Turbo Boost 功能。",
+  "Turbo Boost Switcher 是适用于 Mac 电脑的小工具，可启用及／或禁用 Turbo Boost 功能。"
+ ],
+ "verticalbar": [
+  "在 Dock 中加入垂直分隔線的 macOS 應用程式。",
+  "在 Dock 中添加垂直分隔线的 macOS 应用程序。"
+ ],
+ "alacritty": [
+  "跨平台、GPU 加速的終端機模擬器。",
+  "跨平台、GPU 加速的终端模拟器。"
+ ],
+ "terminator": [
+  "可在單一視窗中開啟多個 GNOME 終端機的終端機模擬器。",
+  "可在单个窗口中打开多个 GNOME 终端的终端模拟器。"
+ ],
+ "bifrost": [
+  "用於序列埠通訊的小型終端機模擬器（macOS/Linux）。",
+  "用于串口通信的小型终端模拟器（macOS/Linux）。"
+ ],
+ "console": [
+  "macOS 主控台應用程式。",
+  "macOS 控制台应用程序。"
+ ],
+ "hyper": [
+  "以網頁技術打造的終端機。",
+  "基于网页技术打造的终端。"
+ ],
+ "iterm-2": [
+  "功能驚人的 macOS 終端機模擬器。",
+  "功能惊人的 macOS 终端模拟器。"
+ ],
+ "kitty": [
+  "跨平台、快速、功能完整、基於 GPU 的終端機模擬器。",
+  "跨平台、快速、功能完整、基于 GPU 的终端模拟器。"
+ ],
+ "openterminal": [
+  "macOS 應用程式，可開啟新的 Finder 視窗，並將目前目錄切換到該應用程式啟動時所在的資料夾。",
+  "macOS 应用程序，可打开新的 Finder 窗口，并将当前目录切换到该应用程序启动时所在的文件夹。"
+ ],
+ "tabby": [
+  "強大的跨平台終端機模擬器，具備現代化圖形介面，並支援 SSH、序列埠、Telnet 與 SCP 用戶端。",
+  "强大的跨平台终端模拟器，具备现代化图形界面，并支持 SSH、串口、Telnet 与 SCP 客户端。"
+ ],
+ "wallpapper": [
+  "wallpapper 是用來為 Mojave 建立動態桌布的主控台應用程式。",
+  "wallpapper 是用来为 Mojave 创建动态壁纸的控制台应用程序。"
+ ],
+ "android-tool-for-mac": [
+  "一鍵完成 iOS 與 Android 的螢幕截圖、影片錄製與應用程式安裝。",
+  "一键完成 iOS 与 Android 的屏幕截图、视频录制与应用程序安装。"
+ ],
+ "beardedspice": [
+  "使用 Mac 鍵盤上的媒體鍵控制網頁版媒體播放器。",
+  "使用 Mac 键盘上的媒体键控制网页版媒体播放器。"
+ ],
+ "buttercup-desktop": [
+  "適用於 Mac 及其他平台的安全密碼管理工具。",
+  "适用于 Mac 及其他平台的安全密码管理器。"
+ ],
+ "catch": [
+  "Catch：讓 Broadcatching 變得簡單。",
+  "Catch：让 Broadcatching 变得简单。"
+ ],
+ "cornercal": [
+  "簡單、清爽的 macOS 行事曆與時鐘應用程式。",
+  "简单、清爽的 macOS 日历与时钟应用程序。"
+ ],
+ "crypter": [
+  "Crypter 是創新、便利且安全的跨平台加密應用程式，只需記住一項資訊，也就是 MasterPass，便能簡化安全密碼的產生與管理。",
+  "Crypter 是创新、便捷且安全的跨平台加密应用程序，只需记住一项信息，也就是 MasterPass，便能简化安全密码的生成与管理。"
+ ],
+ "echeck": [
+  "用於驗證 epub 檔案的 macOS 小工具。",
+  "用于验证 epub 文件的 macOS 小工具。"
+ ],
+ "gray": [
+  "只要按一下按鈕，就能針對個別應用程式選擇淺色或深色外觀。",
+  "只需点击一下按钮，就能针对单个应用程序选择浅色或深色外观。"
+ ],
+ "ioscanx": [
+  "用於半自動化分析與評估 iOS 應用程式的 Cocoa 應用程式。",
+  "用于半自动化分析与评估 iOS 应用程序的 Cocoa 应用程序。"
+ ],
+ "kap": [
+  "以網頁技術打造的螢幕錄影應用程式。",
+  "基于网页技术打造的屏幕录制应用程序。"
+ ],
+ "keeweb": [
+  "相容於 KeePass 的跨平台密碼管理工具。",
+  "兼容 KeePass 的跨平台密码管理器。"
+ ],
+ "kyapchar": [
+  "簡易的 macOS 螢幕與麥克風音訊錄製工具。",
+  "简易的 macOS 屏幕与麦克风音频录制工具。"
+ ],
+ "lunar": [
+  "為外接顯示器提供智慧型自動調整亮度。",
+  "为外接显示器提供智能自适应亮度。"
+ ],
+ "macpass": [
+  "macOS 原生的 KeePass 用戶端。",
+  "macOS 原生的 KeePass 客户端。"
+ ],
+ "mac-sound-fix": [
+  "Mac 聲音重新啟用工具。",
+  "Mac 声音重新启用工具。"
+ ],
+ "maria": [
+  "aria2 下載工具的 macOS 原生應用程式／小工具。",
+  "aria2 下载工具的 macOS 原生应用程序／小组件。"
+ ],
+ "meme-maker": [
+  "用於製作迷因的 Meme Maker macOS 應用程式。",
+  "用于制作表情包的 Meme Maker macOS 应用程序。"
+ ],
+ "monolingual": [
+  "移除 macOS 中不必要的語言資源。",
+  "删除 macOS 中不必要的语言资源。"
+ ],
+ "mos": [
+  "讓滑鼠捲動更平順，並可反轉滑鼠捲動方向。",
+  "让鼠标滚动更平滑，并可反转鼠标滚动方向。"
+ ],
+ "noti": [
+  "在 Mac 上接收 Android 通知（透過 PushBullet）。",
+  "在 Mac 上接收 Android 通知（通过 PushBullet）。"
+ ],
+ "padlock": [
+  "極簡、開放原始碼的 macOS 密碼管理工具。",
+  "极简、开源的 macOS 密码管理器。"
+ ],
+ "bitwarden-bitwarden": [
+  "為個人、團隊與企業組織提供的跨平台密碼管理解決方案。",
+  "为个人、团队与企业组织提供的跨平台密码管理解决方案。"
+ ],
+ "bitwarden-menu": [
+  "把 Bitwarden 密碼管理工具放進你的選單列。",
+  "把 Bitwarden 密码管理器放进你的菜单栏。"
+ ],
+ "pb-for-desktop": [
+  "在 macOS、Windows 與 Linux 上接收原生推播通知。",
+  "在 macOS、Windows 与 Linux 上接收原生推送通知。"
+ ],
+ "percentcalculator": [
+  "計算百分比的選單列應用程式。",
+  "计算百分比的菜单栏应用程序。"
+ ],
+ "screencat": [
+  "ScreenCat 是螢幕分享加遠端協作的應用程式。",
+  "ScreenCat 是屏幕共享加远程协作的应用程序。"
+ ],
+ "slowquitapps": [
+  "為 Command-Q 加上全域延遲，避免不小心關閉應用程式。",
+  "为 Command-Q 添加全局延迟，避免意外退出应用程序。"
+ ],
+ "telephone": [
+  "適用於 macOS 的 SIP 軟體電話。",
+  "适用于 macOS 的 SIP 软电话。"
+ ],
+ "the-blockstack-browser": [
+  "Blockstack 是一個由使用者擁有自身資料的去中心化應用程式網際網路；Blockstack Browser 讓你探索 Blockstack 網際網路。",
+  "Blockstack 是一个由用户拥有自身数据的去中心化应用互联网；Blockstack Browser 让你探索 Blockstack 互联网。"
+ ],
+ "tothetop": [
+  "幫你捲動到頂端的小型 macOS 應用程式。",
+  "帮你滚动到顶部的小型 macOS 应用程序。"
+ ],
+ "bersicht": [
+  "隨時掌握你的電腦上和世界上正在發生的事。",
+  "随时掌握你的电脑上和世界上正在发生的事。"
+ ],
+ "balena-etcher": [
+  "安全又輕鬆地將作業系統映像檔燒錄到 SD 卡與 USB 隨身碟。",
+  "安全又轻松地将操作系统镜像写入 SD 卡与 U 盘。"
+ ],
+ "nmap": [
+  "Nmap：網路探測工具（Network Mapper）。",
+  "Nmap：网络探测工具（Network Mapper）。"
+ ],
+ "wireshark-wireshark": [
+  "Wireshark 是全球首屈一指且廣泛使用的網路協定分析器，讓你以微觀層級查看網路上發生的事，並且是許多商業與非營利企業、政府機關及教育機構事實上（往往也是正式）的標準。",
+  "Wireshark 是全球首屈一指且广泛使用的网络协议分析器，让你以微观层面查看网络上发生的事，并且是许多商业与非营利企业、政府机构及教育机构事实上（往往也是正式）的标准。"
+ ],
+ "nvm": [
+  "Node 版本管理工具。",
+  "Node 版本管理器。"
+ ],
+ "clashx": [
+  "基於 clash、以規則為基礎的 Mac 自訂代理工具，具備圖形介面。",
+  "基于 clash、以规则为基础的 Mac 自定义代理工具，具备图形界面。"
+ ],
+ "rvc-mac": [
+  "Ribose VPN 用戶端的 macOS 選單應用程式。",
+  "Ribose VPN 客户端的 macOS 菜单应用程序。"
+ ],
+ "shadowsocksx-ng": [
+  "新一代的 ShadowsocksX。",
+  "新一代的 ShadowsocksX。"
+ ],
+ "specht": [
+  "以 Network Extension 打造、以規則為基礎的 macOS 代理應用程式。",
+  "基于 Network Extension 打造、以规则为基础的 macOS 代理应用程序。"
+ ],
+ "spechtlite": [
+  "以規則為基礎的 macOS 代理應用程式。",
+  "以规则为基础的 macOS 代理应用程序。"
+ ],
+ "tunnelblick": [
+  "Tunnelblick 是 macOS 上 OpenVPN 的圖形使用者介面。",
+  "Tunnelblick 是 macOS 上 OpenVPN 的图形用户界面。"
+ ],
+ "acid-cam-v2-osx": [
+  "macOS 版 Acid Cam v2 透過扭曲影片來創作藝術。",
+  "macOS 版 Acid Cam v2 通过扭曲视频来创作艺术。"
+ ],
+ "appleevents": [
+  "非官方的 macOS Apple 發表會應用程式。",
+  "非官方的 macOS Apple 发布会应用程序。"
+ ],
+ "datamosh": [
+  "在 macOS 上為你的影片製作 Datamosh 效果。",
+  "在 macOS 上为你的视频制作 Datamosh 效果。"
+ ],
+ "face-data": [
+  "用於從影片自動標註臉部特徵點的 macOS 應用程式。",
+  "用于从视频自动标注面部特征点的 macOS 应用程序。"
+ ],
+ "gnu-gatekeeper": [
+  "供 H.323 終端使用的視訊會議伺服器。",
+  "供 H.323 终端使用的视频会议服务器。"
+ ],
+ "gifted": [
+  "快速又輕鬆地將任何短片轉成動態 GIF。",
+  "快速又轻松地将任何短视频转成动态 GIF。"
+ ],
+ "vlc": [
+  "VLC 是免費且開放原始碼的跨平台多媒體播放器。",
+  "VLC 是免费且开源的跨平台多媒体播放器。"
+ ],
+ "menutube": [
+  "把 YouTube 收進你的 macOS 選單列！",
+  "把 YouTube 收进你的 macOS 菜单栏！"
+ ],
+ "openshot": [
+  "簡單易用、容易上手，而且功能出奇強大的影片編輯器。",
+  "简单易用、容易上手，而且功能出奇强大的视频编辑器。"
+ ],
+ "quicklook-video": [
+  "這個套件讓 macOS Finder 能為大多數類型的影片檔案顯示縮圖、靜態 QuickLook 預覽、封面圖片與中繼資料。",
+  "这个软件包让 macOS Finder 能为大多数类型的视频文件显示缩略图、静态 QuickLook 预览、封面图片与元数据。"
+ ],
+ "subler": [
+  "Subler 是用來對 mp4 檔案進行封裝（mux）與加上標籤的 macOS 應用程式。",
+  "Subler 是用来对 mp4 文件进行封装（mux）与添加标签的 macOS 应用程序。"
+ ],
+ "vid-quiz-creator": [
+  "可在影片播放中插入測驗，並使用 LISNR API 將這些影片播放到接收裝置的 macOS 應用程式。",
+  "可在视频播放中插入测验，并使用 LISNR API 将这些视频播放到接收设备的 macOS 应用程序。"
+ ],
+ "webtorrent-desktop": [
+  "串流播放 torrent 的應用程式，適用於 Mac、Windows 與 Linux。",
+  "流式播放 torrent 的应用程序，适用于 Mac、Windows 与 Linux。"
+ ],
+ "yoda": [
+  "好用的 macOS 應用程式，讓你瀏覽並下載 YouTube 影片。",
+  "好用的 macOS 应用程序，让你浏览并下载 YouTube 视频。"
+ ],
+ "iina": [
+  "適用於 macOS 的現代化影片播放器。",
+  "适用于 macOS 的现代化视频播放器。"
+ ],
+ "macmorpheus": [
+  "適用於 macOS、支援 PSVR 頭部追蹤的 3D 180/360 影片播放器。",
+  "适用于 macOS、支持 PSVR 头部追踪的 3D 180/360 视频播放器。"
+ ],
+ "movie-monad": [
+  "以 Haskell 打造的桌面影片播放器，使用 GStreamer 與 GTK+。",
+  "用 Haskell 打造的桌面视频播放器，使用 GStreamer 与 GTK+。"
+ ],
+ "mplayerx": [
+  "macOS 上的媒體播放器。",
+  "macOS 上的媒体播放器。"
+ ],
+ "caption": [
+  "Caption 讓你輕鬆找到並設定合適的字幕。",
+  "Caption 让你轻松找到并设置合适的字幕。"
+ ],
+ "sub-it": [
+  "下載字幕的小型 macOS 應用程式。",
+  "下载字幕的小型 macOS 应用程序。"
+ ],
+ "subtitlr": [
+  "Subtitlr 是可輕鬆搜尋與下載字幕的 macOS 應用程式。",
+  "Subtitlr 是可轻松搜索与下载字幕的 macOS 应用程序。"
+ ],
+ "equinox": [
+  "Equinox 是可讓你建立 macOS 動態桌布的應用程式。",
+  "Equinox 是可让你创建 macOS 动态壁纸的应用程序。"
+ ],
+ "500-mac-wallpaper": [
+  "簡易的 macOS 狀態列應用程式，可自動從 500px.com 下載照片至本機資料夾，並可將該資料夾設為桌布來源。",
+  "简易的 macOS 状态栏应用程序，可自动从 500px.com 下载照片到本地文件夹，并可将该文件夹设为壁纸来源。"
+ ],
+ "artify": [
+  "專門將 18 世紀藝術作品帶給每個人的 macOS 應用程式。",
+  "专门将 18 世纪艺术作品带给每个人的 macOS 应用程序。"
+ ],
+ "artwall": [
+  "將 artwork.rss 中的 ArtStation 作品設為桌布。",
+  "将 artwork.rss 中的 ArtStation 作品设为壁纸。"
+ ],
+ "bingpaper": [
+  "在 macOS 上使用 Bing 每日圖片作為桌布。",
+  "在 macOS 上使用 Bing 每日图片作为壁纸。"
+ ],
+ "desktop-wallpaper-switcher": [
+  "適用於 Win／Linux／macOS 的桌面桌布管理與輪播工具。",
+  "适用于 Win／Linux／macOS 的桌面壁纸管理与轮换工具。"
+ ],
+ "pydailychanger": [
+  "pyDailyChanger 是每天更換桌布的程式。",
+  "pyDailyChanger 是每天更换壁纸的程序。"
+ ],
+ "muzei": [
+  "適用於 macOS 的 Muzei 桌布應用程式。",
+  "适用于 macOS 的 Muzei 壁纸应用程序。"
+ ],
+ "satellite-eyes": [
+  "自動將桌面桌布設為你所在位置上空衛星影像的 macOS 應用程式。",
+  "自动将桌面壁纸设为你所在位置上空卫星图像的 macOS 应用程序。"
+ ],
+ "sunscreen": [
+  "Sunscreen 是有趣又輕量的應用程式，會依日出與日落更換你的桌面桌布。",
+  "Sunscreen 是有趣又轻量的应用程序，会根据日出与日落更换你的桌面壁纸。"
+ ],
+ "wallpapermenu": [
+  "macOS 選單列應用程式，可瀏覽網路上的精美圖片並將其設為桌面背景。",
+  "macOS 菜单栏应用程序，可浏览网络上的精美图片并将其设为桌面背景。"
+ ],
+ "amethyst": [
+  "適用於 macOS 的自動平鋪式視窗管理工具。",
+  "适用于 macOS 的自动平铺式窗口管理器。"
+ ],
+ "appgrid": [
+  "適用於 macOS、以網格為基礎的鍵盤操作視窗管理工具。",
+  "适用于 macOS、基于网格的键盘操作窗口管理器。"
+ ],
+ "desktop-profiles": [
+  "創新的 macOS 桌面／視窗管理工具。",
+  "创新的 macOS 桌面／窗口管理器。"
+ ],
+ "hammerspoon": [
+  "以 Lua 實現、功能驚人強大的 macOS 桌面自動化工具。",
+  "基于 Lua、功能惊人强大的 macOS 桌面自动化工具。"
+ ],
+ "phoenix": [
+  "輕量的 macOS 視窗與應用程式管理工具，可用 JavaScript 撰寫腳本。",
+  "轻量的 macOS 窗口与应用程序管理器，可用 JavaScript 编写脚本。"
+ ],
+ "shiftit": [
+  "管理視窗的大小與位置。",
+  "管理窗口的大小与位置。"
+ ],
+ "slate": [
+  "Slate 是類似 Divvy 與 SizeUp 的視窗管理應用程式。",
+  "Slate 是类似 Divvy 与 SizeUp 的窗口管理应用程序。"
+ ],
+ "spectacle": [
+  "Spectacle 讓你不用滑鼠也能整理視窗。",
+  "Spectacle 让你不用鼠标也能整理窗口。"
+ ],
+ "yabai": [
+  "基於二元空間分割（binary space partitioning）的 macOS 平鋪式視窗管理工具。",
+  "基于二叉空间分割（binary space partitioning）的 macOS 平铺式窗口管理器。"
+ ],
+ "alttab": [
+  "AltTab 將 Windows 的 alt-tab 強大功能帶到 macOS。",
+  "AltTab 将 Windows 的 alt-tab 强大功能带到 macOS。"
+ ],
+ "letters": [
+  "教孩子認識字母並學習打字。",
+  "教孩子认识字母并学习打字。"
+ ],
+ "funky": [
+  "輕鬆依個別應用程式切換 Mac 上的功能鍵。",
+  "轻松按单个应用程序切换 Mac 上的功能键。"
+ ],
+ "subethaedit": [
+  "適用於 macOS 的通用純文字編輯器，以即時協作功能廣為人知。",
+  "适用于 macOS 的通用纯文本编辑器，以实时协作功能广为人知。"
+ ],
+ "conferences-digital": [
+  "在 Mac 上免費觀看你喜愛的開發者大會最新、最精彩影片的最佳方式。",
+  "在 Mac 上免费观看你喜爱的开发者大会最新、最精彩视频的最佳方式。"
+ ],
+ "electronmail": [
+  "ProtonMail 與 Tutanota 端對端加密電子郵件服務的非官方桌面應用程式。",
+  "ProtonMail 与 Tutanota 端到端加密电子邮件服务的非官方桌面应用程序。"
+ ],
+ "medis": [
+  "Medis 是美觀、簡單易用的 Mac 版 Redis 資料庫管理應用程式。",
+  "Medis 是美观、简单易用的 Mac 版 Redis 数据库管理应用程序。"
+ ],
+ "touch-emoji": [
+  "適用於 MacBook Pro Touch Bar 的表情符號選擇器。",
+  "适用于 MacBook Pro Touch Bar 的表情符号选择器。"
+ ],
+ "clear-clipboard-text-format": [
+  "使用 Clear Clipboard Text Format 輕鬆清除剪貼簿文字的格式。",
+  "使用 Clear Clipboard Text Format 轻松清除剪贴板文本的格式。"
+ ],
+ "openinterminal": [
+  "macOS 的 Finder 工具列應用程式，可在 Terminal、iTerm、Hyper 或 Alacritty 中開啟目前目錄。",
+  "macOS 的 Finder 工具栏应用程序，可在 Terminal、iTerm、Hyper 或 Alacritty 中打开当前目录。"
+ ],
+ "cd-to": [
+  "在 Terminal 中開啟目前目錄的 Finder 工具列應用程式。",
+  "在 Terminal 中打开当前目录的 Finder 工具栏应用程序。"
+ ],
+ "quick-look-plugins": [
+  "為開發者整理的實用 Quick Look 外掛清單。",
+  "为开发者整理的实用 Quick Look 插件列表。"
+ ],
+ "pock": [
+  "在 Touch Bar 上顯示 macOS Dock。",
+  "在 Touch Bar 上显示 macOS Dock。"
+ ],
+ "notarize": [
+  "macOS 公證（Notarization）狀態監控工具，支援多個開發者帳號。",
+  "macOS 公证（Notarization）状态监控工具，支持多个开发者账号。"
+ ],
+ "predator": [
+  "靈感來自《終極戰士》（Predator）的 macOS 時鐘螢幕保護程式。",
+  "灵感来自《铁血战士》（Predator）的 macOS 时钟屏幕保护程序。"
+ ],
+ "life-saver": [
+  "以 SpriteKit 實作、基於 Conway 生命遊戲的抽象螢幕保護程式。",
+  "用 SpriteKit 实现、基于 Conway 生命游戏的抽象屏幕保护程序。"
+ ],
+ "quick-caption": [
+  "無須手動輸入時間碼即可聽寫並產生字幕檔（SRT、ASS 與 FCPXML）。",
+  "无需手动输入时间码即可转录并生成字幕文件（SRT、ASS 与 FCPXML）。"
+ ],
+ "speed-reader": [
+  "透過 SpeedReader 抑制默念，讀得更快。",
+  "通过 SpeedReader 抑制默读发声，读得更快。"
+ ],
+ "rectangle": [
+  "Rectangle 是以 Swift 撰寫、大量參考 Spectacle 的視窗管理工具。",
+  "Rectangle 是用 Swift 编写、大量参考 Spectacle 的窗口管理器。"
+ ],
+ "dozer": [
+  "隱藏 MacOS 選單列項目。",
+  "隐藏 MacOS 菜单栏项目。"
+ ],
+ "lilypond-ui": [
+  "使用 LilyPond 製作精美的樂譜。",
+  "使用 LilyPond 制作精美的乐谱。"
+ ],
+ "pageextender": [
+  "用你自己的 CSS 與 JS 檔案擴充網頁。",
+  "用你自己的 CSS 与 JS 文件扩展网页。"
+ ],
+ "automute": [
+  "在耳機中斷連線或 Mac 從睡眠中喚醒時自動靜音。",
+  "在耳机断开连接或 Mac 从睡眠中唤醒时自动静音。"
+ ],
+ "blackhole": [
+  "BlackHole 是現代化的 macOS 虛擬音訊驅動程式，讓應用程式能以零額外延遲將音訊傳給其他應用程式。",
+  "BlackHole 是现代化的 macOS 虚拟音频驱动程序，让应用程序能以零额外延迟将音频传给其他应用程序。"
+ ],
+ "cog": [
+  "Cog 是開放原始碼的 macOS 音訊播放器。基本版面為單窗格的播放清單介面，搭配兩個可收合的抽屜，一個用於瀏覽使用者的音樂資料夾，另一個用於檢視音訊檔案屬性，例如位元率。",
+  "Cog 是开源的 macOS 音频播放器。基本布局为单窗格的播放列表界面，搭配两个可收起的抽屉，一个用于浏览用户的音乐文件夹，另一个用于查看音频文件属性，例如比特率。"
+ ],
+ "fselect": [
+  "以 SQL 語法搜尋檔案的命令列工具。",
+  "用 SQL 语法搜索文件的命令行工具。"
+ ],
+ "livecode": [
+  "跨平台的開發 IDE。",
+  "跨平台的开发 IDE。"
+ ],
+ "tomatobar": [
+  "支援 Touch Bar 的 macOS 番茄工作法計時器。",
+  "支持 Touch Bar 的 macOS 番茄工作法计时器。"
+ ],
+ "archivemounter": [
+  "像磁碟映像檔一樣掛載壓縮檔。",
+  "像磁盘镜像一样挂载压缩包。"
+ ],
+ "grandperspective": [
+  "使用樹狀圖（tree map）視覺化磁碟使用量的小工具。",
+  "使用树状图（tree map）可视化磁盘使用量的小工具。"
+ ],
+ "powershell": [
+  "PowerShell 是跨平台的自動化與設定管理工具／框架，能與你現有的工具良好搭配。",
+  "PowerShell 是跨平台的自动化与配置管理工具／框架，能与你现有的工具良好配合。"
+ ],
+ "vercel-deployment-menu-bar": [
+  "開放原始碼的 macOS 選單列應用程式，可即時監控 Vercel 部署狀態。",
+  "开源的 macOS 菜单栏应用程序，可实时监控 Vercel 部署状态。"
+ ],
+ "super-productivity-johannesjo": [
+  "為程式設計師與設計師打造的免費待辦清單與時間追蹤工具，並整合 Jira。",
+  "为程序员与设计师打造的免费待办清单与时间追踪工具，并集成 Jira。"
+ ],
+ "spotter": [
+  "生產力工具，主要功能是搜尋並啟動外部應用程式的動作以及應用程式本身，讓你能專注於目前的任務；算是 Spotlight 或 Alfred 的替代方案。",
+  "生产力工具，主要功能是搜索并启动外部应用程序的操作以及应用程序本身，让你能专注于当前的任务；算是 Spotlight 或 Alfred 的替代方案。"
+ ],
+ "calculeta": [
+  "在狀態列中運作的 macOS 計算機。",
+  "在状态栏中运行的 macOS 计算器。"
+ ],
+ "strategr": [
+  "不麻煩的時間管理工具。",
+  "不折腾的时间管理工具。"
+ ],
+ "mongohub": [
+  "再多一個輕量的 Mac 原生 MongoDB 用戶端。",
+  "再多一个轻量的 Mac 原生 MongoDB 客户端。"
+ ],
+ "sessions": [
+  "儲存工作階段的 Safari 延伸功能。",
+  "保存工作会话的 Safari 扩展。"
+ ],
+ "plash": [
+  "把任何網站變成你的桌面桌布。",
+  "把任何网站变成你的桌面壁纸。"
+ ],
+ "pennywise": [
+  "Pennywise 可在一個始終位於所有應用程式最上層的小型浮動視窗中開啟任何網站或媒體，是 Helium 的絕佳替代方案。",
+  "Pennywise 可在一个始终位于所有应用程序最上层的小型浮动窗口中打开任何网站或媒体，是 Helium 的绝佳替代方案。"
+ ],
+ "dnote": [
+  "簡易的命令列筆記本，支援多裝置同步與網頁介面。",
+  "简易的命令行笔记本，支持多设备同步与网页界面。"
+ ],
+ "middleclick": [
+  "在 MacBook 觸控板與 Magic Mouse 上以三指按壓或輕點模擬滾輪點擊。",
+  "在 MacBook 触控板与 Magic Mouse 上以三指按压或轻点模拟滚轮点击。"
+ ],
+ "pomodoro-cycle": [
+  "適用於 macOS 的 Pomodoro Cycle。",
+  "适用于 macOS 的 Pomodoro Cycle。"
+ ],
+ "grayscale-mode": [
+  "從選單列管理灰階模式。",
+  "从菜单栏管理灰度模式。"
+ ],
+ "mqttx": [
+  "優雅的跨平台 MQTT 5.0 桌面用戶端。",
+  "优雅的跨平台 MQTT 5.0 桌面客户端。"
+ ],
+ "boop": [
+  "給開發者使用、可撰寫腳本的暫存記事本。",
+  "给开发者使用、可编写脚本的草稿本。"
+ ],
+ "slimhud-cyanocitta": [
+  "取代 MacOS 音量、亮度與鍵盤背光 HUD 的工具。",
+  "替代 MacOS 音量、亮度与键盘背光 HUD 的工具。"
+ ],
+ "corona-tracker": [
+  "適用於 iOS 與 macOS 的新冠病毒追蹤應用程式，提供地圖與圖表。",
+  "适用于 iOS 与 macOS 的新冠病毒追踪应用程序，提供地图与图表。"
+ ],
+ "mac-screenshot-tracker": [
+  "開放原始碼、免費且可自由改造的螢幕截圖追蹤工具，讓你回顧自己一直在做的工作！",
+  "开源、免费且可自由改造的屏幕截图追踪工具，让你回顾自己一直在做的工作！"
+ ],
+ "tuner": [
+  "樂器調音器。",
+  "乐器调音器。"
+ ],
+ "corelocationcli": [
+  "取得裝置的實際位置，並將其輸出到標準輸出。",
+  "获取设备的实际位置，并将其输出到标准输出。"
+ ],
+ "nocturnal": [
+  "選單列應用程式，提供比深色更暗的調暗效果、Night Shift 微調，以及關閉 MacBook Pro TouchBar 的功能。",
+  "菜单栏应用程序，提供比深色更暗的调暗效果、Night Shift 微调，以及关闭 MacBook Pro TouchBar 的功能。"
+ ],
+ "meetingbar": [
+  "顯示行事曆會議的選單列應用程式。",
+  "显示日历会议的菜单栏应用程序。"
+ ],
+ "gitify": [
+  "在選單列中查看你的 GitHub 通知。",
+  "在菜单栏中查看你的 GitHub 通知。"
+ ],
+ "scope": [
+  "音訊示波器。",
+  "音频示波器。"
+ ],
+ "simplelogin-simple-login": [
+  "電子郵件別名解決方案：保護你的真實電子郵件地址。",
+  "电子邮件别名解决方案：保护你的真实电子邮件地址。"
+ ],
+ "layout-designer-for-uicollectionview": [
+  "簡單卻強大的工具，協助你為 UICollectionView 製作複雜的版面配置。",
+  "简单却强大的工具，帮助你为 UICollectionView 制作复杂的布局。"
+ ],
+ "gitblamepr": [
+  "顯示檔案中每一行最後由哪個 pull request 修改的 Mac 應用程式。",
+  "显示文件中每一行最后由哪个 pull request 修改的 Mac 应用程序。"
+ ],
+ "macos-gatekeeper-helper": [
+  "簡易的 macOS GateKeeper 腳本，協助你控制 GateKeeper。",
+  "简易的 macOS GateKeeper 脚本，帮助你控制 GateKeeper。"
+ ],
+ "noisebuddy": [
+  "在 Touch Bar 或選單列中控制 AirPods Pro 的聆聽模式。",
+  "在 Touch Bar 或菜单栏中控制 AirPods Pro 的聆听模式。"
+ ],
+ "itsycal": [
+  "常駐於 Mac 選單列的迷你行事曆。",
+  "常驻于 Mac 菜单栏的迷你日历。"
+ ],
+ "is-it-private": [
+  "Safari 延伸功能，提供一個在啟用私密瀏覽時會改變外觀的工具列圖示。",
+  "Safari 扩展，提供一个在启用无痕浏览时会改变外观的工具栏图标。"
+ ],
+ "hidden-bar": [
+  "超輕量的 MacOS 工具，協助隱藏選單列圖示。",
+  "超轻量的 MacOS 工具，帮助隐藏菜单栏图标。"
+ ],
+ "ice": [
+  "強大的 macOS 選單列管理工具。",
+  "强大的 macOS 菜单栏管理器。"
+ ],
+ "seashore": [
+  "簡單易用、為一般大眾打造的 macOS 影像編輯應用程式。",
+  "简单易用、为普通大众打造的 macOS 图像编辑应用程序。"
+ ],
+ "colorset": [
+  "ColorSet 是 macOS 工具與框架，讓開發者輕鬆管理自訂介面色彩。",
+  "ColorSet 是 macOS 工具与框架，让开发者轻松管理自定义界面颜色。"
+ ],
+ "rocketchat": [
+  "免費、開放原始碼的團隊聊天系統，是可自行架設的 Slack 替代方案。",
+  "免费、开源的团队聊天系统，是可自行托管的 Slack 替代方案。"
+ ],
+ "beekeeper-studio": [
+  "SQL 編輯器與管理工具，支援 SQLite、MySQL、MariaDB、Postgres、CockroachDB、SQL Server 與 Amazon Redshift。",
+  "SQL 编辑器与管理工具，支持 SQLite、MySQL、MariaDB、Postgres、CockroachDB、SQL Server 与 Amazon Redshift。"
+ ],
+ "plain-pasta": [
+  "將剪貼簿內容轉為純文字。",
+  "将剪贴板内容转为纯文本。"
+ ],
+ "extream-download-manager": [
+  "可將下載速度提升達 500% 的強大工具。",
+  "可将下载速度提升达 500% 的强大工具。"
+ ],
+ "duplicate-finder": [
+  "實用工具，可協助你在指定資料夾中找出所有同名的重複檔案。",
+  "实用工具，可帮助你在指定文件夹中找出所有同名的重复文件。"
+ ],
+ "devutils-app": [
+  "適用於 macOS 的開發者工具集，只要按一下就能協助你完成日常小任務，例如 JSON 格式化工具、UUID 產生器等。",
+  "适用于 macOS 的开发者工具集，只需点击一下就能帮助你完成日常小任务，例如 JSON 格式化工具、UUID 生成器等。"
+ ],
+ "redis-desktop-manager": [
+  "跨平台、開放原始碼的 Redis® 資料庫管理工具。",
+  "跨平台、开源的 Redis® 数据库管理工具。"
+ ],
+ "monitorcontrol": [
+  "直接從選單列小工具或使用鍵盤原生按鍵控制外接顯示器的亮度、對比或音量。",
+  "直接从菜单栏小工具或使用键盘原生按键控制外接显示器的亮度、对比度或音量。"
+ ],
+ "chromium": [
+  "Chromium 是開放原始碼的瀏覽器專案，旨在為所有使用者打造更安全、更快速、更穩定的網路體驗方式。",
+  "Chromium 是开源的浏览器项目，旨在为所有用户打造更安全、更快速、更稳定的网络体验方式。"
+ ],
+ "osagitfilter": [
+  "讓 OSA 語言（AppleScript、JavaScript）能像純文字檔一樣放進 git 的過濾器。",
+  "让 OSA 语言（AppleScript、JavaScript）能像纯文本文件一样放进 git 的过滤器。"
+ ],
+ "mpv": [
+  "輕量且高度可設定的媒體播放器。",
+  "轻量且高度可配置的媒体播放器。"
+ ],
+ "xcodes-app": [
+  "安裝及切換多個 Xcode 版本最簡單的方式。",
+  "安装及切换多个 Xcode 版本最简单的方式。"
+ ],
+ "reventlou": [
+  "作為資訊管理系統的個人資料庫。",
+  "作为信息管理系统的个人数据库。"
+ ],
+ "sqlectron": [
+  "簡易輕量的 SQL 用戶端，提供桌面版與終端機版，支援多種資料庫與平台。",
+  "简易轻量的 SQL 客户端，提供桌面版与终端版，支持多种数据库与平台。"
+ ],
+ "barss-menu-bar-rss-reader": [
+  "常駐於系統狀態列的 RSS 與 Atom 訂閱源閱讀器。",
+  "常驻于系统状态栏的 RSS 与 Atom 订阅源阅读器。"
+ ],
+ "stats": [
+  "放在選單列中的 macOS 系統監控工具。",
+  "放在菜单栏中的 macOS 系统监控工具。"
+ ],
+ "thengenerator": [
+  "適用於「Then」的 Xcode Source Editor Extension。",
+  "适用于“Then”的 Xcode Source Editor Extension。"
+ ],
+ "notenik": [
+  "具備多種整理選項的筆記應用程式。",
+  "具备多种整理选项的笔记应用程序。"
+ ],
+ "linked": [
+  "你的每日日誌應用程式，也可當作日記或任何能清空思緒的工具。linked 讓你每天寫下心中所想，幫助你保持專注。",
+  "你的每日日志应用程序，也可当作日记或任何能清空思绪的工具。linked 让你每天写下心中所想，帮助你保持专注。"
+ ],
+ "spotify4bigsur": [
+  "適用於通知中心的 Spotify 小工具。",
+  "适用于通知中心的 Spotify 小组件。"
+ ],
+ "0-a-d-public": [
+  "以古代戰爭為主題的即時戰略遊戲。",
+  "以古代战争为主题的即时战略游戏。"
+ ],
+ "ueli": [
+  "類似 Spotlight 或 Alfred、適用於 macOS（及 Windows）的按鍵啟動器。",
+  "类似 Spotlight 或 Alfred、适用于 macOS（及 Windows）的按键启动器。"
+ ],
+ "plug": [
+  "探索並收聽來自 Hype Machine 的音樂。",
+  "发现并收听来自 Hype Machine 的音乐。"
+ ],
+ "pareto-security": [
+  "自動稽核 Mac 基本安全狀態的選單列應用程式。",
+  "自动审计 Mac 基本安全状况的菜单栏应用程序。"
+ ],
+ "privacy-redirect-for-safari": [
+  "將 Twitter、YouTube、Reddit、Google Maps、Google Search 與 Google Translate 重新導向至注重隱私的替代服務。",
+  "将 Twitter、YouTube、Reddit、Google Maps、Google Search 与 Google Translate 重定向到注重隐私的替代服务。"
+ ],
+ "winds": [
+  "由 Getstream.io 驅動、美觀的開放原始碼 RSS 與 Podcast 應用程式。",
+  "由 Getstream.io 驱动、美观的开源 RSS 与播客应用程序。"
+ ],
+ "soduto": [
+  "Soduto 是相容於 KDEConnect 的 macOS 應用程式，提供類似 AirDrop 的整合，可在手機、桌上型電腦與平板之間分享檔案與剪貼簿。",
+  "Soduto 是兼容 KDEConnect 的 macOS 应用程序，提供类似 AirDrop 的集成，可在手机、台式电脑与平板之间共享文件与剪贴板。"
+ ],
+ "eul": [
+  "以 SwiftUI 撰寫的 macOS 狀態監控應用程式。",
+  "用 SwiftUI 编写的 macOS 状态监控应用程序。"
+ ],
+ "tincta": [
+  "具語法突顯功能的單一視窗文字編輯器。",
+  "具备语法高亮功能的单窗口文本编辑器。"
+ ],
+ "redis-pro": [
+  "以 SwiftUI 打造的 Redis 管理工具。",
+  "用 SwiftUI 打造的 Redis 管理工具。"
+ ],
+ "epoch-flip-clock-screensaver": [
+  "顯示 Unix epoch 時間戳記的翻頁時鐘螢幕保護程式。",
+  "显示 Unix epoch 时间戳的翻页时钟屏幕保护程序。"
+ ],
+ "condution": [
+  "建立任務、管理到期日，並透過強大的視角進行篩選。",
+  "创建任务、管理截止日期，并通过强大的视图进行筛选。"
+ ],
+ "losslesscut": [
+  "無須重新編碼的無損影片／音訊剪輯瑞士刀。",
+  "无需重新编码的无损视频／音频剪辑瑞士军刀。"
+ ],
+ "pasteboard-viewer": [
+  "檢視系統剪貼簿。",
+  "查看系统剪贴板。"
+ ],
+ "chess": [
+  "macOS 內建的西洋棋應用程式。",
+  "macOS 自带的国际象棋应用程序。"
+ ],
+ "adguard-for-safari": [
+  "最先進的 Safari 廣告阻擋延伸功能。",
+  "最先进的 Safari 广告拦截扩展。"
+ ],
+ "dynamic-dark-mode": [
+  "Dynamic Dark Mode 正是你在尋找的應用程式，可強化 macOS Mojave 及更新版本的深色模式。",
+  "Dynamic Dark Mode 正是你在寻找的应用程序，可增强 macOS Mojave 及更高版本的深色模式。"
+ ],
+ "onlyswitch": [
+  "一應俱全的狀態列按鈕：隱藏 MacBook Pro 瀏海、深色模式、AirPods、捷徑。",
+  "一应俱全的状态栏按钮：隐藏 MacBook Pro 刘海、深色模式、AirPods、快捷指令。"
+ ],
+ "rugby": [
+  "快取 CocoaPods，加快 Xcode 專案的重新建置與索引。",
+  "缓存 CocoaPods，加快 Xcode 项目的重新构建与索引。"
+ ],
+ "blender-open-source-mac-os-apps": [
+  "Blender 是免費且開放原始碼的 3D 創作套件，支援整個 3D 製作流程：建模、綁定、動畫、模擬、算繪、合成、動態追蹤與影片剪輯。",
+  "Blender 是免费且开源的 3D 创作套件，支持整个 3D 制作流程：建模、绑定、动画、模拟、渲染、合成、运动跟踪与视频剪辑。"
+ ],
+ "droppoint": [
+  "使用 DropPoint 讓拖放更輕鬆，無須並排開啟視窗就能拖曳內容。",
+  "使用 DropPoint 让拖放更轻松，无需并排打开窗口就能拖动内容。"
+ ],
+ "bibdesk": [
+  "使用 BibDesk 編輯與管理你的參考書目。",
+  "使用 BibDesk 编辑与管理你的参考文献。"
+ ],
+ "intellij-idea-community-edition": [
+  "IntelliJ IDEA 是以 Java 撰寫、用於開發電腦軟體的整合開發環境。",
+  "IntelliJ IDEA 是用 Java 编写、用于开发计算机软件的集成开发环境。"
+ ],
+ "dupeguru": [
+  "dupeGuru 是用來找出電腦中重複檔案的工具，可依檔名與檔案內容進行掃描。",
+  "dupeGuru 是用来找出电脑中重复文件的工具，可根据文件名与文件内容进行扫描。"
+ ],
+ "openrocket": [
+  "OpenRocket 是跨平台的工具程式，用於建模並模擬模型火箭及其飛行特性。",
+  "OpenRocket 是跨平台的工具程序，用于建模并模拟模型火箭及其飞行特性。"
+ ],
+ "cyberduck": [
+  "Cyberduck 是適用於 Mac 與 Windows 的自由伺服器與雲端儲存瀏覽器，支援 FTP、SFTP、WebDAV、Amazon S3、OpenStack Swift、Backblaze B2、Microsoft Azure 與 OneDrive、Google Drive 及 Dropbox。",
+  "Cyberduck 是适用于 Mac 与 Windows 的自由服务器与云存储浏览器，支持 FTP、SFTP、WebDAV、Amazon S3、OpenStack Swift、Backblaze B2、Microsoft Azure 与 OneDrive、Google Drive 及 Dropbox。"
+ ],
+ "slime": [
+  "以 SwiftUI 撰寫的應用程式圖示素材產生器。",
+  "用 SwiftUI 编写的应用程序图标素材生成器。"
+ ],
+ "clendar": [
+  "Clendar 是以 SwiftUI 撰寫的通用行事曆應用程式。",
+  "Clendar 是用 SwiftUI 编写的通用日历应用程序。"
+ ],
+ "numi": [
+  "適用於 macOS 的精美計算機應用程式。",
+  "适用于 macOS 的精美计算器应用程序。"
+ ],
+ "locationsimulator": [
+  "偽造 iOS 或 iPhoneSimulator 位置的應用程式。",
+  "伪造 iOS 或 iPhoneSimulator 位置的应用程序。"
+ ],
+ "m-courtyard": [
+  "免寫程式碼即可在 Apple Silicon Mac 上微調 LLM 的桌面應用程式。匯入文件、以 AI 產生訓練資料集、進行 LoRA 微調、測試，並匯出至 Ollama，全程離線完成。",
+  "无需编写代码即可在 Apple Silicon Mac 上微调 LLM 的桌面应用程序。导入文档、用 AI 生成训练数据集、进行 LoRA 微调、测试，并导出到 Ollama，全程离线完成。"
+ ],
+ "bdash": [
+  "用於輕量資料分析的簡易 SQL 用戶端。",
+  "用于轻量数据分析的简易 SQL 客户端。"
+ ],
+ "brackets": [
+  "以 HTML、CSS 與 JavaScript 打造的現代化開放原始碼 HTML、CSS 與 JavaScript 程式碼編輯器。",
+  "用 HTML、CSS 与 JavaScript 打造的现代化开源 HTML、CSS 与 JavaScript 代码编辑器。"
+ ],
+ "betaflight-configurator": [
+  "Betaflight 韌體的跨平台設定工具。",
+  "Betaflight 固件的跨平台配置工具。"
+ ],
+ "flameshot": [
+  "功能強大又簡單易用的螢幕截圖軟體。",
+  "功能强大又简单易用的屏幕截图软件。"
+ ],
+ "gitahead": [
+  "圖形化 Git 用戶端，協助你理解並管理原始碼歷史。",
+  "图形化 Git 客户端，帮助你理解并管理源代码历史。"
+ ],
+ "nix-package-manager": [
+  "Nix 是可重現的套件管理工具，可作為 Homebrew 的替代方案，擁有超過 80,000 個套件。",
+  "Nix 是可复现的包管理器，可作为 Homebrew 的替代方案，拥有超过 80,000 个软件包。"
+ ],
+ "wireshark-2": [
+  "Wireshark 是全球首屈一指且廣泛使用的網路協定分析器，讓你以微觀層級查看網路上發生的事，並且是許多商業與非營利企業、政府機關及教育機構事實上（往往也是正式）的標準。",
+  "Wireshark 是全球首屈一指且广泛使用的网络协议分析器，让你以微观层面查看网络上发生的事，并且是许多商业与非营利企业、政府机构及教育机构事实上（往往也是正式）的标准。"
+ ],
+ "zoxide": [
+  "zoxide 是終端機中更聰明的 cd 指令。",
+  "zoxide 是终端中更聪明的 cd 命令。"
+ ],
+ "widelands": [
+  "Widelands 是免費、開放原始碼的即時戰略遊戲，提供單人戰役與多人模式。遊戲靈感來自 Settlers II™（© Bluebyte），但內容更加多樣且更有深度。",
+  "Widelands 是免费、开源的即时战略游戏，提供单人战役与多人模式。游戏灵感来自 Settlers II™（© Bluebyte），但内容更加多样且更有深度。"
+ ]
+}

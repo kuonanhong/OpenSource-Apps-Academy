@@ -1,0 +1,2067 @@
+[
+{
+"id": "chime",
+"name": "Chime",
+"en": "An editor for macOS"
+},
+{
+"id": "dbgate",
+"name": "DbGate",
+"en": "Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others. Runs under Windows, Linux, Mac or as web application."
+},
+{
+"id": "readest",
+"name": "Readest",
+"en": "Readest is a modern, feature-rich ebook reader designed for avid readers."
+},
+{
+"id": "imhex",
+"name": "ImHex",
+"en": "A Hex Editor for Reverse Engineers."
+},
+{
+"id": "minisim",
+"name": "MiniSim",
+"en": "MacOS menu bar app for launching iOS  and Android 🤖 emulators."
+},
+{
+"id": "screenhint",
+"name": "ScreenHint",
+"en": "A simple screenshotting utility for thinking clearly."
+},
+{
+"id": "adium",
+"name": "Adium",
+"en": "Instant messaging application that can connect to XMPP (Jabber), IRC and more."
+},
+{
+"id": "trex",
+"name": "TRex",
+"en": "TRex is the easiest way to copy the uncopyable text from images, YouTube videos, Zoom calls and more. If you can see it - you can copy it. TRex captures any text right into your Clipboard with magic of OCR."
+},
+{
+"id": "stargatedaw",
+"name": "StargateDAW",
+"en": "An all-in-one digital audio workstation (DAW) and plugin suite"
+},
+{
+"id": "notesnook",
+"name": "Notesnook",
+"en": "A fully open source and end-to-end encrypted note taking alternative to Evernote."
+},
+{
+"id": "omniprompt",
+"name": "OmniPrompt",
+"en": "Your ultimate GPT companion for seamless access on your Mac"
+},
+{
+"id": "gpodder",
+"name": "gPodder",
+"en": "gPodder is a simple, open source podcast client."
+},
+{
+"id": "justtags",
+"name": "JustTags",
+"en": "JustTags in a macOS app for working with BERTLV EMV tags."
+},
+{
+"id": "smotrite",
+"name": "Smotrite",
+"en": "Smotrite is a system monitor for macOS, which just work."
+},
+{
+"id": "freeter",
+"name": "Freeter",
+"en": "App that allows you to gather everything you need for work in one place, organized by projects and workflows, and have a quick access to them."
+},
+{
+"id": "applite",
+"name": "Applite",
+"en": "User-friendly GUI app for Homebrew Casks. Install, update, and uninstall apps with a single click."
+},
+{
+"id": "nugget",
+"name": "Nugget",
+"en": "Video editing software designed for motion effects and versatility."
+},
+{
+"id": "tempo",
+"name": "Tempo",
+"en": "Replace the Git CLI with a clear UI and AI assist."
+},
+{
+"id": "timescribe",
+"name": "TimeScribe",
+"en": "Simple and free working time recording."
+},
+{
+"id": "devlint",
+"name": "DevLint",
+"en": "A lightweight app for formatting and correcting Swift syntax."
+},
+{
+"id": "gridfy",
+"name": "Gridfy",
+"en": "Quickly calculate column widths and get correct results for your grid."
+},
+{
+"id": "macpacker",
+"name": "MacPacker",
+"en": "Archive manager for macOS. Preview (nested) archives without extracting them. Extract single files."
+},
+{
+"id": "librecad",
+"name": "LibreCAD",
+"en": "LibreCAD is a free Open Source CAD application for Windows, Apple and Linux. Support and documentation are free from our large, dedicated community of users, contributors and developers."
+},
+{
+"id": "file-architect",
+"name": "File Architect",
+"en": "Create file and folder structures from plain text descriptions."
+},
+{
+"id": "stik",
+"name": "Stik",
+"en": "Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files."
+},
+{
+"id": "screenpipe",
+"name": "Screenpipe",
+"en": "24/7 screen and audio recording with AI-powered search. Local-first, privacy-focused rewind alternative."
+},
+{
+"id": "window-glue",
+"name": "Window Glue",
+"en": "A simple macOS menu bar utility that lets you glue two windows together so that they behave (mostly) as one."
+},
+{
+"id": "dockit",
+"name": "Dockit",
+"en": "An application that can dock any window to the edge of the screen."
+},
+{
+"id": "input-source-pro",
+"name": "Input Source Pro",
+"en": "Input Source Pro is macOS utility designed for multilingual users who frequently switch input sources."
+},
+{
+"id": "loop",
+"name": "Loop",
+"en": "Window management made elegant."
+},
+{
+"id": "saneclip",
+"name": "SaneClip",
+"en": "Clipboard manager with Touch ID protection, AES-256-GCM encryption, and sensitive data detection."
+},
+{
+"id": "sanehosts",
+"name": "SaneHosts",
+"en": "System-level ad and tracker blocker via /etc/hosts with 200+ curated blocklists and Touch ID protection."
+},
+{
+"id": "sanesales",
+"name": "SaneSales",
+"en": "Universal indie sales tracker for LemonSqueezy, Gumroad, and Stripe with on-device privacy."
+},
+{
+"id": "saneclick",
+"name": "SaneClick",
+"en": "Finder extension with 51+ right-click actions for file management, image conversion, and developer tools."
+},
+{
+"id": "sanebar",
+"name": "SaneBar",
+"en": "Privacy-first menu bar manager with Touch ID lock, Always-Hidden Zone, and automation triggers."
+},
+{
+"id": "yape",
+"name": "Yape",
+"en": "Yet Another PiP Extension. Finds all HTML5 videos on a webpage and allows you to play them in Picture-in-Picture mode from the Safari toolbar."
+},
+{
+"id": "mucommander",
+"name": "muCommander",
+"en": "A lightweight, cross-platform file manager with a dual-pane interface."
+},
+{
+"id": "wireguard",
+"name": "WireGuard",
+"en": "Fast, Modern, Secure VPN Tunnel."
+},
+{
+"id": "filezilla",
+"name": "FileZilla",
+"en": "Free open-source FTP, FTPS, and SFTP client."
+},
+{
+"id": "gramps",
+"name": "Gramps",
+"en": "A genealogy program that is both intuitive for hobbyists and feature-complete for professional genealogists."
+},
+{
+"id": "macntop",
+"name": "MacNTop",
+"en": "macOS menu bar system monitor with retro CRT aesthetics."
+},
+{
+"id": "aiquotabar",
+"name": "AIQuotaBar",
+"en": "See your Claude.ai and ChatGPT usage limits live in your macOS menu bar."
+},
+{
+"id": "langswitcher",
+"name": "LangSwitcher",
+"en": "Open-source keyboard layout text converter for macOS."
+},
+{
+"id": "cleardisk",
+"name": "ClearDisk",
+"en": "Visualize and clean developer caches to reclaim disk space on macOS."
+},
+{
+"id": "screentranslate",
+"name": "ScreenTranslate",
+"en": "Capture any area or select text to translate instantly, fully on-device with Apple Vision OCR and Apple Translation."
+},
+{
+"id": "dorothy",
+"name": "Dorothy",
+"en": "Desktop app to orchestrate multiple AI CLI agents simultaneously with automations, Kanban management, and remote control via Telegram."
+},
+{
+"id": "fazm",
+"name": "Fazm",
+"en": "The fastest AI computer agent for macOS. Takes voice commands and controls your entire desktop."
+},
+{
+"id": "homerec",
+"name": "HomeRec",
+"en": "Lightweight native macOS app for recording system audio as high-quality WAV files using ScreenCaptureKit."
+},
+{
+"id": "shark",
+"name": "Shark",
+"en": "Cursor IDE workspace manager for macOS."
+},
+{
+"id": "bolo",
+"name": "Bolo",
+"en": "Voice dictation menubar app using Telnyx STT and LLM APIs."
+},
+{
+"id": "r2drop",
+"name": "R2Drop",
+"en": "Native macOS menu bar application for uploading files to Cloudflare R2 storage."
+},
+{
+"id": "claude-usage-monitor",
+"name": "Claude Usage Monitor",
+"en": "Native macOS menu bar app that tracks Claude.ai usage with colour-coded icons and reset timers."
+},
+{
+"id": "notch-so-good",
+"name": "Notch So Good",
+"en": "A pixel-art crab lives in your MacBook notch and monitors Claude Code sessions with 13 animations, smart notifications, and multi-session support."
+},
+{
+"id": "mocker",
+"name": "Mocker",
+"en": "Docker-compatible container CLI for macOS, built on Apple's Containerization framework."
+},
+{
+"id": "nudge",
+"name": "Nudge",
+"en": "Free, open-source window manager with keyboard shortcuts and drag-to-edge snapping."
+},
+{
+"id": "untouchid",
+"name": "UnTouchID",
+"en": "Use your phone's fingerprint to authenticate on any Mac."
+},
+{
+"id": "markdown-quicklook",
+"name": "markdown-quicklook",
+"en": "Rendered Markdown Quick Look preview with syntax highlighting, YAML front matter, configurable fonts/colors, and a menu bar toggle."
+},
+{
+"id": "repose",
+"name": "Repose",
+"en": "Break reminder for macOS that automatically pauses during meetings."
+},
+{
+"id": "safari-mcp",
+"name": "Safari MCP",
+"en": "Native Safari browser automation for AI agents on macOS, exposing 98 tools via AppleScript and JavaScript."
+},
+{
+"id": "claudoscope",
+"name": "Claudoscope",
+"en": "Menu bar app for Claude Code session analytics with real-time secret detection, config health linting, and token/cost tracking."
+},
+{
+"id": "enviouswispr",
+"name": "EnviousWispr",
+"en": "Free on-device AI dictation for macOS with Whisper and Parakeet speech models on Apple Silicon."
+},
+{
+"id": "clearancekit",
+"name": "ClearanceKit",
+"en": "File-access control for macOS that protects sensitive user data from supply-chain attacks using Endpoint Security."
+},
+{
+"id": "hardwarevisualizer",
+"name": "HardwareVisualizer",
+"en": "A cross-platform hardware monitor with real-time metrics, historical insights, and a customizable dashboard."
+},
+{
+"id": "anima",
+"name": "Anima",
+"en": "Native macOS companion for Claude Code with per-project ASCII familiars, nim token economy, and cross-session watcher. Built with Tauri v2."
+},
+{
+"id": "liteedit",
+"name": "LiteEdit",
+"en": "Fast, native macOS code editor under 1 MB built with Swift and AppKit, no Electron."
+},
+{
+"id": "puremac",
+"name": "PureMac",
+"en": "Free macOS cleaner with zero telemetry. Cleans system caches, Xcode junk, Homebrew cache, mail attachments, and finds large or old files. Supports scheduled auto-cleaning."
+},
+{
+"id": "md-preview",
+"name": "md-preview",
+"en": "Ultra-lightweight Markdown preview app (~1MB binary) built with Rust, with offline syntax highlighting, dark mode, and cross-platform support."
+},
+{
+"id": "core-monitor",
+"name": "Core-Monitor",
+"en": "Open-source macOS system monitor with menu bar stats, a full dashboard, optional fan control, and Touch Bar widgets."
+},
+{
+"id": "claude-statistics",
+"name": "Claude Statistics",
+"en": "Native macOS menu bar app for monitoring Claude Code session usage, token costs, and Anthropic subscription limits in real time."
+},
+{
+"id": "maklock",
+"name": "MakLock",
+"en": "Free macOS menu bar app that locks applications with Touch ID, Apple Watch proximity, or password using a full-screen blur overlay."
+},
+{
+"id": "tablepro",
+"name": "TablePro",
+"en": "Native macOS database client for MySQL, PostgreSQL, SQLite, MongoDB, Redis, and 15+ more."
+},
+{
+"id": "bzz",
+"name": "Bzz",
+"en": "Automatic keyboard layout switcher (RU↔EN). Detects mistyped words like \"ghbdtn\" and replaces with \"привет\" on the fly. Open-source replacement for the abandoned Punto Switcher."
+},
+{
+"id": "whatcable",
+"name": "WhatCable",
+"en": "Tells you, in plain English, what each USB-C cable plugged into your Mac can do — speed, power, and e-marker info — from the menu bar."
+},
+{
+"id": "whisky",
+"name": "Whisky",
+"en": "Native SwiftUI Wine wrapper for macOS with D3DMetal/DXVK backends and built-in launcher compatibility (Steam, Epic, EA App, Battle.net). Active community fork of the archived whisky-app/whisky."
+},
+{
+"id": "openquack",
+"name": "OpenQuack",
+"en": "Local-only voice dictation for macOS — press a hotkey, speak, and the transcript is pasted at the cursor. Runs WhisperKit on Apple Silicon with no telemetry."
+},
+{
+"id": "notchly",
+"name": "Notchly",
+"en": "Lightweight native macOS app that turns the MacBook notch into an interactive space for music controls, battery states, gestures, and custom HUDs."
+},
+{
+"id": "crossmacro",
+"name": "CrossMacro",
+"en": "A cross-platform macro recorder, player, editor, and text expansion tool."
+},
+{
+"id": "notepad-for-mac",
+"name": "Notepad++ for Mac",
+"en": "Native macOS port of the Notepad++ code editor — no Wine, no emulation; runs natively on Apple Silicon and Intel Macs."
+},
+{
+"id": "unfoldly",
+"name": "Unfoldly",
+"en": "Local-first AI file search for macOS that indexes selected personal files on-device with embeddings, visual search, and local GGUF models."
+},
+{
+"id": "live-translator",
+"name": "Live Translator",
+"en": "Real-time on-screen translation of any system audio (YouTube, podcasts, meetings) using OpenAI or Google Gemini."
+},
+{
+"id": "clave",
+"name": "Clave",
+"en": "macOS app for managing multiple Claude Code sessions in parallel, with split/grid layouts, session groups, SSH remote sessions, a git panel, and usage analytics."
+},
+{
+"id": "mac-sai",
+"name": "Mac Sai",
+"en": "Free, open-source CleanMyMac alternative built with Swift 6 and SwiftUI. Smart Scan, junk cleanup, malware scanner, uninstaller with leftover detection, Space Lens treemap, duplicates, and a live menu bar monitor."
+},
+{
+"id": "markup",
+"name": "Markup",
+"en": "Reader-first, native macOS Markdown editor: renders notes like a web page and edits on demand, with a vault, backlinks, graph view and full-text search."
+},
+{
+"id": "stargazer-bar",
+"name": "Stargazer Bar",
+"en": "Track one public GitHub repo's stars and release downloads from the menu bar."
+},
+{
+"id": "quokka",
+"name": "quokka",
+"en": "Inspect and clean a USB-connected iPhone from the macOS terminal: storage, apps, media, syslog. No jailbreak."
+},
+{
+"id": "usage",
+"name": "usage",
+"en": "macOS menu bar app that pins Claude Code, Codex, and Antigravity CLI quota and burn rate to the screen, read from local session files."
+},
+{
+"id": "sleepless",
+"name": "Sleepless",
+"en": "Keep your MacBook awake with the lid closed, on battery, with no external display, with a battery-floor auto-off."
+},
+{
+"id": "skilly",
+"name": "Skilly",
+"en": "Voice-first AI tutor that watches your screen and points at on-screen UI elements to teach creative software like Blender, Figma, and Premiere."
+},
+{
+"id": "dusty",
+"name": "Dusty",
+"en": "Menu bar disk cleaner that only deletes from a fixed allowlist and shows every path and size before removing anything."
+},
+{
+"id": "fader",
+"name": "Fader",
+"en": "Menu bar volume mixer with per-app volume, one-click audio output switching, and Bluetooth headphone control."
+},
+{
+"id": "languard",
+"name": "LanGuard",
+"en": "Wi-Fi off when wired LAN active, back on when unplugged. Edge-based, wake-aware, no admin required."
+},
+{
+"id": "topoff",
+"name": "TopOff",
+"en": "Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill."
+},
+{
+"id": "mole-widget",
+"name": "Mole Widget",
+"en": "Lightweight macOS desktop system monitor with live CPU, memory, disk, network, battery, and process metrics, managed from the menu bar."
+},
+{
+"id": "featherbar",
+"name": "Featherbar",
+"en": "Featherweight menu bar system monitor showing CPU, RAM, power, and temperature in two color-coded lines."
+},
+{
+"id": "vuvuzela",
+"name": "Vuvuzela",
+"en": "FIFA World Cup 2026 desktop widget with live scores, group standings, and the knockout bracket."
+},
+{
+"id": "cluxo",
+"name": "Cluxo",
+"en": "Menu bar app that highlights your mouse cursor for screencasts, presentations, and pair programming."
+},
+{
+"id": "cate",
+"name": "Cate",
+"en": "IDE built on an infinite zoomable canvas. Editor, terminal, browser, and AI agent panels float in a spatial workspace instead of tabs."
+},
+{
+"id": "lurar",
+"name": "Lurar",
+"en": "Menu-bar parametric EQ for headphones. Loads the AutoEq catalog and applies it system-wide via Apple's Core Audio Process Tap — no virtual audio driver."
+},
+{
+"id": "windowcycle",
+"name": "WindowCycle",
+"en": "A focused macOS current-app window switcher with a visible panel."
+},
+{
+"id": "offsend",
+"name": "Offsend",
+"en": "Local-first menu bar app that prepares projects, files, and clipboard text for AI tools by detecting and masking sensitive data."
+},
+{
+"id": "presspeech",
+"name": "Presspeech",
+"en": "Push-to-talk dictation for Apple Silicon Macs. Hold a key, speak, release — the transcript pastes at the cursor in about 100 ms, fully on-device."
+},
+{
+"id": "claude-usage",
+"name": "Claude Usage",
+"en": "Menu bar app that shows your Claude Code usage — current session, weekly, Sonnet, and credits."
+},
+{
+"id": "better-resource-monitor",
+"name": "Better Resource Monitor",
+"en": "Lightweight macOS menu bar monitor for CPU, memory, storage, GPU, and network usage."
+},
+{
+"id": "lefthandy",
+"name": "LeftHandy",
+"en": "Left-handed mouse and cursor support: mirrors system cursors so the tip points naturally and swaps left/right click in real time."
+},
+{
+"id": "macursor",
+"name": "MaCursor",
+"en": "Custom cursor themes for macOS. Replace any system cursor with custom artwork, with 75+ ready-to-apply themes and Windows .cur/.ani import."
+},
+{
+"id": "tintpad",
+"name": "Tintpad",
+"en": "Hotkey launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running."
+},
+{
+"id": "mysa",
+"name": "mysa",
+"en": "A macOS menu bar app for quick breathing breaks, with a frosted screen overlay and handwritten quotes."
+},
+{
+"id": "mimer",
+"name": "Mimer",
+"en": "Fast, private, developer-first clipboard manager with type-aware history, ⌘K transforms, and history encrypted at rest."
+},
+{
+"id": "kaset",
+"name": "Kaset",
+"en": "Native macOS client for YouTube Music and YouTube, built with Swift and SwiftUI."
+},
+{
+"id": "ssh-tunnel-manager",
+"name": "SSH Tunnel Manager",
+"en": "Menu bar app for managing SSH port forwards (local, remote, SOCKS, jump host) that auto-reconnects when the connection drops."
+},
+{
+"id": "hangar",
+"name": "Hangar",
+"en": "Menu bar launcher for one-click, toggleable terminal and app snippets."
+},
+{
+"id": "pesty",
+"name": "Pesty",
+"en": "Free, open-source clipboard manager inspired by Paste, with a slide-up color-coded clipboard strip, pinboards, search, and keyboard-driven pasting."
+},
+{
+"id": "blurt",
+"name": "Blurt",
+"en": "Free, open-source dictation for macOS: hold a key, talk, and polished text lands in whatever app you're typing in. Powered by AssemblyAI speech-to-text (bring your own API key)."
+},
+{
+"id": "edmund",
+"name": "Edmund",
+"en": "Minimal, native macOS Markdown editor with live preview that works with your existing files, no vault."
+},
+{
+"id": "moonproxy",
+"name": "MoonProxy",
+"en": "Cross-platform GUI desktop client for FRP (frpc) intranet exposure. Turn your local services into public addresses with one click."
+},
+{
+"id": "tty7",
+"name": "tty7",
+"en": "A GPU-rendered, daemon-backed terminal in pure Rust; sessions survive quitting the app without tmux."
+},
+{
+"id": "oats",
+"name": "OATS",
+"en": "Open-source local-first macOS meeting-notes app with live transcription, speaker labels, AI summaries, and an offline on-device mode."
+},
+{
+"id": "transmission-remote-gui",
+"name": "Transmission Remote GUI",
+"en": "Native SwiftUI remote for the Transmission daemon with torrent rules, RSS auto-download and tracker/folder filters; a modern transgui alternative."
+},
+{
+"id": "burette",
+"name": "Burette",
+"en": "Molecular workspace and Finder Quick Look extension for macOS: 3D structures, chemistry grids, and local workflow-artifact inspection."
+},
+{
+"id": "rockxy",
+"name": "Rockxy",
+"en": "Open-source native macOS debugging proxy for inspecting HTTP, HTTPS, WebSocket, and GraphQL traffic."
+},
+{
+"id": "agent-teams-ai",
+"name": "Agent Teams AI",
+"en": "Desktop control center for coordinating autonomous AI coding agent teams across multiple providers."
+},
+{
+"id": "off-grid-ai-desktop",
+"name": "Off Grid AI Desktop",
+"en": "Private on-device AI suite for Apple Silicon Macs: local LLM chat via llama.cpp, RAG search over your own data, MCP connectors, and Stable Diffusion image generation, with no account, no telemetry, and no cloud."
+},
+{
+"id": "nimclip",
+"name": "Nimclip",
+"en": "Native, local-first clipboard history manager with search, tags, image support, and quick paste."
+},
+{
+"id": "deckle",
+"name": "Deckle",
+"en": "Subtle paper-grain texture overlay for the whole screen. Click-through menu bar app with 18 textures, global hotkey, and per-display control."
+},
+{
+"id": "autodoc",
+"name": "AutoDoc",
+"en": "Private, local-first meeting notes with on-device transcription and AI summaries."
+},
+{
+"id": "kiagent",
+"name": "KIAgent",
+"en": "Personal digital memory: indexes your mail, chats and documents into a local SQLite database and serves them to AI assistants over MCP."
+},
+{
+"id": "orkas",
+"name": "Orkas",
+"en": "Local-first multi-agent desktop application where a Commander coordinates specialist agents for research, coding, data analysis, documents, and media."
+},
+{
+"id": "typecue",
+"name": "TypeCue",
+"en": "Types a prepared script into any app, one hotkey press per line, as real keystrokes at a human pace, for demo recordings and live presentations."
+},
+{
+"id": "performance-monitor",
+"name": "Performance Monitor",
+"en": "Lightweight menu bar system monitor: CPU, memory, network, disk, GPU, per-sensor temperatures, SSD wear, and battery health. No telemetry."
+},
+{
+"id": "tameo",
+"name": "Tameo",
+"en": "Privacy-first clipboard manager with history search, on-device image OCR, and snippets."
+},
+{
+"id": "logue",
+"name": "Logue",
+"en": "Privacy-first AI meeting notes and writing assistant with on-device transcription, smart minutes, action items, and 60+ writing modes — runs entirely on Apple Silicon."
+},
+{
+"id": "rekody",
+"name": "Rekody",
+"en": "Voice dictation CLI for macOS: hold a hotkey, speak, and on-device transcription types the text at the cursor in any app."
+},
+{
+"id": "shuffle",
+"name": "Shuffle",
+"en": "Fast, GPU-rendered file manager and Finder alternative built in Rust with GPUI, featuring dual panes, tabs, a fuzzy command palette, terminal mode, and theming."
+},
+{
+"id": "wifi-lens",
+"name": "WiFi Lens",
+"en": "Native Wi-Fi analyzer and network diagnostics app with real-time spectrum scanning and BLE device tracking."
+},
+{
+"id": "preview3mf",
+"name": "Preview3MF",
+"en": "Quick Look extension that shows a 3D preview and Finder thumbnails for .3mf 3D-printing files."
+},
+{
+"id": "devprojex",
+"name": "DevProjex",
+"en": "Cross-platform macOS codebase-context app for Intel and Apple Silicon, with GUI, TUI, CLI, live preview, redaction, and a built-in read-only MCP server."
+},
+{
+"id": "thaw",
+"name": "Thaw",
+"en": "Actively maintained menu bar manager for macOS 26+: hide and show items, search, hotkeys, profiles, and appearance controls."
+},
+{
+"id": "yap",
+"name": "Yap",
+"en": "On-device voice dictation from the menu bar. Set a hotkey, talk, and the text is pasted into whatever field you were typing in. It runs offline in native Swift with no model to download."
+},
+{
+"id": "qwen-scribe",
+"name": "Qwen Scribe",
+"en": "Private, local transcription and system-wide dictation for Apple Silicon, powered by Qwen3-ASR on MLX."
+},
+{
+"id": "crossgen",
+"name": "CrossGen",
+"en": "Local-first AI image workspace for generating, editing, organizing, and reusing images through a desktop app, JSON CLI, and MCP-compatible agents."
+},
+{
+"id": "itspaint",
+"name": "ItsPaint",
+"en": "Focused paint and screenshot markup app. Step badges, pixelate redaction, Instant Alpha. No account, no telemetry."
+},
+{
+"id": "notegen",
+"name": "NoteGen",
+"en": "Local-first Markdown note-taking app that captures scattered information and organizes it into structured notes with AI."
+},
+{
+"id": "phosphene",
+"name": "Phosphene",
+"en": "Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings."
+},
+{
+"id": "adrafinil",
+"name": "Adrafinil",
+"en": "Keeps your Mac awake only while AI agents are working, then lets it sleep normally."
+},
+{
+"id": "dantrolene",
+"name": "Dantrolene",
+"en": "Stops the screen from locking while on your home WiFi; locks normally on every other network."
+},
+{
+"id": "rilmazafone",
+"name": "Rilmazafone",
+"en": "Design DMG installers on a WYSIWYG canvas and build exactly what you drew."
+},
+{
+"id": "coluracetam",
+"name": "Coluracetam",
+"en": "Markdown reader with Quick Look and thumbnail extensions, so .md files render on spacebar and in Finder."
+},
+{
+"id": "quotabar",
+"name": "QuotaBar",
+"en": "Local-first macOS menu bar app for tracking OpenAI Codex usage limits, reset countdowns, and optional alerts."
+},
+{
+"id": "petrichor",
+"name": "Petrichor",
+"en": "Offline music player for macOS with library management, smart playlists, synced lyrics and an equalizer."
+},
+{
+"id": "notchi",
+"name": "Notchi",
+"en": "Turn the MacBook notch into a place to ask AI, save notes, set reminders, or run coding agents."
+},
+{
+"id": "zielzeit",
+"name": "Zielzeit",
+"en": "Menu bar app projecting the year your Scalable Capital portfolio reaches a savings goal, read-only through the official broker CLI."
+},
+{
+"id": "fs-pdf-compressor",
+"name": "FS PDF Compressor",
+"en": "Free, private PDF compressor for macOS and Linux."
+},
+{
+"id": "qwen-audio-agent",
+"name": "qwen-audio-agent",
+"en": "Full-duplex voice interface for AI coding agents. Talk to Claude Code, Codex, OpenCode and other ACP agents hands-free, with barge-in, spoken permission prompts, async task results read back, and a fully local wake word."
+},
+{
+"id": "tethershot",
+"name": "TetherShot",
+"en": "Capture pixel-perfect iPhone screenshots from the macOS menu bar over USB or Wi-Fi."
+},
+{
+"id": "tracexy",
+"name": "Tracexy",
+"en": "Native, local-first network intelligence for macOS that turns live traffic and saved PCAP or PCAPNG captures into app-aware sessions."
+},
+{
+"id": "plonk",
+"name": "Plonk",
+"en": "Ten menu bar utilities in one app: a window manager with snap zones you draw yourself, workspaces that reopen your apps on the right monitor, on-device OCR, keep-awake, screenshot annotation, pointer tools and a shortcut guide. An AI agent can drive all of it over MCP."
+},
+{
+"id": "nocturne",
+"name": "Nocturne",
+"en": "Makes the menu bar clock unreadable so it stops telling you how late it is, without hiding anything or asking for permissions."
+},
+{
+"id": "llamaport",
+"name": "Llamaport",
+"en": "Run local GGUF models with llama-server. Reads model headers directly for real quantisation and context length, shows the full launch command before starting, reports live token rates and memory pressure, and downloads models from Hugging Face with resume that survives a kill."
+},
+{
+"id": "imark",
+"name": "Imark",
+"en": "Markdown reader that keeps your comments inside the .md file, with a Quick Look extension, live reload, and a skill that lets coding agents open a document for review and wait for your notes."
+},
+{
+"id": "newsboat",
+"name": "newsboat",
+"en": "An extendable RSS feed reader for text terminals."
+},
+{
+"id": "mal-cli",
+"name": "mal-cli",
+"en": "MyAnimeList client."
+},
+{
+"id": "golazo",
+"name": "golazo",
+"en": "Soccer matches."
+},
+{
+"id": "cmus",
+"name": "cmus",
+"en": "Small, fast and powerful console music player."
+},
+{
+"id": "instant-music-downloader",
+"name": "Instant-Music-Downloader",
+"en": "Instant music downloader."
+},
+{
+"id": "itunes-remote",
+"name": "itunes-remote",
+"en": "Control iTunes via CLI."
+},
+{
+"id": "pianobar",
+"name": "pianobar",
+"en": "Pandora client."
+},
+{
+"id": "somafm-cli",
+"name": "somafm-cli",
+"en": "Listen to SomaFM in your terminal."
+},
+{
+"id": "ncmpcpp",
+"name": "ncmpcpp",
+"en": "mpd client."
+},
+{
+"id": "moc",
+"name": "moc",
+"en": "Console audio player for Linux/UNIX."
+},
+{
+"id": "spotatui",
+"name": "spotatui",
+"en": "Spotify client."
+},
+{
+"id": "swaglyrics-for-spotify",
+"name": "swaglyrics-for-spotify",
+"en": "Spotify lyrics."
+},
+{
+"id": "dzr",
+"name": "dzr",
+"en": "deezer.com player."
+},
+{
+"id": "radio-active",
+"name": "radio-active",
+"en": "Internet radio player with 40k+ stations."
+},
+{
+"id": "mpvc",
+"name": "mpvc",
+"en": "Music player interfacing mpv."
+},
+{
+"id": "tuisic",
+"name": "TUISIC",
+"en": "Login-free music streaming."
+},
+{
+"id": "termusic",
+"name": "termusic",
+"en": "Music player in rust with download capabilities."
+},
+{
+"id": "ytm-player",
+"name": "ytm-player",
+"en": "YouTube Music player."
+},
+{
+"id": "tunein-cli",
+"name": "tunein-cli",
+"en": "TuneIn and Radio Browser client."
+},
+{
+"id": "cliamp",
+"name": "cliamp",
+"en": "Winamp-inspired local, streaming and radio player."
+},
+{
+"id": "mpv-music",
+"name": "mpv-music",
+"en": "Daemonless music player."
+},
+{
+"id": "youtube-dl",
+"name": "youtube-dl",
+"en": "Download videos from YouTube.com and many other video sites."
+},
+{
+"id": "streamlink",
+"name": "streamlink",
+"en": "Extract streams from various websites to a video player of your choosing."
+},
+{
+"id": "mps-youtube",
+"name": "mps-youtube",
+"en": "Youtube player."
+},
+{
+"id": "mpv-awesome-cli-apps",
+"name": "mpv",
+"en": "Superior video player."
+},
+{
+"id": "editly",
+"name": "editly",
+"en": "Declarative video editing."
+},
+{
+"id": "yt-dlp",
+"name": "yt-dlp",
+"en": "A youtube-dl fork with additional features and fixes."
+},
+{
+"id": "cinema",
+"name": "cinema",
+"en": "Multiviewer for videos and streams."
+},
+{
+"id": "capcut-cli",
+"name": "capcut-cli",
+"en": "Edit CapCut/JianYing projects."
+},
+{
+"id": "moviemon",
+"name": "moviemon",
+"en": "Everything about your movies."
+},
+{
+"id": "movie",
+"name": "movie",
+"en": "Get movie info or compare movies."
+},
+{
+"id": "dwarf-fortress",
+"name": "Dwarf Fortress",
+"en": "Roguelike construction and management simulation."
+},
+{
+"id": "cataclysm-dda",
+"name": "Cataclysm-DDA",
+"en": "Turn-based survival game set in a post-apocalyptic world."
+},
+{
+"id": "pokete",
+"name": "Pokete",
+"en": "Pokemon-like."
+},
+{
+"id": "nethack",
+"name": "NetHack",
+"en": "Roguelike dungeon crawler."
+},
+{
+"id": "epr",
+"name": "epr",
+"en": "epy](https://github.com/wustho/epy) - EPUB reader."
+},
+{
+"id": "bible-js-cli",
+"name": "Bible.Js CLI",
+"en": "Bible."
+},
+{
+"id": "speedread",
+"name": "SpeedRead",
+"en": "Spritz-alike speedreader."
+},
+{
+"id": "medium-cli",
+"name": "medium-cli",
+"en": "Read medium.com stories."
+},
+{
+"id": "hygg",
+"name": "hygg",
+"en": "Document reader."
+},
+{
+"id": "weechat-awesome-cli-apps",
+"name": "WeeChat",
+"en": "Fast, light and extensible chat client."
+},
+{
+"id": "irssi",
+"name": "irssi",
+"en": "IRC chat client."
+},
+{
+"id": "kirc",
+"name": "kirc",
+"en": "Tiny IRC client."
+},
+{
+"id": "concord",
+"name": "concord",
+"en": "Discord client."
+},
+{
+"id": "signal-cli",
+"name": "signal-cli",
+"en": "Signal client."
+},
+{
+"id": "tlgr",
+"name": "tlgr",
+"en": "Telegram client."
+},
+{
+"id": "legit",
+"name": "legit",
+"en": "Generate Open Source licences as files or file headers."
+},
+{
+"id": "mklicense",
+"name": "mklicense",
+"en": "Create a custom LICENSE file painlessly with customized info."
+},
+{
+"id": "rebound",
+"name": "rebound",
+"en": "Fetch Stack Overflow results on compiler error."
+},
+{
+"id": "foy",
+"name": "foy",
+"en": "Lightweight general purpose task runner/build tool."
+},
+{
+"id": "just",
+"name": "just",
+"en": "Modern make-like command runner."
+},
+{
+"id": "bcal",
+"name": "bcal",
+"en": "Byte CALculator for storage conversions and calculations."
+},
+{
+"id": "bitwise",
+"name": "bitwise",
+"en": "Base conversion and bit manipulation."
+},
+{
+"id": "cgasm",
+"name": "cgasm",
+"en": "x86 assembly documentation."
+},
+{
+"id": "grex",
+"name": "grex",
+"en": "Generate regular expressions from user-provided test cases."
+},
+{
+"id": "iola",
+"name": "iola",
+"en": "Socket client with REST API."
+},
+{
+"id": "add-gitignore",
+"name": "add-gitignore",
+"en": "Interactively generate a .gitignore for your project based on your needs."
+},
+{
+"id": "is-up-cli",
+"name": "is-up-cli",
+"en": "Check if a domain is up."
+},
+{
+"id": "reachable",
+"name": "reachable",
+"en": "Check if a domain is up."
+},
+{
+"id": "diff2html-cli",
+"name": "diff2html-cli",
+"en": "Create pretty HTML from diffs."
+},
+{
+"id": "mk",
+"name": "mk",
+"en": "Exposes most common actions you can run in unfamiliar repos."
+},
+{
+"id": "dotenv-diff",
+"name": "dotenv-diff",
+"en": "Validate environment variable usage in a codebase."
+},
+{
+"id": "ota",
+"name": "ota",
+"en": "Unified diagnosable repo setup across stacks (local, deploy, CI, agents)."
+},
+{
+"id": "herdr-reviewr",
+"name": "herdr-reviewr",
+"en": "Review a coding agent's diff and send line comments back to it."
+},
+{
+"id": "emacs-emacs-mirror",
+"name": "emacs",
+"en": "An extensible, customizable, free/libre text editor — and more."
+},
+{
+"id": "kakoune",
+"name": "kakoune",
+"en": "Modal editor inspired by vim."
+},
+{
+"id": "o",
+"name": "o",
+"en": "Configuration-free text editor and IDE."
+},
+{
+"id": "prosaic",
+"name": "Prosaic",
+"en": "A writer-first app crafted for long-form writing."
+},
+{
+"id": "microsoft-edit",
+"name": "Microsoft Edit",
+"en": "Simple editor."
+},
+{
+"id": "caniuse-cmd",
+"name": "caniuse-cmd",
+"en": "Search caniuse.com about browser support of features."
+},
+{
+"id": "strip-css-comments-cli",
+"name": "strip-css-comments-cli",
+"en": "Strip comments from CSS."
+},
+{
+"id": "viewport-list-cli",
+"name": "viewport-list-cli",
+"en": "Return a list of devices and their viewports."
+},
+{
+"id": "surge",
+"name": "surge",
+"en": "Publish static websites for free."
+},
+{
+"id": "ytunnel",
+"name": "ytunnel",
+"en": "Create and manage Cloudflare Tunnels with custom domains."
+},
+{
+"id": "mobicon-cli",
+"name": "mobicon-cli",
+"en": "Mobile app icon generator."
+},
+{
+"id": "mobisplash-cli",
+"name": "mobisplash-cli",
+"en": "Mobile app splash screen generator."
+},
+{
+"id": "deviceframe",
+"name": "deviceframe",
+"en": "Put device frames around your mobile/web/progressive app screenshots."
+},
+{
+"id": "mycli",
+"name": "mycli",
+"en": "MySQL client with autocompletion and syntax highlighting."
+},
+{
+"id": "pgcli",
+"name": "pgcli",
+"en": "Postgres client with autocompletion and syntax highlighting."
+},
+{
+"id": "sqlline",
+"name": "sqlline",
+"en": "Shell for issuing SQL via JDBC."
+},
+{
+"id": "iredis",
+"name": "iredis",
+"en": "Redis client with autocompletion and syntax highlighting."
+},
+{
+"id": "usql",
+"name": "usql",
+"en": "Universal SQL client with autocompletion and syntax highlighting."
+},
+{
+"id": "rdsai-cli",
+"name": "rdsai-cli",
+"en": "AI-powered MySQL client."
+},
+{
+"id": "squix",
+"name": "squix",
+"en": "SQL client with query management and interactive results."
+},
+{
+"id": "pgxcli",
+"name": "pgxcli",
+"en": "Feature-complete PostgreSQL client in Go."
+},
+{
+"id": "htconvert",
+"name": "htconvert",
+"en": "Convert .htaccess redirects to nginx.conf redirects."
+},
+{
+"id": "saws",
+"name": "SAWS",
+"en": "Supercharged AWS CLI."
+},
+{
+"id": "s3cmd",
+"name": "s3cmd",
+"en": "Fully-Featured S3 client."
+},
+{
+"id": "pm2",
+"name": "pm2",
+"en": "Production Process Manager for Node.js."
+},
+{
+"id": "ops",
+"name": "ops",
+"en": "Unikernel compilation and orchestration tool."
+},
+{
+"id": "flog",
+"name": "flog",
+"en": "A fake log generator for log formats such as apache-common, apache error and RFC3164 syslog."
+},
+{
+"id": "k9s",
+"name": "k9s",
+"en": "Manage Kubernetes Clusters."
+},
+{
+"id": "pingme",
+"name": "PingMe",
+"en": "Send messages/alerts to multiple messaging platforms & email."
+},
+{
+"id": "ipfs-deploy",
+"name": "ipfs-deploy",
+"en": "Deploy static websites to IPFS."
+},
+{
+"id": "discharge",
+"name": "Discharge",
+"en": "Deploy static websites to Amazon S3."
+},
+{
+"id": "updatecli",
+"name": "updatecli",
+"en": "A declarative dependency management tool."
+},
+{
+"id": "telert",
+"name": "telert",
+"en": "Multi-channel alerts for long-running commands and process/log/uptime monitoring."
+},
+{
+"id": "logdy",
+"name": "logdy",
+"en": "Supercharge terminal logs with web UI."
+},
+{
+"id": "s5cmd",
+"name": "s5cmd",
+"en": "Blazing fast S3 and local filesystem execution tool."
+},
+{
+"id": "updo",
+"name": "updo",
+"en": "Website monitoring tool."
+},
+{
+"id": "cronboard",
+"name": "cronboard",
+"en": "Dashboard for managing cron jobs."
+},
+{
+"id": "s3m",
+"name": "s3m",
+"en": "Stream of data into S3 buckets."
+},
+{
+"id": "runwisp",
+"name": "RunWisp",
+"en": "Featureful cron and supervisord replacement."
+},
+{
+"id": "lstags",
+"name": "lstags",
+"en": "Synchronize images across registries."
+},
+{
+"id": "dockly",
+"name": "dockly",
+"en": "Interactively manage containers."
+},
+{
+"id": "lazydocker",
+"name": "lazydocker",
+"en": "Simple docker/docker-compose interface."
+},
+{
+"id": "docker-pushrm",
+"name": "docker-pushrm",
+"en": "Push a readme to container registries."
+},
+{
+"id": "ctop",
+"name": "ctop",
+"en": "Top like interface for container metrics."
+},
+{
+"id": "decompose",
+"name": "decompose",
+"en": "Create connections graph for running docker containers."
+},
+{
+"id": "kool",
+"name": "kool",
+"en": "Web development with containers made easy."
+},
+{
+"id": "release-it",
+"name": "release-it",
+"en": "Automate releases for Git repositories and/or npm packages. Changelog generation, GitHub/GitLab releases, etc."
+},
+{
+"id": "clog",
+"name": "clog",
+"en": "A conventional changelog for the rest of us."
+},
+{
+"id": "np",
+"name": "np",
+"en": "A better npm publish."
+},
+{
+"id": "release",
+"name": "release",
+"en": "Generate changelogs with a single command."
+},
+{
+"id": "semantic-release",
+"name": "semantic-release",
+"en": "Fully automated version management and package publishing."
+},
+{
+"id": "vmn",
+"name": "vmn",
+"en": "Stamp semantic versions into git tags and restore any release across repos."
+},
+{
+"id": "npm-name-cli",
+"name": "npm-name-cli",
+"en": "Check whether a package name is available on npm."
+},
+{
+"id": "npm-user-cli",
+"name": "npm-user-cli",
+"en": "Get user info of a npm user."
+},
+{
+"id": "npm-home",
+"name": "npm-home",
+"en": "Open the npm page of the package in the current directory."
+},
+{
+"id": "pkg-dir-cli",
+"name": "pkg-dir-cli",
+"en": "Find the root directory of a npm package."
+},
+{
+"id": "npm-check-updates",
+"name": "npm-check-updates",
+"en": "Find newer versions of package dependencies than what your package.json allows."
+},
+{
+"id": "updates",
+"name": "updates",
+"en": "Flexible npm dependency update tool."
+},
+{
+"id": "wipe-modules",
+"name": "wipe-modules",
+"en": "Remove nodemodules of inactive projects."
+},
+{
+"id": "npm-deprecated-check",
+"name": "npm-deprecated-check",
+"en": "Check for deprecated dependencies."
+},
+{
+"id": "yo",
+"name": "yo",
+"en": "Scaffolding tool for running Yeoman generators."
+},
+{
+"id": "boilr",
+"name": "boilr",
+"en": "Create projects from boilerplate templates."
+},
+{
+"id": "cookiecutter",
+"name": "cookiecutter",
+"en": "Create projects from templates."
+},
+{
+"id": "mevn-cli",
+"name": "mevn-cli",
+"en": "Light speed setup for MEVN (Mongo Express Vue Node) Apps."
+},
+{
+"id": "scaffold-static",
+"name": "scaffold-static",
+"en": "Scaffolding utility for vanilla JS."
+},
+{
+"id": "serve",
+"name": "serve",
+"en": "Serve static files (https, CORS, GZIP compression, etc)."
+},
+{
+"id": "simplehttp",
+"name": "simplehttp",
+"en": "Easily serve a local directory over HTTP."
+},
+{
+"id": "shell2http",
+"name": "shell2http",
+"en": "Shell script based HTTP server."
+},
+{
+"id": "httpie",
+"name": "HTTPie",
+"en": "A user-friendly HTTP client."
+},
+{
+"id": "http-prompt",
+"name": "HTTP Prompt",
+"en": "Interactive HTTP client featuring autocomplete and syntax highlighting."
+},
+{
+"id": "ain",
+"name": "ain",
+"en": "HTTP client with a simple format to organize API endpoints."
+},
+{
+"id": "curlie",
+"name": "curlie",
+"en": "A curl frontend with the ease of use of HTTPie."
+},
+{
+"id": "atac",
+"name": "ATAC",
+"en": "A feature-full TUI API client made in Rust."
+},
+{
+"id": "httptap",
+"name": "httptap",
+"en": "Breakdown and visualize HTTP requests."
+},
+{
+"id": "shellspec",
+"name": "shellspec",
+"en": "A full-featured BDD unit-testing framework for all POSIX shells."
+},
+{
+"id": "gdb-dashboard",
+"name": "gdb-dashboard",
+"en": "Modular visual interface for GDB."
+},
+{
+"id": "loadtest",
+"name": "loadtest",
+"en": "Run load tests."
+},
+{
+"id": "step-ci",
+"name": "Step CI",
+"en": "API testing and QA framework."
+},
+{
+"id": "bats-core",
+"name": "bats-core",
+"en": "Bash Automated Testing System."
+},
+{
+"id": "cmdperf",
+"name": "cmdperf",
+"en": "Quickly benchmark and compare command performance."
+},
+{
+"id": "doing",
+"name": "doing",
+"en": "Keep track of what you’re doing and track what you’ve done."
+},
+{
+"id": "ffscreencast",
+"name": "ffscreencast",
+"en": "A ffmpeg screencast with video overlay and multi monitor support."
+},
+{
+"id": "meetup-cli",
+"name": "meetup-cli",
+"en": "Meetup.com client."
+},
+{
+"id": "terjira",
+"name": "terjira",
+"en": "Jira client."
+},
+{
+"id": "ipt",
+"name": "ipt",
+"en": "Pivotal Tracker client."
+},
+{
+"id": "uber-cli",
+"name": "uber-cli",
+"en": "Uber client."
+},
+{
+"id": "fjira",
+"name": "fjira",
+"en": "Fuzzy finder and TUI application for Jira."
+},
+{
+"id": "overtime",
+"name": "OverTime",
+"en": "Time-overlap tables for remote teams."
+},
+{
+"id": "hns",
+"name": "hns",
+"en": "Speech-to-text tool to transcribe voice from microphone."
+},
+{
+"id": "mynav",
+"name": "mynav",
+"en": "Workspace and session management TUI."
+},
+{
+"id": "linear-tui",
+"name": "linear-tui",
+"en": "Linear TUI client."
+},
+{
+"id": "jiratui",
+"name": "jiratui",
+"en": "TUI app for Jira."
+},
+{
+"id": "tiki-boolean-maybe",
+"name": "tiki",
+"en": "Markdown-based workflow builder."
+},
+{
+"id": "yapsnap",
+"name": "yapsnap",
+"en": "Transcribe video URLs, audio files or meetings on your machine."
+},
+{
+"id": "timetrap",
+"name": "Timetrap",
+"en": "Simple timetracker."
+},
+{
+"id": "timewarrior",
+"name": "Timewarrior",
+"en": "Utility with simple stopwatch, calendar-based backfill and flexible reporting."
+},
+{
+"id": "utt",
+"name": "utt",
+"en": "Simple time tracking tool."
+},
+{
+"id": "bartib",
+"name": "Bartib",
+"en": "Easy to use time tracking tool."
+},
+{
+"id": "arttime",
+"name": "arttime",
+"en": "Featureful timer with native desktop notifications and curated ASCII art."
+},
+{
+"id": "tock",
+"name": "Tock",
+"en": "Powerful time tracking tool."
+},
+{
+"id": "helm",
+"name": "Helm",
+"en": "Minimalistic timer."
+},
+{
+"id": "focusd",
+"name": "Focusd",
+"en": "Windows] A local, privacy-first screen time monitor."
+},
+{
+"id": "idea",
+"name": "idea",
+"en": "A lightweight tool for keeping ideas in a safe place quick and easy."
+},
+{
+"id": "geeknote",
+"name": "geeknote",
+"en": "Evernote client."
+},
+{
+"id": "taskwarrior-awesome-cli-apps",
+"name": "Taskwarrior",
+"en": "Manage your TODO list."
+},
+{
+"id": "terminal-velocity",
+"name": "Terminal velocity",
+"en": "A fast note-taking app."
+},
+{
+"id": "eureka",
+"name": "eureka",
+"en": "Input and store your ideas."
+},
+{
+"id": "sncli",
+"name": "sncli",
+"en": "Simplenote client."
+},
+{
+"id": "td-cli",
+"name": "td-cli",
+"en": "A TODO manager to organize and manage your TODO's across multiple projects."
+},
+{
+"id": "taskbook",
+"name": "taskbook",
+"en": "Tasks, boards & notes for the command-line habitat."
+},
+{
+"id": "nb",
+"name": "nb",
+"en": "A note‑taking, bookmarking, archiving, and knowledge base application."
+},
+{
+"id": "notesmd-cli",
+"name": "notesmd-cli",
+"en": "Interact with your Obsidian vault."
+},
+{
+"id": "journalot",
+"name": "journalot",
+"en": "Journaling tool with git sync."
+},
+{
+"id": "rucola",
+"name": "rucola",
+"en": "Manage your markdown notes."
+},
+{
+"id": "kanban-bash",
+"name": "kanban.bash",
+"en": "Kanban todo manager with a CSV backend."
+},
+{
+"id": "kanban",
+"name": "kanban",
+"en": "Keyboard-driven project management tool inspired by lazygit."
+},
+{
+"id": "gtasks",
+"name": "gtasks",
+"en": "Manage Google Tasks."
+},
+{
+"id": "epiq",
+"name": "epiq",
+"en": "Local-first distributed issue tracker backed by Git."
+},
+{
+"id": "feeling",
+"name": "feeling",
+"en": "Mood tracker that visualizes your emotional patterns over time."
+},
+{
+"id": "confluence-cli",
+"name": "confluence-cli",
+"en": "Confluence client."
+},
+{
+"id": "neomutt",
+"name": "NeoMutt",
+"en": "Email client."
+},
+{
+"id": "mail-duplicate",
+"name": "mail-duplicate",
+"en": "Deduplicate mail boxes."
+},
+{
+"id": "ledger",
+"name": "ledger",
+"en": "Powerful, double-entry accounting system."
+},
+{
+"id": "hledger",
+"name": "hledger",
+"en": "Robust, fast, intuitive plain text accounting tool with CLI, TUI and web interfaces."
+},
+{
+"id": "moeda",
+"name": "moeda",
+"en": "Foreign exchange rates and currency conversion."
+},
+{
+"id": "cash-cli",
+"name": "cash-cli",
+"en": "Convert Currency Rates."
+},
+{
+"id": "cointop",
+"name": "cointop",
+"en": "Track cryptocurrencies."
+},
+{
+"id": "ticker",
+"name": "ticker",
+"en": "Stock ticker."
+},
+{
+"id": "lakshmi",
+"name": "lakshmi",
+"en": "Bogleheads inspired tool for managing your investing portfolio."
+},
+{
+"id": "wopr",
+"name": "WOPR",
+"en": "A simple markup language for creating rich terminal reports, presentations and infographics."
+},
+{
+"id": "decktape",
+"name": "decktape",
+"en": "PDF exporter for HTML presentations."
+},
+{
+"id": "mdp",
+"name": "mdp",
+"en": "A markdown presentation tool."
+},
+{
+"id": "sent",
+"name": "sent",
+"en": "Simple plaintext presentation tool."
+},
+{
+"id": "slides",
+"name": "slides",
+"en": "A markdown presentation tool."
+},
+{
+"id": "marp",
+"name": "marp",
+"en": "Export Markdown to HTML/PDF/Powerpoint presentations."
+},
+{
+"id": "calcurse",
+"name": "calcurse",
+"en": "Calendar and scheduling."
+},
+{
+"id": "gcalcli",
+"name": "gcalcli",
+"en": "Google calendar client."
+},
+{
+"id": "khal",
+"name": "khal",
+"en": "CalDAV ready CLI and TUI calendar."
+},
+{
+"id": "vdirsyncer",
+"name": "vdirsyncer",
+"en": "CalDAV sync."
+},
+{
+"id": "remind",
+"name": "remind",
+"en": "A sophisticated calendar and alarm program."
+},
+{
+"id": "birthday",
+"name": "birthday",
+"en": "Know when a friend's birthday is coming."
+},
+{
+"id": "ical",
+"name": "ical",
+"en": "Manage macOS Calendar."
+},
+{
+"id": "rem",
+"name": "rem",
+"en": "Manage macOS Reminders."
+},
+{
+"id": "aria2",
+"name": "aria2",
+"en": "HTTP, FTP, SFTP, BitTorrent and Metalink download utility."
+},
+{
+"id": "bitly-client",
+"name": "bitly-client",
+"en": "Bitly client."
+},
+{
+"id": "deadlink",
+"name": "deadlink",
+"en": "Find dead links in files."
+},
+{
+"id": "crawley",
+"name": "crawley",
+"en": "Unix-way web crawler."
+},
+{
+"id": "kill-tabs",
+"name": "kill-tabs",
+"en": "Kill all Chrome tabs."
+},
+{
+"id": "alex",
+"name": "alex",
+"en": "Catch insensitive, inconsiderate writing."
+},
+{
+"id": "clevercli",
+"name": "clevercli",
+"en": "Collection of ChatGPT powered utilities."
+},
+{
+"id": "octotype",
+"name": "OctoType",
+"en": "A customizable typing trainer."
+},
+{
+"id": "gittype",
+"name": "gittype",
+"en": "Turn your source code into typing challenges."
+},
+{
+"id": "gravitype",
+"name": "gravitype",
+"en": "Typing game where words fall from the sky."
+},
+{
+"id": "amazon-orders",
+"name": "amazon-orders",
+"en": "Retrieve Amazon order history."
+},
+{
+"id": "open-pip-cli",
+"name": "open-pip-cli",
+"en": "Watch videos in picture-in-picture player."
+},
+{
+"id": "osx-wifi-cli",
+"name": "osx-wifi-cli",
+"en": "Manage wifi connections."
+},
+{
+"id": "active-win-cli",
+"name": "active-win-cli",
+"en": "Get the title/id/etc of the active window."
+},
+{
+"id": "dark-mode",
+"name": "dark-mode",
+"en": "Toggle dark mode."
+},
+{
+"id": "clippy",
+"name": "clippy",
+"en": "Clipboard tool for interacting with GUI applications."
+},
+{
+"id": "anvil",
+"name": "anvil",
+"en": "Config management and app installations."
+},
+{
+"id": "mole",
+"name": "Mole",
+"en": "Clean your Mac and more."
+},
+{
+"id": "raccoon",
+"name": "Raccoon",
+"en": "Security audits, system reports and SSH fleet management."
+},
+{
+"id": "gotty",
+"name": "gotty",
+"en": "Share your terminal as a web application."
+},
+{
+"id": "warp",
+"name": "warp",
+"en": "Secure and simple terminal sharing."
+},
+{
+"id": "upterm",
+"name": "upterm",
+"en": "Instant terminal sharing."
+},
+{
+"id": "mosh",
+"name": "mosh",
+"en": "Remote SSH client that allows roaming with intermittent connectivity."
+},
+{
+"id": "xxh",
+"name": "xxh",
+"en": "Bring your favorite shell wherever you go through SSH."
+},
+{
+"id": "get-port-cli",
+"name": "get-port-cli",
+"en": "Get an available port."
+},
+{
+"id": "is-reachable-cli",
+"name": "is-reachable-cli",
+"en": "Check if hostnames are reachable or not."
+},
+{
+"id": "acmetool",
+"name": "acmetool",
+"en": "Automatic certificate acquisition for ACME (Let's Encrypt)."
+},
+{
+"id": "certificate-ripper",
+"name": "certificate-ripper",
+"en": "Extract server certificates."
+},
+{
+"id": "neoss",
+"name": "neoss",
+"en": "User-friendly and detailed socket statistics."
+},
+{
+"id": "gg",
+"name": "gg",
+"en": "One-click proxy without installing v2ray or anything else."
+},
+{
+"id": "rustnet",
+"name": "rustnet",
+"en": "Network monitoring with process identification and deep packet inspection."
+},
+{
+"id": "sshuttle",
+"name": "sshuttle",
+"en": "Transparent proxy server that works as a poor man's VPN."
+},
+{
+"id": "tldx",
+"name": "tldx",
+"en": "Bulk domain availability checker."
+},
+{
+"id": "vortix",
+"name": "vortix",
+"en": "Featureful VPN UI (WireGuard and OpenVPN.)"
+},
+{
+"id": "splash-cli",
+"name": "splash-cli",
+"en": "Beautiful wallpapers from Unsplash."
+},
+{
+"id": "wallpaper-cli",
+"name": "wallpaper-cli",
+"en": "Get or set the desktop wallpaper."
+},
+{
+"id": "themer",
+"name": "themer",
+"en": "Generate personalized themes for your editor, terminal, wallpaper, Slack, and more."
+},
+{
+"id": "jackpaper",
+"name": "JackPaper",
+"en": "Set images from Unsplash as wallpaper."
+},
+{
+"id": "quickwall",
+"name": "QuickWall",
+"en": "Directly set wallpapers from Unsplash."
+},
+{
+"id": "oh-my-posh",
+"name": "oh-my-posh",
+"en": "Prompt theme engine."
+},
+{
+"id": "starship",
+"name": "starship",
+"en": "Minimal, blazing-fast, and infinitely customizable prompt for any shell."
+},
+{
+"id": "gowall",
+"name": "gowall",
+"en": "Extract image color palette, recolor images/icon and more."
+},
+{
+"id": "cwal",
+"name": "cwal",
+"en": "pywal-like color palette generator."
+},
+{
+"id": "has",
+"name": "has",
+"en": "Checks for the presence of various commands and their versions on the path."
+},
+{
+"id": "ultimate-plumber",
+"name": "Ultimate Plumber",
+"en": "Write Linux pipes with live previews."
+},
+{
+"id": "fkill-cli",
+"name": "fkill-cli",
+"en": "Simple cross-platform process killer."
+},
+{
+"id": "task-spooler",
+"name": "task-spooler",
+"en": "Queue jobs for linear execution."
+}
+]

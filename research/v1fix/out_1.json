@@ -1,0 +1,1551 @@
+{
+ "cad-1000-hours": {
+  "cn": "Markov Labs 发布 1,000+ 小时真实 CAD 操作录像（SolidWorks、NX、AutoCAD、SketchUp）：屏幕、鼠标键盘、图纸、输出、评分与旁白，用来训练会操作 CAD 的 GUI Agent。",
+  "name_en": "markov-ai/cad-1000-hours — Open-Source CAD Operation Dataset",
+  "name_cn": "markov-ai/cad-1000-hours 开源 CAD 操作数据集",
+  "how_en": [
+   "pip install datasets",
+   "from datasets import load_dataset; ds=load_dataset('markov-ai/cad-1000-hours', streaming=True)",
+   "Browse task_overview.pdf and the recordings",
+   "One-click panel on this page: live preview of data rows via the Hugging Face datasets-server API"
+  ],
+  "how_cn": [
+   "pip install datasets",
+   "from datasets import load_dataset; ds=load_dataset('markov-ai/cad-1000-hours', streaming=True)",
+   "浏览 task_overview.pdf 与录像",
+   "本页一键版：通过 Hugging Face datasets-server API 实时预览数据行"
+  ]
+ },
+ "dive-into-llms": {
+  "cn": "上海交大团队的大模型实战教程：微调、提示、RAG、智能体、安全，附代码。",
+  "name_en": "Dive into LLMs (SJTU)",
+  "name_cn": "上交大《动手学大模型 Dive into LLMs》",
+  "how_en": [
+   "git clone https://github.com/Lordog/dive-into-llms",
+   "Open the notebooks chapter by chapter",
+   "One-click panel on this page: run the pure-Python examples with Pyodide",
+   "Have the AI tutor make a quiz"
+  ],
+  "how_cn": [
+   "git clone https://github.com/Lordog/dive-into-llms",
+   "按章节打开 notebook",
+   "本页一键版：用 Pyodide 运行纯 Python 示例",
+   "让 AI 师傅出测验"
+  ]
+ },
+ "openscad": {
+  "cn": "用代码描述 3D 模型的开源 CAD，是 text-to-cad 类 Skill 的输出目标。",
+  "name_en": "OpenSCAD — Programmatic CAD",
+  "name_cn": "OpenSCAD 程序化 CAD",
+  "how_en": [
+   "Download from https://openscad.org",
+   "Write a .scad file: cube([20,10,5]);",
+   "Press F6 to render → export STL",
+   "One-click panel on this page: OpenSCAD WASM online playground"
+  ],
+  "how_cn": [
+   "下载 https://openscad.org",
+   "编写 .scad：cube([20,10,5]);",
+   "F6 渲染 → 导出 STL",
+   "本页一键版：OpenSCAD WASM 在线 playground"
+  ]
+ },
+ "freecad": {
+  "cn": "功能完整的开源参数化 CAD，支持 Python 脚本与 FEM。",
+  "name_en": "FreeCAD",
+  "name_cn": "FreeCAD",
+  "how_en": [
+   "Download from https://www.freecad.org/downloads.php",
+   "Model in the Part Design workbench",
+   "Automate with the Python console",
+   "Export STEP/STL"
+  ],
+  "how_cn": [
+   "下载 https://www.freecad.org/downloads.php",
+   "在 Part Design 工作台建模",
+   "用 Python 控制台自动化",
+   "导出 STEP／STL"
+  ]
+ },
+ "cadquery": {
+  "cn": "用 Python 流畅 API 创建参数化 CAD 模型，适合 AI 生成代码。",
+  "name_en": "CadQuery Python CAD",
+  "name_cn": "CadQuery Python CAD",
+  "how_en": [
+   "pip install cadquery",
+   "import cadquery as cq; r=cq.Workplane('XY').box(20,10,5)",
+   "cq.exporters.export(r,'box.step')",
+   "One-click panel on this page: ask the AI tutor to generate CadQuery code"
+  ],
+  "how_cn": [
+   "pip install cadquery",
+   "import cadquery as cq; r=cq.Workplane('XY').box(20,10,5)",
+   "cq.exporters.export(r,'box.step')",
+   "本页一键版：请 AI 师傅生成 CadQuery 代码"
+  ]
+ },
+ "comfyui": {
+  "cn": "最流行的节点式 Stable Diffusion／Flux／视频模型工作流界面，有完整 HTTP API。",
+  "name_en": "ComfyUI — Node-Based Image/Video Generation",
+  "name_cn": "ComfyUI 节点式图像／视频生成",
+  "how_en": [
+   "git clone https://github.com/comfyanonymous/ComfyUI && pip install -r requirements.txt",
+   "Put models in models/checkpoints/",
+   "python main.py --listen --enable-cors-header  → http://localhost:8188",
+   "One-click panel on this page: send workflow JSON straight to /prompt and show the results"
+  ],
+  "how_cn": [
+   "git clone https://github.com/comfyanonymous/ComfyUI && pip install -r requirements.txt",
+   "把模型放到 models/checkpoints/",
+   "python main.py --listen --enable-cors-header  → http://localhost:8188",
+   "本页一键版：直接把工作流 JSON 发送到 /prompt 并显示结果"
+  ]
+ },
+ "open-webui": {
+  "cn": "最流行的自托管 ChatGPT 式界面：接入 Ollama／OpenAI 兼容 API、RAG、多用户。",
+  "name_en": "Open WebUI",
+  "name_cn": "Open WebUI",
+  "how_en": [
+   "docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main",
+   "Open http://localhost:3000 in the browser and create an account",
+   "Settings → Connections → Ollama or an OpenAI-compatible endpoint",
+   "Upload documents to enable RAG"
+  ],
+  "how_cn": [
+   "docker run -d -p 3000:8080 -v open-webui:/app/backend/data --name open-webui ghcr.io/open-webui/open-webui:main",
+   "浏览器打开 http://localhost:3000 创建账号",
+   "设置 → 连接 → Ollama 或 OpenAI 兼容端点",
+   "上传文档启用 RAG"
+  ]
+ },
+ "ollama": {
+  "cn": "一行命令在本地运行 Llama、Qwen、Gemma、DeepSeek 等模型，提供 REST 与 OpenAI 兼容 API。",
+  "name_en": "Ollama — Local LLMs",
+  "name_cn": "Ollama 本地大模型",
+  "how_en": [
+   "Install: https://ollama.com/download (or curl -fsSL https://ollama.com/install.sh | sh)",
+   "ollama pull qwen3:4b",
+   "OLLAMA_ORIGINS=* ollama serve  (allow calls from web pages)",
+   "One-click panel on this page: chat directly with http://localhost:11434"
+  ],
+  "how_cn": [
+   "安装：https://ollama.com/download（或 curl -fsSL https://ollama.com/install.sh | sh）",
+   "ollama pull qwen3:4b",
+   "OLLAMA_ORIGINS=* ollama serve  （允许网页调用）",
+   "本页一键版：直接与 http://localhost:11434 对话"
+  ]
+ },
+ "dify": {
+  "cn": "可视化搭建 Agent／RAG／工作流的开源 LLMOps 平台，可一键发布为 API 与网页。",
+  "name_en": "Dify — LLM App Platform",
+  "name_cn": "Dify LLM 应用平台",
+  "how_en": [
+   "git clone https://github.com/langgenius/dify && cd dify/docker",
+   "cp .env.example .env && docker compose up -d",
+   "Create the admin account at http://localhost/install",
+   "Create an app → Publish → get the API"
+  ],
+  "how_cn": [
+   "git clone https://github.com/langgenius/dify && cd dify/docker",
+   "cp .env.example .env && docker compose up -d",
+   "在 http://localhost/install 创建管理员",
+   "创建应用 → 发布 → 获取 API"
+  ]
+ },
+ "n8n": {
+  "cn": "节点式自动化平台，内置 AI Agent 节点，400+ 集成，可自托管。",
+  "name_en": "n8n — Workflow Automation",
+  "name_cn": "n8n 工作流自动化",
+  "how_en": [
+   "docker run -it --rm -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+   "Create an account at http://localhost:5678",
+   "New workflow → AI Agent node → connect to Ollama",
+   "Enable a webhook trigger"
+  ],
+  "how_cn": [
+   "docker run -it --rm -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+   "在 http://localhost:5678 创建账号",
+   "新建工作流 → AI Agent 节点 → 连接 Ollama",
+   "启用 webhook 触发"
+  ]
+ },
+ "localai": {
+  "cn": "OpenAI API 的免费本地替代品，单一服务同时提供 LLM、图像、语音（TTS/STT）、嵌入等端点。",
+  "name_en": "LocalAI",
+  "name_cn": "LocalAI",
+  "how_en": [
+   "curl https://localai.io/install.sh | sh  or use docker",
+   "docker run -p 8080:8080 --name local-ai -ti localai/localai:latest",
+   "Open the WebUI at http://localhost:8080 and install models from the model gallery",
+   "Web pages call http://localhost:8080/v1/chat/completions in OpenAI format"
+  ],
+  "how_cn": [
+   "curl https://localai.io/install.sh | sh  或用 docker",
+   "docker run -p 8080:8080 --name local-ai -ti localai/localai:latest",
+   "打开 http://localhost:8080 的 WebUI，从模型库安装模型",
+   "网页以 OpenAI 格式调用 http://localhost:8080/v1/chat/completions"
+  ]
+ },
+ "jan": {
+  "cn": "可离线使用的开源 ChatGPT 桌面替代品（Windows/macOS/Linux），内置 OpenAI 兼容本地服务器。",
+  "name_en": "Jan",
+  "name_cn": "Jan",
+  "how_en": [
+   "Download the installer from https://jan.ai",
+   "Download a GGUF model from the Hub (e.g. Qwen3 4B)",
+   "Settings > Local API Server > Start Server (default port 1337)",
+   "Tick CORS, then web pages can call http://localhost:1337/v1/chat/completions"
+  ],
+  "how_cn": [
+   "从 https://jan.ai 下载安装包",
+   "在 Hub 下载 GGUF 模型（例如 Qwen3 4B）",
+   "Settings > Local API Server > Start Server（默认端口 1337）",
+   "勾选 CORS 后网页即可调用 http://localhost:1337/v1/chat/completions"
+  ]
+ },
+ "llama-cpp": {
+  "cn": "纯 C/C++ 的 LLM 推理引擎，附带 llama-server（含网页聊天 UI 与 OpenAI 兼容 API）。",
+  "name_en": "llama.cpp",
+  "name_cn": "llama.cpp",
+  "how_en": [
+   "brew install llama.cpp  or download a prebuilt binary from Releases",
+   "llama-server -hf ggml-org/Qwen3-4B-GGUF --port 8080",
+   "Open http://localhost:8080 in the browser to get the chat UI",
+   "Web pages fetch http://localhost:8080/v1/chat/completions"
+  ],
+  "how_cn": [
+   "brew install llama.cpp  或从 Releases 下载预编译文件",
+   "llama-server -hf ggml-org/Qwen3-4B-GGUF --port 8080",
+   "浏览器打开 http://localhost:8080 即有聊天 UI",
+   "网页 fetch http://localhost:8080/v1/chat/completions"
+  ]
+ },
+ "web-llm": {
+  "cn": "以 WebGPU 在浏览器内直接运行 Llama/Qwen/Phi 等模型的推理引擎，提供 OpenAI 风格 JS API。",
+  "name_en": "WebLLM",
+  "name_cn": "WebLLM",
+  "how_en": [
+   "In HTML, use <script type=module> import * as webllm from 'https://esm.run/@mlc-ai/web-llm'",
+   "const engine = await webllm.CreateMLCEngine('Qwen3-0.6B-q4f16_1-MLC')",
+   "await engine.chat.completions.create({messages:[{role:'user',content:'Hi'}]})",
+   "Requires a WebGPU-capable browser (Chrome/Edge 113+)"
+  ],
+  "how_cn": [
+   "在 HTML 中以 <script type=module> import * as webllm from 'https://esm.run/@mlc-ai/web-llm'",
+   "const engine = await webllm.CreateMLCEngine('Qwen3-0.6B-q4f16_1-MLC')",
+   "await engine.chat.completions.create({messages:[{role:'user',content:'Hi'}]})",
+   "需要支持 WebGPU 的浏览器（Chrome/Edge 113+）"
+  ]
+ },
+ "librechat": {
+  "cn": "功能齐全的多模型聊天界面（OpenAI/Anthropic/Gemini/Ollama），支持 Agents、文件、MCP、多用户。",
+  "name_en": "LibreChat",
+  "name_cn": "LibreChat",
+  "how_en": [
+   "git clone https://github.com/danny-avila/LibreChat.git && cd LibreChat",
+   "cp .env.example .env and fill in your API key",
+   "docker compose up -d",
+   "Open http://localhost:3080"
+  ],
+  "how_cn": [
+   "git clone https://github.com/danny-avila/LibreChat.git && cd LibreChat",
+   "cp .env.example .env 并填入 API key",
+   "docker compose up -d",
+   "打开 http://localhost:3080"
+  ]
+ },
+ "openhands": {
+  "cn": "在沙箱中自主写代码、运行命令、浏览网页的开源软件工程智能体（前身 OpenDevin）。",
+  "name_en": "OpenHands",
+  "name_cn": "OpenHands",
+  "how_en": [
+   "docker pull docker.openhands.dev/openhands/runtime:latest-nikolaik",
+   "docker run -it --rm -p 3000:3000 -v /var/run/docker.sock:/var/run/docker.sock -v ~/.openhands:/.openhands docker.openhands.dev/openhands/openhands:latest",
+   "Open http://localhost:3000 and set the LLM provider and API key",
+   "Enter a task; the agent carries it out in the sandbox"
+  ],
+  "how_cn": [
+   "docker pull docker.openhands.dev/openhands/runtime:latest-nikolaik",
+   "docker run -it --rm -p 3000:3000 -v /var/run/docker.sock:/var/run/docker.sock -v ~/.openhands:/.openhands docker.openhands.dev/openhands/openhands:latest",
+   "打开 http://localhost:3000，设置 LLM provider 与 API key",
+   "输入任务，智能体在沙箱中执行"
+  ]
+ },
+ "aider": {
+  "cn": "终端里的 AI 结对编程工具，直接编辑 git 项目并自动 commit。",
+  "name_en": "Aider",
+  "name_cn": "Aider",
+  "how_en": [
+   "python -m pip install aider-install && aider-install",
+   "cd your-project",
+   "aider --model ollama/qwen3:8b  (or --model gpt-4o)",
+   "aider --browser opens the experimental web UI"
+  ],
+  "how_cn": [
+   "python -m pip install aider-install && aider-install",
+   "cd your-project",
+   "aider --model ollama/qwen3:8b  (或 --model gpt-4o)",
+   "aider --browser 可打开实验性网页 UI"
+  ]
+ },
+ "cline": {
+  "cn": "VS Code 内的自主编程智能体，可创建/编辑文件、执行终端命令、操作浏览器，支持 MCP。",
+  "name_en": "Cline",
+  "name_cn": "Cline",
+  "how_en": [
+   "Search for Cline in the VS Code extension marketplace and install it",
+   "Open Cline in the sidebar and choose a provider (OpenRouter/Anthropic/Ollama…)",
+   "Enter a task and approve the agent's actions step by step",
+   "Add tools from the MCP Marketplace"
+  ],
+  "how_cn": [
+   "在 VS Code 扩展商店搜索 Cline 并安装",
+   "在侧边栏打开 Cline，选择 provider（OpenRouter/Anthropic/Ollama…）",
+   "输入任务，逐步批准智能体的操作",
+   "可在 MCP Marketplace 添加工具"
+  ]
+ },
+ "continue": {
+  "cn": "开源 AI 编程助手（VS Code/JetBrains 扩展 + CLI），可接入任何模型，支持自定义 agents 与 rules。",
+  "name_en": "Continue",
+  "name_cn": "Continue",
+  "how_en": [
+   "Install Continue from the VS Code extension marketplace",
+   "Or npm i -g @continuedev/cli, then run cn",
+   "Configure config.yaml to point to Ollama or a cloud model",
+   "Use Chat/Edit/Agent modes"
+  ],
+  "how_cn": [
+   "在 VS Code 扩展商店安装 Continue",
+   "或 npm i -g @continuedev/cli 后运行 cn",
+   "配置 config.yaml 指向 Ollama 或云端模型",
+   "使用 Chat/Edit/Agent 模式"
+  ]
+ },
+ "codex-cli": {
+  "cn": "OpenAI 开源的终端编程智能体（Rust），可用 ChatGPT 账号或 API key 登录。",
+  "name_en": "Codex CLI",
+  "name_cn": "Codex CLI",
+  "how_en": [
+   "npm i -g @openai/codex  or brew install --cask codex",
+   "cd your-project && codex",
+   "Choose how to sign in (ChatGPT or OPENAI_API_KEY)",
+   "Use /approvals to adjust the level of automation"
+  ],
+  "how_cn": [
+   "npm i -g @openai/codex  或 brew install --cask codex",
+   "cd your-project && codex",
+   "选择登录方式（ChatGPT 或 OPENAI_API_KEY）",
+   "用 /approvals 调整自动化程度"
+  ]
+ },
+ "kimi-cli": {
+  "cn": "Moonshot AI 开源的终端编程智能体，支持 Kimi K2/K3 模型与 ACP/Zed 集成。",
+  "name_en": "Kimi Code CLI",
+  "name_cn": "Kimi Code CLI",
+  "how_en": [
+   "uv tool install --python 3.13 kimi-cli",
+   "kimi  (on first run it guides you to sign in to a Kimi account or set an API key)",
+   "/setup to switch models and providers",
+   "MoonshotAI/kimi-code is also available as the starting point for the new CLI"
+  ],
+  "how_cn": [
+   "uv tool install --python 3.13 kimi-cli",
+   "kimi  (首次运行会引导登录 Kimi 账号或设置 API key)",
+   "/setup 切换模型与提供商",
+   "另有 MoonshotAI/kimi-code 作为新版 CLI 起点"
+  ]
+ },
+ "gemini-cli": {
+  "cn": "Google 开源的终端 AI 智能体，个人 Google 账号可享免费额度（每日 1000 次请求）。",
+  "name_en": "Gemini CLI",
+  "name_cn": "Gemini CLI",
+  "how_en": [
+   "npm install -g @google/gemini-cli  or npx @google/gemini-cli",
+   "gemini  and sign in with your Google account",
+   "Enter a task; MCP and extensions are supported"
+  ],
+  "how_cn": [
+   "npm install -g @google/gemini-cli  或 npx @google/gemini-cli",
+   "gemini  并用 Google 账号登录",
+   "输入任务；支持 MCP 与 extensions"
+  ]
+ },
+ "opencode": {
+  "cn": "与提供商无关的开源终端编程智能体，含完整 TUI、Client/Server 架构与 75+ 模型提供商。",
+  "name_en": "OpenCode",
+  "name_cn": "OpenCode",
+  "how_en": [
+   "curl -fsSL https://opencode.ai/install | bash  or npm i -g opencode-ai",
+   "cd your-project && opencode",
+   "/connect to choose a provider (free local Ollama models supported)",
+   "opencode serve starts an HTTP server that other front ends can connect to"
+  ],
+  "how_cn": [
+   "curl -fsSL https://opencode.ai/install | bash  或 npm i -g opencode-ai",
+   "cd your-project && opencode",
+   "/connect 选择提供商（支持 Ollama 本地免费模型）",
+   "opencode serve 可启动 HTTP server 供其他前端连接"
+  ]
+ },
+ "goose": {
+  "cn": "Block 开源的本地 AI 智能体（CLI + 桌面 App），可接入任何 LLM 与 MCP 扩展，执行完整工程任务。",
+  "name_en": "Goose",
+  "name_cn": "Goose",
+  "how_en": [
+   "curl -fsSL https://github.com/block/goose/releases/download/stable/download_cli.sh | bash",
+   "goose configure  to choose a provider",
+   "goose session  to start an interactive session",
+   "Or download Goose Desktop"
+  ],
+  "how_cn": [
+   "curl -fsSL https://github.com/block/goose/releases/download/stable/download_cli.sh | bash",
+   "goose configure  选择 provider",
+   "goose session  开始交互",
+   "或下载 Goose Desktop"
+  ]
+ },
+ "langgraph": {
+  "cn": "以图结构构建有状态、可控、可持久化的多步骤智能体工作流（Python/JS）。",
+  "name_en": "LangGraph",
+  "name_cn": "LangGraph",
+  "how_en": [
+   "pip install -U langgraph langchain",
+   "Define a StateGraph with nodes and edges, compile(), then invoke()",
+   "After pip install langgraph-cli, langgraph dev starts a local API server (port 2024) and Studio",
+   "JS version: npm i @langchain/langgraph"
+  ],
+  "how_cn": [
+   "pip install -U langgraph langchain",
+   "定义 StateGraph、节点与边，compile() 后 invoke()",
+   "pip install langgraph-cli 后，langgraph dev 可启动本地 API server（端口 2024）与 Studio",
+   "JS 版：npm i @langchain/langgraph"
+  ]
+ },
+ "crewai": {
+  "cn": "以角色分工的多智能体协作框架（Crews + Flows），Python 实现，独立于 LangChain。",
+  "name_en": "CrewAI",
+  "name_cn": "CrewAI",
+  "how_en": [
+   "pip install crewai",
+   "crewai create crew my_crew",
+   "Edit agents.yaml / tasks.yaml",
+   "crewai run"
+  ],
+  "how_cn": [
+   "pip install crewai",
+   "crewai create crew my_crew",
+   "编辑 agents.yaml / tasks.yaml",
+   "crewai run"
+  ]
+ },
+ "autogen": {
+  "cn": "微软的多智能体对话框架，附 AutoGen Studio 无代码网页界面。",
+  "name_en": "AutoGen",
+  "name_cn": "AutoGen",
+  "how_en": [
+   "pip install -U \"autogen-agentchat\" \"autogen-ext[openai]\"",
+   "pip install -U autogenstudio",
+   "autogenstudio ui --port 8081",
+   "Open http://localhost:8081 in the browser and build teams by drag and drop"
+  ],
+  "how_cn": [
+   "pip install -U \"autogen-agentchat\" \"autogen-ext[openai]\"",
+   "pip install -U autogenstudio",
+   "autogenstudio ui --port 8081",
+   "浏览器打开 http://localhost:8081，拖拽构建团队"
+  ]
+ },
+ "flowise": {
+  "cn": "拖拽式 LLM/Agent 流程构建器，每个 Chatflow 都可通过 API 或嵌入式聊天组件放进网页。",
+  "name_en": "Flowise",
+  "name_cn": "Flowise",
+  "how_en": [
+   "npm install -g flowise && npx flowise start  (or docker)",
+   "Open http://localhost:3000",
+   "Create a Chatflow and save it",
+   "Click API Endpoint → Embed to get the <script> embed code or /api/v1/prediction/<id>"
+  ],
+  "how_cn": [
+   "npm install -g flowise && npx flowise start  (或 docker)",
+   "打开 http://localhost:3000",
+   "创建 Chatflow 并保存",
+   "点击 API Endpoint → Embed 获取 <script> 嵌入代码或 /api/v1/prediction/<id>"
+  ]
+ },
+ "mem0": {
+  "cn": "AI 应用的通用记忆层，一行 add()/search() 为智能体加入长期记忆；另有 OpenMemory MCP 本地服务。",
+  "name_en": "Mem0",
+  "name_cn": "Mem0",
+  "how_en": [
+   "pip install mem0ai",
+   "from mem0 import Memory; m = Memory(); m.add('...', user_id='alice'); m.search('...', user_id='alice')",
+   "OpenMemory: curl -sL https://raw.githubusercontent.com/mem0ai/mem0/main/openmemory/run.sh | bash",
+   "OpenMemory UI http://localhost:3000, API http://localhost:8765"
+  ],
+  "how_cn": [
+   "pip install mem0ai",
+   "from mem0 import Memory; m = Memory(); m.add('...', user_id='alice'); m.search('...', user_id='alice')",
+   "OpenMemory: curl -sL https://raw.githubusercontent.com/mem0ai/mem0/main/openmemory/run.sh | bash",
+   "OpenMemory UI http://localhost:3000，API http://localhost:8765"
+  ]
+ },
+ "letta": {
+  "cn": "前身 MemGPT：具备自我编辑记忆的有状态智能体服务器，附 Agent Development Environment。",
+  "name_en": "Letta",
+  "name_cn": "Letta",
+  "how_en": [
+   "docker run -v ~/.letta/.persist/pgdata:/var/lib/postgresql/data -p 8283:8283 -e OPENAI_API_KEY=... letta/letta:latest",
+   "Open https://app.letta.com and connect the ADE to http://localhost:8283",
+   "pip install letta-client to create an agent",
+   "REST: POST /v1/agents/{id}/messages"
+  ],
+  "how_cn": [
+   "docker run -v ~/.letta/.persist/pgdata:/var/lib/postgresql/data -p 8283:8283 -e OPENAI_API_KEY=... letta/letta:latest",
+   "打开 https://app.letta.com，连接到 http://localhost:8283 的 ADE",
+   "pip install letta-client 创建 agent",
+   "REST: POST /v1/agents/{id}/messages"
+  ]
+ },
+ "anything-llm": {
+  "cn": "桌面与 Docker 皆可的全功能 AI 文档助理：拖入文档即可进行 RAG 对话，支持 Ollama 与多种向量数据库。",
+  "name_en": "AnythingLLM",
+  "name_cn": "AnythingLLM",
+  "how_en": [
+   "Desktop: download and install from the official site",
+   "Docker: docker run -d -p 3001:3001 --cap-add SYS_ADMIN -v ~/anythingllm:/app/server/storage -e STORAGE_DIR=/app/server/storage mintplexlabs/anythingllm",
+   "Open http://localhost:3001, create a Workspace and upload documents",
+   "Settings > API Keys to generate a key, then use /api/v1/workspace/{slug}/chat"
+  ],
+  "how_cn": [
+   "桌面：从官网下载安装",
+   "Docker: docker run -d -p 3001:3001 --cap-add SYS_ADMIN -v ~/anythingllm:/app/server/storage -e STORAGE_DIR=/app/server/storage mintplexlabs/anythingllm",
+   "打开 http://localhost:3001 创建 Workspace 并上传文档",
+   "设置 > API Keys 生成密钥，使用 /api/v1/workspace/{slug}/chat"
+  ]
+ },
+ "ragflow": {
+  "cn": "基于深度文档理解的 RAG 引擎，含知识库、Agent 工作流与可嵌入网页的聊天组件。",
+  "name_en": "RAGFlow",
+  "name_cn": "RAGFlow",
+  "how_en": [
+   "git clone https://github.com/infiniflow/ragflow.git && cd ragflow/docker",
+   "docker compose -f docker-compose.yml up -d",
+   "Open http://localhost (default port 80)",
+   "Create a knowledge base and a Chat Assistant, then get the API key and /api/v1/chats/{id}/completions"
+  ],
+  "how_cn": [
+   "git clone https://github.com/infiniflow/ragflow.git && cd ragflow/docker",
+   "docker compose -f docker-compose.yml up -d",
+   "打开 http://localhost （默认 80）",
+   "创建知识库、Chat Assistant，获取 API key 与 /api/v1/chats/{id}/completions"
+  ]
+ },
+ "khoj": {
+  "cn": "可自托管的个人 AI 第二大脑：索引笔记/文档、网页搜索、自定义 agents，提供 Obsidian/Emacs 插件。",
+  "name_en": "Khoj",
+  "name_cn": "Khoj",
+  "how_en": [
+   "mkdir khoj && cd khoj && wget https://raw.githubusercontent.com/khoj-ai/khoj/master/docker-compose.yml",
+   "docker compose up",
+   "Open http://localhost:42110",
+   "Settings > Models: choose Ollama/OpenAI; upload documents, then chat"
+  ],
+  "how_cn": [
+   "mkdir khoj && cd khoj && wget https://raw.githubusercontent.com/khoj-ai/khoj/master/docker-compose.yml",
+   "docker compose up",
+   "打开 http://localhost:42110",
+   "设置 > 模型 选择 Ollama/OpenAI；上传文档后对话"
+  ]
+ },
+ "affine": {
+  "cn": "Notion + Miro 的开源替代品：文档、白板、数据库一体，本地优先且可自托管。",
+  "name_en": "AFFiNE",
+  "name_cn": "AFFiNE",
+  "how_en": [
+   "Online: https://app.affine.pro",
+   "Desktop: download from the official site",
+   "Self-host: docker compose, see /.docker/selfhost in the repo",
+   "Open http://localhost:3010"
+  ],
+  "how_cn": [
+   "在线：https://app.affine.pro",
+   "桌面：官网下载",
+   "自托管：docker compose 参考 repo /.docker/selfhost",
+   "打开 http://localhost:3010"
+  ]
+ },
+ "logseq": {
+  "cn": "隐私优先的大纲式知识管理工具（本地 Markdown/Org 文件），有网页版 demo。",
+  "name_en": "Logseq",
+  "name_cn": "Logseq",
+  "how_en": [
+   "Download the desktop app from the official site",
+   "Or open the web version directly at https://demo.logseq.com",
+   "Choose a local folder as the Graph",
+   "Take notes with [[bidirectional links]] and the daily journal"
+  ],
+  "how_cn": [
+   "桌面 App 从官网下载",
+   "或直接打开网页版 https://demo.logseq.com",
+   "选择本地文件夹作为 Graph",
+   "用 [[双向链接]] 与每日日志记录"
+  ]
+ },
+ "stable-diffusion-webui": {
+  "cn": "使用最广泛的 Stable Diffusion Gradio 界面，--api 开启 REST API。",
+  "name_en": "Stable Diffusion WebUI (AUTOMATIC1111)",
+  "name_cn": "Stable Diffusion WebUI (AUTOMATIC1111)",
+  "how_en": [
+   "git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+   "Put models in models/Stable-diffusion/",
+   "./webui.sh --api --cors-allow-origins=*",
+   "Open http://localhost:7860 or POST /sdapi/v1/txt2img"
+  ],
+  "how_cn": [
+   "git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+   "把模型放入 models/Stable-diffusion/",
+   "./webui.sh --api --cors-allow-origins=*",
+   "打开 http://localhost:7860 或 POST /sdapi/v1/txt2img"
+  ]
+ },
+ "fooocus": {
+  "cn": "Midjourney 式极简 SDXL 生图界面，离线、免调参、一键安装。",
+  "name_en": "Fooocus",
+  "name_cn": "Fooocus",
+  "how_en": [
+   "Windows: download the Fooocus_win64 archive, extract it and run run.bat",
+   "Linux: after git clone, conda env create -f environment.yaml && python entry_with_update.py",
+   "The browser opens http://localhost:7865 automatically",
+   "Enter a prompt to generate"
+  ],
+  "how_cn": [
+   "Windows 下载 Fooocus_win64 压缩包，解压后运行 run.bat",
+   "Linux: git clone 后 conda env create -f environment.yaml && python entry_with_update.py",
+   "浏览器自动打开 http://localhost:7865",
+   "输入 prompt 生成"
+  ]
+ },
+ "invokeai": {
+  "cn": "面向专业用户的 Stable Diffusion/FLUX 创作引擎，含统一画布、ControlNet 与 REST API。",
+  "name_en": "InvokeAI",
+  "name_cn": "InvokeAI",
+  "how_en": [
+   "Download the Invoke Community Edition installer",
+   "Or pip install invokeai, then run invokeai-web",
+   "Open http://localhost:9090",
+   "API docs are at /docs"
+  ],
+  "how_cn": [
+   "下载 Invoke Community Edition 安装程序",
+   "或 pip install invokeai 后运行 invokeai-web",
+   "打开 http://localhost:9090",
+   "API 文档在 /docs"
+  ]
+ },
+ "remotion": {
+  "cn": "用 React 以编程方式制作视频；Player 组件可直接嵌入网页播放预览。",
+  "name_en": "Remotion",
+  "name_cn": "Remotion",
+  "how_en": [
+   "npx create-video@latest",
+   "npm run dev opens Remotion Studio",
+   "Edit src/Composition.tsx",
+   "npx remotion render to output an mp4"
+  ],
+  "how_cn": [
+   "npx create-video@latest",
+   "npm run dev 打开 Remotion Studio",
+   "编辑 src/Composition.tsx",
+   "npx remotion render 输出 mp4"
+  ]
+ },
+ "whisper": {
+  "cn": "OpenAI 开源的多语言语音识别模型，pip 安装即可转录与翻译。",
+  "name_en": "Whisper",
+  "name_cn": "Whisper",
+  "how_en": [
+   "pip install -U openai-whisper",
+   "brew install ffmpeg",
+   "whisper audio.mp3 --model turbo --language zh",
+   "Python: whisper.load_model('turbo').transcribe('audio.mp3')"
+  ],
+  "how_cn": [
+   "pip install -U openai-whisper",
+   "brew install ffmpeg",
+   "whisper audio.mp3 --model turbo --language zh",
+   "Python: whisper.load_model('turbo').transcribe('audio.mp3')"
+  ]
+ },
+ "whisper-cpp": {
+  "cn": "Whisper 的 C/C++ 移植版，仅用 CPU 即可实时转录，附 whisper-server HTTP 服务与 WASM 示例。",
+  "name_en": "whisper.cpp",
+  "name_cn": "whisper.cpp",
+  "how_en": [
+   "git clone https://github.com/ggml-org/whisper.cpp && cd whisper.cpp",
+   "sh ./models/download-ggml-model.sh base",
+   "cmake -B build && cmake --build build -j",
+   "./build/bin/whisper-server -m models/ggml-base.bin --port 8080 --convert"
+  ],
+  "how_cn": [
+   "git clone https://github.com/ggml-org/whisper.cpp && cd whisper.cpp",
+   "sh ./models/download-ggml-model.sh base",
+   "cmake -B build && cmake --build build -j",
+   "./build/bin/whisper-server -m models/ggml-base.bin --port 8080 --convert"
+  ]
+ },
+ "piper": {
+  "cn": "快速、本地运行的神经网络 TTS（Raspberry Pi 可运行），多语言含中文，附 HTTP server。",
+  "name_en": "Piper TTS",
+  "name_cn": "Piper TTS",
+  "how_en": [
+   "pip install piper-tts",
+   "python -m piper.download_voices zh_CN-huayan-medium",
+   "echo '你好' | piper -m zh_CN-huayan-medium -f out.wav",
+   "python -m piper.http_server -m zh_CN-huayan-medium  (default port 5000)"
+  ],
+  "how_cn": [
+   "pip install piper-tts",
+   "python -m piper.download_voices zh_CN-huayan-medium",
+   "echo '你好' | piper -m zh_CN-huayan-medium -f out.wav",
+   "python -m piper.http_server -m zh_CN-huayan-medium  (默认端口 5000)"
+  ]
+ },
+ "kokoro": {
+  "cn": "仅 82M 参数却质量极高的开源 TTS，支持中英日法等语言，可在 CPU 与浏览器中运行。",
+  "name_en": "Kokoro TTS",
+  "name_cn": "Kokoro TTS",
+  "how_en": [
+   "pip install kokoro soundfile",
+   "from kokoro import KPipeline; p = KPipeline(lang_code='z'); for _,_,audio in p('你好'): ...",
+   "Server: docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu",
+   "OpenAI-compatible /v1/audio/speech"
+  ],
+  "how_cn": [
+   "pip install kokoro soundfile",
+   "from kokoro import KPipeline; p = KPipeline(lang_code='z'); for _,_,audio in p('你好'): ...",
+   "服务器：docker run -p 8880:8880 ghcr.io/remsky/kokoro-fastapi-cpu",
+   "OpenAI 兼容 /v1/audio/speech"
+  ]
+ },
+ "f5-tts": {
+  "cn": "零样本声音克隆 TTS（Flow Matching），附 Gradio 界面与 CLI。",
+  "name_en": "F5-TTS",
+  "name_cn": "F5-TTS",
+  "how_en": [
+   "pip install f5-tts",
+   "f5-tts_infer-gradio  (open http://localhost:7860)",
+   "Or f5-tts_infer-cli --ref_audio ref.wav --ref_text '...' --gen_text '...'"
+  ],
+  "how_cn": [
+   "pip install f5-tts",
+   "f5-tts_infer-gradio  (打开 http://localhost:7860)",
+   "或 f5-tts_infer-cli --ref_audio ref.wav --ref_text '...' --gen_text '...'"
+  ]
+ },
+ "cosyvoice": {
+  "cn": "阿里通义多语言语音生成大模型（CosyVoice 2/3），支持零样本克隆与跨语言合成。",
+  "name_en": "CosyVoice",
+  "name_cn": "CosyVoice",
+  "how_en": [
+   "git clone --recursive https://github.com/QwenAudio/CosyVoice.git",
+   "conda create -n cosyvoice python=3.10 && pip install -r requirements.txt",
+   "Download models to pretrained_models/",
+   "python3 webui.py --port 50000 --model_dir pretrained_models/CosyVoice2-0.5B"
+  ],
+  "how_cn": [
+   "git clone --recursive https://github.com/QwenAudio/CosyVoice.git",
+   "conda create -n cosyvoice python=3.10 && pip install -r requirements.txt",
+   "下载模型到 pretrained_models/",
+   "python3 webui.py --port 50000 --model_dir pretrained_models/CosyVoice2-0.5B"
+  ]
+ },
+ "gpt-sovits": {
+  "cn": "仅需 1 分钟语音即可微调的少样本声音克隆 TTS，附完整 WebUI 与 api.py。",
+  "name_en": "GPT-SoVITS",
+  "name_cn": "GPT-SoVITS",
+  "how_en": [
+   "Download the all-in-one package (Windows), or git clone and run bash install.sh",
+   "python webui.py, then open http://localhost:9874",
+   "python api_v2.py -a 127.0.0.1 -p 9880",
+   "GET /tts?text=...&text_lang=zh&ref_audio_path=...&prompt_lang=zh"
+  ],
+  "how_cn": [
+   "下载整合包（Windows）或 git clone 后 bash install.sh",
+   "python webui.py 后打开 http://localhost:9874",
+   "python api_v2.py -a 127.0.0.1 -p 9880",
+   "GET /tts?text=...&text_lang=zh&ref_audio_path=...&prompt_lang=zh"
+  ]
+ },
+ "paddleocr": {
+  "cn": "百度开源的多语言 OCR 与文档解析工具（PP-OCRv5、PP-StructureV3），支持 100+ 语言。",
+  "name_en": "PaddleOCR",
+  "name_cn": "PaddleOCR",
+  "how_en": [
+   "pip install paddlepaddle paddleocr",
+   "paddleocr ocr -i img.png --use_doc_orientation_classify False",
+   "python: PaddleOCR().predict('img.png')",
+   "As a service: paddlex --serve --pipeline OCR --port 8080"
+  ],
+  "how_cn": [
+   "pip install paddlepaddle paddleocr",
+   "paddleocr ocr -i img.png --use_doc_orientation_classify False",
+   "python: PaddleOCR().predict('img.png')",
+   "服务化：paddlex --serve --pipeline OCR --port 8080"
+  ]
+ },
+ "mineru": {
+  "cn": "上海 AI Lab 开源的 PDF/Office 转 Markdown/JSON 工具，公式与表格表现佳，中文支持强。",
+  "name_en": "MinerU",
+  "name_cn": "MinerU",
+  "how_en": [
+   "pip install -U \"mineru[core]\"",
+   "mineru -p doc.pdf -o out/",
+   "mineru-gradio --server-name 0.0.0.0 --server-port 7860  (web UI)",
+   "mineru-api --host 0.0.0.0 --port 8000  (REST)"
+  ],
+  "how_cn": [
+   "pip install -U \"mineru[core]\"",
+   "mineru -p doc.pdf -o out/",
+   "mineru-gradio --server-name 0.0.0.0 --server-port 7860  (网页 UI)",
+   "mineru-api --host 0.0.0.0 --port 8000  (REST)"
+  ]
+ },
+ "docling": {
+  "cn": "IBM 开源的文档解析工具：PDF/DOCX/PPTX/图片 → 结构化 DoclingDocument/Markdown，对 RAG 友好。",
+  "name_en": "Docling",
+  "name_cn": "Docling",
+  "how_en": [
+   "pip install docling",
+   "docling https://arxiv.org/pdf/2408.09869  (outputs md)",
+   "Service: pip install docling-serve && docling-serve run",
+   "POST http://localhost:5001/v1/convert/source"
+  ],
+  "how_cn": [
+   "pip install docling",
+   "docling https://arxiv.org/pdf/2408.09869  (输出 md)",
+   "服务：pip install docling-serve && docling-serve run",
+   "POST http://localhost:5001/v1/convert/source"
+  ]
+ },
+ "marker": {
+  "cn": "PDF/EPUB/DOCX 快速转 Markdown/JSON，支持表格、公式，可选 LLM 增强。",
+  "name_en": "Marker",
+  "name_cn": "Marker",
+  "how_en": [
+   "pip install marker-pdf",
+   "marker_single doc.pdf --output_dir out",
+   "marker_server --port 8001",
+   "POST /marker with the file path"
+  ],
+  "how_cn": [
+   "pip install marker-pdf",
+   "marker_single doc.pdf --output_dir out",
+   "marker_server --port 8001",
+   "POST /marker 发送文件路径"
+  ]
+ },
+ "stirling-pdf": {
+  "cn": "自托管的浏览器 PDF 瑞士军刀：合并、拆分、OCR、压缩、签名等 50+ 操作，全部提供 REST API。",
+  "name_en": "Stirling-PDF",
+  "name_cn": "Stirling-PDF",
+  "how_en": [
+   "docker run -d -p 8080:8080 -v ./StirlingPDF/trainingData:/usr/share/tessdata --name stirling-pdf docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest",
+   "Open http://localhost:8080",
+   "API docs: http://localhost:8080/swagger-ui/index.html",
+   "POST /api/v1/general/merge-pdfs"
+  ],
+  "how_cn": [
+   "docker run -d -p 8080:8080 -v ./StirlingPDF/trainingData:/usr/share/tessdata --name stirling-pdf docker.stirlingpdf.com/stirlingtools/stirling-pdf:latest",
+   "打开 http://localhost:8080",
+   "API 文档 http://localhost:8080/swagger-ui/index.html",
+   "POST /api/v1/general/merge-pdfs"
+  ]
+ },
+ "umi-ocr": {
+  "cn": "免费离线的 Windows/Linux OCR 软件：截图、批量、PDF、二维码，内置 HTTP API。",
+  "name_en": "Umi-OCR",
+  "name_cn": "Umi-OCR",
+  "how_en": [
+   "Download the Umi-OCR_Paddle build from Releases, extract and run it",
+   "Global Settings > Service: enable HTTP (default port 1224)",
+   "POST http://127.0.0.1:1224/api/ocr"
+  ],
+  "how_cn": [
+   "从 Releases 下载 Umi-OCR_Paddle 版，解压后运行",
+   "全局设置 > 服务 启用 HTTP（默认端口 1224）",
+   "POST http://127.0.0.1:1224/api/ocr"
+  ]
+ },
+ "penpot": {
+  "cn": "开源的 Figma 替代品：设计与原型协作、Design Tokens，可自托管。",
+  "name_en": "Penpot",
+  "name_cn": "Penpot",
+  "how_en": [
+   "Use it free at https://design.penpot.app",
+   "Self-host: wget https://raw.githubusercontent.com/penpot/penpot/main/docker/images/docker-compose.yaml",
+   "docker compose -p penpot -f docker-compose.yaml up -d",
+   "Open http://localhost:9001"
+  ],
+  "how_cn": [
+   "免费使用 https://design.penpot.app",
+   "自托管：wget https://raw.githubusercontent.com/penpot/penpot/main/docker/images/docker-compose.yaml",
+   "docker compose -p penpot -f docker-compose.yaml up -d",
+   "打开 http://localhost:9001"
+  ]
+ },
+ "excalidraw": {
+  "cn": "手绘风在线白板，npm 包可嵌入任何 React 页面，官网可直接用 iframe 嵌入。",
+  "name_en": "Excalidraw",
+  "name_cn": "Excalidraw",
+  "how_en": [
+   "Open https://excalidraw.com directly",
+   "Embed: <iframe src='https://excalidraw.com'>",
+   "React: npm i @excalidraw/excalidraw, then <Excalidraw />",
+   "Or import from https://esm.sh/@excalidraw/excalidraw"
+  ],
+  "how_cn": [
+   "直接打开 https://excalidraw.com",
+   "嵌入：<iframe src='https://excalidraw.com'>",
+   "React: npm i @excalidraw/excalidraw 后 <Excalidraw />",
+   "或从 https://esm.sh/@excalidraw/excalidraw import"
+  ]
+ },
+ "tldraw": {
+  "cn": "高质量无限画布 SDK 与白板 App，一个 React 组件即可嵌入。",
+  "name_en": "tldraw",
+  "name_cn": "tldraw",
+  "how_en": [
+   "Open https://www.tldraw.com directly",
+   "npm i tldraw",
+   "import { Tldraw } from 'tldraw'; import 'tldraw/tldraw.css'",
+   "Put <Tldraw /> in your page"
+  ],
+  "how_cn": [
+   "直接打开 https://www.tldraw.com",
+   "npm i tldraw",
+   "import { Tldraw } from 'tldraw'; import 'tldraw/tldraw.css'",
+   "把 <Tldraw /> 放进页面"
+  ]
+ },
+ "shaders": {
+  "cn": "React/Vue/Svelte/Solid/原生 JS/Framer 均可使用的 WebGPU 视觉效果组件库。",
+  "name_en": "Shaders (WebGPU components)",
+  "name_cn": "Shaders（WebGPU 组件）",
+  "how_en": [
+   "npm i shaders  (check the README for the exact package name)",
+   "Import the component for your framework and put it in the page",
+   "Requires a WebGPU-capable browser"
+  ],
+  "how_cn": [
+   "npm i shaders  (包名以 README 为准)",
+   "import 对应框架的组件并放进页面",
+   "需要支持 WebGPU 的浏览器"
+  ]
+ },
+ "open-pencil": {
+  "cn": "AI 原生的开源设计编辑器（Figma 替代品），可打开 Figma 兼容文件，使用 WebGPU 渲染。",
+  "name_en": "Open Pencil",
+  "name_cn": "Open Pencil",
+  "how_en": [
+   "git clone https://github.com/open-pencil/open-pencil",
+   "pnpm install && pnpm dev",
+   "Open the local dev server; the README notes it is not yet production-ready"
+  ],
+  "how_cn": [
+   "git clone https://github.com/open-pencil/open-pencil",
+   "pnpm install && pnpm dev",
+   "打开本地开发服务器；README 注明尚未 production-ready"
+  ]
+ },
+ "metabase": {
+  "cn": "开源 BI：连接数据库即可拖拽制作图表与仪表盘，支持公开链接与 iframe 嵌入。",
+  "name_en": "Metabase",
+  "name_cn": "Metabase",
+  "how_en": [
+   "docker run -d -p 3000:3000 --name metabase metabase/metabase",
+   "Open http://localhost:3000 and finish setup",
+   "Add a database, then create questions and dashboards",
+   "Enable Public sharing to get the iframe embed code"
+  ],
+  "how_cn": [
+   "docker run -d -p 3000:3000 --name metabase metabase/metabase",
+   "打开 http://localhost:3000 完成设置",
+   "添加数据库，创建问题与仪表盘",
+   "启用 Public sharing 获取 iframe 嵌入代码"
+  ]
+ },
+ "grafana": {
+  "cn": "可观测性与数据可视化平台，面板可用 iframe 嵌入，支持 Prometheus/Loki/SQL 等数据源。",
+  "name_en": "Grafana",
+  "name_cn": "Grafana",
+  "how_en": [
+   "docker run -d -p 3000:3000 --name grafana grafana/grafana-oss",
+   "Open http://localhost:3000 (admin/admin)",
+   "Add a Data source and a Dashboard",
+   "Set allow_embedding=true, then use Panel > Share > Embed"
+  ],
+  "how_cn": [
+   "docker run -d -p 3000:3000 --name grafana grafana/grafana-oss",
+   "打开 http://localhost:3000（admin/admin）",
+   "添加 Data source 与 Dashboard",
+   "设置 allow_embedding=true 后使用 Panel > Share > Embed"
+  ]
+ },
+ "nocodb": {
+  "cn": "开源 Airtable 替代品：把任何数据库变成智能电子表格，自动生成 REST API 与可嵌入表单。",
+  "name_en": "NocoDB",
+  "name_cn": "NocoDB",
+  "how_en": [
+   "docker run -d --name nocodb -p 8080:8080 nocodb/nocodb:latest",
+   "Open http://localhost:8080 and create an account",
+   "Create a Base/Table",
+   "Create an API token under Account > Tokens and call /api/v2/tables/{tableId}/records"
+  ],
+  "how_cn": [
+   "docker run -d --name nocodb -p 8080:8080 nocodb/nocodb:latest",
+   "打开 http://localhost:8080 创建账号",
+   "创建 Base/Table",
+   "在 Account > Tokens 创建 API token，调用 /api/v2/tables/{tableId}/records"
+  ]
+ },
+ "glance": {
+  "cn": "自托管的个人信息面板：RSS、Reddit、天气、股价、GitHub 等 widget，一个 YAML 配置文件搞定。",
+  "name_en": "Glance",
+  "name_cn": "Glance",
+  "how_en": [
+   "mkdir glance && cd glance && create config/glance.yml",
+   "docker run -d -p 8080:8080 -v ./config:/app/config glanceapp/glance",
+   "Open http://localhost:8080"
+  ],
+  "how_cn": [
+   "mkdir glance && cd glance && 创建 config/glance.yml",
+   "docker run -d -p 8080:8080 -v ./config:/app/config glanceapp/glance",
+   "打开 http://localhost:8080"
+  ]
+ },
+ "browser-use": {
+  "cn": "让 AI 智能体操作网站的 Python 库，另有 web-ui 项目提供 Gradio 界面。",
+  "name_en": "Browser Use",
+  "name_cn": "Browser Use",
+  "how_en": [
+   "pip install browser-use && uvx browser-use install  (or playwright install chromium)",
+   "from browser_use import Agent, ChatOpenAI; Agent(task='...', llm=ChatOpenAI(model='gpt-4.1-mini')).run_sync()",
+   "Web UI: git clone https://github.com/browser-use/web-ui && docker compose up -d",
+   "Open http://localhost:7788"
+  ],
+  "how_cn": [
+   "pip install browser-use && uvx browser-use install  (或 playwright install chromium)",
+   "from browser_use import Agent, ChatOpenAI; Agent(task='...', llm=ChatOpenAI(model='gpt-4.1-mini')).run_sync()",
+   "Web UI: git clone https://github.com/browser-use/web-ui && docker compose up -d",
+   "打开 http://localhost:7788"
+  ]
+ },
+ "playwright": {
+  "cn": "微软的跨浏览器自动化框架（Node/Python/.NET/Java），另有 playwright-mcp 让 AI 智能体操控浏览器。",
+  "name_en": "Playwright",
+  "name_cn": "Playwright",
+  "how_en": [
+   "npm init playwright@latest",
+   "npx playwright codegen https://example.com  (record)",
+   "npx playwright test",
+   "MCP: npx @playwright/mcp@latest"
+  ],
+  "how_cn": [
+   "npm init playwright@latest",
+   "npx playwright codegen https://example.com  (录制)",
+   "npx playwright test",
+   "MCP: npx @playwright/mcp@latest"
+  ]
+ },
+ "skyvern": {
+  "cn": "用 LLM + 计算机视觉自动化浏览器工作流（填表、抓取数据），附 UI 与 REST API。",
+  "name_en": "Skyvern",
+  "name_cn": "Skyvern",
+  "how_en": [
+   "pip install skyvern && skyvern quickstart",
+   "Or docker compose up -d (docker-compose.yml in the repo)",
+   "Open the UI at http://localhost:8080",
+   "API: POST http://localhost:8000/v1/run/tasks"
+  ],
+  "how_cn": [
+   "pip install skyvern && skyvern quickstart",
+   "或 docker compose up -d（repo 内的 docker-compose.yml）",
+   "打开 http://localhost:8080 UI",
+   "API: POST http://localhost:8000/v1/run/tasks"
+  ]
+ },
+ "stagehand": {
+  "cn": "Browserbase 的 AI 浏览器自动化 SDK：act/extract/observe 三个自然语言原语，构建在 Playwright 之上。",
+  "name_en": "Stagehand",
+  "name_cn": "Stagehand",
+  "how_en": [
+   "npx create-browser-app",
+   "Set MODEL_API_KEY (a local LLM also works)",
+   "await stagehand.page.act('click sign in')",
+   "await page.extract('get the price', schema)"
+  ],
+  "how_cn": [
+   "npx create-browser-app",
+   "设置 MODEL_API_KEY（可用本地 LLM）",
+   "await stagehand.page.act('click sign in')",
+   "await page.extract('get the price', schema)"
+  ]
+ },
+ "page-agent": {
+  "cn": "阿里开源的“页内 GUI 智能体”：一段 <script> 注入网页，即可用自然语言操控该页 UI。",
+  "name_en": "Page Agent",
+  "name_cn": "Page Agent",
+  "how_en": [
+   "<script src='https://unpkg.com/page-agent'></script>  (or npm i page-agent)",
+   "new PageAgent({ model, apiKey, baseURL })",
+   "agent.execute('幫我填好表單並送出')"
+  ],
+  "how_cn": [
+   "<script src='https://unpkg.com/page-agent'></script>  (或 npm i page-agent)",
+   "new PageAgent({ model, apiKey, baseURL })",
+   "agent.execute('幫我填好表單並送出')"
+  ]
+ },
+ "nanobrowser": {
+  "cn": "开源 Chrome 扩展：多智能体网页自动化，使用自己的 API key（可接入 Ollama），OpenAI Operator 的免费替代品。",
+  "name_en": "Nanobrowser",
+  "name_cn": "Nanobrowser",
+  "how_en": [
+   "Install Nanobrowser from the Chrome Web Store",
+   "Set the LLM provider (OpenAI/Anthropic/Gemini/Ollama)",
+   "Enter a task in the sidebar"
+  ],
+  "how_cn": [
+   "在 Chrome Web Store 安装 Nanobrowser",
+   "设置 LLM provider（OpenAI/Anthropic/Gemini/Ollama）",
+   "在侧边栏输入任务"
+  ]
+ },
+ "hello-agents": {
+  "cn": "Datawhale 的从零开始构建 Agent 教程（中文），涵盖原理、框架与实战。",
+  "name_en": "Hello-Agents (Datawhale)",
+  "name_cn": "Hello-Agents (Datawhale)",
+  "how_en": [
+   "Read online at https://datawhalechina.github.io/hello-agents/",
+   "git clone, then run each chapter's notebook",
+   "Join a Datawhale study group"
+  ],
+  "how_cn": [
+   "在线阅读 https://datawhalechina.github.io/hello-agents/",
+   "git clone 后运行各章 notebook",
+   "参与 Datawhale 组队学习"
+  ]
+ },
+ "generative-ai-for-beginners": {
+  "cn": "微软 21 课生成式 AI 入门课程（含中文翻译与代码示例）。",
+  "name_en": "Generative AI for Beginners",
+  "name_cn": "Generative AI for Beginners",
+  "how_en": [
+   "Read the course website online",
+   "git clone, then open the notebooks",
+   "Each lesson includes a video, text and exercises"
+  ],
+  "how_cn": [
+   "在线阅读课程网站",
+   "git clone 后打开 notebook",
+   "每课含视频、文字与练习"
+  ]
+ },
+ "three-js": {
+  "cn": "最流行的 JavaScript 3D 库（WebGL/WebGPU），附在线编辑器 threejs.org/editor。",
+  "name_en": "three.js",
+  "name_cn": "three.js",
+  "how_en": [
+   "<script type='importmap'>{\"imports\":{\"three\":\"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js\"}}</script>",
+   "import * as THREE from 'three'",
+   "Create a Scene/Camera/Renderer and render with requestAnimationFrame",
+   "Online editor: https://threejs.org/editor/"
+  ],
+  "how_cn": [
+   "<script type='importmap'>{\"imports\":{\"three\":\"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js\"}}</script>",
+   "import * as THREE from 'three'",
+   "创建 Scene/Camera/Renderer，用 requestAnimationFrame 渲染",
+   "在线编辑器 https://threejs.org/editor/"
+  ]
+ },
+ "chili3d": {
+  "cn": "完全在浏览器中运行的 3D CAD（OpenCascade WASM + three.js），支持 STEP/IGES 导入导出。",
+  "name_en": "Chili3D",
+  "name_cn": "Chili3D",
+  "how_en": [
+   "Open https://chili3d.com directly",
+   "Or git clone && npm install && npm run dev",
+   "Draw sketches, extrude and run Boolean operations",
+   "Export STEP"
+  ],
+  "how_cn": [
+   "直接打开 https://chili3d.com",
+   "或 git clone && npm install && npm run dev",
+   "绘制草图、拉伸、布尔运算",
+   "导出 STEP"
+  ]
+ },
+ "blender": {
+  "cn": "免费开源 3D 创作套件：建模、雕刻、动画、渲染、剪辑，可通过 Python API 自动化。",
+  "name_en": "Blender",
+  "name_cn": "Blender",
+  "how_en": [
+   "Download from the official site",
+   "Run bpy in the Python Console or the Scripting workspace",
+   "blender -b file.blend -P script.py for batch runs"
+  ],
+  "how_cn": [
+   "官网下载",
+   "在 Python Console 或 Scripting 工作区运行 bpy",
+   "blender -b file.blend -P script.py 批量运行"
+  ]
+ },
+ "ghidra": {
+  "cn": "NSA 开源的软件逆向工程框架：反汇编、反编译、脚本化分析。",
+  "name_en": "Ghidra",
+  "name_cn": "Ghidra",
+  "how_en": [
+   "Install JDK 21",
+   "Download the zip from Releases and extract it",
+   "./ghidraRun",
+   "Create a new project and import a binary to analyze"
+  ],
+  "how_cn": [
+   "安装 JDK 21",
+   "从 Releases 下载 zip 并解压",
+   "./ghidraRun",
+   "新建项目，导入二进制文件进行分析"
+  ]
+ },
+ "immich": {
+  "cn": "高性能的自托管照片/视频管理（Google Photos 替代品），支持手机自动备份、AI 搜索与人脸识别。",
+  "name_en": "Immich",
+  "name_cn": "Immich",
+  "how_en": [
+   "mkdir immich-app && cd immich-app",
+   "wget -O docker-compose.yml https://github.com/immich-app/immich/releases/latest/download/docker-compose.yml && wget -O .env https://github.com/immich-app/immich/releases/latest/download/example.env",
+   "docker compose up -d",
+   "Open http://localhost:2283 and install the mobile app to back up"
+  ],
+  "how_cn": [
+   "mkdir immich-app && cd immich-app",
+   "wget -O docker-compose.yml https://github.com/immich-app/immich/releases/latest/download/docker-compose.yml && wget -O .env https://github.com/immich-app/immich/releases/latest/download/example.env",
+   "docker compose up -d",
+   "打开 http://localhost:2283，安装手机 App 进行备份"
+  ]
+ },
+ "nextcloud": {
+  "cn": "自托管的文件同步与协作平台（Drive/Office/日历/通话），提供 WebDAV 与 OCS API。",
+  "name_en": "Nextcloud",
+  "name_cn": "Nextcloud",
+  "how_en": [
+   "docker run -d -p 8080:80 -v nextcloud:/var/www/html nextcloud",
+   "Open http://localhost:8080 and create the admin account",
+   "Install the desktop/mobile clients to sync",
+   "WebDAV: http://localhost:8080/remote.php/dav/files/<user>/"
+  ],
+  "how_cn": [
+   "docker run -d -p 8080:80 -v nextcloud:/var/www/html nextcloud",
+   "打开 http://localhost:8080 创建管理员",
+   "安装桌面/手机客户端进行同步",
+   "WebDAV: http://localhost:8080/remote.php/dav/files/<user>/"
+  ]
+ },
+ "home-assistant": {
+  "cn": "本地优先的开源智能家居平台，集成数千种设备，REST/WebSocket API 可供网页仪表盘调用。",
+  "name_en": "Home Assistant",
+  "name_cn": "Home Assistant",
+  "how_en": [
+   "docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Asia/Taipei -v ./config:/config --network=host ghcr.io/home-assistant/home-assistant:stable",
+   "Open http://localhost:8123 and complete onboarding",
+   "Profile > Security: create a long-lived access token",
+   "GET /api/states with a Bearer token"
+  ],
+  "how_cn": [
+   "docker run -d --name homeassistant --privileged --restart=unless-stopped -e TZ=Asia/Taipei -v ./config:/config --network=host ghcr.io/home-assistant/home-assistant:stable",
+   "打开 http://localhost:8123 完成引导",
+   "个人设置 > 安全 创建长期访问令牌",
+   "GET /api/states 带上 Bearer token"
+  ]
+ },
+ "memos": {
+  "cn": "自托管、隐私优先的 Markdown 随手笔记（类似 flomo），单个 Go 二进制文件，附 REST API。",
+  "name_en": "Memos",
+  "name_cn": "Memos",
+  "how_en": [
+   "docker run -d --name memos -p 5230:5230 -v ~/.memos/:/var/opt/memos neosmemo/memos:stable",
+   "Open http://localhost:5230 and create an account",
+   "Settings > Access Tokens to create a token",
+   "POST /api/v1/memos"
+  ],
+  "how_cn": [
+   "docker run -d --name memos -p 5230:5230 -v ~/.memos/:/var/opt/memos neosmemo/memos:stable",
+   "打开 http://localhost:5230 创建账号",
+   "设置 > Access Tokens 创建 token",
+   "POST /api/v1/memos"
+  ]
+ },
+ "uptime-kuma": {
+  "cn": "自托管的网站/服务监控工具，漂亮的状态页可公开分享或嵌入。",
+  "name_en": "Uptime Kuma",
+  "name_cn": "Uptime Kuma",
+  "how_en": [
+   "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:1",
+   "Open http://localhost:3001",
+   "Add monitors and status pages"
+  ],
+  "how_cn": [
+   "docker run -d --restart=always -p 3001:3001 -v uptime-kuma:/app/data --name uptime-kuma louislam/uptime-kuma:1",
+   "打开 http://localhost:3001",
+   "添加监控项与状态页"
+  ]
+ },
+ "transformers-js": {
+  "cn": "在浏览器中直接运行 HuggingFace 模型（ONNX/WebGPU）：文本、视觉、语音、嵌入，零后端。",
+  "name_en": "Transformers.js",
+  "name_cn": "Transformers.js",
+  "how_en": [
+   "import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.0'",
+   "const clf = await pipeline('sentiment-analysis')",
+   "await clf('I love transformers!')",
+   "Add { device: 'webgpu' } to enable WebGPU"
+  ],
+  "how_cn": [
+   "import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.0'",
+   "const clf = await pipeline('sentiment-analysis')",
+   "await clf('I love transformers!')",
+   "加上 { device: 'webgpu' } 启用 WebGPU"
+  ]
+ },
+ "wllama": {
+  "cn": "llama.cpp 的 WebAssembly 绑定：无需 GPU、无需后端，在浏览器 Worker 中运行 GGUF 模型。",
+  "name_en": "wllama",
+  "name_cn": "wllama",
+  "how_en": [
+   "import { Wllama } from 'https://esm.sh/@wllama/wllama'",
+   "import WasmFromCDN from 'https://esm.sh/@wllama/wllama/esm/wasm-from-cdn.js'",
+   "const w = new Wllama(WasmFromCDN); await w.loadModelFromHF({repo:'ggml-org/models', file:'tinyllamas/stories260K.gguf'})",
+   "await w.createChatCompletion({messages:[{role:'user',content:'Hello!'}], max_tokens:50})"
+  ],
+  "how_cn": [
+   "import { Wllama } from 'https://esm.sh/@wllama/wllama'",
+   "import WasmFromCDN from 'https://esm.sh/@wllama/wllama/esm/wasm-from-cdn.js'",
+   "const w = new Wllama(WasmFromCDN); await w.loadModelFromHF({repo:'ggml-org/models', file:'tinyllamas/stories260K.gguf'})",
+   "await w.createChatCompletion({messages:[{role:'user',content:'Hello!'}], max_tokens:50})"
+  ]
+ },
+ "ffmpeg-wasm": {
+  "cn": "FFmpeg 的 WebAssembly 移植版：在浏览器内转码、剪辑、抽帧，无需上传到服务器。",
+  "name_en": "ffmpeg.wasm",
+  "name_cn": "ffmpeg.wasm",
+  "how_en": [
+   "import { FFmpeg } from 'https://esm.sh/@ffmpeg/ffmpeg@0.12.15'",
+   "const ffmpeg = new FFmpeg(); await ffmpeg.load({ coreURL: 'https://unpkg.com/@ffmpeg/core@0.12.10/dist/esm/ffmpeg-core.js' })",
+   "await ffmpeg.writeFile('in.mp4', await fetchFile(file)); await ffmpeg.exec(['-i','in.mp4','out.gif'])",
+   "The multithreaded build requires COOP/COEP headers"
+  ],
+  "how_cn": [
+   "import { FFmpeg } from 'https://esm.sh/@ffmpeg/ffmpeg@0.12.15'",
+   "const ffmpeg = new FFmpeg(); await ffmpeg.load({ coreURL: 'https://unpkg.com/@ffmpeg/core@0.12.10/dist/esm/ffmpeg-core.js' })",
+   "await ffmpeg.writeFile('in.mp4', await fetchFile(file)); await ffmpeg.exec(['-i','in.mp4','out.gif'])",
+   "多线程版需要 COOP/COEP 响应头"
+  ]
+ },
+ "pyodide": {
+  "cn": "在浏览器中运行 CPython（WASM），内置 numpy/pandas/matplotlib 等科学计算包。",
+  "name_en": "Pyodide",
+  "name_cn": "Pyodide",
+  "how_en": [
+   "<script src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js'></script>",
+   "const py = await loadPyodide()",
+   "await py.loadPackage('numpy'); py.runPython('import numpy as np; print(np.arange(5))')",
+   "Online REPL: https://pyodide.org/en/stable/console.html"
+  ],
+  "how_cn": [
+   "<script src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js'></script>",
+   "const py = await loadPyodide()",
+   "await py.loadPackage('numpy'); py.runPython('import numpy as np; print(np.arange(5))')",
+   "在线 REPL https://pyodide.org/en/stable/console.html"
+  ]
+ },
+ "sql-js": {
+  "cn": "编译为 WebAssembly 的 SQLite，在浏览器内创建、查询、导出数据库。",
+  "name_en": "sql.js",
+  "name_cn": "sql.js",
+  "how_en": [
+   "<script src='https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/sql-wasm.js'></script>",
+   "const SQL = await initSqlJs({ locateFile: f => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/${f}` })",
+   "const db = new SQL.Database(); db.run('CREATE TABLE t(a)'); db.exec('SELECT * FROM t')",
+   "db.export() returns a Uint8Array you can download"
+  ],
+  "how_cn": [
+   "<script src='https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/sql-wasm.js'></script>",
+   "const SQL = await initSqlJs({ locateFile: f => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.13.0/${f}` })",
+   "const db = new SQL.Database(); db.run('CREATE TABLE t(a)'); db.exec('SELECT * FROM t')",
+   "db.export() 获取 Uint8Array 供下载"
+  ]
+ },
+ "tesseract-js": {
+  "cn": "纯 JavaScript/WASM 的 OCR，支持 100+ 语言（含繁体中文），在浏览器中直接识别图片文字。",
+  "name_en": "Tesseract.js",
+  "name_cn": "Tesseract.js",
+  "how_en": [
+   "<script src='https://cdn.jsdelivr.net/npm/tesseract.js@6/dist/tesseract.min.js'></script>",
+   "const worker = await Tesseract.createWorker('chi_tra+eng')",
+   "const { data: { text } } = await worker.recognize(imageFile)",
+   "await worker.terminate()"
+  ],
+  "how_cn": [
+   "<script src='https://cdn.jsdelivr.net/npm/tesseract.js@6/dist/tesseract.min.js'></script>",
+   "const worker = await Tesseract.createWorker('chi_tra+eng')",
+   "const { data: { text } } = await worker.recognize(imageFile)",
+   "await worker.terminate()"
+  ]
+ },
+ "pdf-js": {
+  "cn": "Mozilla 的纯 JavaScript PDF 渲染器（Firefox 内置），可嵌入查看器或提取文字。",
+  "name_en": "PDF.js",
+  "name_cn": "PDF.js",
+  "how_en": [
+   "import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.min.mjs'",
+   "pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.worker.min.mjs'",
+   "const pdf = await pdfjsLib.getDocument(url).promise; const page = await pdf.getPage(1)",
+   "await page.render({canvasContext, viewport}).promise"
+  ],
+  "how_cn": [
+   "import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.min.mjs'",
+   "pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@5.4.149/build/pdf.worker.min.mjs'",
+   "const pdf = await pdfjsLib.getDocument(url).promise; const page = await pdf.getPage(1)",
+   "await page.render({canvasContext, viewport}).promise"
+  ]
+ },
+ "monaco-editor": {
+  "cn": "VS Code 的核心代码编辑器，可直接嵌入网页，支持语法高亮与 IntelliSense。",
+  "name_en": "Monaco Editor",
+  "name_cn": "Monaco Editor",
+  "how_en": [
+   "<script src='https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js'></script>",
+   "require.config({ paths: { vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs' } })",
+   "require(['vs/editor/editor.main'], () => monaco.editor.create(el, { value: 'console.log(1)', language: 'javascript' }))"
+  ],
+  "how_cn": [
+   "<script src='https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js'></script>",
+   "require.config({ paths: { vs: 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs' } })",
+   "require(['vs/editor/editor.main'], () => monaco.editor.create(el, { value: 'console.log(1)', language: 'javascript' }))"
+  ]
+ },
+ "mermaid": {
+  "cn": "用文本语法绘制流程图、时序图、甘特图等，一行 import 就能在网页中渲染。",
+  "name_en": "Mermaid",
+  "name_cn": "Mermaid",
+  "how_en": [
+   "<pre class='mermaid'>graph TD; A-->B;</pre>",
+   "<script type='module'>import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs'; mermaid.initialize({startOnLoad:true});</script>",
+   "Online editor: https://mermaid.live"
+  ],
+  "how_cn": [
+   "<pre class='mermaid'>graph TD; A-->B;</pre>",
+   "<script type='module'>import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs'; mermaid.initialize({startOnLoad:true});</script>",
+   "在线编辑器 https://mermaid.live"
+  ]
+ },
+ "jspdf": {
+  "cn": "在浏览器端生成 PDF（文字、图片、表格、HTML 转 PDF）。",
+  "name_en": "jsPDF",
+  "name_cn": "jsPDF",
+  "how_en": [
+   "<script src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js'></script>",
+   "const { jsPDF } = window.jspdf; const doc = new jsPDF()",
+   "doc.text('Hello', 10, 10); doc.save('a.pdf')",
+   "Chinese text requires loading a TTF font with addFont"
+  ],
+  "how_cn": [
+   "<script src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.2/jspdf.umd.min.js'></script>",
+   "const { jsPDF } = window.jspdf; const doc = new jsPDF()",
+   "doc.text('Hello', 10, 10); doc.save('a.pdf')",
+   "中文需用 addFont 加载 TTF 字体"
+  ]
+ },
+ "opencv-js": {
+  "cn": "OpenCV 的 WebAssembly 版本：在浏览器中进行图像处理、边缘检测、人脸检测等。",
+  "name_en": "OpenCV.js",
+  "name_cn": "OpenCV.js",
+  "how_en": [
+   "<script async src='https://docs.opencv.org/4.x/opencv.js' onload='onReady()'></script>",
+   "const src = cv.imread(canvasOrImg); const dst = new cv.Mat()",
+   "cv.cvtColor(src, dst, cv.COLOR_RGBA2GRAY); cv.imshow('out', dst)",
+   "src.delete(); dst.delete()"
+  ],
+  "how_cn": [
+   "<script async src='https://docs.opencv.org/4.x/opencv.js' onload='onReady()'></script>",
+   "const src = cv.imread(canvasOrImg); const dst = new cv.Mat()",
+   "cv.cvtColor(src, dst, cv.COLOR_RGBA2GRAY); cv.imshow('out', dst)",
+   "src.delete(); dst.delete()"
+  ]
+ },
+ "mediapipe": {
+  "cn": "Google 的端侧 ML 任务库（手势、姿态、人脸、目标检测、LLM 推理），Web 版使用 WASM/WebGPU。",
+  "name_en": "MediaPipe Tasks (Web)",
+  "name_cn": "MediaPipe Tasks (Web)",
+  "how_en": [
+   "import { HandLandmarker, FilesetResolver } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/vision_bundle.mjs'",
+   "const vision = await FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/wasm')",
+   "const hl = await HandLandmarker.createFromOptions(vision, { baseOptions: { modelAssetPath: '<model.task URL>' } })",
+   "hl.detectForVideo(video, now)"
+  ],
+  "how_cn": [
+   "import { HandLandmarker, FilesetResolver } from 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/vision_bundle.mjs'",
+   "const vision = await FilesetResolver.forVisionTasks('https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.22/wasm')",
+   "const hl = await HandLandmarker.createFromOptions(vision, { baseOptions: { modelAssetPath: '<model.task URL>' } })",
+   "hl.detectForVideo(video, now)"
+  ]
+ },
+ "onnxruntime-web": {
+  "cn": "在浏览器中运行 ONNX 模型的推理引擎（WASM/WebGL/WebGPU/WebNN），是 transformers.js 的底层。",
+  "name_en": "ONNX Runtime Web",
+  "name_cn": "ONNX Runtime Web",
+  "how_en": [
+   "import * as ort from 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.mjs'",
+   "const session = await ort.InferenceSession.create('model.onnx', { executionProviders: ['webgpu','wasm'] })",
+   "const out = await session.run({ input: new ort.Tensor('float32', data, [1,3,224,224]) })"
+  ],
+  "how_cn": [
+   "import * as ort from 'https://cdn.jsdelivr.net/npm/onnxruntime-web@1.22.0/dist/ort.min.mjs'",
+   "const session = await ort.InferenceSession.create('model.onnx', { executionProviders: ['webgpu','wasm'] })",
+   "const out = await session.run({ input: new ort.Tensor('float32', data, [1,3,224,224]) })"
+  ]
+ },
+ "kokoro-js": {
+  "cn": "Kokoro-82M 的 JavaScript 版（基于 transformers.js），在浏览器中以 WASM/WebGPU 离线合成语音。",
+  "name_en": "Kokoro.js (browser TTS)",
+  "name_cn": "Kokoro.js（浏览器 TTS）",
+  "how_en": [
+   "import { KokoroTTS } from 'https://cdn.jsdelivr.net/npm/kokoro-js'",
+   "const tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm' })",
+   "const audio = await tts.generate('Hello world', { voice: 'af_heart' })",
+   "audio.save('out.wav') or play it"
+  ],
+  "how_cn": [
+   "import { KokoroTTS } from 'https://cdn.jsdelivr.net/npm/kokoro-js'",
+   "const tts = await KokoroTTS.from_pretrained('onnx-community/Kokoro-82M-v1.0-ONNX', { dtype: 'q8', device: 'wasm' })",
+   "const audio = await tts.generate('Hello world', { voice: 'af_heart' })",
+   "audio.save('out.wav') 或直接播放"
+  ]
+ },
+ "whisper-web": {
+  "cn": "通过 transformers.js 在浏览器中运行 Whisper 的语音识别网页（含 WebGPU 版），音频文件不会上传。",
+  "name_en": "Whisper Web",
+  "name_cn": "Whisper Web",
+  "how_en": [
+   "Open the HF Space directly and upload or record audio",
+   "Self-host: git clone https://github.com/xenova/whisper-web && npm install && npm run dev",
+   "Core: pipeline('automatic-speech-recognition', 'onnx-community/whisper-base') from @huggingface/transformers"
+  ],
+  "how_cn": [
+   "直接打开 HF Space 上传或录音",
+   "自托管：git clone https://github.com/xenova/whisper-web && npm install && npm run dev",
+   "核心：pipeline('automatic-speech-recognition', 'onnx-community/whisper-base') from @huggingface/transformers"
+  ]
+ }
+}

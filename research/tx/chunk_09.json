@@ -1,0 +1,2042 @@
+[
+{
+"id": "mypy",
+"name": "mypy",
+"en": "A static type checker for Python."
+},
+{
+"id": "ty",
+"name": "ty",
+"en": "An extremely fast Python type checker and language server."
+},
+{
+"id": "pyright",
+"name": "pyright",
+"en": "Full-featured static type checker for Python from Microsoft, the engine behind Pylance."
+},
+{
+"id": "pyrefly",
+"name": "pyrefly",
+"en": "A fast type checker and language server for Python."
+},
+{
+"id": "pytest",
+"name": "pytest",
+"en": "A mature full-featured Python testing tool."
+},
+{
+"id": "hypothesis",
+"name": "hypothesis",
+"en": "Hypothesis is an advanced Quickcheck style property based testing library."
+},
+{
+"id": "robotframework",
+"name": "robotframework",
+"en": "A generic test automation framework."
+},
+{
+"id": "tox-tox-dev",
+"name": "tox",
+"en": "Auto builds and tests distributions in multiple Python versions."
+},
+{
+"id": "nox",
+"name": "nox",
+"en": "Flexible test automation for Python."
+},
+{
+"id": "playwright-python",
+"name": "playwright-python",
+"en": "Python version of the Playwright testing and automation library."
+},
+{
+"id": "selenium",
+"name": "selenium",
+"en": "Python bindings for Selenium WebDriver."
+},
+{
+"id": "seleniumbase",
+"name": "seleniumbase",
+"en": "Python framework for web automation & testing, with stealth options."
+},
+{
+"id": "locust",
+"name": "locust",
+"en": "Scalable user load testing tool written in Python."
+},
+{
+"id": "schemathesis",
+"name": "schemathesis",
+"en": "A tool for automatic property-based testing of web APIs from OpenAPI or GraphQL schemas."
+},
+{
+"id": "unittest-mock",
+"name": "unittest.mock",
+"en": "(Python standard library) A mocking and patching library."
+},
+{
+"id": "responses",
+"name": "responses",
+"en": "A utility library for mocking out the requests Python library."
+},
+{
+"id": "vcrpy",
+"name": "vcrpy",
+"en": "Record and replay HTTP interactions on your tests."
+},
+{
+"id": "respx",
+"name": "respx",
+"en": "Mock HTTPX with awesome request patterns and response side effects."
+},
+{
+"id": "time-machine",
+"name": "time-machine",
+"en": "Travel through time in your tests by mocking the current time at the C level."
+},
+{
+"id": "factory-boy",
+"name": "factory-boy",
+"en": "A test fixtures replacement for Python."
+},
+{
+"id": "polyfactory",
+"name": "polyfactory",
+"en": "A mock data generation library based on type hints (continuation of pydantic-factories)."
+},
+{
+"id": "coverage",
+"name": "coverage",
+"en": "Code coverage measurement."
+},
+{
+"id": "faker",
+"name": "faker",
+"en": "A Python package that generates fake data."
+},
+{
+"id": "mimesis",
+"name": "mimesis",
+"en": "A Python library for generating fake but realistic data in multiple languages and locales."
+},
+{
+"id": "ipdb",
+"name": "ipdb",
+"en": "IPython-enabled pdb."
+},
+{
+"id": "pudb",
+"name": "pudb",
+"en": "A full-screen, console-based Python debugger."
+},
+{
+"id": "viztracer",
+"name": "viztracer",
+"en": "A low-overhead tool that traces and visualizes Python code execution."
+},
+{
+"id": "py-spy",
+"name": "py-spy",
+"en": "A sampling profiler for Python programs. Written in Rust."
+},
+{
+"id": "memray",
+"name": "memray",
+"en": "A memory profiler that tracks allocations in Python code, native extensions, and the interpreter itself."
+},
+{
+"id": "pyinstrument",
+"name": "pyinstrument",
+"en": "A statistical wall-clock profiler with low overhead and readable call-tree output."
+},
+{
+"id": "scalene",
+"name": "scalene",
+"en": "A high-performance, high-precision CPU, GPU, and memory profiler for Python."
+},
+{
+"id": "django-debug-toolbar",
+"name": "django-debug-toolbar",
+"en": "Display various debug information for Django."
+},
+{
+"id": "django-silk",
+"name": "django-silk",
+"en": "Live profiling and inspection of HTTP requests and database queries for Django."
+},
+{
+"id": "icecream",
+"name": "icecream",
+"en": "Inspect variables, expressions, and program execution with a single, simple function call."
+},
+{
+"id": "flask-debugtoolbar",
+"name": "flask-debugtoolbar",
+"en": "A port of the django-debug-toolbar to flask."
+},
+{
+"id": "invoke",
+"name": "invoke",
+"en": "A tool for managing shell-oriented subprocesses and organizing executable Python code into CLI-invokable tasks."
+},
+{
+"id": "poethepoet",
+"name": "poethepoet",
+"en": "A task runner that defines tasks in pyproject.toml and works with poetry or uv."
+},
+{
+"id": "scons",
+"name": "scons",
+"en": "A software construction tool."
+},
+{
+"id": "doit",
+"name": "doit",
+"en": "A task runner and build tool."
+},
+{
+"id": "sphinx",
+"name": "sphinx",
+"en": "Python Documentation generator."
+},
+{
+"id": "mkdocs-material",
+"name": "mkdocs-material",
+"en": "A documentation framework and Material Design theme built on MkDocs."
+},
+{
+"id": "diagrams",
+"name": "diagrams",
+"en": "Diagram as Code."
+},
+{
+"id": "pdoc",
+"name": "pdoc",
+"en": "Auto-generates API documentation for Python projects."
+},
+{
+"id": "zensical",
+"name": "zensical",
+"en": "A modern static site generator for technical documentation."
+},
+{
+"id": "boto3",
+"name": "boto3",
+"en": "Python interface to Amazon Web Services."
+},
+{
+"id": "awscli",
+"name": "awscli",
+"en": "Universal Command Line Interface for Amazon Web Services; the PyPI package is v1, in maintenance mode, while v2 ships as AWS's bundled installer."
+},
+{
+"id": "azure-sdk-for-python",
+"name": "azure-sdk-for-python",
+"en": "Microsoft Azure SDK for Python, published as per-service packages."
+},
+{
+"id": "google-cloud-python",
+"name": "google-cloud-python",
+"en": "Google Cloud client libraries for Python, published as per-service packages."
+},
+{
+"id": "ansible",
+"name": "ansible",
+"en": "A radically simple IT automation platform."
+},
+{
+"id": "cloud-init",
+"name": "cloud-init",
+"en": "A multi-distribution package that handles early initialization of a cloud instance."
+},
+{
+"id": "pyinfra",
+"name": "pyinfra",
+"en": "Turns Python code into shell commands and runs them on your servers."
+},
+{
+"id": "salt",
+"name": "salt",
+"en": "Infrastructure automation and management system."
+},
+{
+"id": "fabric",
+"name": "fabric",
+"en": "A simple, Pythonic tool for remote execution and deployment."
+},
+{
+"id": "chalice",
+"name": "chalice",
+"en": "A Python serverless microframework for AWS."
+},
+{
+"id": "psutil",
+"name": "psutil",
+"en": "A cross-platform process and system utilities module."
+},
+{
+"id": "sentry-sdk",
+"name": "sentry-sdk",
+"en": "Sentry SDK for Python."
+},
+{
+"id": "supervisor",
+"name": "supervisor",
+"en": "Supervisor process control system for UNIX."
+},
+{
+"id": "flower",
+"name": "flower",
+"en": "A real-time monitor and web admin for Celery task queues."
+},
+{
+"id": "sh",
+"name": "sh",
+"en": "A full-fledged subprocess replacement for Python."
+},
+{
+"id": "borgbackup",
+"name": "borgbackup",
+"en": "A deduplicating archiver with compression and encryption."
+},
+{
+"id": "pyspark",
+"name": "pyspark",
+"en": "Apache Spark](https://spark.apache.org/) Python API."
+},
+{
+"id": "dask",
+"name": "dask",
+"en": "A flexible parallel computing library for analytic computing."
+},
+{
+"id": "ray",
+"name": "ray",
+"en": "A unified framework for scaling AI and Python applications."
+},
+{
+"id": "joblib",
+"name": "joblib",
+"en": "Parallel computing and disk-based caching for Python functions."
+},
+{
+"id": "mpi4py",
+"name": "mpi4py",
+"en": "Python bindings for MPI."
+},
+{
+"id": "celery",
+"name": "celery",
+"en": "An asynchronous task queue/job queue based on distributed message passing."
+},
+{
+"id": "rq",
+"name": "rq",
+"en": "Simple job queues for Python."
+},
+{
+"id": "dramatiq",
+"name": "dramatiq",
+"en": "A fast and reliable background task processing library for Python 3."
+},
+{
+"id": "huey",
+"name": "huey",
+"en": "A little task queue with multi-process, multi-thread, or greenlet workers."
+},
+{
+"id": "taskiq",
+"name": "taskiq",
+"en": "Distributed task queue with native asyncio support and pluggable brokers."
+},
+{
+"id": "confluent-kafka",
+"name": "confluent-kafka",
+"en": "Confluent's Python client for Apache Kafka, built on librdkafka."
+},
+{
+"id": "pika-pika",
+"name": "pika",
+"en": "Pure-Python RabbitMQ/AMQP 0-9-1 client library."
+},
+{
+"id": "paho-mqtt",
+"name": "paho-mqtt",
+"en": "The Eclipse Paho MQTT client for Python."
+},
+{
+"id": "faststream",
+"name": "faststream",
+"en": "A framework for building asynchronous services over Apache Kafka, RabbitMQ, NATS, MQTT and Redis."
+},
+{
+"id": "apscheduler",
+"name": "apscheduler",
+"en": "A light but powerful in-process task scheduler that lets you schedule functions."
+},
+{
+"id": "schedule",
+"name": "schedule",
+"en": "Python job scheduling for humans."
+},
+{
+"id": "temporalio",
+"name": "temporalio",
+"en": "Temporal SDK for durable, fault-tolerant workflows that survive crashes and retries."
+},
+{
+"id": "dagster",
+"name": "dagster",
+"en": "An orchestration platform for the development, production, and observation of data assets."
+},
+{
+"id": "prefect",
+"name": "prefect",
+"en": "A modern workflow orchestration framework that makes it easy to build, schedule and monitor robust data pipelines."
+},
+{
+"id": "logging",
+"name": "logging",
+"en": "(Python standard library) Logging facility for Python."
+},
+{
+"id": "structlog",
+"name": "structlog",
+"en": "Structured logging made easy."
+},
+{
+"id": "loguru",
+"name": "loguru",
+"en": "Library which aims to bring enjoyable logging in Python."
+},
+{
+"id": "logfire",
+"name": "logfire",
+"en": "The observability platform for Python, from the makers of Pydantic."
+},
+{
+"id": "scapy",
+"name": "scapy",
+"en": "A brilliant packet manipulation library."
+},
+{
+"id": "netmiko",
+"name": "netmiko",
+"en": "Multi-vendor library to simplify CLI connections to network devices."
+},
+{
+"id": "napalm",
+"name": "napalm",
+"en": "Cross-vendor API to manipulate network devices."
+},
+{
+"id": "argparse",
+"name": "argparse",
+"en": "(Python standard library) Command-line option and argument parsing."
+},
+{
+"id": "click",
+"name": "click",
+"en": "A package for creating beautiful command line interfaces in a composable way."
+},
+{
+"id": "typer",
+"name": "typer",
+"en": "Modern CLI framework that uses Python type hints. Built on Click."
+},
+{
+"id": "prompt-toolkit",
+"name": "prompt_toolkit",
+"en": "A library for building powerful interactive command lines."
+},
+{
+"id": "cyclopts",
+"name": "cyclopts",
+"en": "Build CLIs from type-hinted functions, with docstring-based help."
+},
+{
+"id": "rich",
+"name": "rich",
+"en": "Python library for rich text and beautiful formatting in the terminal. Also provides a great RichHandler log handler."
+},
+{
+"id": "tqdm",
+"name": "tqdm",
+"en": "Fast, extensible progress bar for loops and CLI."
+},
+{
+"id": "colorama",
+"name": "colorama",
+"en": "Cross-platform colored terminal text."
+},
+{
+"id": "alive-progress",
+"name": "alive-progress",
+"en": "A new kind of Progress Bar, with real-time throughput, eta and very cool animations."
+},
+{
+"id": "textual-textualize",
+"name": "textual",
+"en": "A framework for building interactive user interfaces that run in the terminal and the browser."
+},
+{
+"id": "urwid",
+"name": "urwid",
+"en": "A library for creating terminal GUI applications with strong support for widgets, events, rich colors, etc."
+},
+{
+"id": "asciimatics",
+"name": "asciimatics",
+"en": "A package to create full-screen text UIs (from interactive forms to ASCII animations)."
+},
+{
+"id": "litecli",
+"name": "litecli",
+"en": "SQLite CLI with autocompletion and syntax highlighting."
+},
+{
+"id": "httpie-httpie",
+"name": "httpie",
+"en": "A command line HTTP client, a user-friendly cURL replacement."
+},
+{
+"id": "cookiecutter-cookiecutter",
+"name": "cookiecutter",
+"en": "A command-line utility that creates projects from cookiecutters (project templates)."
+},
+{
+"id": "copier",
+"name": "copier",
+"en": "A library and command-line utility for rendering project templates."
+},
+{
+"id": "xonsh",
+"name": "xonsh",
+"en": "A Python-powered shell. Full-featured and cross-platform."
+},
+{
+"id": "tmuxp",
+"name": "tmuxp",
+"en": "A tmux session manager."
+},
+{
+"id": "pygobject",
+"name": "PyGObject",
+"en": "Python Bindings for GLib/GObject/GIO/GTK."
+},
+{
+"id": "dearpygui",
+"name": "dearpygui",
+"en": "A simple GPU-accelerated Python GUI framework."
+},
+{
+"id": "kivy",
+"name": "Kivy",
+"en": "An open-source framework for cross-platform GUI apps on desktop, mobile, and embedded platforms."
+},
+{
+"id": "wxpython",
+"name": "wxPython",
+"en": "A cross-platform GUI toolkit that wraps the wxWidgets C++ library."
+},
+{
+"id": "toga",
+"name": "toga",
+"en": "A Python native, OS native GUI toolkit."
+},
+{
+"id": "pyside6",
+"name": "PySide6",
+"en": "Qt for Python offers the official Python bindings for Qt, largely API-compatible with PyQt6 but with different licensing."
+},
+{
+"id": "pyqt6",
+"name": "PyQt6",
+"en": "Python bindings for the Qt cross-platform application and UI framework."
+},
+{
+"id": "tkinter",
+"name": "tkinter",
+"en": "(Python standard library) The standard Python interface to the Tcl/Tk GUI toolkit."
+},
+{
+"id": "customtkinter",
+"name": "customtkinter",
+"en": "A modern and customizable Python UI-library based on Tkinter."
+},
+{
+"id": "pywebview",
+"name": "pywebview",
+"en": "A lightweight cross-platform native wrapper around a webview component."
+},
+{
+"id": "nicegui",
+"name": "nicegui",
+"en": "An easy-to-use, Python-based UI framework, which shows up in your web browser."
+},
+{
+"id": "flet",
+"name": "flet",
+"en": "Cross-platform GUI framework for building modern apps in pure Python."
+},
+{
+"id": "charset-normalizer",
+"name": "charset-normalizer",
+"en": "Universal character encoding detector, and a dependency of requests."
+},
+{
+"id": "chardet",
+"name": "chardet",
+"en": "Python character encoding detector."
+},
+{
+"id": "ftfy",
+"name": "ftfy",
+"en": "Makes Unicode text less broken and more consistent automagically."
+},
+{
+"id": "rapidfuzz",
+"name": "rapidfuzz",
+"en": "Rapid fuzzy string matching using various string metrics, with a C++ core."
+},
+{
+"id": "difflib",
+"name": "difflib",
+"en": "(Python standard library) Helpers for computing deltas."
+},
+{
+"id": "pyfiglet",
+"name": "pyfiglet",
+"en": "An implementation of figlet written in Python."
+},
+{
+"id": "babel",
+"name": "babel",
+"en": "An internationalization library for Python."
+},
+{
+"id": "pygments",
+"name": "pygments",
+"en": "A generic syntax highlighter."
+},
+{
+"id": "pyparsing",
+"name": "pyparsing",
+"en": "A Python library for creating PEG parsers."
+},
+{
+"id": "sqlparse",
+"name": "sqlparse",
+"en": "A non-validating SQL parser."
+},
+{
+"id": "phonenumbers",
+"name": "phonenumbers",
+"en": "Parsing, formatting, storing and validating international phone numbers."
+},
+{
+"id": "parsy",
+"name": "parsy",
+"en": "Easy, generic parser combinator library for creating parsers."
+},
+{
+"id": "python-slugify",
+"name": "python-slugify",
+"en": "A Python slugify library that translates unicode to ASCII."
+},
+{
+"id": "unidecode",
+"name": "unidecode",
+"en": "ASCII transliterations of Unicode text."
+},
+{
+"id": "shortuuid",
+"name": "shortuuid",
+"en": "A generator library for concise, unambiguous and URL-safe UUIDs."
+},
+{
+"id": "lxml",
+"name": "lxml",
+"en": "A very fast, easy-to-use and versatile library for handling HTML and XML."
+},
+{
+"id": "beautifulsoup4",
+"name": "beautifulsoup4",
+"en": "Providing Pythonic idioms for iterating, searching, and modifying HTML or XML."
+},
+{
+"id": "xmltodict",
+"name": "xmltodict",
+"en": "Working with XML feel like you are working with JSON."
+},
+{
+"id": "markupsafe",
+"name": "markupsafe",
+"en": "Safely adds untrusted strings to HTML/XML markup."
+},
+{
+"id": "justhtml",
+"name": "justhtml",
+"en": "A pure Python HTML5 parser that sanitizes untrusted HTML by default."
+},
+{
+"id": "pyelftools",
+"name": "pyelftools",
+"en": "Parsing and analyzing ELF files and DWARF debugging information."
+},
+{
+"id": "tablib",
+"name": "tablib",
+"en": "A module for Tabular Datasets in XLS, CSV, JSON, YAML."
+},
+{
+"id": "markitdown-microsoft",
+"name": "markitdown",
+"en": "Python tool for converting files and office documents to Markdown."
+},
+{
+"id": "pypandoc",
+"name": "pypandoc",
+"en": "A thin wrapper for pandoc, the universal document converter."
+},
+{
+"id": "openpyxl",
+"name": "openpyxl",
+"en": "A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files."
+},
+{
+"id": "xlsxwriter",
+"name": "xlsxwriter",
+"en": "A Python module for creating Excel .xlsx files."
+},
+{
+"id": "python-docx",
+"name": "python-docx",
+"en": "Creates, reads, and updates Microsoft Word (.docx) files."
+},
+{
+"id": "python-pptx",
+"name": "python-pptx",
+"en": "Python library for creating and updating PowerPoint (.pptx) files."
+},
+{
+"id": "pypdf",
+"name": "pypdf",
+"en": "A library capable of splitting, merging, cropping, and transforming PDF pages."
+},
+{
+"id": "pymupdf",
+"name": "pymupdf",
+"en": "A fast library for extracting, rendering, and editing PDF and other document formats, built on MuPDF."
+},
+{
+"id": "reportlab",
+"name": "reportlab",
+"en": "An open-source library for generating PDFs and graphics."
+},
+{
+"id": "pdfminer-six",
+"name": "pdfminer.six",
+"en": "A community-maintained fork of PDFMiner for extracting information from PDF documents."
+},
+{
+"id": "weasyprint",
+"name": "weasyprint",
+"en": "A visual rendering engine for HTML and CSS that can export to PDF."
+},
+{
+"id": "markdown-it-py",
+"name": "markdown-it-py",
+"en": "Markdown parser with 100% CommonMark support, extensions, and syntax plugins."
+},
+{
+"id": "markdown",
+"name": "markdown",
+"en": "A Python implementation of John Gruber’s Markdown."
+},
+{
+"id": "mistune",
+"name": "mistune",
+"en": "A fast yet powerful Python Markdown parser with renderers and plugins."
+},
+{
+"id": "tomllib",
+"name": "tomllib",
+"en": "(Python standard library) Parse TOML files."
+},
+{
+"id": "pyyaml",
+"name": "pyyaml",
+"en": "A full-featured YAML framework for Python."
+},
+{
+"id": "pathlib",
+"name": "pathlib",
+"en": "(Python standard library) A cross-platform, object-oriented path library."
+},
+{
+"id": "watchfiles",
+"name": "watchfiles",
+"en": "Simple, modern and fast file watching and code reload in Python."
+},
+{
+"id": "watchdog",
+"name": "watchdog",
+"en": "API and shell utilities to monitor file system events."
+},
+{
+"id": "mimetypes",
+"name": "mimetypes",
+"en": "(Python standard library) Map filenames to MIME types."
+},
+{
+"id": "python-magic",
+"name": "python-magic",
+"en": "A Python interface to the libmagic file type identification library."
+},
+{
+"id": "magika",
+"name": "magika",
+"en": "Detects file content types with a deep-learning model."
+},
+{
+"id": "qrcode",
+"name": "qrcode",
+"en": "A pure Python QR Code generator."
+},
+{
+"id": "python-barcode",
+"name": "python-barcode",
+"en": "Create barcodes in Python with no extra dependencies."
+},
+{
+"id": "pillow",
+"name": "pillow",
+"en": "Pillow is the friendly PIL fork."
+},
+{
+"id": "scikit-image",
+"name": "scikit-image",
+"en": "A Python library for (scientific) image processing."
+},
+{
+"id": "rembg",
+"name": "rembg",
+"en": "A tool to remove image backgrounds."
+},
+{
+"id": "wand",
+"name": "wand",
+"en": "Python bindings for MagickWand, C API for ImageMagick."
+},
+{
+"id": "pyvips",
+"name": "pyvips",
+"en": "A binding for libvips, a fast image processing library with low memory needs."
+},
+{
+"id": "soundfile",
+"name": "soundfile",
+"en": "An audio library for reading and writing sound files, based on libsndfile, CFFI, and NumPy."
+},
+{
+"id": "librosa",
+"name": "librosa",
+"en": "Python library for audio and music analysis."
+},
+{
+"id": "pydub",
+"name": "pydub",
+"en": "Manipulate audio with a simple and easy high level interface."
+},
+{
+"id": "av",
+"name": "av",
+"en": "Pythonic bindings for FFmpeg's libraries."
+},
+{
+"id": "moviepy",
+"name": "moviepy",
+"en": "A module for script-based movie editing with many formats, including animated GIFs."
+},
+{
+"id": "mutagen",
+"name": "mutagen",
+"en": "A Python module to handle audio metadata."
+},
+{
+"id": "tinytag",
+"name": "tinytag",
+"en": "A library for reading audio file metadata of MP3, MP4, WAV, OGG, FLAC, WMA, and AIFF files."
+},
+{
+"id": "panda3d",
+"name": "panda3d",
+"en": "3D game engine developed jointly by Disney and contributors from around the world."
+},
+{
+"id": "pyglet",
+"name": "pyglet",
+"en": "A cross-platform windowing and multimedia library for Python."
+},
+{
+"id": "pygame-ce",
+"name": "pygame-ce",
+"en": "An actively developed drop-in replacement with new features and performance improvements (pygame fork)."
+},
+{
+"id": "pygame",
+"name": "pygame",
+"en": "Pygame is a set of Python modules designed for writing games."
+},
+{
+"id": "arcade",
+"name": "arcade",
+"en": "An easy-to-use library for creating 2D arcade games."
+},
+{
+"id": "renpy",
+"name": "renpy",
+"en": "A Visual Novel engine."
+},
+{
+"id": "micropython",
+"name": "micropython",
+"en": "A lean and efficient Python implementation for microcontrollers and constrained systems."
+},
+{
+"id": "pypy",
+"name": "pypy",
+"en": "A very fast and compliant implementation of the Python language."
+},
+{
+"id": "cython",
+"name": "Cython",
+"en": "Optimizing Static Compiler for Python."
+},
+{
+"id": "attrs",
+"name": "attrs",
+"en": "Replacement for init, eq, repr, etc. boilerplate in class definitions."
+},
+{
+"id": "bidict",
+"name": "bidict",
+"en": "Efficient, Pythonic bidirectional map data structures and related functionality."
+},
+{
+"id": "uuid-utils",
+"name": "uuid-utils",
+"en": "A fast, Rust-backed drop-in replacement for Python's built-in uuid module."
+},
+{
+"id": "python-box",
+"name": "python-box",
+"en": "Python dictionaries with advanced dot notation access."
+},
+{
+"id": "functools",
+"name": "functools",
+"en": "(Python standard library) Higher-order functions and operations on callable objects."
+},
+{
+"id": "more-itertools",
+"name": "more-itertools",
+"en": "More routines for operating on iterables, beyond itertools."
+},
+{
+"id": "toolz",
+"name": "toolz",
+"en": "A collection of functional utilities for iterators, functions, and dictionaries. Also available as cytoolz for Cython-accelerated performance."
+},
+{
+"id": "funcy",
+"name": "funcy",
+"en": "A fancy and practical functional tools."
+},
+{
+"id": "returns",
+"name": "returns",
+"en": "A set of type-safe monads, transformers, and composition utilities."
+},
+{
+"id": "asyncio",
+"name": "asyncio",
+"en": "(Python standard library) Asynchronous I/O, event loop, coroutines and tasks."
+},
+{
+"id": "anyio",
+"name": "anyio",
+"en": "A high-level async concurrency and networking framework that works on top of asyncio or trio."
+},
+{
+"id": "uvloop",
+"name": "uvloop",
+"en": "Ultra fast asyncio event loop."
+},
+{
+"id": "trio",
+"name": "trio",
+"en": "A friendly library for async concurrency and I/O."
+},
+{
+"id": "gevent",
+"name": "gevent",
+"en": "A coroutine-based Python networking library that uses greenlet."
+},
+{
+"id": "twisted",
+"name": "Twisted",
+"en": "An event-driven networking engine."
+},
+{
+"id": "concurrent-futures",
+"name": "concurrent.futures",
+"en": "(Python standard library) A high-level interface for asynchronously executing callables."
+},
+{
+"id": "multiprocessing",
+"name": "multiprocessing",
+"en": "(Python standard library) Process-based parallelism."
+},
+{
+"id": "zoneinfo",
+"name": "zoneinfo",
+"en": "(Python standard library) IANA time zone support. Brings the tz database into Python."
+},
+{
+"id": "python-dateutil",
+"name": "python-dateutil",
+"en": "Extensions to the standard Python datetime module."
+},
+{
+"id": "dateparser",
+"name": "dateparser",
+"en": "A Python parser for human-readable dates in over 200 language locales."
+},
+{
+"id": "pendulum",
+"name": "pendulum",
+"en": "Python datetimes made easy."
+},
+{
+"id": "whenever",
+"name": "whenever",
+"en": "A modern datetime library, type-safe and DST-safe, in Rust or pure Python."
+},
+{
+"id": "virtualenv",
+"name": "virtualenv",
+"en": "A tool to create isolated Python environments."
+},
+{
+"id": "uv",
+"name": "uv",
+"en": "An extremely fast Python version, package and project manager, written in Rust."
+},
+{
+"id": "pyenv",
+"name": "pyenv",
+"en": "Simple Python version management."
+},
+{
+"id": "mise",
+"name": "mise",
+"en": "A polyglot tool version manager that installs Python versions and reads .python-version files."
+},
+{
+"id": "pip",
+"name": "pip",
+"en": "The package installer for Python."
+},
+{
+"id": "poetry",
+"name": "poetry",
+"en": "Python dependency management and packaging made easy."
+},
+{
+"id": "hatch",
+"name": "hatch",
+"en": "Modern, extensible Python project manager for environments, builds, and publishing."
+},
+{
+"id": "pipx",
+"name": "pipx",
+"en": "Install and Run Python Applications in Isolated Environments. Like npx in Node.js."
+},
+{
+"id": "conda",
+"name": "conda",
+"en": "Cross-platform, Python-agnostic binary package manager."
+},
+{
+"id": "setuptools",
+"name": "setuptools",
+"en": "The historical and still most widely used pyproject build backend."
+},
+{
+"id": "poetry-core",
+"name": "poetry-core",
+"en": "Poetry's PEP 517 build backend, usable without Poetry itself."
+},
+{
+"id": "flit-core",
+"name": "flit-core",
+"en": "Minimal, dependency-free build backend for pure-Python packages."
+},
+{
+"id": "pypiserver",
+"name": "pypiserver",
+"en": "A minimal PyPI server for uploading and installing packages with pip."
+},
+{
+"id": "devpi",
+"name": "devpi",
+"en": "PyPI server and packaging/testing/release tool."
+},
+{
+"id": "bandersnatch",
+"name": "bandersnatch",
+"en": "PyPI mirroring tool provided by Python Packaging Authority (PyPA)."
+},
+{
+"id": "pyinstaller",
+"name": "pyinstaller",
+"en": "Converts Python programs into stand-alone executables (cross-platform)."
+},
+{
+"id": "nuitka",
+"name": "Nuitka",
+"en": "Compiles Python programs into high-performance standalone executables (cross-platform)."
+},
+{
+"id": "pex",
+"name": "pex",
+"en": "A tool for building self-contained Python executable environments (PEP 441 zipapps)."
+},
+{
+"id": "cx-freeze",
+"name": "cx-Freeze",
+"en": "Converts Python scripts into standalone executables and installers for Windows, macOS, and Linux."
+},
+{
+"id": "pyarmor",
+"name": "pyarmor",
+"en": "A tool used to obfuscate Python scripts, bind obfuscated scripts to fixed machine or expire obfuscated scripts."
+},
+{
+"id": "configparser",
+"name": "configparser",
+"en": "(Python standard library) INI file parser."
+},
+{
+"id": "python-dotenv",
+"name": "python-dotenv",
+"en": "Reads key-value pairs from a .env file and sets them as environment variables."
+},
+{
+"id": "pydantic-settings",
+"name": "pydantic-settings",
+"en": "Settings management using Pydantic models with validation, loading from environment variables and secrets files."
+},
+{
+"id": "hydra-core",
+"name": "hydra-core",
+"en": "Hydra is a framework for elegantly configuring complex applications."
+},
+{
+"id": "dynaconf",
+"name": "dynaconf",
+"en": "Dynaconf is a configuration manager with plugins for Django and Flask."
+},
+{
+"id": "cryptography",
+"name": "cryptography",
+"en": "A package designed to expose cryptographic primitives and recipes to Python developers."
+},
+{
+"id": "pynacl",
+"name": "pynacl",
+"en": "Python binding to libsodium, a fork of the Networking and Cryptography (NaCl) library."
+},
+{
+"id": "paramiko",
+"name": "paramiko",
+"en": "The leading native Python SSHv2 protocol library."
+},
+{
+"id": "itsdangerous",
+"name": "itsdangerous",
+"en": "Safely pass trusted data to untrusted environments and back."
+},
+{
+"id": "mitmproxy",
+"name": "mitmproxy",
+"en": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers."
+},
+{
+"id": "impacket",
+"name": "impacket",
+"en": "A collection of Python classes for working with network protocols, widely used for Windows and Active Directory testing."
+},
+{
+"id": "sqlmap",
+"name": "sqlmap",
+"en": "Automatic SQL injection and database takeover tool."
+},
+{
+"id": "pwntools",
+"name": "pwntools",
+"en": "A CTF framework and exploit development library."
+},
+{
+"id": "sherlock-project",
+"name": "sherlock-project",
+"en": "Hunt down social media accounts by username across social networks."
+},
+{
+"id": "pip-audit",
+"name": "pip-audit",
+"en": "Audits Python environments and dependency trees for known vulnerabilities, using the Python Packaging Advisory Database or OSV."
+},
+{
+"id": "betterleaks",
+"name": "betterleaks",
+"en": "Finds leaked secrets in git history, directories, and files, from the original author of gitleaks."
+},
+{
+"id": "nh3",
+"name": "nh3",
+"en": "Python binding to the ammonia HTML sanitizer, a fast replacement for bleach."
+},
+{
+"id": "secure",
+"name": "secure",
+"en": "HTTP security headers for Python web applications with ASGI and WSGI middleware."
+},
+{
+"id": "pyserial",
+"name": "pyserial",
+"en": "Python serial port access library for Windows, macOS, Linux, and BSD."
+},
+{
+"id": "pynput",
+"name": "pynput",
+"en": "A library to control and monitor input devices."
+},
+{
+"id": "bleak",
+"name": "bleak",
+"en": "A cross platform Bluetooth Low Energy Client for Python using asyncio."
+},
+{
+"id": "jumpstarter",
+"name": "jumpstarter",
+"en": "A hardware-in-the-loop testing framework with a Python client library for automated testing on real and virtual hardware."
+},
+{
+"id": "pywin32",
+"name": "pywin32",
+"en": "Python Extensions for Windows."
+},
+{
+"id": "pythonnet",
+"name": "pythonnet",
+"en": "Python Integration with the .NET Common Language Runtime (CLR)."
+},
+{
+"id": "pyenv-win",
+"name": "pyenv-win",
+"en": "A Python version manager for Windows (rbenv-win fork)."
+},
+{
+"id": "winpython",
+"name": "winpython",
+"en": "Portable Python distribution for Windows."
+},
+{
+"id": "blinker",
+"name": "blinker",
+"en": "A fast Python in-process signal/event dispatching system."
+},
+{
+"id": "boltons",
+"name": "boltons",
+"en": "A set of pure-Python utilities."
+},
+{
+"id": "the-magician-ia-reader-ai-powered-nlp-tarot-insights",
+"name": "The Magician IA Reader: AI-Powered NLP & Tarot Insights ✨",
+"en": "Welcome to The Magician IA Reader! This project presents a unique application combining the power of Artificial Intelligence with the mystique of tarot reading."
+},
+{
+"id": "excaliflow",
+"name": "Excaliflow",
+"en": "Hand-drawn diagrams with live animated flows. Sketch out AI agents, RAG pipelines, or system architectures just like in Excalidraw, and watch data flow through your arrows in real time. Connect shapes, customize colors and sketch styles, and export a crisp 2x PNG or a 60fps video loop. Runs in a sin"
+},
+{
+"id": "gpt-oss-advanced-critique-improvement-loop",
+"name": "GPT-OSS Advanced Critique & Improvement Loop",
+"en": "A Streamlit app demonstrating the \"Automatic Critique + Improvement Loop\" pattern using GPT-OSS via Groq."
+},
+{
+"id": "llm-optimization-tools",
+"name": "LLM Optimization Tools",
+"en": "A collection of tools and techniques to optimize your LLM applications - reduce costs, improve performance, and maximize efficiency."
+},
+{
+"id": "multimodal-video-moment-finder",
+"name": "Multimodal Video Moment Finder",
+"en": "Find any moment in a video using images or text. Drop a screenshot to find where it appears, or describe a scene in words. Pure visual matching, zero transcription."
+},
+{
+"id": "needle-a-new-way-to-find",
+"name": "Needle - A New Way to Find",
+"en": "A new way to find. Find what you mean, not just what matches. Describe what you are looking for in your own words, without knowing the words the page uses. Needle finds relevant passages and highlights the sentence that matters, right in the original text. Use it on webpages with the Chrome extensio"
+},
+{
+"id": "resume-job-matcher",
+"name": "Resume & Job Matcher",
+"en": "A great tool for job seekers to optimize resumes for each application."
+},
+{
+"id": "ripple-change-one-thing-find-what-else-needs-to-change",
+"name": "Ripple - Change One Thing, Find What Else Needs to Change",
+"en": "Change one thing and find everything else that needs to change, with suggested fixes. Ripple catches related inconsistencies as you edit, right inside your Google Doc. Change a date, a plan, or a requirement, and see which other sentences need attention. Fast, near real-time checks highlight affecte"
+},
+{
+"id": "thinkpath-chatbot",
+"name": "ThinkPath Chatbot 🧠",
+"en": "[](https://opensource.org/licenses/MIT) [](https://nodejs.org/) [](https://electronjs.org/) [](https://ollama.ai/)"
+},
+{
+"id": "advisor-orchestrator-worker",
+"name": "Advisor Orchestrator Worker",
+"en": "One model is a bottleneck. A team with one brain, twenty hands, and a board advisor is not."
+},
+{
+"id": "commit-archaeologist-agent-skill",
+"name": "Commit Archaeologist Agent Skill",
+"en": "git blame tells you who last changed a line. Commit Archaeologist reconstructs why the line exists."
+},
+{
+"id": "dependency-doctor-agent-skill",
+"name": "Dependency Doctor Agent Skill",
+"en": "Dependency Doctor inspects one dependency manifest for surface-level, direct-manifest footguns. It catches unpinned versions, standard-library shadowing, obsolete backports, and obvious intra-manifest conflicts; it does not diagnose a failed pip or uv dependency resolution. It is a local, user-invok"
+},
+{
+"id": "skill-evals",
+"name": "Skill Evals",
+"en": "How this repo checks that its skills actually work — before they ship and on every change after. Layout: one folder per skill, evals//, mirroring the skill's name. These files never ship in an install; the skill folders contain only what runs at runtime."
+},
+{
+"id": "first-reader",
+"name": "First Reader",
+"en": "Most AI slop skills look at the text itself: banned words, sentence length, em dashes. They cannot tell you whether a real person would keep reading. This skill simulates two readers going through your draft one passage at a time and reports what happened to them: where they got interested, where th"
+},
+{
+"id": "project-graveyard-agent-skill",
+"name": "Project Graveyard Agent Skill",
+"en": "Every developer has the folder. Twenty-something dead projects, each abandoned for reasons nobody wrote down."
+},
+{
+"id": "scope-creep-detector",
+"name": "Scope Creep Detector",
+"en": "Checks a working, staged, saved, or branch diff against a one-line intent. It flags unrelated paths, new dependencies, public API renames, config or CI edits, oversized hunks, formatting-only files, and subsystem spread. The output is a local JSON report for keep, split, or justify decisions."
+},
+{
+"id": "self-improving-agent-skills",
+"name": "Self-Improving Agent Skills",
+"en": "Automatically optimize your agent skills using a multi-agent system built with Google ADK (Agent Development Kit) and Gemini. Upload a skill, let the agents generate test scenarios and evaluation criteria, then watch as three specialized ADK agents collaborate to improve your skill through iterative"
+},
+{
+"id": "thinking-out-loud",
+"name": "Thinking Out Loud",
+"en": "Ramble at your agent by voice. Audit what it heard before it acts."
+},
+{
+"id": "google-adk-crash-course",
+"name": "Google ADK Crash Course",
+"en": "A comprehensive tutorial series for learning Google's Agent Development Kit (ADK) from basics to advanced concepts. This crash course is designed to take you from zero to hero in building AI agents with Google ADK."
+},
+{
+"id": "openai-agents-sdk-crash-course",
+"name": "OpenAI Agents SDK Crash Course",
+"en": "A comprehensive tutorial series for learning OpenAI's Agents SDK from basics to advanced concepts. This crash course is designed to take you from zero to hero in building AI agents with the OpenAI Agents SDK."
+},
+{
+"id": "always-on-hacker-news-briefing-agent",
+"name": "Always-on Hacker News Briefing Agent",
+"en": "AgentScout is an always-on Hacker News briefing agent built with Google ADK. It scans Hacker News for high-signal stories about AI agents, MCP, coding agents, workflow automation, and LLM apps, then turns the best links into a concise engineering brief."
+},
+{
+"id": "release-radar-agent",
+"name": "Release Radar Agent",
+"en": "Release Radar is an always-on dependency briefing agent built with Google ADK. It reads requirements.txt or package.json, checks mapped dependencies against GitHub releases, and reports only changes that need attention: breaking changes, deprecations, security fixes, yanked releases, and major-versi"
+},
+{
+"id": "ai-dashboard-canvas-agent",
+"name": "AI Dashboard Canvas Agent",
+"en": "https://github.com/user-attachments/assets/9201d528-573f-43cc-9d31-571c362318a7"
+},
+{
+"id": "ai-deep-research-agent",
+"name": "AI Deep Research Agent",
+"en": "A deep research assistant that plans, searches the web, writes to a virtual filesystem, and renders each tool call as a live card in a workspace pane. Built with CopilotKit, Deep Agents, AG-UI, and Tavily on top of Next.js + LangGraph (Python)."
+},
+{
+"id": "ai-financial-coach-agent",
+"name": "AI Financial Coach Agent",
+"en": "A multi-agent financial coach that analyzes your budget, plans your savings, and builds debt-payoff strategies — rendered as interactive UI cards in a separate report tab. Built with CopilotKit, AG-UI, and Google's ADK on top of Next.js."
+},
+{
+"id": "ai-knowledge-explorer",
+"name": "AI Knowledge Explorer",
+"en": "Drop files — documents or source code — into a chatbot. The agent extracts entities, concepts, and relationships (or modules, classes, functions, and dependencies), then renders an interactive knowledge graph you can explore."
+},
+{
+"id": "ai-mcp-app-builder",
+"name": "AI MCP App Builder",
+"en": "Describe an MCP app in chat and get a live, sandboxed instance back. Built with CopilotKit, AG-UI, Mastra, and E2B sandboxes."
+},
+{
+"id": "ai-shadcn-component-generator",
+"name": "AI Shadcn Component Generator",
+"en": "> Ported from the upstream CopilotKit/shadify repository."
+},
+{
+"id": "generative-ui-starter-project",
+"name": "Generative UI Starter Project",
+"en": "A chat-driven kanban board where you and the agent work the same task list. Built with CopilotKit, AG-UI, and LangGraph on top of Next.js. Also doubles as a starter for declarative gen UI via A2UI (flight-search example included)."
+},
+{
+"id": "mcp-apps-generative-ui-showcase",
+"name": "MCP Apps Generative UI Showcase",
+"en": "https://github.com/user-attachments/assets/48eeab8d-7845-4d06-83ef-d518a807da03"
+},
+{
+"id": "ai-travel-planner-mcp-agent-team",
+"name": "Ai Travel Planner Mcp Agent Team",
+"en": "A sophisticated Streamlit-based AI travel planning application that creates extremely detailed, personalized travel itineraries using multiple MCP servers and Google Maps integration. The app uses Airbnb MCP for real accommodation data and a custom Google Maps MCP for precise distance calculations a"
+},
+{
+"id": "browser-mcp-agent",
+"name": "Browser MCP Agent",
+"en": "https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3"
+},
+{
+"id": "github-mcp-agent",
+"name": "GitHub MCP Agent",
+"en": "A Streamlit application that allows you to explore and analyze GitHub repositories using natural language queries through the Model Context Protocol (MCP)."
+},
+{
+"id": "multi-mcp-intelligent-assistant",
+"name": "Multi-MCP Intelligent Assistant",
+"en": "The Multi-MCP Intelligent Assistant is a powerful productivity tool that integrates multiple Model Context Protocol (MCP) servers to provide seamless access to GitHub, Perplexity, Calendar, and Gmail services through natural language interactions. This advanced AI assistant is powered by Agno's AI A"
+},
+{
+"id": "multi-mcp-agent-router",
+"name": "Multi-MCP Agent Router",
+"en": "A Streamlit app that demonstrates the multi-agent + MCP pattern: specialized AI agents that each connect to different MCP servers to handle domain-specific tasks."
+},
+{
+"id": "notion-mcp-agent",
+"name": "Notion MCP Agent",
+"en": "A terminal-based Notion Agent for interacting with your Notion pages using natural language through the Notion MCP (Model Context Protocol) server."
+},
+{
+"id": "openai-remote-mcp-tool-bridge",
+"name": "OpenAI Remote MCP Tool Bridge",
+"en": "Learn how to connect a plain OpenAI function-calling loop to a hosted Streamable HTTP MCP server—without an agent framework."
+},
+{
+"id": "agentic-rag-embedding-gemma",
+"name": "Agentic Rag Embedding Gemma",
+"en": "This Streamlit app demonstrates an agentic Retrieval-Augmented Generation (RAG) Agent using Google's EmbeddingGemma for embeddings and Llama 3.2 as the language model, all running locally via Ollama."
+},
+{
+"id": "agentic-rag-with-gpt-5",
+"name": "Agentic RAG with GPT-5",
+"en": "An agentic RAG application built with the Agno framework, featuring GPT-5 and LanceDB for efficient knowledge retrieval and question answering."
+},
+{
+"id": "math-tutor-agent-agentic-rag-with-feedback-loop",
+"name": "Math Tutor Agent – Agentic RAG with Feedback Loop",
+"en": "This project implements an Agentic-RAG architecture to simulate a math professor that solves JEE-level math questions with step-by-step explanations. The system smartly routes queries between a vector database and web search, applies input/output guardrails, and incorporates human feedback for conti"
+},
+{
+"id": "agentic-rag-with-reasoning",
+"name": "Agentic RAG with Reasoning",
+"en": "A sophisticated RAG system that demonstrates an AI agent's step-by-step reasoning process using Agno, Gemini and OpenAI. This implementation allows users to add web sources, ask questions, and observe the agent's thought process in real-time with reasoning capabilities."
+},
+{
+"id": "typed-agentic-rag-with-pydantic-ai",
+"name": "Typed Agentic RAG with Pydantic AI",
+"en": "This Streamlit app answers questions from uploaded PDFs or a documentation URL. Every response is a validated Answer object with exact source quotes, chunk IDs, a confidence score, and an answered decision. If retrieval is too weak, the app refuses before calling the language model."
+},
+{
+"id": "agentic-rag-with-langgraph-ai-blog-search",
+"name": "Agentic RAG with LangGraph: AI Blog Search",
+"en": "2. Run the Application: bash streamlit run app.py"
+},
+{
+"id": "autorag-autonomous-rag-with-gpt-4o-and-vector-database",
+"name": "AutoRAG: Autonomous RAG with GPT-4o and Vector Database",
+"en": "👉 Click here to follow our complete step-by-step tutorial and learn how to build this from scratch with detailed code walkthroughs, explanations, and best practices."
+},
+{
+"id": "contextual-ai-rag-agent",
+"name": "Contextual AI RAG Agent",
+"en": "A Streamlit app that integrates Contextual AI's managed RAG platform. Create a datastore, ingest documents, spin up an agent, and chat grounded on your data."
+},
+{
+"id": "corrective-rag-agent",
+"name": "Corrective RAG Agent",
+"en": "Smart Document Retrieval: Uses Qdrant vector store for efficient document retrieval - Document Relevance Grading: Employs Claude 4.5 sonnet to assess document relevance - Query Transformation: Improves search results by optimizing queries when needed - Web Search Fallback: Uses Tavily API for web se"
+},
+{
+"id": "deepseek-local-rag-reasoning-agent",
+"name": "Deepseek Local RAG Reasoning Agent",
+"en": "A powerful reasoning agent that combines local Deepseek models with RAG capabilities. Built using Deepseek (via Ollama), Snowflake for embeddings, Qdrant for vector storage, and Agno for agent orchestration, this application offers both simple local chat and advanced RAG-enhanced interactions with c"
+},
+{
+"id": "agentic-rag-with-gemini-flash-thinking",
+"name": "Agentic RAG with Gemini Flash Thinking",
+"en": "A RAG Agentic system built with the new Gemini 2.0 Flash Thinking model and gemini-exp-1206, Qdrant for vector storage, and Agno (phidata prev) for agent orchestration. This application features intelligent query rewriting, document processing, and web search fallback capabilities to provide compreh"
+},
+{
+"id": "rag-app-with-hybrid-search",
+"name": "RAG App with Hybrid Search",
+"en": "A powerful document Q&A application that leverages Hybrid Search (RAG) and Claude's advanced language capabilities to provide comprehensive answers. Built with RAGLite for robust document processing and retrieval, and Streamlit for an intuitive chat interface, this system seamlessly combines documen"
+},
+{
+"id": "knowledge-graph-rag-with-verifiable-citations",
+"name": "Knowledge Graph RAG with Verifiable Citations",
+"en": "A Streamlit application demonstrating how Knowledge Graph-based Retrieval-Augmented Generation (RAG) provides multi-hop reasoning with fully verifiable source attribution."
+},
+{
+"id": "llama3-1-local-rag",
+"name": "Llama3.1 Local Rag",
+"en": "The app loads the webpage data using WebBaseLoader and splits it into chunks using RecursiveCharacterTextSplitter. - It creates Ollama embeddings and a vector store using Chroma. - The app sets up a RAG (Retrieval-Augmented Generation) chain, which retrieves relevant documents based on the user's qu"
+},
+{
+"id": "local-rag-app-with-hybrid-search",
+"name": "Local RAG App with Hybrid Search",
+"en": "A powerful document Q&A application that leverages Hybrid Search (RAG) and local LLMs for comprehensive answers. Built with RAGLite for robust document processing and retrieval, and Streamlit for an intuitive chat interface, this system combines document-specific knowledge with local LLM capabilitie"
+},
+{
+"id": "local-rag-agent",
+"name": "Local Rag Agent",
+"en": "This application implements a Retrieval-Augmented Generation (RAG) system using Llama 3.2 via Ollama, with Qdrant as the vector database. Built with Agno v2.0."
+},
+{
+"id": "multimodal-agentic-rag",
+"name": "Multimodal Agentic RAG",
+"en": "This is a multimodal RAG app built with Gemini Embedding 2 and Google ADK. Add text, URLs, PDFs, images, audio, or video; ask a question; and get a grounded answer with clear citations."
+},
+{
+"id": "qwen-3-local-rag-reasoning-agent",
+"name": "Qwen 3 Local RAG Reasoning Agent",
+"en": "This RAG Application demonstrates how to build a powerful Retrieval-Augmented Generation (RAG) system using locally running Qwen 3 and Gemma 3 models via Ollama. It combines document processing, vector search, and web search capabilities to provide accurate, context-aware responses to user queries. "
+},
+{
+"id": "rag-as-a-service",
+"name": "Rag-As-A-Service",
+"en": "Build and deploy a production-ready Retrieval-Augmented Generation (RAG) service using Claude 3.5 Sonnet and Ragie.ai. This implementation allows you to create a document querying system with a user-friendly Streamlit interface in less than 50 lines of Python code."
+},
+{
+"id": "rag-agent-with-cohere-r",
+"name": "RAG Agent with Cohere ⌘R",
+"en": "A RAG Agentic system built with Cohere's new model Command-r7b-12-2024, Qdrant for vector storage, Langchain for RAG and LangGraph for orchestration. This application allows users to upload documents, ask questions about them, and get AI-powered responses with fallback to web search when needed."
+},
+{
+"id": "pharmaquery",
+"name": "PharmaQuery",
+"en": "2. Run the Application: bash streamlit run app.py"
+},
+{
+"id": "rag-agent-with-database-routing",
+"name": "RAG Agent with Database Routing",
+"en": "A Streamlit application that demonstrates an advanced implementation of RAG Agent with intelligent query routing. The system combines multiple specialized databases with smart fallback mechanisms to ensure reliable and accurate responses to user queries."
+},
+{
+"id": "rag-failure-diagnostics-clinic",
+"name": "RAG Failure Diagnostics Clinic",
+"en": "A small, framework-agnostic RAG failure diagnostics clinic."
+},
+{
+"id": "vision-rag-with-cohere-embed-4",
+"name": "Vision RAG with Cohere Embed-4 🖼️",
+"en": "A powerful visual Retrieval-Augmented Generation (RAG) system that utilizes Cohere's state-of-the-art Embed-4 model for multimodal embedding and Google's efficient Gemini 2.5 Flash model for answering questions about images and PDF pages."
+},
+{
+"id": "ai-blog-to-podcast-agent",
+"name": "Ai Blog To Podcast Agent",
+"en": "Blog Scraping: Scrapes the full content of any public blog URL using Firecrawl API."
+},
+{
+"id": "breakup-recovery-agent-team",
+"name": "Breakup Recovery Agent Team",
+"en": "This is an AI-powered application designed to help users emotionally recover from breakups by providing support, guidance, and emotional outlet messages from a team of specialized AI agents. The app is built using Streamlit and Agno, leveraging Gemini 2.0 Flash (Google Vision Model) ."
+},
+{
+"id": "ai-data-analysis-agent",
+"name": "AI Data Analysis Agent",
+"en": "An AI data analysis Agent built using the Agno Agent framework and Openai's gpt-4o model. This agent helps users analyze their data - csv, excel files through natural language queries, powered by OpenAI's language models and DuckDB for efficient data processing - making data analysis accessible to u"
+},
+{
+"id": "ai-data-visualization-agent",
+"name": "AI Data Visualization Agent",
+"en": "A Streamlit application that acts as your personal data visualization expert, powered by LLMs. Simply upload your dataset and ask questions in natural language - the AI agent will analyze your data, generate appropriate visualizations, and provide insights through a combination of charts, statistics"
+},
+{
+"id": "life-insurance-coverage-advisor-agent",
+"name": "Life Insurance Coverage Advisor Agent",
+"en": "A Streamlit application that helps users estimate the amount of term life insurance they may need and surfaces currently available policy options. The app is powered by the Agno agent framework, uses OpenAI GPT-5 as the LLM, the E2B sandbox for deterministic coverage calculations, and Firecrawl for "
+},
+{
+"id": "medical-imaging-diagnosis-agent",
+"name": "Medical Imaging Diagnosis Agent",
+"en": "A Medical Imaging Diagnosis Agent build on agno powered by Gemini 2.0 Flash that provides AI-assisted analysis of medical images of various scans. The agent acts as a medical imaging diagnosis expert to analyze various types of medical images and videos, providing detailed diagnostic insights and ex"
+},
+{
+"id": "ai-meme-generator-agent-browser-use",
+"name": "AI Meme Generator Agent - Browser Use",
+"en": "The AI Meme Generator Agent is a powerful browser automation tool that creates memes using AI agents. This app combines multi-LLM capabilities with automated browser interactions to generate memes based on text prompts through direct website manipulation."
+},
+{
+"id": "ai-music-generator-agent",
+"name": "Ai Music Generator Agent",
+"en": "This is a Streamlit-based application that allows users to generate music using the ModelsLab API and OpenAI's GPT-4 model. Users can input a prompt describing the type of music they want to generate, and the application will generate a music track in MP3 format based on the given prompt."
+},
+{
+"id": "ai-reasoning-agent",
+"name": "Ai Reasoning Agent",
+"en": "The AI Reasoning Agent leverages advanced AI models to provide insightful reasoning and decision-making capabilities. This agent is designed to assist users in various analytical tasks by processing information and generating structured outputs."
+},
+{
+"id": "ai-startup-trend-analysis-agent",
+"name": "Ai Startup Trend Analysis Agent",
+"en": "The AI Startup Trend Analysis Agent is tool for budding entrepreneurs that generates actionable insights by identifying nascent trends, potential market gaps, and growth opportunities in specific sectors. Entrepreneurs can use these data-driven insights to validate ideas, spot market opportunities, "
+},
+{
+"id": "full-agent-natural-language-question-paid-data-answer",
+"name": "Full agent: natural-language question → paid data → answer",
+"en": "An AI agent with its own crypto wallet that pays for the data it needs — no API keys, no subscriptions, no signup."
+},
+{
+"id": "multimodal-ai-agent",
+"name": "Multimodal Ai Agent",
+"en": "A Streamlit application that combines video analysis and web search capabilities using Google's Gemini 2.5 model. This agent can analyze uploaded videos and answer questions by combining visual understanding with web-search."
+},
+{
+"id": "openai-researcher-agent",
+"name": "OpenAI Researcher Agent",
+"en": "Multi-Agent Architecture: - Triage Agent: Plans the research approach and coordinates the workflow - Research Agent: Searches the web and gathers relevant information - Editor Agent: Compiles collected facts into a comprehensive report"
+},
+{
+"id": "web-scraping-ai-agent",
+"name": "Web Scraping AI Agent",
+"en": "AI-powered web scraping using ScrapeGraphAI - extract structured data from websites using natural language prompts. This agent runs locally with the open-source scrapegraphai library."
+},
+{
+"id": "xai-finance-agent",
+"name": "Xai Finance Agent",
+"en": "This application creates a financial analysis agent powered by xAI's Grok model, combining real-time stock data with web search capabilities. It provides structured financial insights through an interactive playground interface."
+},
+{
+"id": "self-guided-ai-audio-tour-agent",
+"name": "Self-Guided AI Audio Tour Agent",
+"en": "A conversational voice agent system that generates immersive, self-guided audio tours based on the user’s location, areas of interest, and tour duration. Built on a multi-agent architecture using OpenAI Agents SDK, real-time information retrieval, and expressive TTS for natural speech output."
+},
+{
+"id": "customer-support-voice-agent",
+"name": "Customer Support Voice Agent",
+"en": "An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using OpenAI's GPT-4o and TTS capabilities. The system crawls through documentation websites with Firecrawl, processes the content into a searchable knowledge base wi"
+},
+{
+"id": "insurance-claim-live-agent-team",
+"name": "Insurance Claim Live Agent Team",
+"en": "An insurance claim agent that can talk, listen, see damage through your camera, and draw incident sketches while the conversation continues. Built with Gemini 3.8 Live, with an optional live avatar for synchronized voice and video."
+},
+{
+"id": "voice-rag-openaisdk",
+"name": "Voice Rag Openaisdk",
+"en": "This script demonstrates how to build a voice-enabled Retrieval-Augmented Generation (RAG) system using OpenAI's SDK and Streamlit. The application allows users to upload PDF documents, ask questions, and receive both text and voice responses using OpenAI's text-to-speech capabilities."
+},
+{
+"id": "ai-3d-pygame-visualizer-with-deepseek-r1",
+"name": "AI 3D PyGame Visualizer with DeepSeek R1",
+"en": "This Project demonstrates R1's code capabilities with a PyGame code generator and visualizer with browser use. The system uses DeepSeek for reasoning, OpenAI for code extraction, and browser automation agents to visualize the code on Trinket.io."
+},
+{
+"id": "agent-white-vs-agent-black-chess-game",
+"name": "Agent White vs Agent Black: Chess Game",
+"en": "An advanced Chess game system where two AI agents play chess against each other using Autogen in a streamlit app. It is built with robust move validation and game state management."
+},
+{
+"id": "agent-x-vs-agent-o-tic-tac-toe-game",
+"name": "Agent X vs Agent O: Tic-Tac-Toe Game",
+"en": "An interactive Tic-Tac-Toe game where two AI agents powered by different language models compete against each other built on Agno Agent Framework and Streamlit as UI."
+},
+{
+"id": "aqi-analysis-agent",
+"name": "AQI Analysis Agent",
+"en": "The AQI Analysis Agent is a powerful air quality monitoring and health recommendation tool powered by Firecrawl and Agno's AI Agent framework. This app helps users make informed decisions about outdoor activities by analyzing real-time air quality data and providing personalized health recommendatio"
+},
+{
+"id": "codebase-migration-refactor-planner-langgraph",
+"name": "Codebase Migration & Refactor Planner (LangGraph)",
+"en": "An AI-powered multi-agent codebase migration assistant built with LangGraph and Streamlit that plans file-by-file refactoring tasks, performs human-in-the-loop (HITL) risk review, fans out parallel refactoring workers, and aggregates complete diffs with visual risk charts."
+},
+{
+"id": "ai-domain-deep-research-agent",
+"name": "AI Domain Deep Research Agent",
+"en": "An advanced AI research agent built using the Agno Agent framework, Together AI's Qwen model, and Composio tools. This agent helps users conduct comprehensive research on any topic by generating research questions, finding answers through multiple search engines, and compiling professional reports w"
+},
+{
+"id": "ai-email-gtm-outreach-agent",
+"name": "Ai Email Gtm Outreach Agent",
+"en": "An end-to-end, multi-agent Streamlit app that automates B2B outreach using GPT-5 and Exa. It discovers relevant companies, finds the right contacts (Founder's Office, GTM/Sales leadership, Partnerships/BD, Product Marketing), researches website + Reddit insights, and drafts tailored emails in your s"
+},
+{
+"id": "ai-financial-coach-agent-with-google-adk",
+"name": "AI Financial Coach Agent with Google ADK 💰",
+"en": "The AI Financial Coach is a personalized financial advisor powered by Google's ADK (Agent Development Kit) framework. This app provides comprehensive financial analysis and recommendations based on user inputs including income, expenses, debts, and financial goals."
+},
+{
+"id": "ai-home-renovation-planner-agent",
+"name": "AI Home Renovation Planner Agent",
+"en": "A multi-agent system built with Google ADK that analyzes photos of your space, creates personalized renovation plans, and generates photorealistic renderings using Gemini 3 Flash and Gemini 3 Pro's multimodal capabilities."
+},
+{
+"id": "ai-mental-wellbeing-agent-team",
+"name": "AI Mental Wellbeing Agent Team 🧠",
+"en": "The AI Mental Wellbeing Agent Team is a supportive mental health assessment and guidance system powered by AG2(formerly AutoGen)'s AI Agent framework. This app provides personalized mental health support through the coordination of specialized AI agents, each focusing on different aspects of mental "
+},
+{
+"id": "ai-negotiation-battle-simulator",
+"name": "AI Negotiation Battle Simulator",
+"en": "Watch two AI agents battle it out in an epic used car negotiation! Built with Google ADK for the backend agents and AG-UI + CopilotKit for a jaw-dropping reactive frontend."
+},
+{
+"id": "self-evolving-ai-agent",
+"name": "Self-Evolving AI Agent",
+"en": "A multi-agent app built on EvoAgentX that turns a single natural-language goal into a working program. It automatically generates a multi-agent workflow, executes it to produce code, then verifies and repairs that code with a second model — no manual agent wiring required."
+},
+{
+"id": "ai-speech-trainer-agent",
+"name": "AI Speech Trainer Agent",
+"en": "Whether you're preparing for a TED talk, interview, or school presentation, AI Speech Trainer provides you with personalized feedback, helping you improve your public speaking skills - highlighting your strengths and weaknesses and giving you valuable suggestions to speak better, clearer, and more c"
+},
+{
+"id": "devpulseai-multi-agent-signal-intelligence",
+"name": "DevPulseAI — Multi-Agent Signal Intelligence",
+"en": "A reference implementation demonstrating how to build a multi-agent pipeline that aggregates technical signals from multiple sources, scores them for relevance, assesses risks, and synthesizes an actionable intelligence digest."
+},
+{
+"id": "multi-agent-researcher",
+"name": "Multi Agent Researcher",
+"en": "This Streamlit app empowers you to research top stories and users on HackerNews using a team of AI assistants with GPT-4o."
+},
+{
+"id": "multi-agent-trust-layer-secure-agent-to-agent-communication",
+"name": "Multi-Agent Trust Layer - Secure Agent-to-Agent Communication",
+"en": "Learn how to build a trust layer for multi-agent systems that enables secure delegation, trust scoring, and policy enforcement between AI agents."
+},
+{
+"id": "ai-product-launch-intelligence-agent",
+"name": "AI Product Launch Intelligence Agent",
+"en": "A streamlined intelligence hub for Go-To-Market (GTM) & Product-Marketing teams. Built with Streamlit + Agno (GPT-4o) + Firecrawl, the app turns scattered public-web data into concise, actionable launch insights."
+},
+{
+"id": "trust-gated-multi-agent-research-team",
+"name": "Trust-Gated Multi-Agent Research Team",
+"en": "Build a multi-agent research pipeline where every AI agent must pass a trust verification before participating, and every action is recorded in a hash-chained audit trail that is independently verifiable."
+},
+{
+"id": "ai-agent-governance-policy-based-sandboxing",
+"name": "AI Agent Governance - Policy-Based Sandboxing",
+"en": "Learn how to build a governance layer that enforces deterministic policies on AI agents, preventing dangerous actions before they execute."
+},
+{
+"id": "ai-consultant-agent-with-google-adk",
+"name": "AI Consultant Agent with Google ADK",
+"en": "A powerful business consultant powered by Google's Agent Development Kit that provides comprehensive market analysis, strategic planning, and actionable business recommendations with real-time web research."
+},
+{
+"id": "ai-customer-support-agent",
+"name": "Ai Customer Support Agent",
+"en": "This Streamlit app implements an AI-powered customer support agent for synthetic data generated using GPT-4o. The agent uses OpenAI's GPT-4o model and maintains a memory of past interactions using the Mem0 library with Qdrant as the vector store."
+},
+{
+"id": "deep-research-agent-with-openai-agents-sdk-and-firecrawl",
+"name": "Deep Research Agent with OpenAI Agents SDK and Firecrawl",
+"en": "A powerful research assistant that leverages OpenAI's Agents SDK and Firecrawl's deep research capabilities to perform comprehensive web research on any topic and any question."
+},
+{
+"id": "ai-email-gtm-reachout-agent",
+"name": "AI Email GTM Reachout Agent",
+"en": "An intelligent, fully automated B2B outreach system that discovers companies, finds decision makers, researches company intelligence, and generates personalized cold emails using AI agents."
+},
+{
+"id": "ai-fraud-investigation-agent",
+"name": "Ai Fraud Investigation Agent",
+"en": "An AI-powered autonomous fraud investigation agent that cross-references childcare provider licensing records against physical building data to detect anomalies. The agent uses public data — Cook County property records, Illinois DCFS licensing, Google Maps, and the Secretary of State — to find faci"
+},
+{
+"id": "ai-health-fitness-planner-agent",
+"name": "AI Health & Fitness Planner Agent 🏋️‍♂️",
+"en": "The AI Health & Fitness Planner is a personalized health and fitness Agent powered by Agno AI Agent framework. This app generates tailored dietary and fitness plans based on user inputs such as age, weight, height, activity level, dietary preferences, and fitness goals."
+},
+{
+"id": "ai-investment-agent",
+"name": "Ai Investment Agent",
+"en": "This AI-powered investment agent is built with Agno's AgentOS framework that analyzes stocks and generates detailed investment reports. By using GPT-5.2 with Yahoo Finance data, this app provides valuable insights to help you make informed investment decisions."
+},
+{
+"id": "ai-journalist-agent",
+"name": "Ai Journalist Agent",
+"en": "This Streamlit app is an AI-powered journalist agent that generates high-quality articles using OpenAI GPT-4o. It automates the process of researching, writing, and editing articles, allowing you to create compelling content on any topic with ease."
+},
+{
+"id": "ai-meeting-agent",
+"name": "Ai Meeting Agent",
+"en": "This Streamlit application leverages multiple AI agents to create comprehensive meeting preparation materials. It uses OpenAI's GPT-4, Anthropic's Claude, and the Serper API for web searches to generate context analysis, industry insights, meeting strategies, and executive briefings."
+},
+{
+"id": "ai-movie-production-agent",
+"name": "Ai Movie Production Agent",
+"en": "This Streamlit app is an AI-powered movie production assistant that helps bring your movie ideas to life using Claude 3.5 Sonnet model. It automates the process of script writing and casting, allowing you to create compelling movie concepts with ease."
+},
+{
+"id": "ai-personal-finance-agent",
+"name": "Ai Personal Finance Agent",
+"en": "This Streamlit app is an AI-powered personal finance planner that generates personalized financial plans using OpenAI GPT-4o. It automates the process of researching, planning, and creating tailored budgets, investment strategies, and savings goals, empowering you to take control of your financial f"
+},
+{
+"id": "ai-recipe-meal-planning-agent",
+"name": "AI Recipe & Meal Planning Agent",
+"en": "An intelligent meal planning agent built with Agno that helps you discover recipes, analyze nutrition, estimate costs, and create weekly meal plans based on your ingredients and dietary preferences."
+},
+{
+"id": "ai-startup-insight-with-firecrawl-fire-1-agent",
+"name": "AI Startup Insight with Firecrawl FIRE-1 Agent",
+"en": "An advanced web extraction and analysis tool built using Firecrawl's FIRE-1 agent + extract v1 endpoint and the Agno Agent framework to get details of a new startup instantly! This application automatically extracts structured data from startup websites and provides AI-powered business analysis, mak"
+},
+{
+"id": "ai-system-architect-advisor-with-r1",
+"name": "AI System Architect Advisor with R1",
+"en": "An Agno agentic system that provides expert software architecture analysis and recommendations using a dual-model approach combining DeepSeek R1's Reasoning and Claude. The system provides detailed technical analysis, implementation roadmaps, and architectural decisions for complex software systems."
+},
+{
+"id": "earnings-call-analyst-agent",
+"name": "Earnings Call Analyst Agent",
+"en": "An investor-grade earnings call companion that turns any YouTube earnings call into a playback-synced analyst workspace. Paste a call URL, watch the video, and let ADK agents surface the numbers, tone shifts, filing context, and market-moving surprises that are easy to miss in a live call."
+},
+{
+"id": "ai-research-planner-executor-agent-with-google-s-interaction",
+"name": "AI Research Planner & Executor Agent with Google's Interactions API",
+"en": "A streamlined multi-phase research agent built with Google's Interactions API that demonstrates stateful conversations, model mixing, background execution, and automatic infographic generation."
+},
+{
+"id": "main-py",
+"name": "main.py",
+"en": "Windows-Use is a powerful automation agent that interact directly with the Windows at GUI layer. It bridges the gap between AI Agents and the Windows OS to perform tasks such as opening apps, clicking buttons, typing, executing shell commands, and capturing UI state all without relying on traditiona"
+},
+{
+"id": "chat-with-github",
+"name": "Chat With Github",
+"en": "LLM app with RAG to chat with GitHub Repo in just 30 lines of Python Code. The app uses Retrieval Augmented Generation (RAG) to provide accurate answers to questions based on the content of the specified GitHub repository."
+},
+{
+"id": "chat-with-gmail",
+"name": "Chat With Gmail",
+"en": "LLM app with RAG to chat with Gmail in just 30 lines of Python Code. The app uses Retrieval Augmented Generation (RAG) to provide accurate answers to questions based on the content of your Gmail Inbox."
+},
+{
+"id": "chat-with-pdf",
+"name": "Chat With Pdf",
+"en": "LLM app with RAG to chat with PDF in just 30 lines of Python Code. The app uses Retrieval Augmented Generation (RAG) to provide accurate answers to questions based on the content of the uploaded PDF."
+},
+{
+"id": "chat-with-research-papers",
+"name": "Chat With Research Papers",
+"en": "Sign up for an OpenAI account (or the LLM provider of your choice) and obtain your API key."
+},
+{
+"id": "chat-with-substack",
+"name": "Chat With Substack",
+"en": "Sign up for an OpenAI account (or the LLM provider of your choice) and obtain your API key."
+},
+{
+"id": "chat-with-youtube-videos",
+"name": "Chat With Youtube Videos",
+"en": "LLM app with RAG to chat with YouTube Videos with OpenAI's gpt-4o, mem0/embedchain as memory and the youtube-transcript-api. The app uses Retrieval Augmented Generation (RAG) to provide accurate answers to questions based on the content of the uploaded video."
+},
+{
+"id": "streaming-ai-chatbot",
+"name": "Streaming AI Chatbot",
+"en": "A minimal example demonstrating real-time AI streaming and conversation state management using the Motia framework."
+},
+{
+"id": "llm-router-app",
+"name": "Llm Router App",
+"en": "> Note: This project is inspired by the opensource RouteLLM library, which provides intelligent routing between different language models."
+},
+{
+"id": "local-chatgpt-clone",
+"name": "Local Chatgpt Clone",
+"en": "4. Expose the Llama-3 model as an OpenAI API by starting the server in LM Studio. Watch this video walkthrough."
+},
+{
+"id": "adk-career-coach-agent-memory",
+"name": "Adk Career Coach Agent Memory",
+"en": "The point isn't just routing between specialists — it's that the advice actually changes the longer you use it. Ask \"what should I focus on?\" in your first session and you get generic advice. Ask the same thing two months later, and the app already knows your target roles, your tech stack, and which"
+},
+{
+"id": "ai-arxiv-agent-memory",
+"name": "Ai Arxiv Agent Memory",
+"en": "This Streamlit app implements an AI-powered research assistant that helps users search for academic papers on arXiv while maintaining a memory of user interests and past interactions. It utilizes OpenAI's GPT-4o-mini model for processing search results, MultiOn for web browsing, and Mem0 with Qdrant"
+},
+{
+"id": "ai-travel-agent-memory",
+"name": "Ai Travel Agent Memory",
+"en": "1. Clone the GitHub repository bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/llmappswithmemorytutorials/aitravelagentmemory"
+},
+{
+"id": "llm-app-personalized-memory",
+"name": "Llm App Personalized Memory",
+"en": "Utilizes OpenAI's GPT-4o model for generating responses - Implements persistent memory using Mem0 and Qdrant vector store - Allows users to view their conversation history - Provides a user-friendly interface with Streamlit"
+},
+{
+"id": "local-chatgpt-with-memory",
+"name": "Local Chatgpt With Memory",
+"en": "1. Clone the GitHub repository bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/advancedllmapps/llmappswithmemorytutorials/localchatgptwithmemory"
+},
+{
+"id": "multi-llm-memory",
+"name": "Multi Llm Memory",
+"en": "Support for multiple LLMs: - OpenAI's GPT-4o - Anthropic's Claude 3.5 Sonnet"
+},
+{
+"id": "or-latest-unsloth-per-their-guidance",
+"name": "or latest Unsloth per their guidance",
+"en": "Minimal example to finetune Google's Gemma 3 Instruct models with Unsloth using 4-bit loading + LoRA. Small, readable, and runnable on a CUDA GPU."
+},
+{
+"id": "run-the-entire-script",
+"name": "Run the entire script",
+"en": "This script demonstrates how to finetune the Llama 3.2 model using the Unsloth library, which makes the process easy and fast. You can run this example to finetune Llama 3.1 1B and 3B models for free in Google Colab."
+},
+{
+"id": "headroom-context-optimization-layer",
+"name": "Headroom - Context Optimization Layer",
+"en": "Reduce LLM API costs by 50-90% through intelligent context compression. Tool outputs are 70-95% redundant boilerplate—Headroom compresses that away while preserving accuracy."
+},
+{
+"id": "toonify-token-optimization",
+"name": "Toonify Token Optimization",
+"en": "Reduce LLM API costs by 30-60% using TOON (Token-Oriented Object Notation) format for structured data serialization."
+},
+{
+"id": "or",
+"name": "or",
+"en": "This is a Next.js project bootstrapped with create-next-app."
+},
+{
+"id": "tutorial-1-your-first-adk-agent",
+"name": "Tutorial 1: Your First ADK Agent",
+"en": "Welcome to your first step in the Google ADK journey! This tutorial introduces you to the fundamental concept of creating a simple AI agent using Google's Agent Development Kit."
+},
+{
+"id": "tutorial-2-model-agnostic-agent",
+"name": "Tutorial 2: Model-Agnostic Agent",
+"en": "Learn how to create agents that work with different AI models using OpenRouter. This example shows how ADK can use OpenAI and Anthropic models through separate agent implementations."
+},
+{
+"id": "tutorial-3-structured-output-agent",
+"name": "Tutorial 3: Structured Output Agent",
+"en": "Welcome to structured output! This tutorial teaches you how to create agents that return type-safe, structured data instead of plain text. This is crucial for building reliable applications that need predictable data formats."
+},
+{
+"id": "tutorial-4-tool-using-agent",
+"name": "Tutorial 4: Tool Using Agent",
+"en": "Welcome to the world of tools! This tutorial teaches you how to create agents that can use different types of tools to perform specific tasks. This is where your agents become truly powerful and capable of real-world actions."
+},
+{
+"id": "tutorial-5-memory-agents-sessions-state-events",
+"name": "Tutorial 5: Memory Agents - Sessions, State & Events",
+"en": "Welcome to the memory and session management tutorial! This tutorial teaches you how to create AI agents that can remember conversations, maintain context, and provide personalized experiences across multiple interactions."
+},
+{
+"id": "tutorial-6-callbacks",
+"name": "Tutorial 6: Callbacks",
+"en": "Callbacks are functions that get executed at specific points during agent execution, allowing you to monitor, log, and control the agent's behavior without modifying the core logic."
+},
+{
+"id": "tutorial-7-plugins",
+"name": "Tutorial 7: Plugins",
+"en": "Plugins in Google ADK are custom code modules that can be executed at various stages of an agent workflow lifecycle using callback hooks. Unlike regular callbacks that are configured on individual agents or tools, plugins are registered once on the Runner and apply globally to every agent, tool, and"
+},
+{
+"id": "tutorial-8-simple-multi-agent-researcher-runs-with-adk",
+"name": "Tutorial 8: Simple Multi‑Agent Researcher (Runs with ADK)",
+"en": "Important: Replace youraistudiokeyhere with your actual Google AI Studio API key from https://aistudio.google.com/"
+},
+{
+"id": "tutorial-8-tracing-observability",
+"name": "Tutorial 8: Tracing & Observability",
+"en": "Master monitoring and debugging with built-in tracing! This tutorial teaches you how to use the OpenAI Agents SDK's comprehensive tracing system to visualize, debug, and monitor your agent workflows during development and production."
+},
+{
+"id": "tutorial-11-voice-agents",
+"name": "Tutorial 11: Voice Agents",
+"en": "Master voice-enabled AI agents with the OpenAI Agents SDK! This tutorial demonstrates how to build conversational voice agents using speech-to-text, text-to-speech, and intelligent agent workflows for natural voice interactions."
+},
+{
+"id": "tutorial-1-your-first-openai-agent",
+"name": "Tutorial 1: Your First OpenAI Agent",
+"en": "Welcome to your first step in the OpenAI Agents SDK journey! This tutorial introduces you to the fundamental concept of creating a simple AI agent using OpenAI's Agents SDK."
+},
+{
+"id": "tutorial-2-structured-output-agent",
+"name": "Tutorial 2: Structured Output Agent",
+"en": "Learn how to create agents that return type-safe, structured data using Pydantic models. This tutorial teaches you how to ensure your agents return consistent, validated JSON responses that your applications can reliably process."
+},
+{
+"id": "tutorial-3-tool-using-agent",
+"name": "Tutorial 3: Tool Using Agent",
+"en": "Welcome to the world of tools! This tutorial teaches you how to create agents that can use custom functions and built-in tools to perform specific tasks. This is where your agents become truly powerful and capable of real-world actions."
+},
+{
+"id": "tutorial-4-running-agents",
+"name": "Tutorial 4: Running Agents",
+"en": "Master the complete OpenAI Agents SDK execution system! This tutorial covers all aspects of running agents including execution methods, streaming, the agent loop, exception handling, and advanced configuration based on the official running agents documentation."
+},
+{
+"id": "tutorial-5-context-management",
+"name": "Tutorial 5: Context Management",
+"en": "Master context-aware agent development with the OpenAI Agents SDK! This tutorial teaches you how to use RunContextWrapper to pass custom context objects that enable agents to access user data, session information, and state throughout their execution."
+},
+{
+"id": "tutorial-6-guardrails-validation",
+"name": "Tutorial 6: Guardrails & Validation",
+"en": "Master AI safety and validation with the OpenAI Agents SDK! This tutorial teaches you how to implement input and output guardrails to create safe, reliable AI agents that validate requests and responses before and after agent execution."
+},
+{
+"id": "tutorial-7-sessions-memory-management",
+"name": "Tutorial 7: Sessions & Memory Management",
+"en": "Master automatic conversation memory with Sessions! This tutorial teaches you how to use the OpenAI Agents SDK's built-in session memory to maintain conversation history across multiple agent runs without manual memory management."
+},
+{
+"id": "tutorial-8-handoffs-delegation",
+"name": "Tutorial 8: Handoffs & Delegation",
+"en": "Master agent-to-agent task delegation! This tutorial teaches you how to use the OpenAI Agents SDK's handoff system to create specialized agents that can intelligently delegate tasks to each other, building powerful multi-agent workflows."
+},
+{
+"id": "tutorial-9-multi-agent-orchestration",
+"name": "Tutorial 9: Multi-Agent Orchestration",
+"en": "Master complex multi-agent workflows! This tutorial teaches you how to coordinate multiple agents using parallel execution, agents-as-tools patterns, and advanced orchestration techniques for building sophisticated AI systems."
+}
+]

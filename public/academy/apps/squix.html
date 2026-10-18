@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>squix · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="SQL client with query management and interactive results.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">squix</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>squix</h1><p class="sub">具備查詢管理與互動式結果的 SQL 用戶端。</p><p class="sub">SQL client with query management and interactive results.</p><p><a href="https://github.com/eduardofuncao/squix" rel="noopener">https://github.com/eduardofuncao/squix</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"squix","name":"squix","repo":"https://github.com/eduardofuncao/squix","homepage":null,"forge":"github","cat":"database","catIcon":"🗄️","sub":"Database CLIs","subIdx":251,"subN":["資料庫命令列工具","数据库命令行工具"],"s":{"en":"SQL client with query management and interactive results.","zh":"具備查詢管理與互動式結果的 SQL 用戶端。","cn":"具备查询管理与交互式结果的 SQL 客户端。"},"platforms":["cli"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["iredis","iredis"],["mycli","mycli"],["pgcli","pgcli"],["pgxcli","pgxcli"],["rdsai-cli","rdsai-cli"],["sqlline","sqlline"],["usql","usql"]],"otherCats":["data-dashboard","security","selfhost"],"flags":64,"tags":["Database"],"howT":[["readme"],["cli"],["cliRun"],["ask"]],"uc":[["DBA 快速下查詢","資料庫管理員用 pgcli 連上 PostgreSQL，自動補全表名與欄位，查詢語法高亮，排查問題更快。","DBA queries faster","A database administrator connects to PostgreSQL with pgcli, getting table and column autocompletion plus syntax highlighting for quicker troubleshooting.","DBA 快速查询","数据库管理员用 pgcli 连上 PostgreSQL，自动补全表名与字段，查询语法高亮，排查问题更快。"],["後端工程師遠端檢查資料","後端工程師透過 SSH 在伺服器上用 mycli 檢查 MySQL 資料，不需要開放資料庫連接埠給外部圖形工具。","Engineer checks data over SSH","A backend engineer uses mycli on a server over SSH to inspect MySQL data without exposing the database port to external GUI tools.","后端工程师远程检查数据","后端工程师通过 SSH 在服务器上用 mycli 检查 MySQL 数据，不需要开放数据库端口给外部图形工具。"],["學生練習 SQL","資料庫課程學生在命令列用戶端練習 SELECT 與 JOIN，自動補全幫助記住語法，比純文字介面友善。","Student practices SQL","A database course student practices SELECT and JOIN in a command-line client, where autocompletion helps them learn syntax more comfortably.","学生练习 SQL","数据库课程学生在命令行客户端练习 SELECT 与 JOIN，自动补全帮助记住语法，比纯文本界面友好。"]],"ucFrom":true,"srcList":["awesome-cli-apps","https://github.com/agarrharr/awesome-cli-apps"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

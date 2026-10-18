@@ -1,0 +1,2067 @@
+[
+{
+"id": "whisper-windows-mcp",
+"name": "whisper-windows-mcp",
+"en": "Local audio and video transcription on Windows using whisper.cpp with Vulkan GPU acceleration: batch processing, multilingual support and background jobs."
+},
+{
+"id": "pepys-mcp",
+"name": "pepys-mcp",
+"en": "Transcribe audio, video, YouTube links and podcast feeds via Pepys, with speaker diarization, SRT/VTT export and transcript search."
+},
+{
+"id": "spoken",
+"name": "spoken",
+"en": "Search podcast episodes and fetch published transcripts as Markdown with real speaker names via the Spoken API."
+},
+{
+"id": "daisys-mcp",
+"name": "daisys-mcp",
+"en": "Generate text-to-speech and text-to-voice audio with the DAISYS platform, and play and store the generated audio."
+},
+{
+"id": "brainiall-mcp-server",
+"name": "brainiall-mcp-server",
+"en": "Speech tools: pronunciation assessment with phoneme-level feedback, speech-to-text with language detection and text-to-speech with multiple voices."
+},
+{
+"id": "voice-mcp",
+"name": "voice-mcp",
+"en": "Pay-per-call x402 speech generation on Base: multiple voices, personas and languages, speed and quality controls, OpenAI-style requests and batch audio."
+},
+{
+"id": "loudkit",
+"name": "loudkit",
+"en": "Local text-to-speech from an on-device model with multiple voices and languages, cloned voice profiles and WAV, FLAC, MP3 or Opus output."
+},
+{
+"id": "cuqu-skill",
+"name": "cuqu-skill",
+"en": "Find, book, and pay for local offline social activities (board games, badminton, hiking, frisbee and 100+ hobby categories) across cities in China via natural language. Hosted MCP gateway (agent.cuqu.net) with per-user API keys; also supports organizer-side event creation and venue search."
+},
+{
+"id": "airbnb-mcp",
+"name": "airbnb-mcp",
+"en": "Search Airbnb stays by location, dates and guests, and read full listing details (price, amenities, host, reviews) as JSON."
+},
+{
+"id": "google-flights-mcp",
+"name": "google-flights-mcp",
+"en": "Remote MCP server for Google Flights: one-way, round-trip and multi-city itineraries with fares, legs, layovers, carbon emissions and price history, as JSON."
+},
+{
+"id": "google-hotels-mcp",
+"name": "google-hotels-mcp",
+"en": "Remote MCP server for Google Hotels: search hotels and vacation rentals for a stay with rates, ratings and amenities, then open one property with the rate at every booking site Google compares, as JSON."
+},
+{
+"id": "pickadive-mcp",
+"name": "pickadive-mcp",
+"en": "Scuba dive planning: ranked dive-forecast windows, month-by-month climatology, marine-life seasonality from GBIF sightings and dive site facts."
+},
+{
+"id": "luxembourg-mcp",
+"name": "luxembourg-mcp",
+"en": "Luxembourg public data: laws, statistics, live parking and traffic, weather alerts, environment, parliament, geodata, GTFS stops and the open-data catalogue."
+},
+{
+"id": "mcp-server-campertunity",
+"name": "mcp-server",
+"en": "Search campgrounds worldwide on Campertunity, check availability and get booking links."
+},
+{
+"id": "aviation-data-mcp",
+"name": "aviation-data-mcp",
+"en": "Flight Master DAST aviation data: flight status, route search, onboard comfort, delay and cancellation risk, airport weather and flight trajectories."
+},
+{
+"id": "gondola-mcp",
+"name": "gondola-mcp",
+"en": "Cash and award (points) rates side by side for hotels, flights and rental cars, with cents-per-point valuations, loyalty balances, rate alerts and booking."
+},
+{
+"id": "kids-stay-mcp",
+"name": "kids-stay-mcp",
+"en": "Kid-friendly hotels in Japan: search by verified conditions such as baby beds, diaper-friendly baths and kids' meals, with sources and verification dates."
+},
+{
+"id": "hemmabo-mcp-server",
+"name": "hemmabo-mcp-server",
+"en": "Direct booking for vacation rentals: discover a host's domain, verify signed stay offers, check live availability and prices, and book with the host."
+},
+{
+"id": "mcp-server-negm17111995",
+"name": "mcp-server",
+"en": "MAQAMI hotel and flight search with live rates and hotel details, then a secure checkout link on book.maqami.co."
+},
+{
+"id": "onvaou-itineraires-mcp",
+"name": "onvaou-itineraires-mcp",
+"en": "Bike, e-bike, kick scooter, motorcycle, wheelchair and walking routes across Europe from the On va où ? Routing API, with safe, balanced and fast variants."
+},
+{
+"id": "mcp-server-roamzy-io",
+"name": "mcp-server",
+"en": "Buy and manage a global eSIM, paying per MB in USDT or USDC on chains such as TRON, Solana, Polygon and TON."
+},
+{
+"id": "mcp-azure-devops",
+"name": "mcp-azure-devops",
+"en": "Azure DevOps work items, repos, pull requests, pipelines and projects, with access modes, project allowlists, protected projects and delete confirmation."
+},
+{
+"id": "mcp-git-ingest",
+"name": "mcp-git-ingest",
+"en": "Read and analyze GitHub repositories."
+},
+{
+"id": "oss-autopilot",
+"name": "oss-autopilot",
+"en": "Open source contribution manager: PR tracking across repos, issue discovery, CI failure diagnosis and maintainer response drafting."
+},
+{
+"id": "bitbucket-mcp",
+"name": "bitbucket-mcp",
+"en": "Bitbucket Cloud pull-request review: read PRs, diffs, comments, commits and files, post inline or general comments, approve or request changes."
+},
+{
+"id": "gitwarren-app",
+"name": "gitwarren-app",
+"en": "Local code review for you and your coding agent: the agent opens a review of its changes, you comment on lines, it replies and resolves. Reads the git worktree directly, uncommitted work included; nothing leaves your machine."
+},
+{
+"id": "reviewgate",
+"name": "reviewgate",
+"en": "Code review against your team's written rules: a generator finds issues and an independent judge filters them, with a pre-push gate and PR bot."
+},
+{
+"id": "mcp-google-contacts",
+"name": "mcp-google-contacts",
+"en": "Google Contacts (People API): search, create, update and delete contacts, and manage contact groups."
+},
+{
+"id": "mcp-google-docs",
+"name": "mcp-google-docs",
+"en": "Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments."
+},
+{
+"id": "mcp-google-forms",
+"name": "mcp-google-forms",
+"en": "Google Forms: create and publish forms, manage questions and read responses."
+},
+{
+"id": "mcp-google-slides",
+"name": "mcp-google-slides",
+"en": "Google Slides API: create and edit presentations, slides, shapes, tables and images, speaker notes and exports."
+},
+{
+"id": "crosspaste-desktop",
+"name": "crosspaste-desktop",
+"en": "Cross-device clipboard manager: search synced clipboard history, read OCR text from copied images and add new clipboard items."
+},
+{
+"id": "signwell-mcp",
+"name": "signwell-mcp",
+"en": "SignWell e-signatures: create documents from files or templates, send for signing, track status, send reminders, download signed PDFs and manage templates."
+},
+{
+"id": "aiia-mcp-server",
+"name": "aiia-mcp-server",
+"en": "AI Interview Agents: create roles, screen CVs, schedule voice interviews and read scored reports, in English, Hindi and other Indian languages."
+},
+{
+"id": "everypage-mcp",
+"name": "everypage-mcp",
+"en": "EveryPage: upload PDFs, create trackable share links and read page-by-page readership analytics (who read, how far, how long)."
+},
+{
+"id": "alai-mcp-server",
+"name": "alai-mcp-server",
+"en": "Generate, edit and export AI presentations to PDF, PPTX or a shareable link."
+},
+{
+"id": "humanpen-mcp",
+"name": "humanpen-mcp",
+"en": "Document-level AI text humanizer: rewrite whole .docx or .pptx files, selected passages or Turnitin/iThenticate-flagged text in place, preserving formatting."
+},
+{
+"id": "officeagent-net",
+"name": "OfficeAgent.NET",
+"en": "Edit Word (.docx) files on disk or SharePoint: tracked changes, tables, styles, comments and content controls, validated and previewed before saving."
+},
+{
+"id": "meetbot-mcp",
+"name": "meetbot-mcp",
+"en": "Meet.bot scheduling: check calendar availability and book meetings on connected Google and Microsoft calendars."
+},
+{
+"id": "presentations-ai-mcp-server",
+"name": "presentations-ai-mcp-server",
+"en": "Generate and edit presentations from a topic, text or document (PDF, DOCX, PPTX) and export to PPTX, PDF, images or a shareable link."
+},
+{
+"id": "slideforge-mcp",
+"name": "slideforge-mcp",
+"en": "Editable PowerPoint decks from typed slide intents: deterministic rendering, verbatim data binding, fidelity reports, brand templates and translation."
+},
+{
+"id": "timebook-cli",
+"name": "timebook-cli",
+"en": "Time tracking, invoicing and bookkeeping with Timebook: manage clients and projects, start and stop timers, and log, update and delete time entries."
+},
+{
+"id": "mcp-teamwork",
+"name": "mcp",
+"en": "Project and resource management for client projects with Teamwork."
+},
+{
+"id": "workopia-mcp",
+"name": "workopia-mcp",
+"en": "Workopia job search across employer career pages and ATS feeds, plus PDF resume generation, resume tailoring, cover letters and career advice."
+},
+{
+"id": "chronary-mcp",
+"name": "chronary-mcp",
+"en": "Chronary calendar API for AI agents: events, availability, meeting-time search, scheduling proposals, availability rules, webhooks and iCal feeds."
+},
+{
+"id": "jev-mcp-server",
+"name": "jev-mcp-server",
+"en": "Typed judgments from TypeSafe Jev: calibrated choice and score questions, A/B comparison, claim-vs-evidence verification and batch classification."
+},
+{
+"id": "dsh-novel-writer",
+"name": "dsh-novel-writer",
+"en": "Offline novel-writing toolkit for Chinese web-novel authors: chapter stats, style checks, plot-thread tracking, continuity audits and semantic search."
+},
+{
+"id": "mcp-newbuild",
+"name": "mcp-newbuild",
+"en": "Russian new-build due diligence: developer checks, escrow, construction permits and 214-FZ compliance."
+},
+{
+"id": "mcp-rosreestr",
+"name": "mcp-rosreestr",
+"en": "Rosreestr open data for Russian property: apartment and land plot checks, transaction history where available, and cadastral value."
+},
+{
+"id": "percolate-mcp",
+"name": "percolate-mcp",
+"en": "Read-only Percolate specialty coffee database: search coffees with tasting profiles, get per-coffee brew recipes, compare coffees and get brew suggestions."
+},
+{
+"id": "perfume-picks-mcp",
+"name": "perfume-picks-mcp",
+"en": "Read-only Perfume Picks fragrance database: search scents with notes and accords, find dupes, compare fragrances and get wear suggestions."
+},
+{
+"id": "pour-picks-mcp",
+"name": "pour-picks-mcp",
+"en": "Read-only Pour Picks bourbon and whiskey database: search bottles with tasting profiles, prices and ratings, compare bottles and find cheaper alternatives."
+},
+{
+"id": "mcp-microsoft",
+"name": "mcp",
+"en": "Access Azure services including Storage, Cosmos DB and Azure Monitor."
+},
+{
+"id": "feode-mcp",
+"name": "feode-mcp",
+"en": "Query FEODE offshore oilfield services: well plug and abandonment, subsea wellheads, continuous circulation drilling and a drill-string spec reference."
+},
+{
+"id": "growi-mcp-server",
+"name": "growi-mcp-server",
+"en": "Integrate with GROWI APIs."
+},
+{
+"id": "make-mcp-server",
+"name": "make-mcp-server",
+"en": "Turn Make scenarios into callable tools for AI assistants."
+},
+{
+"id": "vibecheck",
+"name": "vibecheck",
+"en": "SomaCheck: get an Aligned or Unaligned reading with model confidence for a proposition, as extra input when reasoning and responding."
+},
+{
+"id": "screenpipe-mediar-ai",
+"name": "screenpipe",
+"en": "Local screen and audio capture with timestamped indexing, SQL and embedding storage, semantic search, history analysis and event-triggered actions."
+},
+{
+"id": "metorial",
+"name": "metorial",
+"en": "Integration platform connecting AI agents to many services through one interface, with OAuth, scaling and monitoring."
+},
+{
+"id": "offorte-mcp-server",
+"name": "offorte-mcp-server",
+"en": "Create and send business proposals with Offorte proposal software."
+},
+{
+"id": "pantrist-mcp",
+"name": "pantrist-mcp",
+"en": "Manage your Pantrist pantry, shopping lists, recipes and weekly meal plan: check off items, track stock and plan meals from saved recipes."
+},
+{
+"id": "thingsboard-mcp",
+"name": "thingsboard-mcp",
+"en": "Natural language interface to your ThingsBoard IoT platform."
+},
+{
+"id": "thinqconnect-mcp",
+"name": "thinqconnect-mcp",
+"en": "Interact with LG ThinQ smart home devices and appliances through ThinQ Connect."
+},
+{
+"id": "htmldrop",
+"name": "htmldrop",
+"en": "Publish HTML reports, dashboards and demos as shareable links with expiry, social preview cards and optional password protection. Self-hostable."
+},
+{
+"id": "adala",
+"name": "Adala",
+"en": "Adala: Autonomous Data (Labeling) Agent framework"
+},
+{
+"id": "agent4rec",
+"name": "Agent4Rec",
+"en": "Recommender system simulator with 1,000 agents"
+},
+{
+"id": "agentforge",
+"name": "AgentForge",
+"en": "LLM-agnostic platform for agent building & testing"
+},
+{
+"id": "agentgpt",
+"name": "AgentGPT",
+"en": "Browser-based no-code version of AutoGPT"
+},
+{
+"id": "agentpilot",
+"name": "AgentPilot",
+"en": "Build, manage, and chat with agents in desktop app"
+},
+{
+"id": "agents",
+"name": "Agents",
+"en": "Library/framework for building language agents"
+},
+{
+"id": "agentverse",
+"name": "AgentVerse",
+"en": "Platform for task-solving & simulation agents"
+},
+{
+"id": "ai-legion",
+"name": "AI Legion",
+"en": "Multi-agent TS platform, similar to AutoGPT"
+},
+{
+"id": "aider-paul-gauthier",
+"name": "Aider",
+"en": "Use command line to edit code in your local repo"
+},
+{
+"id": "ailice",
+"name": "AIlice",
+"en": "Create agents-calling tree to execute your tasks"
+},
+{
+"id": "autogpt",
+"name": "AutoGPT",
+"en": "Experimental attempt to make GPT4 fully autonomous"
+},
+{
+"id": "automata",
+"name": "Automata",
+"en": "Generate code based on your project context"
+},
+{
+"id": "autopr",
+"name": "AutoPR",
+"en": "AI-generated pull requests agent that fixes issues"
+},
+{
+"id": "autonomous-hr-chatbot",
+"name": "Autonomous HR Chatbot",
+"en": "Agent that answers HR-related queries using tools"
+},
+{
+"id": "babyagi",
+"name": "BabyAGI",
+"en": "A simple framework for managing tasks using AI"
+},
+{
+"id": "babybeeagi",
+"name": "BabyBeeAGI",
+"en": "Task management & functionality BabyAGI expansion"
+},
+{
+"id": "babycatagi",
+"name": "BabyCatAGI",
+"en": "BabyCatAGI is a mod of BabyBeeAGI"
+},
+{
+"id": "babydeeragi",
+"name": "BabyDeerAGI",
+"en": "Mod of BabyAGI with only ~350 lines of code"
+},
+{
+"id": "babyelfagi",
+"name": "BabyElfAGI",
+"en": "Mod of BabyDeerAGI, with ~895 lines of code"
+},
+{
+"id": "babycommandagi",
+"name": "BabyCommandAGI",
+"en": "Test what happens when you combine CLI and LLM"
+},
+{
+"id": "babyfoxagi",
+"name": "BabyFoxAGI",
+"en": "Mod of BabyAGI with a new parallel UI panel"
+},
+{
+"id": "bambooai",
+"name": "BambooAI",
+"en": "Data exploration and analysis for non-programmers"
+},
+{
+"id": "beebot",
+"name": "BeeBot",
+"en": "Early-stage project for wide range of tasks"
+},
+{
+"id": "blinky",
+"name": "Blinky",
+"en": "An open-source AI debugging agent for VSCode"
+},
+{
+"id": "bloop",
+"name": "Bloop",
+"en": "AI code search, works for Rust and Typescript"
+},
+{
+"id": "bondai",
+"name": "BondAI",
+"en": "Code interpreter with CLI & RESTful/WebSocket API"
+},
+{
+"id": "bumpgen",
+"name": "bumpgen",
+"en": "AI agent that keeps npm dependencies up-to-date"
+},
+{
+"id": "cal-ai",
+"name": "Cal.ai",
+"en": "Open-source scheduling assistant built on Cal.com"
+},
+{
+"id": "camel",
+"name": "CAMEL",
+"en": "Architecture for “Mind” Exploration of agents"
+},
+{
+"id": "chatarena",
+"name": "ChatArena",
+"en": "A chat tool for multi agent interaction"
+},
+{
+"id": "chatdev",
+"name": "ChatDev",
+"en": "Communicative agents for software development"
+},
+{
+"id": "chemcrow",
+"name": "ChemCrow",
+"en": "LangChain agent for chemistry-related tasks"
+},
+{
+"id": "clippy-ennucore",
+"name": "Clippy",
+"en": "Agent that can plan, write, debug, and test code"
+},
+{
+"id": "codefuse-chatbot",
+"name": "CodeFuse-ChatBot",
+"en": "Agent serving entire SW development lifecycle"
+},
+{
+"id": "cody-by-ajhous44",
+"name": "Cody by ajhous44",
+"en": "Query and navigate your codebase"
+},
+{
+"id": "cody-by-sourcegraph",
+"name": "Cody by Sourcegraph",
+"en": "Agent that writes code and answers your questions"
+},
+{
+"id": "crewai-joaomdmoura",
+"name": "CrewAI",
+"en": "Framework for orchestrating role-playing agents"
+},
+{
+"id": "data-to-paper",
+"name": "data-to-paper",
+"en": "AI-driven research from data to human-verifiable research papers"
+},
+{
+"id": "databerry",
+"name": "Databerry",
+"en": "(Pivoted to Chaindesk) No-code chatbot building"
+},
+{
+"id": "demogpt",
+"name": "DemoGPT",
+"en": "Generates demo of a new app (of any purpose)"
+},
+{
+"id": "devgpt",
+"name": "DevGPT",
+"en": "Team of virtual developers"
+},
+{
+"id": "devika",
+"name": "Devika",
+"en": "Agentic AI Software Engineer"
+},
+{
+"id": "devon",
+"name": "Devon",
+"en": "Open-source Devin alternative"
+},
+{
+"id": "devopsgpt",
+"name": "DevOpsGPT",
+"en": "AI-Driven SW Development Automation Solution"
+},
+{
+"id": "dotagent",
+"name": "dotagent",
+"en": "Deploy agents on cloud, PCs, or mobile devices"
+},
+{
+"id": "eidolon",
+"name": "Eidolon",
+"en": "Multi Agent SDK with pluggable, modular components"
+},
+{
+"id": "english-compiler",
+"name": "English Compiler",
+"en": "Converting markdown specs into functional code"
+},
+{
+"id": "evo-ninja",
+"name": "evo.ninja",
+"en": "AI agent that adapts its persona to achive tasks"
+},
+{
+"id": "fastagency",
+"name": "FastAgency",
+"en": "The fastest way to deploy multi-agent workflows"
+},
+{
+"id": "friday",
+"name": "Friday",
+"en": "AI developer assistant for Node.js"
+},
+{
+"id": "genia",
+"name": "GeniA",
+"en": "Engineering platform engineering AI team member"
+},
+{
+"id": "godmode",
+"name": "Godmode",
+"en": "Inspired by AutoGPT and BabyAGI, with nice UI"
+},
+{
+"id": "gpt-discord",
+"name": "GPT Discord",
+"en": "The ultimate AI agent integration for Discord"
+},
+{
+"id": "gpt-engineer",
+"name": "GPT Engineer",
+"en": "Generates entire codebase based on a prompt"
+},
+{
+"id": "gpt-migrate",
+"name": "GPT Migrate",
+"en": "Migrate codebase between frameworks/languages"
+},
+{
+"id": "gpt-pilot",
+"name": "GPT Pilot",
+"en": "Code the entire scalable app from scratch"
+},
+{
+"id": "gpt-researcher",
+"name": "GPT Researcher",
+"en": "Agent that researches entire internet on any topic"
+},
+{
+"id": "gpt-runner",
+"name": "GPT Runner",
+"en": "Agent that converses with your files"
+},
+{
+"id": "gptswarm",
+"name": "GPTSwarm",
+"en": "Language Agents as Optimizable Graphs"
+},
+{
+"id": "ix",
+"name": "IX",
+"en": "Agents building, debugging, and deploying platform"
+},
+{
+"id": "jarvis",
+"name": "JARVIS",
+"en": "System that connects LLMs with the ML community"
+},
+{
+"id": "langroid",
+"name": "Langroid",
+"en": "Multi-agent framework for building LLM apps"
+},
+{
+"id": "lemon-agent",
+"name": "Lemon Agent",
+"en": "Plan-Validate-Solve agent for workflow automation"
+},
+{
+"id": "llm-agents",
+"name": "LLM Agents",
+"en": "Library for building agents, using tools, planning"
+},
+{
+"id": "llm-stack",
+"name": "LLM Stack",
+"en": "No-code platform to build LLM Agents"
+},
+{
+"id": "local-gpt",
+"name": "Local GPT",
+"en": "Chat with documents without compromising privacy"
+},
+{
+"id": "loop-gpt",
+"name": "Loop GPT",
+"en": "Re-implementation of AutoGPT as a Python package"
+},
+{
+"id": "l2mac",
+"name": "L2MAC",
+"en": "Agent framework able to produce large complex codebases and entire books"
+},
+{
+"id": "maige",
+"name": "Maige",
+"en": "Natural-language workflows for your GitHub repo."
+},
+{
+"id": "magick",
+"name": "Magick",
+"en": "AIDE for creating, deploying, monetizing agents"
+},
+{
+"id": "memfree",
+"name": "MemFree",
+"en": "Open Source Hybrid AI Search Engine"
+},
+{
+"id": "memgpt",
+"name": "MemGPT",
+"en": "Memory management system, providing context to LLM"
+},
+{
+"id": "mentat",
+"name": "Mentat",
+"en": "Assists you with coding task from command line"
+},
+{
+"id": "metagpt",
+"name": "MetaGPT",
+"en": "Agent framework returning Design, Tasks, or Repo"
+},
+{
+"id": "mini-agi",
+"name": "Mini AGI",
+"en": "General-purpose agent based on GPT-3.5 / GPT-4"
+},
+{
+"id": "multiagent-debate",
+"name": "Multiagent Debate",
+"en": "Implementation of a paper on Multiagent Debate"
+},
+{
+"id": "multi-gpt",
+"name": "Multi GPT",
+"en": "Experimental multi-agent system"
+},
+{
+"id": "mutahunterai",
+"name": "MutahunterAI",
+"en": "MutahunterAI: Accelerate developer productivity and code security with our open-source AI"
+},
+{
+"id": "nlsom",
+"name": "NLSOM",
+"en": "Natural Language-Based Societies of Mind"
+},
+{
+"id": "openagents",
+"name": "OpenAgents",
+"en": "Multi-agent general purpose platform"
+},
+{
+"id": "openagi",
+"name": "OpenAGI",
+"en": "R&D agents platform"
+},
+{
+"id": "opendevin",
+"name": "OpenDevin",
+"en": "OpenDevin: Code Less, Make More"
+},
+{
+"id": "open-interpreter",
+"name": "Open Interpreter",
+"en": "Code interpreter that lets LLMs execute code"
+},
+{
+"id": "pezzo",
+"name": "Pezzo",
+"en": "Development toolkit for prompt management & more"
+},
+{
+"id": "private-gpt",
+"name": "Private GPT",
+"en": "Tool for private interaction with your documents"
+},
+{
+"id": "promethai",
+"name": "PromethAI",
+"en": "AI agent that helps with nutrition and other goals"
+},
+{
+"id": "react-agent",
+"name": "React Agent",
+"en": "Open-source React.js Autonomous LLM Agent"
+},
+{
+"id": "self-operating-computer",
+"name": "Self-operating computer",
+"en": "Let multimodal models operate a computer"
+},
+{
+"id": "smol-developer",
+"name": "Smol developer",
+"en": "Your own junior AI developer, deployed via E2B UI"
+},
+{
+"id": "stackwise",
+"name": "Stackwise",
+"en": "VSCode extension that writes nodejs functions"
+},
+{
+"id": "superagi",
+"name": "SuperAGI",
+"en": "Framework to develop and deploy AI agents"
+},
+{
+"id": "suspicion-agent",
+"name": "Suspicion Agent",
+"en": "Paper on imperfect information games"
+},
+{
+"id": "swe-agent",
+"name": "SWE Agent",
+"en": "Open-source Devin alternative"
+},
+{
+"id": "sweep",
+"name": "Sweep",
+"en": "Github assistant that fixes issues & writes code"
+},
+{
+"id": "taxy-ai",
+"name": "Taxy AI",
+"en": "Taxy AI is a full browser automation"
+},
+{
+"id": "teenage-agi",
+"name": "Teenage AGI",
+"en": "BabyAGI-inspired agent, can recall infinite memory"
+},
+{
+"id": "ufo",
+"name": "UFO",
+"en": "A UI-Focused agent on Windows OS"
+},
+{
+"id": "vanna-ai",
+"name": "Vanna.AI",
+"en": "Python-based AI SQL agent trained on your schema"
+},
+{
+"id": "voyager-minedojo",
+"name": "Voyager",
+"en": "LLM-powered lifelong learning agent in Minecraft"
+},
+{
+"id": "web3-gpt",
+"name": "Web3 GPT",
+"en": "Write & deploy smart contracts to EVM blockchains"
+},
+{
+"id": "westworld-simulation",
+"name": "“Westworld” simulation",
+"en": "A multi-agent environment simulation library"
+},
+{
+"id": "workgpt",
+"name": "WorkGPT",
+"en": "GPT agent framework for invoking APIs"
+},
+{
+"id": "wren",
+"name": "Wren",
+"en": "Natural Language Interface to Your Databases"
+},
+{
+"id": "xagent",
+"name": "XAgent",
+"en": "Experimental LLM agent that solves various tasks"
+},
+{
+"id": "yagents",
+"name": "yAgents",
+"en": "Capable of designing, coding and debugging tools"
+},
+{
+"id": "yourgoal",
+"name": "Yourgoal",
+"en": "Swift implementation of BabyAGI"
+},
+{
+"id": "django-ai-plugins",
+"name": "django-ai-plugins",
+"en": "Django backend agent skills for Django, DRF, Celery, and Django-specific code review."
+},
+{
+"id": "sentry-skills",
+"name": "sentry-skills",
+"en": "Agent skills the Sentry team uses for code review, pull requests, and Django reviews."
+},
+{
+"id": "trailofbits-skills",
+"name": "trailofbits-skills",
+"en": "Security skills for vulnerability detection, auditing, and testing."
+},
+{
+"id": "wshobson-agents",
+"name": "wshobson-agents",
+"en": "Plugins, agents, and skills for AI coding tools, including Python skills for testing, async, packaging, and uv."
+},
+{
+"id": "langchain",
+"name": "langchain",
+"en": "A framework for building agents and LLM-powered applications."
+},
+{
+"id": "pydantic-ai",
+"name": "pydantic-ai",
+"en": "A Python agent framework for building generative AI applications with structured schemas."
+},
+{
+"id": "claude-agent-sdk",
+"name": "claude-agent-sdk",
+"en": "Anthropic's Python SDK for building AI agents on Claude Code's harness — custom tools, in-process MCP servers, hooks."
+},
+{
+"id": "openai-agents",
+"name": "openai-agents",
+"en": "OpenAI's framework for building and managing AI agents."
+},
+{
+"id": "google-adk",
+"name": "google-adk",
+"en": "Google's code-first toolkit for building, evaluating, and deploying AI agents."
+},
+{
+"id": "mcp-modelcontextprotocol",
+"name": "mcp",
+"en": "The official Python SDK for building Model Context Protocol servers and clients."
+},
+{
+"id": "fastmcp",
+"name": "fastmcp",
+"en": "A high-level, Pythonic framework for building MCP servers and clients."
+},
+{
+"id": "hermes-agent",
+"name": "hermes-agent",
+"en": "An adaptive personal AI assistant that grows with you."
+},
+{
+"id": "astrbot",
+"name": "AstrBot",
+"en": "A multi-platform AI assistant that connects LLMs to chat apps like Telegram, Slack, and QQ, extensible with Python plugins."
+},
+{
+"id": "dspy",
+"name": "dspy",
+"en": "A framework for programming, not prompting, language models."
+},
+{
+"id": "instructor",
+"name": "instructor",
+"en": "A library for extracting structured data from LLMs, powered by Pydantic."
+},
+{
+"id": "llama-index",
+"name": "llama-index",
+"en": "A toolkit for building RAG pipelines and agents over your data."
+},
+{
+"id": "openviking",
+"name": "openviking",
+"en": "A context database for AI agents that unifies memory, resources, and skills."
+},
+{
+"id": "transformers",
+"name": "transformers",
+"en": "The model-definition framework for pretrained models in text, computer vision, audio, video, and multimodal tasks, for inference and training."
+},
+{
+"id": "sentence-transformers",
+"name": "sentence-transformers",
+"en": "Compute embeddings, run retrieval, and rerank results with pretrained and fine-tuned models."
+},
+{
+"id": "ollama-ollama",
+"name": "ollama",
+"en": "Python client for Ollama, which downloads and runs open-weight LLMs locally."
+},
+{
+"id": "llama-cpp-python",
+"name": "llama-cpp-python",
+"en": "Python bindings for llama.cpp, for running GGUF models locally."
+},
+{
+"id": "mlx-lm",
+"name": "mlx-lm",
+"en": "Run and fine-tune large language models on Apple Silicon with MLX."
+},
+{
+"id": "vllm",
+"name": "vllm",
+"en": "A high-throughput and memory-efficient inference and serving engine for LLMs."
+},
+{
+"id": "sglang",
+"name": "sglang",
+"en": "A high-performance serving framework for large language models and multimodal models."
+},
+{
+"id": "litellm",
+"name": "litellm",
+"en": "Call 100+ LLMs using OpenAI format."
+},
+{
+"id": "diffusers",
+"name": "diffusers",
+"en": "A library that provides pre-trained diffusion models for generating and editing images, audio, and video."
+},
+{
+"id": "peft",
+"name": "peft",
+"en": "A library for parameter-efficient fine-tuning of large pretrained models."
+},
+{
+"id": "trl",
+"name": "trl",
+"en": "A library for post-training transformer language models with SFT, DPO, GRPO, and other trainers."
+},
+{
+"id": "unsloth",
+"name": "unsloth",
+"en": "Faster, lower-memory LLM fine-tuning, as a Python library or a desktop app."
+},
+{
+"id": "axolotl",
+"name": "axolotl",
+"en": "A framework for fine-tuning and post-training large language models."
+},
+{
+"id": "faster-whisper",
+"name": "faster-whisper",
+"en": "A Whisper reimplementation on CTranslate2, up to 4 times faster than openai-whisper with less memory."
+},
+{
+"id": "gtts",
+"name": "gTTS",
+"en": "Python library and CLI tool for converting text to speech using Google Translate TTS."
+},
+{
+"id": "funasr",
+"name": "funasr",
+"en": "Industrial-grade speech recognition toolkit with speaker diarization and emotion detection."
+},
+{
+"id": "pytorch",
+"name": "pytorch",
+"en": "Tensors and Dynamic neural networks in Python with strong GPU acceleration."
+},
+{
+"id": "pytorch-lightning",
+"name": "pytorch-lightning",
+"en": "Deep learning framework to train, deploy, and ship AI products Lightning fast."
+},
+{
+"id": "jax",
+"name": "jax",
+"en": "A library for high-performance numerical computing with automatic differentiation and JIT compilation."
+},
+{
+"id": "keras",
+"name": "keras",
+"en": "A high-level deep learning library with support for JAX, TensorFlow, and PyTorch backends."
+},
+{
+"id": "tensorflow",
+"name": "tensorflow",
+"en": "An end-to-end machine learning platform from Google."
+},
+{
+"id": "gymnasium",
+"name": "gymnasium",
+"en": "A standard API for reinforcement learning environments with popular reference environments (gym successor)."
+},
+{
+"id": "stable-baselines3",
+"name": "stable-baselines3",
+"en": "PyTorch implementations of Stable Baselines (deep) reinforcement learning algorithms."
+},
+{
+"id": "scikit-learn",
+"name": "scikit-learn",
+"en": "The most popular Python library for Machine Learning with extensive documentation and community support."
+},
+{
+"id": "imbalanced-learn",
+"name": "imbalanced-learn",
+"en": "Resampling techniques for datasets with imbalanced classes, compatible with scikit-learn."
+},
+{
+"id": "pgmpy",
+"name": "pgmpy",
+"en": "A Python library for causal and probabilistic reasoning with graphical models."
+},
+{
+"id": "feature-engine",
+"name": "feature-engine",
+"en": "sklearn compatible API with the widest toolset for feature engineering and selection."
+},
+{
+"id": "xgboost",
+"name": "xgboost",
+"en": "A scalable, portable, and distributed gradient boosting library."
+},
+{
+"id": "lightgbm",
+"name": "lightgbm",
+"en": "A fast, distributed, high performance gradient boosting framework."
+},
+{
+"id": "catboost",
+"name": "catboost",
+"en": "A fast, scalable, high performance gradient boosting on decision trees library."
+},
+{
+"id": "prophet",
+"name": "prophet",
+"en": "A tool for producing forecasts for time series with multiple seasonality and trend changes."
+},
+{
+"id": "statsforecast",
+"name": "statsforecast",
+"en": "Fast statistical forecasting models such as ARIMA, ETS, and Theta, compiled with numba."
+},
+{
+"id": "sktime",
+"name": "sktime",
+"en": "A unified scikit-learn-style framework for forecasting and other time-series learning tasks."
+},
+{
+"id": "timesfm",
+"name": "timesfm",
+"en": "A pretrained foundation model from Google Research for time-series forecasting, with non-commercial default weights."
+},
+{
+"id": "optuna",
+"name": "optuna",
+"en": "A hyperparameter optimization framework with define-by-run search spaces and pruning of unpromising trials."
+},
+{
+"id": "hyperopt",
+"name": "hyperopt",
+"en": "Distributed asynchronous hyperparameter optimization with Tree-structured Parzen Estimators."
+},
+{
+"id": "nltk",
+"name": "nltk",
+"en": "A leading platform for building Python programs to work with human language data."
+},
+{
+"id": "spacy",
+"name": "spacy",
+"en": "A library for industrial-strength natural language processing in Python and Cython."
+},
+{
+"id": "gensim",
+"name": "gensim",
+"en": "Topic Modeling for Humans."
+},
+{
+"id": "stanza",
+"name": "stanza",
+"en": "The Stanford NLP Group's official Python library, supporting 60+ languages."
+},
+{
+"id": "jieba",
+"name": "jieba",
+"en": "The most popular Chinese text segmentation library."
+},
+{
+"id": "pypinyin",
+"name": "pypinyin",
+"en": "Convert Chinese hanzi (漢字) to pinyin (拼音)."
+},
+{
+"id": "opencc",
+"name": "OpenCC",
+"en": "Conversion between Traditional and Simplified Chinese, with regional variants and phrase-level rules."
+},
+{
+"id": "pangu-py",
+"name": "pangu.py",
+"en": "Paranoid text spacing."
+},
+{
+"id": "opencv-python",
+"name": "opencv-python",
+"en": "Open Source Computer Vision Library."
+},
+{
+"id": "ultralytics",
+"name": "ultralytics",
+"en": "Ultralytics YOLO for object detection, segmentation, pose estimation, classification, and tracking."
+},
+{
+"id": "kornia",
+"name": "kornia",
+"en": "Open Source Differentiable Computer Vision Library for PyTorch."
+},
+{
+"id": "fiftyone",
+"name": "fiftyone",
+"en": "The open-source tool for building high-quality datasets and computer vision models."
+},
+{
+"id": "pytesseract",
+"name": "pytesseract",
+"en": "A wrapper for the Tesseract OCR engine."
+},
+{
+"id": "easyocr",
+"name": "easyocr",
+"en": "Ready-to-use OCR with 80+ languages supported."
+},
+{
+"id": "annoy",
+"name": "annoy",
+"en": "Approximate Nearest Neighbors in C++/Python optimized for memory usage."
+},
+{
+"id": "implicit",
+"name": "implicit",
+"en": "A fast Python implementation of collaborative filtering for implicit datasets."
+},
+{
+"id": "scikit-surprise",
+"name": "scikit-surprise",
+"en": "A scikit for building and analyzing recommender systems."
+},
+{
+"id": "flask",
+"name": "flask",
+"en": "A microframework for Python."
+},
+{
+"id": "django",
+"name": "django",
+"en": "A high-level web framework that encourages rapid development and clean, pragmatic design."
+},
+{
+"id": "bottle",
+"name": "bottle",
+"en": "A fast and simple micro-framework distributed as a single file with no dependencies."
+},
+{
+"id": "pyramid",
+"name": "pyramid",
+"en": "A small, fast, down-to-earth, open source Python web framework."
+},
+{
+"id": "fasthtml",
+"name": "fasthtml",
+"en": "The fastest way to create an HTML app."
+},
+{
+"id": "starlette",
+"name": "starlette",
+"en": "A lightweight ASGI framework and toolkit for building high-performance async services."
+},
+{
+"id": "tornado",
+"name": "tornado",
+"en": "A web framework and asynchronous networking library."
+},
+{
+"id": "litestar",
+"name": "litestar",
+"en": "Production-ready, capable and extensible ASGI Web framework."
+},
+{
+"id": "reflex-reflex-dev",
+"name": "reflex",
+"en": "A framework for building reactive, full-stack web applications entirely with Python."
+},
+{
+"id": "django-rest-framework",
+"name": "django-rest-framework",
+"en": "A powerful and flexible toolkit to build web APIs."
+},
+{
+"id": "django-ninja",
+"name": "django-ninja",
+"en": "Fast, Django REST framework based on type hints and Pydantic."
+},
+{
+"id": "strawberry-django",
+"name": "strawberry-django",
+"en": "Strawberry GraphQL integration with Django."
+},
+{
+"id": "django-modern-rest",
+"name": "django-modern-rest",
+"en": "Modern REST with speed, types, async, msgspec, pydantic and other goodies."
+},
+{
+"id": "flask-restx",
+"name": "flask-restx",
+"en": "Fully featured framework for fast, easy and documented API development with Flask."
+},
+{
+"id": "flask-smorest",
+"name": "flask-smorest",
+"en": "A Flask/Marshmallow-based REST API framework with automatic OpenAPI documentation."
+},
+{
+"id": "apiflask",
+"name": "apiflask",
+"en": "A lightweight Python web API framework based on Flask, supporting marshmallow schemas and Pydantic models."
+},
+{
+"id": "fastapi",
+"name": "fastapi",
+"en": "A modern, fast, web framework for building APIs with standard Python type hints."
+},
+{
+"id": "strawberry",
+"name": "strawberry",
+"en": "A GraphQL library that leverages Python type annotations for schema definition."
+},
+{
+"id": "connexion",
+"name": "connexion",
+"en": "A spec-first framework that automatically handles requests based on your OpenAPI specification."
+},
+{
+"id": "grpcio",
+"name": "grpcio",
+"en": "HTTP/2-based RPC framework with Python bindings, built by Google."
+},
+{
+"id": "uvicorn",
+"name": "uvicorn",
+"en": "A lightning-fast ASGI server implementation."
+},
+{
+"id": "granian",
+"name": "granian",
+"en": "A Rust HTTP server for Python applications built on top of Hyper and Tokio, supporting WSGI/ASGI/RSGI."
+},
+{
+"id": "hypercorn",
+"name": "hypercorn",
+"en": "An ASGI and WSGI Server based on Hyper libraries and inspired by Gunicorn."
+},
+{
+"id": "gunicorn",
+"name": "gunicorn",
+"en": "A pre-fork WSGI server with a native ASGI worker, ported from Ruby's Unicorn project."
+},
+{
+"id": "waitress",
+"name": "waitress",
+"en": "Multi-threaded, powers Pyramid."
+},
+{
+"id": "websockets",
+"name": "websockets",
+"en": "A library for building WebSocket servers and clients with a focus on correctness and simplicity."
+},
+{
+"id": "channels",
+"name": "channels",
+"en": "Brings WebSocket, long-poll HTTP, and other async support to Django."
+},
+{
+"id": "flask-socketio",
+"name": "flask-socketio",
+"en": "Socket.IO integration for Flask applications."
+},
+{
+"id": "autobahn-python",
+"name": "autobahn-python",
+"en": "WebSocket & WAMP for Python on Twisted and asyncio."
+},
+{
+"id": "jinja",
+"name": "jinja",
+"en": "A modern and designer friendly templating language."
+},
+{
+"id": "mako",
+"name": "mako",
+"en": "Hyperfast and lightweight templating for the Python platform."
+},
+{
+"id": "whitenoise",
+"name": "whitenoise",
+"en": "Radically simplified static file serving for WSGI applications, with compression and caching headers."
+},
+{
+"id": "django-storages",
+"name": "django-storages",
+"en": "A collection of custom storage back ends for Django."
+},
+{
+"id": "django-compressor",
+"name": "django-compressor",
+"en": "Compresses linked and inline JavaScript or CSS into a single cached file."
+},
+{
+"id": "oauthlib",
+"name": "oauthlib",
+"en": "A generic and thorough implementation of the OAuth request-signing logic."
+},
+{
+"id": "authlib",
+"name": "authlib",
+"en": "A comprehensive library for building OAuth, OpenID Connect, and JWT/JWS/JWE/JWK/JWA."
+},
+{
+"id": "django-allauth",
+"name": "django-allauth",
+"en": "Authentication app for Django that \"just works.\""
+},
+{
+"id": "django-oauth-toolkit",
+"name": "django-oauth-toolkit",
+"en": "An OAuth 2.0 authorization server for Django."
+},
+{
+"id": "pyjwt",
+"name": "pyjwt",
+"en": "JSON Web Token implementation in Python."
+},
+{
+"id": "django-guardian",
+"name": "django-guardian",
+"en": "Implementation of per-object permissions for Django."
+},
+{
+"id": "django-rules",
+"name": "django-rules",
+"en": "A tiny but powerful app providing object-level permissions to Django, without requiring a database."
+},
+{
+"id": "flask-admin",
+"name": "flask-admin",
+"en": "Simple and extensible administrative interface framework for Flask."
+},
+{
+"id": "django-unfold",
+"name": "django-unfold",
+"en": "A modern Django admin theme for building dashboards, internal tools, and business applications."
+},
+{
+"id": "sqladmin",
+"name": "sqladmin",
+"en": "An admin interface for SQLAlchemy models in FastAPI and Starlette."
+},
+{
+"id": "django-grappelli",
+"name": "django-grappelli",
+"en": "A jazzy skin for the Django Admin-Interface."
+},
+{
+"id": "django-cms",
+"name": "django-cms",
+"en": "The easy-to-use and developer-friendly enterprise CMS powered by Django."
+},
+{
+"id": "pelican",
+"name": "pelican",
+"en": "Static site generator that supports Markdown and reST syntax."
+},
+{
+"id": "nikola",
+"name": "nikola",
+"en": "A static website and blog generator."
+},
+{
+"id": "requests",
+"name": "requests",
+"en": "HTTP Requests for Humans."
+},
+{
+"id": "aiohttp",
+"name": "aiohttp",
+"en": "Asynchronous HTTP client/server framework for asyncio and Python."
+},
+{
+"id": "httpx2",
+"name": "httpx2",
+"en": "HTTP/1.1 and HTTP/2 client with sync and async APIs, maintained by Pydantic (httpx fork)."
+},
+{
+"id": "urllib3",
+"name": "urllib3",
+"en": "An HTTP library with thread-safe connection pooling, file post, and more."
+},
+{
+"id": "httpx",
+"name": "httpx",
+"en": "A next generation HTTP client for Python."
+},
+{
+"id": "yarl",
+"name": "yarl",
+"en": "Yet another URL library."
+},
+{
+"id": "scrapy",
+"name": "scrapy",
+"en": "A fast high-level web crawling and scraping framework."
+},
+{
+"id": "crawl4ai",
+"name": "crawl4ai",
+"en": "An open-source, LLM-friendly web crawler that provides lightning-fast, structured data extraction specifically designed for AI agents."
+},
+{
+"id": "scrapling",
+"name": "scrapling",
+"en": "An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders."
+},
+{
+"id": "markdownify",
+"name": "markdownify",
+"en": "Convert HTML to Markdown, with customizable tag handling."
+},
+{
+"id": "feedparser",
+"name": "feedparser",
+"en": "Universal feed parser."
+},
+{
+"id": "trafilatura",
+"name": "trafilatura",
+"en": "A tool for gathering text and metadata from the web, with built-in content filtering."
+},
+{
+"id": "aiosmtplib",
+"name": "aiosmtplib",
+"en": "An asyncio SMTP client."
+},
+{
+"id": "django-anymail",
+"name": "django-anymail",
+"en": "Django email backends and webhooks for transactional email services such as Amazon SES, Brevo, Mailgun, Postmark, and Resend."
+},
+{
+"id": "yagmail",
+"name": "yagmail",
+"en": "Yet another Gmail/SMTP client."
+},
+{
+"id": "sqlalchemy",
+"name": "sqlalchemy",
+"en": "The Python SQL Toolkit and Object Relational Mapper."
+},
+{
+"id": "peewee",
+"name": "peewee",
+"en": "A small, expressive ORM."
+},
+{
+"id": "sqlmodel",
+"name": "sqlmodel",
+"en": "SQLModel is based on Python type annotations, and powered by Pydantic and SQLAlchemy."
+},
+{
+"id": "pynamodb",
+"name": "pynamodb",
+"en": "A Pythonic interface for Amazon DynamoDB."
+},
+{
+"id": "mongoengine",
+"name": "mongoengine",
+"en": "A Python Object-Document-Mapper for working with MongoDB."
+},
+{
+"id": "beanie",
+"name": "beanie",
+"en": "An asynchronous Python object-document mapper (ODM) for MongoDB."
+},
+{
+"id": "django-mongodb-backend",
+"name": "django-mongodb-backend",
+"en": "Official MongoDB database backend for Django."
+},
+{
+"id": "pymysql",
+"name": "pymysql",
+"en": "A pure-Python MySQL and MariaDB client library, based on PEP 249."
+},
+{
+"id": "mysqlclient",
+"name": "mysqlclient",
+"en": "MySQL and MariaDB connector (MySQLdb1 fork)."
+},
+{
+"id": "psycopg",
+"name": "psycopg",
+"en": "A PostgreSQL adapter for Python, the successor to psycopg2."
+},
+{
+"id": "asyncpg",
+"name": "asyncpg",
+"en": "A fast PostgreSQL Database Client Library for Python/asyncio."
+},
+{
+"id": "pgvector",
+"name": "pgvector",
+"en": "pgvector support for Python, adding vector types and similarity search to psycopg, asyncpg, SQLAlchemy, and Django."
+},
+{
+"id": "sqlite3",
+"name": "sqlite3",
+"en": "(Python standard library) SQLite interface compliant with DB-API 2.0."
+},
+{
+"id": "apsw",
+"name": "apsw",
+"en": "Another Python SQLite Wrapper, exposing the complete SQLite C API."
+},
+{
+"id": "sqlite-utils",
+"name": "sqlite-utils",
+"en": "Python CLI utility and library for manipulating SQLite databases."
+},
+{
+"id": "clickhouse-connect",
+"name": "clickhouse-connect",
+"en": "The official ClickHouse client, with SQLAlchemy and Superset connectors."
+},
+{
+"id": "clickhouse-driver",
+"name": "clickhouse-driver",
+"en": "Python driver with native interface for ClickHouse."
+},
+{
+"id": "pyodbc",
+"name": "pyodbc",
+"en": "An ODBC bridge for connecting to SQL Server and any other ODBC-accessible database."
+},
+{
+"id": "oracledb",
+"name": "oracledb",
+"en": "The official Python driver for Oracle Database, successor to cxOracle."
+},
+{
+"id": "mssql-python",
+"name": "mssql-python",
+"en": "Official Microsoft driver for SQL Server and Azure SQL, built on ODBC for high performance."
+},
+{
+"id": "redis",
+"name": "redis",
+"en": "The Python client for Redis."
+},
+{
+"id": "pymongo",
+"name": "pymongo",
+"en": "The official Python client for MongoDB."
+},
+{
+"id": "cassandra-driver",
+"name": "cassandra-driver",
+"en": "The Python Driver for Apache Cassandra."
+},
+{
+"id": "duckdb",
+"name": "duckdb",
+"en": "An in-process SQL OLAP database management system; optimized for analytics and fast queries, similar to SQLite but for analytical workloads."
+},
+{
+"id": "chdb",
+"name": "chdb",
+"en": "In-process OLAP SQL engine with the full ClickHouse dialect, zero-copy pandas/Arrow interop, and federation to remote ClickHouse clusters via remoteSecure()."
+},
+{
+"id": "lancedb",
+"name": "lancedb",
+"en": "A developer-friendly embedded retrieval database for multimodal AI."
+},
+{
+"id": "chromadb",
+"name": "chromadb",
+"en": "An open-source embedding database for building AI applications with embeddings and semantic search."
+},
+{
+"id": "zvec",
+"name": "zvec",
+"en": "A lightweight, in-process vector database that embeds directly into applications."
+},
+{
+"id": "tinydb",
+"name": "tinydb",
+"en": "A tiny, document-oriented database."
+},
+{
+"id": "cachetools",
+"name": "cachetools",
+"en": "Extensible memoizing collections and decorators."
+},
+{
+"id": "diskcache",
+"name": "diskcache",
+"en": "SQLite and file backed cache backend, compatible with Django."
+},
+{
+"id": "dogpile-cache",
+"name": "dogpile.cache",
+"en": "A caching API for Redis, Memcached, and other backends, with coordinated value regeneration."
+},
+{
+"id": "hishel",
+"name": "hishel",
+"en": "RFC 9111 compliant HTTP caching for clients like httpx and requests and servers like FastAPI, with sync and async support."
+},
+{
+"id": "django-redis",
+"name": "django-redis",
+"en": "Full-featured Redis cache backend for Django."
+},
+{
+"id": "django-cacheops",
+"name": "django-cacheops",
+"en": "A slick ORM cache with automatic granular event-driven invalidation."
+},
+{
+"id": "opensearch-py",
+"name": "opensearch-py",
+"en": "The official low-level Python client for OpenSearch."
+},
+{
+"id": "elasticsearch-elastic",
+"name": "elasticsearch",
+"en": "The official low-level Python client for Elasticsearch."
+},
+{
+"id": "meilisearch-meilisearch",
+"name": "meilisearch",
+"en": "The official Python client for the Meilisearch search engine."
+},
+{
+"id": "django-haystack",
+"name": "django-haystack",
+"en": "Modular search for Django."
+},
+{
+"id": "faiss-cpu",
+"name": "faiss-cpu",
+"en": "A library for efficient similarity search and clustering of dense vectors."
+},
+{
+"id": "msgpack",
+"name": "msgpack",
+"en": "MessagePack serializer implementation for Python."
+},
+{
+"id": "orjson",
+"name": "orjson",
+"en": "Fast, correct JSON library."
+},
+{
+"id": "marshmallow",
+"name": "marshmallow",
+"en": "A lightweight library for converting complex objects to and from simple Python datatypes."
+},
+{
+"id": "msgspec",
+"name": "msgspec",
+"en": "A fast serialization and validation library with built-in support for JSON, MessagePack, YAML, and TOML."
+},
+{
+"id": "cloudpickle",
+"name": "cloudpickle",
+"en": "Extends pickle to functions, lambdas, and interactively defined classes, for shipping code to remote workers."
+},
+{
+"id": "dill",
+"name": "dill",
+"en": "Extends pickle to serialize almost any Python object, including closures and whole interpreter sessions."
+},
+{
+"id": "pandas",
+"name": "pandas",
+"en": "A library providing high-performance, easy-to-use data structures and data analysis tools."
+},
+{
+"id": "polars",
+"name": "polars",
+"en": "A fast DataFrame library implemented in Rust with a Python API."
+},
+{
+"id": "ibis-framework",
+"name": "ibis-framework",
+"en": "A portable Python dataframe library with a single API for 20+ backends."
+},
+{
+"id": "awswrangler",
+"name": "awswrangler",
+"en": "Pandas integration with AWS services like Athena, Glue, Redshift, S3, and DynamoDB."
+},
+{
+"id": "dlt",
+"name": "dlt",
+"en": "A Python library for building data pipelines with automatic schema inference, incremental loading, and support for multiple sources and destinations."
+},
+{
+"id": "yfinance",
+"name": "yfinance",
+"en": "Easy Pythonic way to download market and financial data from Yahoo Finance."
+},
+{
+"id": "akshare",
+"name": "akshare",
+"en": "A financial data interface library, with data provided for academic research only."
+},
+{
+"id": "edgartools",
+"name": "edgartools",
+"en": "Library for downloading structured data from SEC EDGAR filings and XBRL financial statements."
+},
+{
+"id": "openbb",
+"name": "openbb",
+"en": "A financial data platform for analysts, quants and AI agents."
+},
+{
+"id": "pydantic",
+"name": "pydantic",
+"en": "Data validation using Python type hints."
+},
+{
+"id": "jsonschema",
+"name": "jsonschema",
+"en": "An implementation of JSON Schema for Python."
+},
+{
+"id": "great-expectations",
+"name": "great-expectations",
+"en": "A data quality framework for validating, documenting, and profiling data with declarative expectations."
+},
+{
+"id": "pandera",
+"name": "pandera",
+"en": "A data validation library for dataframes, with support for pandas, polars, PySpark, and more."
+},
+{
+"id": "matplotlib",
+"name": "matplotlib",
+"en": "A comprehensive library for creating static, animated, and interactive visualizations."
+},
+{
+"id": "plotly",
+"name": "plotly",
+"en": "Interactive graphing library for Python."
+},
+{
+"id": "seaborn",
+"name": "seaborn",
+"en": "Statistical data visualization using Matplotlib."
+},
+{
+"id": "altair",
+"name": "altair",
+"en": "Declarative statistical visualization library for Python."
+},
+{
+"id": "bokeh",
+"name": "bokeh",
+"en": "Interactive Web Plotting for Python."
+},
+{
+"id": "graphviz-xflr6",
+"name": "graphviz",
+"en": "Simple Python interface for creating and rendering Graphviz graphs."
+},
+{
+"id": "cartopy",
+"name": "cartopy",
+"en": "A cartographic Python library with matplotlib support."
+},
+{
+"id": "graphify",
+"name": "graphify",
+"en": "Turn any folder of code, SQL schemas, docs, papers, images, or videos into a queryable knowledge graph."
+},
+{
+"id": "streamlit",
+"name": "streamlit",
+"en": "A framework which lets you build dashboards, generate reports, or create chat apps in minutes."
+},
+{
+"id": "dash",
+"name": "dash",
+"en": "A framework for building data apps and dashboards in pure Python, built on Plotly."
+},
+{
+"id": "gradio",
+"name": "gradio",
+"en": "Build and share machine learning apps, all in Python."
+},
+{
+"id": "geopandas",
+"name": "geopandas",
+"en": "Python tools for geographic data (GeoSeries/GeoDataFrame) built on pandas."
+},
+{
+"id": "geopy",
+"name": "geopy",
+"en": "Python Geocoding Toolbox."
+},
+{
+"id": "geojson",
+"name": "geojson",
+"en": "Python bindings and utilities for GeoJSON."
+},
+{
+"id": "numpy",
+"name": "numpy",
+"en": "A fundamental package for scientific computing with Python."
+},
+{
+"id": "scipy",
+"name": "scipy",
+"en": "Fundamental algorithms for scientific computing in Python."
+},
+{
+"id": "numba",
+"name": "numba",
+"en": "A NumPy-aware JIT compiler for Python, using LLVM."
+},
+{
+"id": "statsmodels",
+"name": "statsmodels",
+"en": "Statistical modeling and econometrics in Python."
+},
+{
+"id": "rdkit",
+"name": "rdkit",
+"en": "Cheminformatics and Machine Learning Software."
+},
+{
+"id": "biopython",
+"name": "biopython",
+"en": "Biopython is a set of freely available tools for biological computation."
+},
+{
+"id": "pint",
+"name": "pint",
+"en": "Operate and manipulate physical quantities with units and dimensional analysis."
+},
+{
+"id": "astropy",
+"name": "astropy",
+"en": "A community Python library for Astronomy."
+},
+{
+"id": "obspy",
+"name": "obspy",
+"en": "A Python toolbox for seismology."
+},
+{
+"id": "simpy",
+"name": "simpy",
+"en": "A process-based discrete-event simulation framework."
+},
+{
+"id": "mesa",
+"name": "mesa",
+"en": "An agent-based modeling framework for building, analyzing, and visualizing complex system simulations."
+},
+{
+"id": "shapely",
+"name": "shapely",
+"en": "Manipulation and analysis of geometric objects in the Cartesian plane."
+},
+{
+"id": "colour-science",
+"name": "colour-science",
+"en": "Implementing a comprehensive number of colour theory transformations and algorithms."
+},
+{
+"id": "qiskit",
+"name": "qiskit",
+"en": "An IBM-backed quantum SDK for building, simulating, and running circuits on real quantum hardware."
+},
+{
+"id": "pennylane",
+"name": "pennylane",
+"en": "A cross-platform library for quantum computing, quantum machine learning, and quantum chemistry."
+},
+{
+"id": "cirq",
+"name": "cirq",
+"en": "A Google-developed framework focused on hardware-aware quantum circuit design for NISQ devices."
+},
+{
+"id": "sortedcontainers",
+"name": "sortedcontainers",
+"en": "Fast and pure-Python implementation of sorted collections."
+},
+{
+"id": "algorithms",
+"name": "algorithms",
+"en": "Minimal examples of data structures and algorithms."
+},
+{
+"id": "thealgorithms",
+"name": "thealgorithms",
+"en": "All Algorithms implemented in Python."
+},
+{
+"id": "python-patterns",
+"name": "python-patterns",
+"en": "A collection of design patterns and idioms in Python."
+},
+{
+"id": "python-statemachine",
+"name": "python-statemachine",
+"en": "Expressive statecharts and finite state machines with a declarative API, in sync and async codebases."
+},
+{
+"id": "ipython",
+"name": "ipython",
+"en": "A powerful interactive Python shell, and the kernel behind Jupyter notebooks."
+},
+{
+"id": "notebook",
+"name": "notebook",
+"en": "A web-based notebook environment for interactive computing."
+},
+{
+"id": "marimo",
+"name": "marimo",
+"en": "A reactive notebook for Python, stored as pure Python and runnable as a script or app."
+},
+{
+"id": "ptpython",
+"name": "ptpython",
+"en": "Advanced Python REPL built on top of the python-prompt-toolkit."
+},
+{
+"id": "import-linter",
+"name": "import-linter",
+"en": "A linter that enforces architectural constraints on imports between Python modules."
+},
+{
+"id": "vulture",
+"name": "vulture",
+"en": "A tool for finding and analyzing dead Python code."
+},
+{
+"id": "complexipy",
+"name": "complexipy",
+"en": "Cognitive complexity analysis for Python code, written in Rust."
+},
+{
+"id": "prospector",
+"name": "prospector",
+"en": "A tool to analyze Python code."
+},
+{
+"id": "pre-commit",
+"name": "pre-commit",
+"en": "A framework for managing and maintaining multi-language pre-commit hooks."
+},
+{
+"id": "ruff",
+"name": "ruff",
+"en": "An extremely fast Python linter and code formatter."
+},
+{
+"id": "black",
+"name": "black",
+"en": "The uncompromising Python code formatter."
+},
+{
+"id": "isort",
+"name": "isort",
+"en": "A Python utility / library to sort imports."
+},
+{
+"id": "pylint",
+"name": "pylint",
+"en": "A fully customizable source code analyzer."
+},
+{
+"id": "flake8",
+"name": "flake8",
+"en": "A wrapper around pycodestyle, pyflakes and McCabe."
+},
+{
+"id": "bandit",
+"name": "bandit",
+"en": "A tool designed to find common security issues in Python code."
+},
+{
+"id": "rope",
+"name": "rope",
+"en": "Rope is a Python refactoring library."
+}
+]

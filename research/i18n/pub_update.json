@@ -1,0 +1,30 @@
+{
+ "pub.s1d": {
+  "en": "macOS includes Git (the first run offers to install the command-line tools); on Windows install Git for Windows (with Git Bash). upload-all.sh handles sign-in automatically: GitHub CLI signs you in through the browser, an SSH key is used if you have one, otherwise paste a personal access token (not your password).",
+  "zh-TW": "Mac 已內建 Git（第一次執行會提示安裝命令列工具）；Windows 請裝 Git for Windows（含 Git Bash）。登入由 upload-all.sh 自動處理：有 GitHub CLI 就用瀏覽器登入，有 SSH 金鑰就用金鑰，都沒有就貼上個人存取權杖（Personal access token，不是密碼）。"
+ },
+ "pub.s3d": {
+  "en": "Open a terminal in the extracted folder (the one with upload-all.sh) and type owner/repository, e.g. kuonanhong/OpenSource-Apps-Academy; a full URL also works, and stray spaces or arrow-key codes are cleaned up automatically. No Python needed.",
+  "zh-TW": "在解壓後的資料夾（有 upload-all.sh 的那層）開終端機，輸入「帳號/倉庫名」即可，例如 kuonanhong/OpenSource-Apps-Academy；貼完整網址也可以，多打的空白或方向鍵會自動清掉。不需要 Python。"
+ },
+ "pub.s4d": {
+  "en": "upload-all.sh prepares your documents, checks that the repository exists, signs you in and uploads all local files (except models/, .env and documents/private/); afterwards only changed files are sent.",
+  "zh-TW": "upload-all.sh 會整理教材、檢查倉庫是否存在、自動登入，並上傳所有本地檔案（models/、.env、documents/private/ 除外）；之後每次只傳有變更的檔案。"
+ },
+ "pub.s5d": {
+  "en": "Repository Settings → Pages → Source: “Deploy from a branch” → Branch: main, folder / (root) → Save. The main branch appears in the menu only after the first successful upload; if GitHub CLI is signed in, upload-all.sh does this step for you.",
+  "zh-TW": "倉庫 Settings → Pages → Source 選「Deploy from a branch」→ Branch 選 main、資料夾 / (root) → Save。上傳成功後選單才會出現 main；已登入 GitHub CLI 時 upload-all.sh 會自動完成這一步。"
+ },
+ "pub.s6d": {
+  "en": "After 1–3 minutes (when “pages build and deployment” shows a green check in the Actions tab), open the address above — phones and tablets work too.",
+  "zh-TW": "約 1–3 分鐘後（Actions 分頁的 pages build and deployment 出現綠色勾勾），用上方網址開啟；手機、平板也能用。"
+ },
+ "pub.f1": {
+  "en": "Getting 404? Wait 1–3 minutes and check that Pages is set to Deploy from a branch → main → / (root); the address is case-sensitive like the repository name.",
+  "zh-TW": "網址打開是 404？等 1–3 分鐘，並確認 Pages 設定是 Deploy from a branch → main → / (root)；網址大小寫要和倉庫名稱一致。"
+ },
+ "pub.f6": {
+  "en": "Upload failed? The password must be a token, not your GitHub password (create one at github.com/settings/tokens with the repo scope); or install GitHub CLI (brew install gh) and run upload-all.sh again — it signs you in through the browser.",
+  "zh-TW": "上傳失敗？Password 要貼「權杖」而不是 GitHub 密碼（github.com/settings/tokens 建立，勾選 repo）；或安裝 GitHub CLI（brew install gh）後再執行一次 upload-all.sh，它會用瀏覽器登入。"
+ }
+}

@@ -1,0 +1,2067 @@
+[
+{
+"id": "mopidy",
+"name": "Mopidy",
+"en": "Extensible music server. Offers a superset of the mpd API, as well as integration with 3rd party services like Spotify, SoundCloud etc."
+},
+{
+"id": "mosparo",
+"name": "mosparo",
+"en": "The modern spam protection tool. It replaces other captcha methods with a simple and easy to use spam protection solution."
+},
+{
+"id": "mother-of-all-self-hosting",
+"name": "Mother-of-All-Self-Hosting",
+"en": "Ansible playbook which helps you host services as Docker containers on your own server."
+},
+{
+"id": "motion-tools-antragsgr-n",
+"name": "motion.tools (Antragsgrün)",
+"en": "Manage motions and amendments for (political) conventions."
+},
+{
+"id": "motioneye",
+"name": "motionEye",
+"en": "Online interface for the software Motion, a video surveillance program with motion detection."
+},
+{
+"id": "movary",
+"name": "Movary",
+"en": "Web app to track and rate your watched movies."
+},
+{
+"id": "movim",
+"name": "Movim",
+"en": "Modern, federated social network based on XMPP, with a fully featured group-chat, subscriptions and microblogging."
+},
+{
+"id": "mox",
+"name": "Mox",
+"en": "Complete e-mail solution with IMAP4, SMTP, SPF, DKIM, DMARC, MTA-STS, DANE and DNSSEC, reputation-based and content-based junk filtering, Internationalization (IDNA), automatic TLS with ACME and Let's Encrypt, account autoconfiguration, and webmail."
+},
+{
+"id": "mpd",
+"name": "mpd",
+"en": "Daemon to remotely play music, stream music, handle and organize playlists. Many clients available."
+},
+{
+"id": "mstream",
+"name": "mStream",
+"en": "Music streaming server with GUI management tools. Runs on Mac, Windows, and Linux."
+},
+{
+"id": "mta-sa",
+"name": "MTA:SA",
+"en": "Add network play functionality to Rockstar North's Grand Theft Auto game series, in which this functionality is not originally found."
+},
+{
+"id": "multi-scrobbler",
+"name": "multi-scrobbler",
+"en": "Scrobble plays from multiple sources to multiple scrobbling services."
+},
+{
+"id": "mumble",
+"name": "Mumble",
+"en": "Low-latency, high quality voice/text chat software."
+},
+{
+"id": "musikcube",
+"name": "musikcube",
+"en": "Streaming audio server with Linux/macOS/Windows/Android clients."
+},
+{
+"id": "mybb",
+"name": "MyBB",
+"en": "Free, extensible forum software package."
+},
+{
+"id": "mybucks-online",
+"name": "Mybucks.online",
+"en": "Secure, browser-based, password-only self-custodial cryptocurrency wallet."
+},
+{
+"id": "mycart",
+"name": "myCart",
+"en": "Shopping cart in 1 file (with support for payment by card or cryptocurrency)."
+},
+{
+"id": "myfin-budget",
+"name": "MyFin Budget",
+"en": "Personal finances platform (web + REST API + Android) that'll help you budget, keep track of your income/spending and forecast your financial future."
+},
+{
+"id": "myip",
+"name": "MyIP",
+"en": "All in one IP Toolbox. Easy to check what's your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test, MTR test, check website availability and more."
+},
+{
+"id": "mylar3",
+"name": "Mylar3",
+"en": "Automated Comic Book (cbr/cbz) downloader program for use with NZB and torrents."
+},
+{
+"id": "mymangadb",
+"name": "MyMangaDB",
+"en": "Manga collection manager with automatic metadata, MyAnimeList import and detailed collection statistics."
+},
+{
+"id": "myspeed",
+"name": "MySpeed",
+"en": "Speed test analysis software that shows your internet speed for up to 30 days."
+},
+{
+"id": "mytinytodo",
+"name": "myTinyTodo",
+"en": "Simple way to manage your todo list in AJAX style. Uses PHP, jQuery, SQLite/MySQL. GTD compliant."
+},
+{
+"id": "mytube",
+"name": "MyTube",
+"en": "Downloader and player for yt-dlp-supported sites with channel subscriptions, cloud upload support, and local library organization."
+},
+{
+"id": "navidrome-music-server",
+"name": "Navidrome Music Server",
+"en": "Modern Music Server and Streamer, compatible with Subsonic/Airsonic."
+},
+{
+"id": "nefarious",
+"name": "nefarious",
+"en": "Automate downloading Movies and TV Shows."
+},
+{
+"id": "neko",
+"name": "Neko",
+"en": "Virtual browser that runs in docker and uses WebRTC."
+},
+{
+"id": "neonlink",
+"name": "NeonLink",
+"en": "Bookmark service with unique design and simple installation with Docker."
+},
+{
+"id": "neos",
+"name": "Neos",
+"en": "Neos or TYPO3 Neos (for version 1) is a modern, open source CMS."
+},
+{
+"id": "netalertx",
+"name": "NetAlertX",
+"en": "Network intruder and presence detector. Scans for devices connected to your network and alerts you if new and unknown devices are found."
+},
+{
+"id": "netron",
+"name": "Netron",
+"en": "Visualizer for neural network and machine learning models."
+},
+{
+"id": "neverkin",
+"name": "Neverkin",
+"en": "Collaborative writing, worldbuilding and D&D-session-planning app. Tools for organizing your notes and stories."
+},
+{
+"id": "newsblur",
+"name": "NewsBlur",
+"en": "Personal news reader that brings people together to talk about the world. A new sound of an old instrument."
+},
+{
+"id": "newspipe",
+"name": "Newspipe",
+"en": "Web news reader."
+},
+{
+"id": "nextcloud-memories",
+"name": "Nextcloud Memories",
+"en": "Fast, modern and advanced photo management suite. Runs as a Nextcloud app."
+},
+{
+"id": "nextcloudpi",
+"name": "NextCloudPi",
+"en": "Nextcloud preinstalled and preconfigured, with a text and web management interface and all the tools needed to self host private data. With installation images for Raspberry Pi, Odroid, Rock64, Docker, and a curl installer for Armbian/Debian."
+},
+{
+"id": "nextgis-web",
+"name": "NextGIS Web",
+"en": "Web GIS server for geospatial data management, web map publishing, and QGIS-centered collaborative workflows."
+},
+{
+"id": "nginx-proxy-manager",
+"name": "Nginx Proxy Manager",
+"en": "Docker container for managing Nginx proxy hosts with a simple, powerful interface."
+},
+{
+"id": "nginx",
+"name": "NGINX",
+"en": "HTTP and reverse proxy server, mail proxy server, and generic TCP/UDP proxy server."
+},
+{
+"id": "ngircd",
+"name": "ngircd",
+"en": "Portable and lightweight Internet Relay Chat server for small or private networks."
+},
+{
+"id": "nimbus",
+"name": "Nimbus",
+"en": "Modern drag-and-drop homelab dashboard with visual editor and simple configuration."
+},
+{
+"id": "nirvati",
+"name": "Nirvati",
+"en": "Easily 1-click spin up popular self-hosted apps from a convenient web interface."
+},
+{
+"id": "node-red",
+"name": "Node RED",
+"en": "Browser-based flow editor that helps you wiring hardware devices, APIs and online services to create IoT solutions."
+},
+{
+"id": "nodebb",
+"name": "NodeBB",
+"en": "Forum software built for the modern web."
+},
+{
+"id": "nominatim",
+"name": "Nominatim",
+"en": "Server application for geocoding (address -> coordinates) and reverse geocoding (coordinates -> address) on OpenStreetMap data."
+},
+{
+"id": "nona",
+"name": "Nona",
+"en": "Remote configuration and feature flag service with a single REST API, multiple environments, and official JavaScript and .NET clients (alternative to Firebase Remote Config)."
+},
+{
+"id": "noosfero",
+"name": "Noosfero",
+"en": "Platform for social and solidarity economy networks with blog, e-Portfolios, CMS, RSS, thematic discussion, events agenda and collective intelligence for solidarity economy in the same system."
+},
+{
+"id": "not-th-re",
+"name": "not-th.re",
+"en": "Simple paste sharing platform, with client side encryption, featuring the monaco browser-based code editor."
+},
+{
+"id": "note-mark",
+"name": "Note Mark",
+"en": "Minimal web-based Markdown notes app."
+},
+{
+"id": "notediscovery",
+"name": "NoteDiscovery",
+"en": "Markdown note-taking app with plain-file storage, graph view, and MCP integration (alternative to Obsidian, Notion)."
+},
+{
+"id": "notifo",
+"name": "Notifo",
+"en": "Multichannel notification server with support for Email, Mobile Push, Web Push, SMS, messaging and a javascript plugin."
+},
+{
+"id": "novu",
+"name": "Novu",
+"en": "Notification infrastructure for developers."
+},
+{
+"id": "ntfy",
+"name": "ntfy",
+"en": "Push notifications to phone or desktop using HTTP PUT/POST, with Android app, CLI and web app, similar to Pushover and Gotify."
+},
+{
+"id": "nullboard",
+"name": "Nullboard",
+"en": "Single-page minimalist kanban board; compact, highly readable and quick to use."
+},
+{
+"id": "numa",
+"name": "Numa",
+"en": "Ad-blocking DNS resolver with DNSSEC-validating recursive resolution, DoH/DoT/Oblivious DoH, ephemeral overrides, and local service domains, in a single Rust binary (alternative to Pi-hole, AdGuard Home, NextDNS)."
+},
+{
+"id": "nutritrace",
+"name": "NutriTrace",
+"en": "Nutrition and diet tracker with barcode scanning, wearable integrations (Fitbit, Withings, Garmin, Health Connect), adaptive calorie goals, multi-user sharing, and a built-in AI assistant (alternative to MyFitnessPal, Cronometer)."
+},
+{
+"id": "nymphcast",
+"name": "NymphCast",
+"en": "Turn your choice of Linux-capable hardware into an audio and video source for a television or powered speakers (alternative to Chromecast)."
+},
+{
+"id": "october",
+"name": "october",
+"en": "CMS platform based on the Laravel PHP Framework."
+},
+{
+"id": "octobot",
+"name": "OctoBot",
+"en": "Cryptocurrency trading bot."
+},
+{
+"id": "octobox",
+"name": "Octobox",
+"en": "Take back control of your GitHub Notifications."
+},
+{
+"id": "octoprint",
+"name": "Octoprint",
+"en": "Snappy web interface for controlling consumer 3D printers."
+},
+{
+"id": "ocular",
+"name": "Ocular",
+"en": "Simplistic and straightforward budgeting app to track your budget across months and years."
+},
+{
+"id": "odoo",
+"name": "Odoo",
+"en": "Free open source ERP system."
+},
+{
+"id": "ofbiz",
+"name": "OFBiz",
+"en": "Enterprise Resource Planning system with a suite of business applications flexible enough to be used across any industry."
+},
+{
+"id": "offen",
+"name": "Offen",
+"en": "Fair, lightweight and open web analytics tool. Gain insights while your users have full access to their data."
+},
+{
+"id": "olivetin",
+"name": "OliveTin",
+"en": "Web interface for running Linux shell commands."
+},
+{
+"id": "ombi",
+"name": "Ombi",
+"en": "Content request system for Plex/Emby, connects to SickRage, CouchPotato, Sonarr, with a growing feature set."
+},
+{
+"id": "omeka-s",
+"name": "Omeka S",
+"en": "Next-generation web publishing platform for institutions interested in connecting digital cultural heritage collections with other resources online."
+},
+{
+"id": "omeka",
+"name": "Omeka",
+"en": "Create complex narratives and share rich collections, adhering to Dublin Core standards with Omeka on your server, designed for scholars, museums, libraries, archives, and enthusiasts."
+},
+{
+"id": "omnitools",
+"name": "OmniTools",
+"en": "Collection of powerful web-based tools for everyday tasks (coding, manipulating images/videos, PDFs or crunching numbers...)."
+},
+{
+"id": "one-time-secret",
+"name": "One Time Secret",
+"en": "Share sensitive information securely with self-destructing links that are only viewable once."
+},
+{
+"id": "onedev",
+"name": "OneDev",
+"en": "All-In-One DevOps Platform. With Git Management, Issue Tracking, and CI/CD. Simple yet Powerful."
+},
+{
+"id": "onionshare",
+"name": "OnionShare",
+"en": "Securely and anonymously share a file of any size."
+},
+{
+"id": "onloc",
+"name": "Onloc",
+"en": "Track and share your location in real time. Control and lock stolen or lost phones."
+},
+{
+"id": "onlyoffice",
+"name": "ONLYOFFICE",
+"en": "Office suite that enables you to manage documents, projects, team and customer relations in one place."
+},
+{
+"id": "onyx-community-edition",
+"name": "Onyx Community Edition",
+"en": "Chat UI that works with any LLM. It comes loaded with advanced features like agents, web search, RAG, MCP, deep research, Connectors to 40+ knowledge sources, and more."
+},
+{
+"id": "open-archiver",
+"name": "Open Archiver",
+"en": "Email archiving solution with full-text search and eDiscovery search features."
+},
+{
+"id": "open-eclass",
+"name": "Open eClass",
+"en": "Open eClass is an advanced e-learning solution that can enhance the teaching and learning process."
+},
+{
+"id": "open-food-network",
+"name": "Open Food Network",
+"en": "Online marketplace for local food. It enables a network of independent online food stores that connect farmers and food hubs with individuals and local businesses."
+},
+{
+"id": "open-meteo",
+"name": "Open-Meteo",
+"en": "Weather API with open-data forecasts, historical and climate data from all major national weather services."
+},
+{
+"id": "open-quartermaster",
+"name": "Open QuarterMaster",
+"en": "Powerful inventory management system, designed to be flexible and scalable."
+},
+{
+"id": "open-source-pos",
+"name": "Open Source POS",
+"en": "Open Source Point of Sale is a web based point of sale system."
+},
+{
+"id": "open-source-routing-machine-osrm",
+"name": "Open Source Routing Machine (OSRM)",
+"en": "High performance routing engine designed to run on OpenStreetMap data and offering an HTTP API, C++ library interface, and Nodejs wrapper."
+},
+{
+"id": "openbudgeteer",
+"name": "OpenBudgeteer",
+"en": "Budgeting app based on the Bucket Budgeting Principle."
+},
+{
+"id": "opencart",
+"name": "OpenCart",
+"en": "Shopping cart solution."
+},
+{
+"id": "opencloud",
+"name": "OpenCloud",
+"en": "File Sharing and Collaboration Platform."
+},
+{
+"id": "openelis-global",
+"name": "OpenELIS Global",
+"en": "Laboratory information system (LIS/LIMS) for clinical, public health, environmental and vector surveillance labs. FHIR-native, with analyzer integration (ASTM/HL7), quality control and national-scale reporting."
+},
+{
+"id": "openemr",
+"name": "OpenEMR",
+"en": "Electronic health records and medical practice management solution."
+},
+{
+"id": "openfire",
+"name": "Openfire",
+"en": "Real time collaboration (RTC) server."
+},
+{
+"id": "opengist",
+"name": "Opengist",
+"en": "Pastebin powered by Git."
+},
+{
+"id": "openhab",
+"name": "openHAB",
+"en": "Vendor and technology agnostic open source software for home automation."
+},
+{
+"id": "openhabittracker",
+"name": "OpenHabitTracker",
+"en": "Track habits, tasks and notes with time tracking, calendar view and completion statistics."
+},
+{
+"id": "openmediavault",
+"name": "OpenMediaVault",
+"en": "Network attached storage (NAS) solution based on Debian Linux. It contains services like SSH, (S)FTP, SMB/CIFS, DAAP media server, RSync, BitTorrent client and many more."
+},
+{
+"id": "openmeetings",
+"name": "Openmeetings",
+"en": "Video conferencing, instant messaging, whiteboard, collaborative document editing and other groupware tools using API functions of the Red5 Streaming Server for Remoting and Streaming."
+},
+{
+"id": "openolat",
+"name": "OpenOLAT",
+"en": "Learning management system for teaching, education, assessment and communication."
+},
+{
+"id": "openolitor",
+"name": "OpenOlitor",
+"en": "Administration platform for Community Supported Agriculture groups."
+},
+{
+"id": "openproject",
+"name": "OpenProject",
+"en": "Manage your projects, tasks and goals. Collaborate via work packages and link them to your pull requests on Github."
+},
+{
+"id": "openreader",
+"name": "OpenReader",
+"en": "EPUB, PDF, DOCX, MD, and TXT file text to speech document reader. Read documents in realtime with high-quality TTS; or extract audiobooks."
+},
+{
+"id": "openremote",
+"name": "OpenRemote",
+"en": "IoT Asset management, Flow Rules and WHEN-THEN rules, Data visualization, Edge Gateway."
+},
+{
+"id": "openrouteservice",
+"name": "OpenRouteService",
+"en": "Route service with directions, isochrones, time-distance matrix, route optimization, etc."
+},
+{
+"id": "opensearch",
+"name": "OpenSearch",
+"en": "Distributed and RESTful search engine."
+},
+{
+"id": "opensign",
+"name": "OpenSign",
+"en": "Document signing software (alternative to DocuSign)."
+},
+{
+"id": "opensips",
+"name": "openSIPS",
+"en": "SIP proxy/server for voice, video, IM, presence and any other SIP extensions."
+},
+{
+"id": "openslides",
+"name": "OpenSlides",
+"en": "Presentation and assembly system for managing and projecting agenda, motions and elections of an assembly."
+},
+{
+"id": "opensmtpd",
+"name": "OpenSMTPD",
+"en": "Secure SMTP server implementation from the OpenBSD project."
+},
+{
+"id": "openssh-sftp-server",
+"name": "OpenSSH SFTP server",
+"en": "Secure File Transfer Program."
+},
+{
+"id": "openstreetmap",
+"name": "OpenStreetMap",
+"en": "Collaborative project to create a free editable map of the world."
+},
+{
+"id": "opentripplanner",
+"name": "OpenTripPlanner",
+"en": "Multimodal trip planning software based on OpenStreetMap data and consuming published GTFS-formatted data to suggest routes using local public transit systems."
+},
+{
+"id": "openttd",
+"name": "OpenTTD",
+"en": "Transport tycoon simulation game."
+},
+{
+"id": "openwa",
+"name": "OpenWA",
+"en": "WhatsApp API gateway exposing messaging as REST endpoints, with a web dashboard, multi-account sessions, and webhook events (alternative to WhatsApp Business API providers)."
+},
+{
+"id": "openziti",
+"name": "OpenZiti",
+"en": "Fully-featured, zero trust, full mesh overlay network. Includes a 2FA support out of the box, clients for all major desktop/mobile OS'es."
+},
+{
+"id": "operational-co",
+"name": "Operational.co",
+"en": "Receive alerts in a live timeline from your product."
+},
+{
+"id": "opik",
+"name": "Opik",
+"en": "Evaluate, test, and ship LLM applications with a suite of observability tools to calibrate language model outputs across your dev and production lifecycle."
+},
+{
+"id": "opnform",
+"name": "OpnForm",
+"en": "Beautiful form builder."
+},
+{
+"id": "orcaq",
+"name": "OrcaQ",
+"en": "Modern database client and IDE for managing, querying, and exploring multiple database types with built-in AI assistant."
+},
+{
+"id": "osem",
+"name": "osem",
+"en": "Event management tailored to free Software conferences."
+},
+{
+"id": "ossn",
+"name": "OSSN",
+"en": "Social networking software that allows you to make a social networking website and helps your members build social relationships, with people who share similar professional or personal interests."
+},
+{
+"id": "otobo",
+"name": "OTOBO",
+"en": "Flexible web-based ticketing system used for customer service, help desk, IT service management."
+},
+{
+"id": "ots",
+"name": "OTS",
+"en": "One-Time-Secret sharing platform with a symmetric 256bit AES encryption in the browser."
+},
+{
+"id": "otter-wiki",
+"name": "Otter Wiki",
+"en": "Simple, easy to use wiki software using markdown."
+},
+{
+"id": "our-shopping-list",
+"name": "Our Shopping List",
+"en": "Simple shared list application including shopping lists and any other small todo-list that needs to be used collaboratively."
+},
+{
+"id": "outline-server",
+"name": "Outline Server",
+"en": "A proxy server that runs a Shadowsocks instance for each access key and a REST API to manage the access keys."
+},
+{
+"id": "outline",
+"name": "Outline",
+"en": "Extensible wiki for your team."
+},
+{
+"id": "ovenmediaengine",
+"name": "OvenMediaEngine",
+"en": "Streaming Server with Sub-Second Latency."
+},
+{
+"id": "owncast",
+"name": "Owncast",
+"en": "Decentralized single-user live video streaming and chat server for running your own live streams similar in style to the large mainstream options."
+},
+{
+"id": "owncloud",
+"name": "ownCloud",
+"en": "All-in-one solution for saving, synchronizing, viewing, editing and sharing files, calendars, address books and more."
+},
+{
+"id": "ownfoil",
+"name": "Ownfoil",
+"en": "Nintendo Switch library manager, with automated management tasks (file identification and organization, missing updates/DLC), serving your library to multiple supported clients on your Switch, with shop customization and multi user authentication."
+},
+{
+"id": "owntracks-recorder",
+"name": "OwnTracks Recorder",
+"en": "Store and access data published by OwnTracks location tracking apps."
+},
+{
+"id": "oxid-eshop",
+"name": "OXID eShop",
+"en": "OXID eShop is a flexible open source e-commerce software with a wide range of functionalities."
+},
+{
+"id": "paaster",
+"name": "paaster",
+"en": "End-to-end encrypted pastebin built with the objective of simplicity."
+},
+{
+"id": "paca",
+"name": "Paca",
+"en": "AI-native project management platform where AI agents and humans collaborate as Scrum teammates on the same board and sprints. Configurable via config files and WASM plugins (alternative to Jira, Trello, ClickUp and Monday)."
+},
+{
+"id": "pacebin",
+"name": "pacebin",
+"en": "Super-minimal pastebin and file upload service focusing on small executable size, portability, and ease of configuration."
+},
+{
+"id": "pagure",
+"name": "Pagure",
+"en": "Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development."
+},
+{
+"id": "pancake",
+"name": "Pancake",
+"en": "Online invoicing, project management, time tracking and proposal software."
+},
+{
+"id": "pangolin",
+"name": "Pangolin",
+"en": "Identity-aware tunneled reverse proxy with dashboard UI, access control, and WireGuard-based tunnels (alternative to Cloudflare Tunnel, Tailscale)."
+},
+{
+"id": "paperless-ngx",
+"name": "Paperless-ngx",
+"en": "Scan, index, and archive all of your paper documents with an improved interface (fork of Paperless)."
+},
+{
+"id": "papermerge",
+"name": "Papermerge",
+"en": "Document management system focused on scanned documents (electronic archives). Features file browsing in similar way to dropbox/google drive. OCR, full text search, text overlay/selection."
+},
+{
+"id": "papra",
+"name": "Papra",
+"en": "Minimalist document storage, management and archiving platform designed to be simple to use and accessible to everyone."
+},
+{
+"id": "para",
+"name": "Para",
+"en": "Flexible and modular backend framework/server for object persistence, API development and authentication."
+},
+{
+"id": "part-db",
+"name": "Part-DB",
+"en": "Inventory management system for your electronic components."
+},
+{
+"id": "passbolt",
+"name": "Passbolt",
+"en": "Collaborative password manager."
+},
+{
+"id": "passit",
+"name": "PassIt",
+"en": "Simple password manage with sharing features by group and user, but no administration interface."
+},
+{
+"id": "password-pusher",
+"name": "Password Pusher",
+"en": "Dead-simple application to securely communicate passwords (or text) over the web. Passwords automatically expire after a certain number of views and/or time has passed."
+},
+{
+"id": "pastefy",
+"name": "Pastefy",
+"en": "Beautiful, simple and easy to deploy Pastebin with optional client encryption, multitab pastes, an API, a highlighted editor and more."
+},
+{
+"id": "payload-cms",
+"name": "Payload CMS",
+"en": "Developer-first headless CMS and application framework."
+},
+{
+"id": "pdfding",
+"name": "PdfDing",
+"en": "PDF manager, viewer and editor offering a seamless user experience on multiple devices. It's designed to be minimal, fast, and easy to set up using Docker."
+},
+{
+"id": "peergos",
+"name": "Peergos",
+"en": "Secure and private space online where you can store, share and view your photos, videos, music and documents. Also includes a calendar, news feed, task lists, chat and email client."
+},
+{
+"id": "peertube",
+"name": "PeerTube",
+"en": "Decentralized video streaming platform using P2P (BitTorrent) directly in the web browser."
+},
+{
+"id": "pelican-panel",
+"name": "Pelican Panel",
+"en": "Web application for easy management of game servers, offering a user-friendly interface for deploying, configuring, and managing servers, server monitoring tools, and extensive customization options (fork of Pterodactyl)."
+},
+{
+"id": "personal-management-system",
+"name": "Personal Management System",
+"en": "Organize the essentials of everyday life, everything from a simple to-do list, and notes up to payments, and schedules."
+},
+{
+"id": "phorge",
+"name": "Phorge",
+"en": "Community-driven platform for collaborating, managing, organizing and reviewing software development projects."
+},
+{
+"id": "photofield",
+"name": "Photofield",
+"en": "Experimental fast photo viewer."
+},
+{
+"id": "photoprism",
+"name": "PhotoPrism",
+"en": "Personal photo management powered by Go and Google TensorFlow. Browse, organize, and share your personal photo collection, using the latest technologies to automatically tag and find pictures."
+},
+{
+"id": "photostructure",
+"name": "PhotoStructure",
+"en": "All your family's photos and videos automatically organized into a fun and beautiful website. Runs via Docker, NodeJS, or native desktop installers."
+},
+{
+"id": "photoview",
+"name": "Photoview",
+"en": "Simple and user-friendly photo gallery for personal servers. It is made for photographers and aims to provide an easy and fast way to navigate directories, with thousands of high resolution photos."
+},
+{
+"id": "phpbb",
+"name": "phpBB",
+"en": "Flat-forum bulletin board software solution that can be used to stay in touch with a group of people or can power your entire website."
+},
+{
+"id": "phplist",
+"name": "phpList",
+"en": "Newsletter and email marketing with advanced management of subscribers, bounces, and plugins."
+},
+{
+"id": "pi-hole",
+"name": "Pi-hole",
+"en": "Blackhole for Internet advertisements with a GUI for management and monitoring."
+},
+{
+"id": "picoshare",
+"name": "PicoShare",
+"en": "Minimalist, easy-to-host service for sharing images and other files."
+},
+{
+"id": "pictshare",
+"name": "PictShare",
+"en": "Multi lingual image hosting service with a simple resizing and upload API."
+},
+{
+"id": "piefed",
+"name": "PieFed",
+"en": "A link aggregator / reddit clone for the fediverse (alternative to Reddit)."
+},
+{
+"id": "pigallery-2",
+"name": "PiGallery 2",
+"en": "Directory-first photo gallery website, with a rich UI, optimised for running on low resource servers."
+},
+{
+"id": "piler",
+"name": "Piler",
+"en": "Feature-rich email archiving solution."
+},
+{
+"id": "pimcore",
+"name": "Pimcore",
+"en": "Multi-channel experience and engagement management platform."
+},
+{
+"id": "pinchflat",
+"name": "Pinchflat",
+"en": "Download YouTube content built using yt-dlp."
+},
+{
+"id": "pinepods",
+"name": "Pinepods",
+"en": "Podcast management system with multi-user support. Pinepods utilizes a central database so aspects like listen time and themes follow from device to device."
+},
+{
+"id": "pingvin-share-x",
+"name": "Pingvin Share X",
+"en": "File sharing platform with support for logins, reverse shares, share expiry, S3 Buckets, advanced authentication, ClamAV for security scans and more (fork of Pingvin Share)."
+},
+{
+"id": "piqueserver",
+"name": "piqueserver",
+"en": "Server for openspades, the first-person shooter in a destructible voxel world."
+},
+{
+"id": "piwigo",
+"name": "Piwigo",
+"en": "Photo gallery software for the web, built by an active community of users and developers."
+},
+{
+"id": "pixelfed",
+"name": "PixelFed",
+"en": "Ethical photo sharing platform, powered by ActivityPub federation (alternative to Instagram)."
+},
+{
+"id": "pkvault",
+"name": "PKVault",
+"en": "Centralized Pokémon storage management & Pokedex app (alternative to Pokémon Home)."
+},
+{
+"id": "plainpad",
+"name": "Plainpad",
+"en": "Modern note taking application for the cloud, utilizing the best features of progressive web apps technology."
+},
+{
+"id": "plane",
+"name": "Plane",
+"en": "Track issues, epics, and product roadmaps in the simplest way possible (alternative to JIRA, Linear and Height)."
+},
+{
+"id": "planka",
+"name": "Planka",
+"en": "Realtime kanban board for workgroups (alternative to Trello)."
+},
+{
+"id": "plausible-analytics",
+"name": "Plausible Analytics",
+"en": "Simple, lightweight (< 1 KB) and privacy-friendly web analytics."
+},
+{
+"id": "pleroma",
+"name": "Pleroma",
+"en": "Federated microblogging server, Mastodon, GNU social, & ActivityPub compatible."
+},
+{
+"id": "plex",
+"name": "Plex",
+"en": "Centralized home media playback system with a powerful central server."
+},
+{
+"id": "plik",
+"name": "Plik",
+"en": "Scalable and friendly temporary file upload system."
+},
+{
+"id": "plone",
+"name": "Plone",
+"en": "CMS system that is used to create, edit, and manage digital content, like websites, intranets, and custom solutions."
+},
+{
+"id": "plugnmeet",
+"name": "plugNmeet",
+"en": "Scalable and high performance web conferencing system."
+},
+{
+"id": "plugnpin",
+"name": "PlugNPiN",
+"en": "Automatically scrapes containers with specific labels and creates local DNS/CNAME entries in Pi-Hole/AdGuard Home and proxy hosts in Nginx Proxy Manager."
+},
+{
+"id": "plumio",
+"name": "plumio",
+"en": "Markdown notes taking app with live preview, document encryption, multi-user support, multi-organization capabilities and more."
+},
+{
+"id": "pluxml",
+"name": "PluXml",
+"en": "XML-based blog/CMS platform."
+},
+{
+"id": "pmwiki",
+"name": "PmWiki",
+"en": "Wiki-based system for collaborative creation and maintenance of websites."
+},
+{
+"id": "pocketbase",
+"name": "PocketBase",
+"en": "Backend for your next SaaS and Mobile app in one file."
+},
+{
+"id": "podfetch",
+"name": "PodFetch",
+"en": "Sleek and efficient podcast downloader."
+},
+{
+"id": "polaris",
+"name": "Polaris",
+"en": "Music browsing and streaming application optimized for large music collections, ease of use and high performance."
+},
+{
+"id": "pollusensweb",
+"name": "polluSensWeb",
+"en": "Web-based serial interface and charting tool for visualizing and logging data from UART pollution sensors (PM2.5, VOC, etc). Features live data acquisition, dynamic charts, CSV export, and webhook integration."
+},
+{
+"id": "pomerium",
+"name": "Pomerium",
+"en": "Identity-aware reverse proxy, successor to now obsolete oauthproxy. It inserts an OAuth step before proxying your request to the backend, so that you can safely expose your self-hosted websites to public Internet."
+},
+{
+"id": "pomjs",
+"name": "POMjs",
+"en": "Random password generator."
+},
+{
+"id": "portkey",
+"name": "portkey",
+"en": "Simple web portal that serves as a startup page, displaying a compilation of links and URLs, while also allowing the addition of custom pages, all managed through a single configuration file."
+},
+{
+"id": "posio",
+"name": "Posio",
+"en": "Geography multiplayer game."
+},
+{
+"id": "postal",
+"name": "Postal",
+"en": "Complete and fully featured mail server for use by websites & web servers."
+},
+{
+"id": "poste-io",
+"name": "Poste.io",
+"en": "Full-featured solution for your Email server. Native implementation of last anti-SPAM methods, webmail and easy administration included. Free tier available."
+},
+{
+"id": "postfix",
+"name": "Postfix",
+"en": "Fast, easy to administer, and secure Sendmail replacement."
+},
+{
+"id": "posthog",
+"name": "PostHog",
+"en": "Product analytics, session recording, feature flagging and a/b testing that you can self-host (alternative to Mixpanel, Amplitude, Heap, HotJar, Optimizely)."
+},
+{
+"id": "postiz",
+"name": "Postiz",
+"en": "Schedule posts, track the performance of your content, and manage all your social media accounts in one place (Alternative to Buffer, Hootsuite, Sprout Social)."
+},
+{
+"id": "postorius",
+"name": "Postorius",
+"en": "Web user interface to access GNU Mailman."
+},
+{
+"id": "prestashop",
+"name": "PrestaShop",
+"en": "Fully scalable e-commerce solution."
+},
+{
+"id": "pretalx",
+"name": "pretalx",
+"en": "Web-based event management, including running a Call for Papers, reviewing submissions, and scheduling talks. Exports and imports for various related tools."
+},
+{
+"id": "pretix",
+"name": "Pretix",
+"en": "Ticket sales platform for events."
+},
+{
+"id": "prisme-analytics",
+"name": "Prisme Analytics",
+"en": "Privacy-focused and progressive analytics service based on Grafana."
+},
+{
+"id": "privatebin",
+"name": "PrivateBin",
+"en": "Minimalist pastebin/discussion board where the server has zero knowledge of hosted data."
+},
+{
+"id": "privmx-webmail",
+"name": "PrivMX WebMail",
+"en": "Web-based, end-to-end encrypted email platform that uses an independent PKI."
+},
+{
+"id": "privoxy",
+"name": "Privoxy",
+"en": "Non-caching web proxy with advanced filtering capabilities for enhancing privacy, modifying web page data and HTTP headers, controlling access, and removing ads and other obnoxious Internet junk."
+},
+{
+"id": "privydrop",
+"name": "PrivyDrop",
+"en": "Simple and user-friendly, breakpoint-resumable peer-to-peer text, image, and file transfer tool based on WebRTC."
+},
+{
+"id": "projectsend",
+"name": "ProjectSend",
+"en": "Upload files and assign them to specific clients you create. Give access to those files to your clients."
+},
+{
+"id": "projeqtor",
+"name": "ProjeQtOr",
+"en": "Complete, mature, multi-user project management system with extensive functionality for all phases of a project."
+},
+{
+"id": "prosody-im",
+"name": "Prosody IM",
+"en": "Feature-rich and easy to configure XMPP server."
+},
+{
+"id": "psitransfer",
+"name": "PsiTransfer",
+"en": "Simple file sharing solution with robust up-/download-resume and password protection."
+},
+{
+"id": "psono",
+"name": "Psono",
+"en": "Password manager for companies."
+},
+{
+"id": "pterodactyl",
+"name": "Pterodactyl",
+"en": "Management panel for game servers, with an intuitive UI for end users."
+},
+{
+"id": "publify",
+"name": "Publify",
+"en": "Simple but full featured web publishing software."
+},
+{
+"id": "pufferpanel",
+"name": "PufferPanel",
+"en": "Game server management panel designed for both small networks and game server providers."
+},
+{
+"id": "pushbits",
+"name": "PushBits",
+"en": "Notification server for relaying push notifications via Matrix, similar to PushBullet and Gotify."
+},
+{
+"id": "pushword",
+"name": "Pushword",
+"en": "Content management system built on Symfony, where pages are Markdown and themes are Twig, with optional Git-based flat-file storage."
+},
+{
+"id": "puter",
+"name": "Puter",
+"en": "Web-based operating system designed to be feature-rich, exceptionally fast, and highly extensible."
+},
+{
+"id": "pydio",
+"name": "Pydio",
+"en": "Turn any web server into a powerful file management system and an alternative to mainstream cloud storage providers."
+},
+{
+"id": "pyload",
+"name": "pyLoad",
+"en": "Lightweight, customizable and remotely manageable downloader for 1-click-hosting sites like rapidshare.com or uploaded.to."
+},
+{
+"id": "p-nskelisten",
+"name": "Pønskelisten",
+"en": "Sharing wishlists and collaborating on gifts and presents."
+},
+{
+"id": "qbittorrent",
+"name": "qBittorrent",
+"en": "Free cross-platform bittorrent client with a feature rich Web UI for remote access."
+},
+{
+"id": "qloapps",
+"name": "QloApps",
+"en": "Customizable and intuitive web-based hotel reservation system and a booking engine."
+},
+{
+"id": "qpixel",
+"name": "qpixel",
+"en": "Q&A-based community knowledge-sharing software."
+},
+{
+"id": "qst",
+"name": "QST",
+"en": "Online assessment software. From a quick quiz on your phone to large scale, high stakes, proctored desktop testing, easy, secure and economical."
+},
+{
+"id": "quassel-irc",
+"name": "Quassel IRC",
+"en": "Distributed IRC client, meaning that one (or multiple) client(s) can attach to and detach from a central core."
+},
+{
+"id": "quickshare",
+"name": "QuickShare",
+"en": "Quick and simple file sharing between different devices."
+},
+{
+"id": "radarr",
+"name": "Radarr",
+"en": "Automatically download movies via Usenet and BitTorrent (fork of Sonarr)."
+},
+{
+"id": "radicale",
+"name": "Radicale",
+"en": "Simple calendar and contact server with extremely low administrative overhead."
+},
+{
+"id": "rallly",
+"name": "Rallly",
+"en": "Create polls to vote on dates and times (alternative to Doodle)."
+},
+{
+"id": "raneto",
+"name": "Raneto",
+"en": "Knowledgebase platform that uses static Markdown files."
+},
+{
+"id": "rapidbay",
+"name": "Rapidbay",
+"en": "Videostreaming service/torrent client that allows searching and playing videos from torrents in the browser or from a Chromecast/AppleTV/Smart TV."
+},
+{
+"id": "rapidforge",
+"name": "RapidForge",
+"en": "Lightweight platform for building webhooks, scheduled tasks and pages. Implement your logic with Bash or Lua."
+},
+{
+"id": "ratelog",
+"name": "Ratelog",
+"en": "Movie tracker and rating app (alternative to Letterboxd)."
+},
+{
+"id": "razzia",
+"name": "Razzia",
+"en": "Quiz game platform, designed for smaller self-hosted events (alternative to Kahoot!)."
+},
+{
+"id": "re-director",
+"name": "re:Director",
+"en": "Simple domain redirection management tool."
+},
+{
+"id": "reactive-resume",
+"name": "Reactive Resume",
+"en": "One-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable and portable."
+},
+{
+"id": "readeck",
+"name": "Readeck",
+"en": "Save the precious readable content of web pages you like and want to keep forever. See it as a bookmark manager and a read later tool."
+},
+{
+"id": "reader",
+"name": "reader",
+"en": "Feed reader web app and library (so you can use it to build your own), with only standard library and pure-Python dependencies."
+},
+{
+"id": "readflow",
+"name": "Readflow",
+"en": "Lightweight news reader with modern interface and features: full-text search, automatic categorization, archiving, offline support, notifications."
+},
+{
+"id": "reaparr",
+"name": "Reaparr",
+"en": "Cross-platform Plex media downloader that seamlessly adds media from other Plex servers to your own."
+},
+{
+"id": "receipt-wrangler",
+"name": "Receipt Wrangler",
+"en": "Easy-to-use receipt manager, powered by AI. Allows users to create receipts effortlessly and quickly, categorize and more."
+},
+{
+"id": "recipesage",
+"name": "RecipeSage",
+"en": "A recipe keeper, meal plan organizer, and shopping list manager that can import recipes directly from any URL."
+},
+{
+"id": "recipya",
+"name": "Recipya",
+"en": "Clean, simple and powerful recipe manager your whole family will enjoy."
+},
+{
+"id": "red-eclipse-2",
+"name": "Red Eclipse 2",
+"en": "Arena first-person shooter similar to Unreal Tournament."
+},
+{
+"id": "redash",
+"name": "Redash",
+"en": "Connect and query your data sources, build dashboards to visualize data and share them with your company."
+},
+{
+"id": "redaxo",
+"name": "REDAXO",
+"en": "Simple, flexible and useful content management system (documentation in German)."
+},
+{
+"id": "redlib",
+"name": "Redlib",
+"en": "An alternative private front-end to Reddit, with its origins in Libreddit."
+},
+{
+"id": "redmine",
+"name": "Redmine",
+"en": "Flexible project management web application."
+},
+{
+"id": "rei3",
+"name": "REI3",
+"en": "Manage tasks, time, assets and much more within your business."
+},
+{
+"id": "relate",
+"name": "RELATE",
+"en": "Courseware package that includes features such as: flexible rules, statistics, multi-course support, class calendar."
+},
+{
+"id": "relaticle",
+"name": "Relaticle",
+"en": "CRM with an MCP server, an AI assistant with human-approved changes, a REST API, custom fields, and kanban boards."
+},
+{
+"id": "remark42",
+"name": "remark42",
+"en": "Lightweight and simple comment engine, which doesn't spy on users. It can be embedded into blogs, articles or any other place where readers add comments."
+},
+{
+"id": "remoteutilities",
+"name": "RemoteUtilities",
+"en": "Remote support software for LAN administration and remote support over the Internet."
+},
+{
+"id": "repoflow",
+"name": "RepoFlow",
+"en": "Simplify package management for npm, PyPI, Docker, Go, Helm, and more. Try it for free with 10GB storage, 10GB bandwidth, 100 packages, and unlimited users in the cloud, or self-hosted for personal use only."
+},
+{
+"id": "request-inbox",
+"name": "Request Inbox",
+"en": "Collect and inspect HTTP requests for testing and debugging. Create and manage inboxes, capture detailed request data, configure custom responses."
+},
+{
+"id": "request-tracker",
+"name": "Request Tracker",
+"en": "Enterprise-grade issue tracking system."
+},
+{
+"id": "rero-ils",
+"name": "RERO ILS",
+"en": "Large-scale ILS that can be run as a service with consortial features, intended primarily for library networks. Includes most standard modules (circulation, acquisitions, cataloging,...) and a web-based public and professional interface."
+},
+{
+"id": "reservo",
+"name": "Reservo",
+"en": "Scalable image hosting script with support for CDNs, paid account upgrades, advertising spots and drag & drop upload."
+},
+{
+"id": "resilio-sync",
+"name": "Resilio Sync",
+"en": "Proprietary peer-to-peer file synchronisation tool."
+},
+{
+"id": "resourcespace",
+"name": "ResourceSpace",
+"en": "Simple, fast, and free way to organise your digital assets."
+},
+{
+"id": "restreamer",
+"name": "Restreamer",
+"en": "Access H.264 real-time video streaming on your website without a streaming provider."
+},
+{
+"id": "retroarr",
+"name": "RetroArr",
+"en": "Game library manager for PC and retro consoles, with metadata scraping, indexer search, download automation and browser-based emulation (alternative to RomM)."
+},
+{
+"id": "retrom",
+"name": "Retrom",
+"en": "Private cloud game library distribution server + frontend/launcher."
+},
+{
+"id": "retroshare",
+"name": "RetroShare",
+"en": "Secured and decentralized communication system. Offers decentralized chat, forums, messaging, file transfer."
+},
+{
+"id": "revealjs",
+"name": "revealjs",
+"en": "Framework for easily creating beautiful presentations using HTML."
+},
+{
+"id": "revel",
+"name": "Revel",
+"en": "Community-focused event management and ticketing platform."
+},
+{
+"id": "review-board",
+"name": "Review Board",
+"en": "Extensible and friendly code review tool for projects and companies of all sizes."
+},
+{
+"id": "revive-adserver",
+"name": "Revive Adserver",
+"en": "Ad serving system. Formerly known as OpenX Adserver and phpAdsNew."
+},
+{
+"id": "rhodecode",
+"name": "RhodeCode",
+"en": "Unify and simplify repository management for Git, Subversion, and Mercurial."
+},
+{
+"id": "robust-irc",
+"name": "Robust IRC",
+"en": "IRC without netsplits. Distributed IRC server, based on RobustSession protocol."
+},
+{
+"id": "rocket-chat",
+"name": "Rocket.Chat",
+"en": "Communications platform that puts data protection first (alternative to Gitter.im and Slack)."
+},
+{
+"id": "romm",
+"name": "RomM",
+"en": "ROM manager for organizing, enriching, and playing retro games, with support for 400+ platforms."
+},
+{
+"id": "rosariosis",
+"name": "RosarioSIS",
+"en": "Student Information System for school management. Features students demographics, grades, scheduling, attendance, student billing, discipline & food service modules."
+},
+{
+"id": "roundcube",
+"name": "Roundcube",
+"en": "Browser-based IMAP client with an application-like user interface."
+},
+{
+"id": "roundup-issue-tracker",
+"name": "Roundup Issue Tracker",
+"en": "Simple-to-use and -install issue tracking system with command-line, web, REST, XML-RPC, and e-mail interfaces. Designed with flexibility in mind - not just another bug tracker."
+},
+{
+"id": "routr",
+"name": "Routr",
+"en": "Lightweight SIP proxy, location server, and registrar for a reliable and scalable SIP infrastructure."
+},
+{
+"id": "rs-short",
+"name": "rs-short",
+"en": "Lightweight link shortener written in Rust, with features such as caching, spambot protection and phishing detection."
+},
+{
+"id": "rss-bridge",
+"name": "RSS-Bridge",
+"en": "Generate RSS/ATOM feeds for websites which don't have one."
+},
+{
+"id": "rss-monster",
+"name": "RSS Monster",
+"en": "Easy to use web-based RSS aggregator and reader compatible with the Fever API (alternative to Google Reader)."
+},
+{
+"id": "rss2email",
+"name": "RSS2EMail",
+"en": "Fetches RSS/Atom-feeds and pushes new content to any email-receiver, supports OPML."
+},
+{
+"id": "rsshub",
+"name": "RSSHub",
+"en": "Easy to use, and extensible RSS feed aggregator capable of generating RSS feeds from pretty much everything ranging from social media to university departments."
+},
+{
+"id": "rstudio-server",
+"name": "RStudio Server",
+"en": "Web browser based IDE for R."
+},
+{
+"id": "rudderstack",
+"name": "RudderStack",
+"en": "Collect, unify, transform, and store your customer data, and route it to a wide range of common, popular marketing, sales, and product tools (alternative to Segment)."
+},
+{
+"id": "rukovoditel",
+"name": "Rukovoditel",
+"en": "Configurable open source project management, web-based application."
+},
+{
+"id": "rustrak",
+"name": "Rustrak",
+"en": "Error tracking server compatible with Sentry SDKs, using 32 MB of memory at idle with SQLite storage."
+},
+{
+"id": "rustypaste",
+"name": "rustypaste",
+"en": "Minimal file upload/pastebin service."
+},
+{
+"id": "rybbit",
+"name": "Rybbit",
+"en": "Web and products analytics that is easy to setup and more intuitive (alternative to Google Analytics)."
+},
+{
+"id": "rygel",
+"name": "Rygel",
+"en": "UPnP AV MediaServer that allows you to easily share audio, video, and pictures. Media player software may use Rygel to become a MediaRenderer that may be controlled remotely by a UPnP or DLNA Controller."
+},
+{
+"id": "ryot",
+"name": "ryot",
+"en": "Track various facets of your life - media, fitness, etc."
+},
+{
+"id": "s-cart",
+"name": "s-cart",
+"en": "E-commerce website for individuals and businesses, built on top of Laravel Framework."
+},
+{
+"id": "sabredav",
+"name": "SabreDAV",
+"en": "Open source CardDAV, CalDAV, and WebDAV framework and server."
+},
+{
+"id": "safebucket",
+"name": "Safebucket",
+"en": "File sharing platform with pluggable infrastructure, where uploads and downloads go directly between clients and S3-compatible storage."
+},
+{
+"id": "safeline",
+"name": "SafeLine",
+"en": "Web application firewall / reverse proxy to protect your web apps from attacks and exploits."
+},
+{
+"id": "saleor",
+"name": "Saleor",
+"en": "GraphQL native, API-only platform for scalable composable e-commerce storefront."
+},
+{
+"id": "saltcorn",
+"name": "Saltcorn",
+"en": "No-code database application builder for web and mobile applications. One platform for user interface, data backend, durable workflows, email, PDF generation, and AI applications."
+},
+{
+"id": "salut-toi",
+"name": "Salut à Toi",
+"en": "Multipurpose, multi frontend, libre and decentralized communication tool."
+},
+{
+"id": "sama",
+"name": "SAMA",
+"en": "Next-Gen self-hosted chat server and clients."
+},
+{
+"id": "samba",
+"name": "Samba",
+"en": "Samba is the standard Windows interoperability suite of programs for Linux and Unix. It provides secure, stable and fast file and print services for all clients using the SMB/CIFS protocol."
+},
+{
+"id": "samvera-hyrax",
+"name": "Samvera Hyrax",
+"en": "Front-end for the Samvera framework, which itself is a Ruby on Rails application for browsing and managing Fedora-based digital repositories."
+},
+{
+"id": "sandstorm",
+"name": "Sandstorm",
+"en": "Personal server for running self-hosted apps easily and securely."
+},
+{
+"id": "sane-network-scanning",
+"name": "SANE Network Scanning",
+"en": "Allow remote clients to access image acquisition devices (scanners) available on the local host."
+},
+{
+"id": "schleuder",
+"name": "Schleuder",
+"en": "GPG-enabled mailing list manager with resending-capabilities."
+},
+{
+"id": "scm-manager",
+"name": "SCM Manager",
+"en": "The easiest way to share and manage your Git, Mercurial and Subversion repositories over http."
+},
+{
+"id": "scoold",
+"name": "Scoold",
+"en": "Stack Overflow in a JAR. An enterprise-ready Q&A platform with full-text search, SAML, LDAP integration and social login support."
+},
+{
+"id": "screego",
+"name": "Screego",
+"en": "Screego is a simple tool to quickly share your screen to one or multiple people via web browser."
+},
+{
+"id": "screenconnect",
+"name": "ScreenConnect",
+"en": "Lightning-fast remote support and remote access to connect instantly and solve problems faster."
+},
+{
+"id": "scribble-rs",
+"name": "Scribble.rs",
+"en": "A web-based pictionary game."
+},
+{
+"id": "se2eend",
+"name": "sE2EEnd",
+"en": "End-to-end encrypted file sharing with password protection, download limits, and auto-expiration, integrated with Keycloak for authentication."
+},
+{
+"id": "seafile",
+"name": "Seafile",
+"en": "File hosting and sharing solution primary for teams and organizations."
+},
+{
+"id": "searxng",
+"name": "SearXNG",
+"en": "Internet metasearch engine which aggregates results from various search services and databases (Fork of Searx)."
+},
+{
+"id": "seatsurfing",
+"name": "Seatsurfing",
+"en": "Webbased app to book seats, desks and rooms for offices."
+},
+{
+"id": "seaweedfs",
+"name": "SeaweedFS",
+"en": "SeaweedFS is an open source distributed file system supporting WebDAV, S3 API, FUSE mount, HDFS, etc, optimized for lots of small files, and easy to add capacity."
+},
+{
+"id": "secluso",
+"name": "Secluso",
+"en": "Private DIY home security camera system for Raspberry Pi, with end-to-end encrypted remote access and mobile apps for live video, alerts, and recording playback."
+},
+{
+"id": "seeddms",
+"name": "SeedDMS",
+"en": "Document Management System with workflows, access rights, fulltext search, and more."
+},
+{
+"id": "seerr",
+"name": "Seerr",
+"en": "Manage requests for your media library, supports Plex, Jellyfin and Emby media servers (fork of Overseerr)."
+},
+{
+"id": "self-host-blocks",
+"name": "Self Host Blocks",
+"en": "Modular server management based on NixOS modules and focused on best practices."
+},
+{
+"id": "selfoss",
+"name": "Selfoss",
+"en": "New multipurpose rss reader, live stream, mashup, aggregation web application."
+},
+{
+"id": "sendmail",
+"name": "Sendmail",
+"en": "Message transfer agent (MTA)."
+},
+{
+"id": "sendy",
+"name": "Sendy",
+"en": "Self-hosted email newsletter application that lets you send bulk emails via Amazon Simple Email Service (SES) or other SMTP services."
+},
+{
+"id": "sentry-self-hosted",
+"name": "Sentry Self-Hosted",
+"en": "Powerful error tracking platform with wide language support and a robust API."
+},
+{
+"id": "sentryshot",
+"name": "SentryShot",
+"en": "Video surveillance management system."
+},
+{
+"id": "serendipity",
+"name": "Serendipity",
+"en": "Serendipity (s9y) is a highly extensible and customizable PHP blog engine using Smarty templating."
+},
+{
+"id": "servas",
+"name": "Servas",
+"en": "A self-hosted bookmark management tool. It allows organization with tags, groups, and a list specifically for later access. It supports multiple users with 2FA. Companion browser extensions are available for Firefox and Chrome."
+},
+{
+"id": "sftpgo-community-edition",
+"name": "sftpgo Community Edition",
+"en": "Flexible, fully featured and highly configurable SFTP server with optional FTP/S and WebDAV support."
+},
+{
+"id": "shaarli",
+"name": "Shaarli",
+"en": "Personal, minimalist, super-fast, no-database bookmarking and link sharing platform."
+},
+{
+"id": "shaper",
+"name": "Shaper",
+"en": "Build Data Dashboards all in SQL. Powered by DuckDB."
+},
+{
+"id": "sharetribe",
+"name": "Sharetribe",
+"en": "Platform to create your own peer-to-peer marketplace, also available with SaaS model."
+},
+{
+"id": "sharry",
+"name": "Sharry",
+"en": "Share files easily over the internet between authenticated and anonymous users (both ways) with resumable up- and downloads."
+},
+{
+"id": "shellhub",
+"name": "ShellHub",
+"en": "Modern SSH server for remotely accessing linux devices via command line (using any SSH client) or web-based user interface (alternative to sshd)."
+},
+{
+"id": "shhh",
+"name": "Shhh",
+"en": "Keep secrets out of emails or chat logs, share them using secure links with passphrase and expiration dates."
+},
+{
+"id": "shifter",
+"name": "Shifter",
+"en": "A simple, self-hosted file-sharing web app, powered by Django."
+},
+{
+"id": "shiori",
+"name": "Shiori",
+"en": "Simple bookmark manager built with Go."
+},
+{
+"id": "shkeeper",
+"name": "SHKeeper",
+"en": "Cryptocurrency payment processor with the unique combination of gateway and merchant allowing you to accept payments in multiple cryptocurrencies without fees and intermediaries."
+},
+{
+"id": "shlink",
+"name": "Shlink",
+"en": "URL shortener with REST API and command line interface. Includes official progressive web application and docker images."
+},
+{
+"id": "shopware-community-edition",
+"name": "Shopware Community Edition",
+"en": "PHP based open source e-commerce software made in Germany."
+},
+{
+"id": "signature-pdf",
+"name": "Signature PDF",
+"en": "Sign and manipulate PDFs with collaboration, organization, compression and metadata editing."
+},
+{
+"id": "silverbullet",
+"name": "SilverBullet",
+"en": "Note-taking application optimized for people with a hacker mindset."
+},
+{
+"id": "silverstripe",
+"name": "SilverStripe",
+"en": "Easy to use CMS with powerful MVC framework underlying."
+},
+{
+"id": "simple-machines-forum",
+"name": "Simple Machines Forum",
+"en": "Free, professional grade software package that allows you to set up your own online community within minutes."
+},
+{
+"id": "simple-nixos-mailserver",
+"name": "Simple NixOS Mailserver",
+"en": "Complete mailserver solution leveraging the Nix Ecosystem."
+},
+{
+"id": "simple-url-shortener",
+"name": "Simple-URL-Shortener",
+"en": "KISS URL shortener, public or private (with account). Minimalist and lightweight. No dependencies."
+},
+{
+"id": "simpledms",
+"name": "SimpleDMS",
+"en": "Easy-to-use, metadata-driven, document management system (DMS) for small businesses that sorts documents almost by itself."
+},
+{
+"id": "simplelogin",
+"name": "SimpleLogin",
+"en": "Open source email alias solution to protect your email address. Comes with browser extensions and mobile apps."
+},
+{
+"id": "simplex-chat",
+"name": "SimpleX Chat",
+"en": "The most private and secure chat and applications platform - now with double ratchet E2E encryption."
+},
+{
+"id": "single-file-php-gallery",
+"name": "Single File PHP Gallery",
+"en": "Web gallery in one single PHP file."
+},
+{
+"id": "sip-irrigation-control",
+"name": "SIP Irrigation Control",
+"en": "Open source software for sprinkler/irrigation control."
+},
+{
+"id": "sip3",
+"name": "SIP3",
+"en": "VoIP troubleshooting and monitoring platform."
+},
+{
+"id": "sipcapture-homer",
+"name": "SIPCAPTURE Homer",
+"en": "Troubleshooting and monitoring VoIP calls."
+},
+{
+"id": "sish",
+"name": "sish",
+"en": "HTTP(S)/WS(S)/TCP tunnels to localhost using only SSH (serveo/ngrok alternative)."
+},
+{
+"id": "siyuan",
+"name": "SiYuan",
+"en": "A privacy-first personal knowledge management software, written in typescript and golang."
+},
+{
+"id": "slash",
+"name": "Slash",
+"en": "An open source, self-hosted bookmarks and link sharing platform."
+},
+{
+"id": "slcl",
+"name": "slcl",
+"en": "Simple and lightweight web cloud storage."
+},
+{
+"id": "slink",
+"name": "Slink",
+"en": "Image sharing platform designed to give users complete control over their media sharing experience."
+},
+{
+"id": "slskd",
+"name": "slskd",
+"en": "A modern client-server application for the Soulseek file sharing network."
+},
+{
+"id": "smederee",
+"name": "Smederee",
+"en": "A frugal platform which is dedicated to help people build great software together leveraging the power of the Darcs version control system."
+},
+{
+"id": "snapcast",
+"name": "Snapcast",
+"en": "Synchronous multiroom audio server."
+},
+{
+"id": "snapotter",
+"name": "SnapOtter",
+"en": "Suite of 200+ web tools for converting and editing images, videos, audio and PDFs, including a layer-based image editor, OCR, transcription, background removal and batch processing pipelines (alternative to SmallPDF, iLovePDF, CloudConvert)."
+},
+{
+"id": "snappymail",
+"name": "SnappyMail",
+"en": "Simple, modern, lightweight & fast web-based email client (fork of RainLoop)."
+},
+{
+"id": "snikket",
+"name": "Snikket",
+"en": "All-in-one Dockerized easy XMPP solution, including web admin and clients."
+},
+{
+"id": "snipo",
+"name": "Snipo",
+"en": "Lightweight, self‑hosted snippet manager for saving and organizing code and text snippets with folders, tags, API, and GitHub Gist sync."
+},
+{
+"id": "snowshare",
+"name": "snowshare",
+"en": "File and link sharing platform with URL shortening, code snippet sharing, and file uploads, featuring customizable expiration, privacy settings, and QR codes."
+},
+{
+"id": "snypy",
+"name": "SnyPy",
+"en": "Open source on-prem code snippet manager."
+},
+{
+"id": "socialhome",
+"name": "Socialhome",
+"en": "Federated and decentralized profile builder and social network engine."
+},
+{
+"id": "socioboard",
+"name": "Socioboard",
+"en": "Social media management, analytics, and reporting platform supporting nine social media networks out-of-the-box."
+},
+{
+"id": "socks5-proxy-server",
+"name": "socks5-proxy-server",
+"en": "SOCKS5 proxy server with built-in authentication and Telegram-bot for user management and user statistics on data spent (handy when you pay per GB of data). It is dockerised and simple to install."
+},
+{
+"id": "sogo",
+"name": "SOGo",
+"en": "SOGo offers multiple ways to access the calendaring and messaging data. CalDAV, CardDAV, GroupDAV, as well as ActiveSync, including native Outlook compatibility and Web interface."
+},
+{
+"id": "solectrus",
+"name": "SOLECTRUS",
+"en": "Photovoltaic dashboard that displays energy production and consumption with cost and savings calculations."
+},
+{
+"id": "solidinvoice",
+"name": "SolidInvoice",
+"en": "Open source invoicing and quote application."
+},
+{
+"id": "solidtime",
+"name": "solidtime",
+"en": "Modern time tracking application for freelancers and agencies."
+},
+{
+"id": "solidus",
+"name": "Solidus",
+"en": "Ecommerce platform that gives you complete control over your store."
+},
+{
+"id": "solo",
+"name": "Solo",
+"en": "Free project management app created for freelancers. Create contacts, manage tasks, upload files, track project progress, and keep notes."
+},
+{
+"id": "sonarr",
+"name": "Sonarr",
+"en": "Automatic TV Shows downloader and manager for Usenet and BitTorrent. It can grab, sort and rename new episodes and automatically upgrade the quality of files already downloaded when a better quality format becomes available."
+},
+{
+"id": "sosse",
+"name": "Sosse",
+"en": "Selenium based search engine and crawler with offline archiving."
+},
+{
+"id": "sourcebans",
+"name": "SourceBans++",
+"en": "Admin, ban, and communication management system for games running on the Source engine."
+},
+{
+"id": "sourcehut",
+"name": "Sourcehut",
+"en": "A full web git interface with no javascript."
+},
+{
+"id": "sparkview",
+"name": "SparkView",
+"en": "Browser-based remote access solution. No VPN client; just deploy the software in the DMZ. Access VMs, desktops, servers, and apps anytime, anywhere, without complex and costly client rollouts or user management."
+},
+{
+"id": "sparkyfitness",
+"name": "SparkyFitness",
+"en": "Fitness-Tracker which tracks nutrition, exercise, body metrics, and health data (alternative to MyFitnessPal)."
+},
+{
+"id": "spectrum-2",
+"name": "Spectrum 2",
+"en": "Spectrum 2 is an open source instant messaging transport. It allows users to chat together even when they are using different IM networks."
+},
+{
+"id": "speed-test-by-openspeedtest",
+"name": "Speed Test by OpenSpeedTest™",
+"en": "HTML5 Network Performance Estimation Tool."
+},
+{
+"id": "speedtest-tracker",
+"name": "Speedtest Tracker",
+"en": "Monitor the performance and uptime of your internet connection."
+},
+{
+"id": "spip",
+"name": "SPIP",
+"en": "Publication system for the Internet aimed at collaborative work, multilingual environments, and simplicity of use for web authors."
+},
+{
+"id": "spis",
+"name": "SPIS",
+"en": "A simple, lightweight and fast media server with decent mobile support."
+},
+{
+"id": "spoolman",
+"name": "Spoolman",
+"en": "Keep track of your inventory of 3D-printer filament spools."
+},
+{
+"id": "spree-commerce",
+"name": "Spree Commerce",
+"en": "Spree is a complete, modular & API-driven open source e-commerce solution for Ruby on Rails."
+},
+{
+"id": "sqlpage",
+"name": "SQLPage",
+"en": "SQL-only dynamic website builder."
+},
+{
+"id": "squid",
+"name": "Squid",
+"en": "Caching proxy for the Web supporting HTTP, HTTPS, FTP, and more. It reduces bandwidth and improves response times by caching and reusing frequently-requested web pages."
+},
+{
+"id": "squidex",
+"name": "Squidex",
+"en": "Headless CMS, based on MongoDB, CQRS and Event Sourcing."
+},
+{
+"id": "squirrelmail",
+"name": "SquirrelMail",
+"en": "Another browser-based IMAP client."
+},
+{
+"id": "srs",
+"name": "SRS",
+"en": "A simple, high efficiency and real-time video server, supports RTMP, WebRTC, HLS, HTTP-FLV and SRT."
+},
+{
+"id": "sshwifty",
+"name": "Sshwifty",
+"en": "Sshwifty is a SSH and Telnet connector made for the Web."
+},
+{
+"id": "stackrender",
+"name": "StackRender",
+"en": "Database schema design and SQL migration generator supporting PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, and Oracle."
+},
+{
+"id": "stackstorm",
+"name": "StackStorm",
+"en": "StackStorm (aka IFTTT for Ops) is event-driven automation for auto-remediation, security responses, troubleshooting, deployments, and more. Includes rules engine, workflow, 160 integration packs with 6000+ actions and ChatOps."
+},
+{
+"id": "stalwart-mail-server",
+"name": "Stalwart Mail Server",
+"en": "All-in-one mail server with JMAP, IMAP4, and SMTP support and a wide range of modern features."
+},
+{
+"id": "standard-notes",
+"name": "Standard Notes",
+"en": "Simple and private notes app. Protect your privacy while getting more done. That's Standard Notes."
+},
+{
+"id": "starbase-80",
+"name": "Starbase 80",
+"en": "A simple homepage with an iPad-style application grid, for mobile and desktop. One JSON configuration file."
+},
+{
+"id": "startos",
+"name": "StartOS",
+"en": "Browser-based, graphical Operating System (OS) that makes running a personal server as easy as running a personal computer."
+},
+{
+"id": "stash",
+"name": "Stash",
+"en": "A web-based library organizer and player for your adult media stash, with auto-tagging and metadata scraping support."
+},
+{
+"id": "static-web-server",
+"name": "Static Web Server",
+"en": "Cross-platform, high-performance, and asynchronous web server for static file serving."
+},
+{
+"id": "stoat",
+"name": "Stoat",
+"en": "Stoat is a user-first chat platform built with modern web technologies."
+},
+{
+"id": "strapi",
+"name": "Strapi",
+"en": "Headless CMS that lets developers build content APIs fast while giving content creators a friendly editing interface."
+},
+{
+"id": "stretto",
+"name": "Stretto",
+"en": "Music player with Youtube/Soundcloud import and iTunes/Spotify discovery."
+},
+{
+"id": "string-is",
+"name": "string.is",
+"en": "Online string toolkit for developers."
+},
+{
+"id": "stringer",
+"name": "Stringer",
+"en": "Work-in-progress self-hosted, anti-social RSS reader."
+},
+{
+"id": "strix-eduard256",
+"name": "Strix",
+"en": "Auto-discovers working stream URLs for IP cameras and generates ready-to-use Frigate and go2rtc configs."
+},
+{
+"id": "stump",
+"name": "Stump",
+"en": "A fast, free and open source comics, manga and digital book server with OPDS support."
+},
+{
+"id": "subsonic",
+"name": "Subsonic",
+"en": "Web-based media streamer and jukebox."
+},
+{
+"id": "suitecrm",
+"name": "SuiteCRM",
+"en": "The award-winning, enterprise-class open source CRM."
+},
+{
+"id": "sunshine",
+"name": "Sunshine",
+"en": "Remote game stream host for Moonlight with support up to 120 frames per second and 4K resolution."
+},
+{
+"id": "sup3rs3cretmes5age",
+"name": "Sup3rS3cretMes5age",
+"en": "Very simple (to deploy and to use) secret message service using Hashicorp Vault as a secrets storage."
+},
+{
+"id": "super-productivity",
+"name": "Super Productivity",
+"en": "Advanced todo list app with integrated timeboxing and time tracking capabilities. Integrates with Jira, GitHub, GitLab, Redmine and OpenProject."
+},
+{
+"id": "superdesk",
+"name": "Superdesk",
+"en": "End-to-end news creation, production, curation, distribution, and publishing platform."
+},
+{
+"id": "superset",
+"name": "Superset",
+"en": "Modern data exploration and visualization platform."
+},
+{
+"id": "supportpal",
+"name": "SupportPal",
+"en": "Powerful help desk software - easy, fast and intuitive."
+}
+]

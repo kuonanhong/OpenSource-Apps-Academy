@@ -1,0 +1,35 @@
+# OPTIONAL alternative to "Deploy from a branch": publish public/academy/ with GitHub Actions.
+# To use it: copy this file to .github/workflows/pages.yml, set Settings → Pages → Source: "GitHub Actions"
+# (pushing workflow files needs a token with the "workflow" scope, or an SSH key).
+name: Deploy academy to GitHub Pages
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+      - name: Sanity check
+        run: |
+          test -f public/academy/index.html
+          test -f public/academy/data/index-core.js
+          echo "app pages: $(ls public/academy/apps | wc -l)"
+          if grep -RIl --include='*.js' -E "(AIza[0-9A-Za-z_-]{30,}|sk-ant-[0-9A-Za-z_-]{20,}|sk-[0-9A-Za-z]{32,})" public/academy | grep -v vendor; then echo "::error::An API key seems to be inside public/academy — remove it"; exit 1; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public/academy
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>pypiserver · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="A minimal PyPI server for uploading and installing packages with pip.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">pypiserver</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>pypiserver</h1><p class="sub">極簡的 PyPI 伺服器，可透過 pip 上傳與安裝套件。</p><p class="sub">A minimal PyPI server for uploading and installing packages with pip.</p><p><a href="https://github.com/pypiserver/pypiserver" rel="noopener">https://github.com/pypiserver/pypiserver</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"pypiserver","name":"pypiserver","repo":"https://github.com/pypiserver/pypiserver","homepage":null,"forge":"github","cat":"devtools","catIcon":"🛠️","sub":"Build & packaging","subIdx":209,"subN":["建置與打包","构建与打包"],"s":{"en":"A minimal PyPI server for uploading and installing packages with pip.","zh":"極簡的 PyPI 伺服器，可透過 pip 上傳與安裝套件。","cn":"极简的 PyPI 服务器，可通过 pip 上传和安装包。"},"platforms":["library","python"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["bandersnatch","bandersnatch"],["conda","conda"],["cx-freeze","cx-Freeze"],["devpi","devpi"],["doit","doit"],["flit-core","flit-core"],["hatch","hatch"],["invoke","invoke"]],"otherCats":["image-video","free-ai","cad-3d"],"flags":128,"tags":["Package Repositories"],"howT":[["readme"],["pip",{"name":"pypiserver"}],["import"],["ask"]],"uc":[["專案統一常用指令","Python 團隊用 poethepoet 在 pyproject.toml 定義測試、格式化與建置任務，所有成員用同樣的指令執行。","Unify project commands","A Python team defines test, format and build tasks in pyproject.toml with poethepoet, so everyone runs the same commands.","项目统一常用命令","Python 团队用 poethepoet 在 pyproject.toml 定义测试、格式化与构建任务，所有成员用同样的命令执行。"],["維運腳本整理成任務","維運工程師用 invoke 把部署、備份等 shell 腳本整理成可帶參數的 Python 任務，方便維護與說明。","Organize ops scripts as tasks","An ops engineer turns deploy and backup shell scripts into parameterized Python tasks with invoke, making them easier to maintain and document.","运维脚本整理成任务","运维工程师用 invoke 把部署、备份等 shell 脚本整理成可带参数的 Python 任务，方便维护与说明。"],["C++ 專案跨平台建置","嵌入式團隊用 SCons 管理 C/C++ 專案的建置規則，同一套設定能在不同平台編譯。","Cross-platform C++ builds","An embedded team manages C/C++ build rules with SCons, compiling on different platforms from one configuration.","C++ 项目跨平台构建","嵌入式团队用 SCons 管理 C/C++ 项目的构建规则，同一套配置能在不同平台编译。"]],"ucFrom":true,"srcList":["awesome-python","https://github.com/vinta/awesome-python"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

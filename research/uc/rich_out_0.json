@@ -1,0 +1,3908 @@
+{
+ "airllm": [
+  [
+   "學生用舊筆電試大模型",
+   "只有 4GB 顯存的資工系學生想體驗 70B 模型，AirLLM 逐層載入讓舊顯示卡也能執行，雖然速度慢，但足以完成課堂實驗。",
+   "Student tries 70B on old laptop",
+   "A computer-science student with only a 4 GB GPU wants to try a 70B model; AirLLM loads it layer by layer so the old card can run it—slow, but enough for coursework experiments.",
+   "学生用旧笔记本试大模型",
+   "只有 4GB 显存的计算机系学生想体验 70B 模型，AirLLM 逐层加载让旧显卡也能运行，虽然速度慢，但足以完成课堂实验。"
+  ],
+  [
+   "研究員離線評估模型",
+   "在無法連外的實驗室裡，研究人員需評估大型模型的回答品質，用 AirLLM 在現有 GPU 上逐層推論 70B 模型，不必先採購新硬體。",
+   "Researcher evaluating models offline",
+   "In an air-gapped lab, a researcher needs to judge a large model's answer quality; AirLLM runs 70B inference layer by layer on existing GPUs, so no new hardware is needed first.",
+   "研究员离线评估模型",
+   "在无法连外网的实验室里，研究人员需评估大型模型的回答质量，用 AirLLM 在现有 GPU 上逐层推理 70B 模型，无需先采购新硬件。"
+  ],
+  [
+   "教師示範本機推論",
+   "老師想向學生說明本機推論原理，先在本頁一鍵面板用 wllama 於瀏覽器 CPU 跑小型模型，再介紹 AirLLM 如何以逐層載入執行大模型。",
+   "Teacher demoing local inference",
+   "A teacher first runs a small model on the browser CPU via wllama in this page's one-click panel, then explains how AirLLM uses layer-by-layer loading to run far larger models.",
+   "教师演示本地推理",
+   "老师想向学生讲解本地推理原理，先在本页一键面板用 wllama 在浏览器 CPU 上运行小模型，再介绍 AirLLM 如何通过逐层加载运行大模型。"
+  ],
+  [
+   "小公司評估自架可行性",
+   "小型公司想知道能否用現有工作站跑大模型處理內部文件，先用 AirLLM 低成本試跑 70B 模型，確認效果後再決定是否投資硬體。",
+   "Small firm testing self-hosting",
+   "A small company wonders whether its existing workstations can run a large model for internal documents; AirLLM lets it trial a 70B model cheaply before deciding on any hardware investment.",
+   "小公司评估自建可行性",
+   "小型公司想知道能否用现有工作站运行大模型处理内部文档，先用 AirLLM 低成本试跑 70B 模型，确认效果后再决定是否投资硬件。"
+  ],
+  [
+   "開發者夜間批次任務",
+   "開發者有一批不急的文字摘要任務，用 AirLLM 的 generate() 在夜間以小顯存 GPU 慢慢跑 70B 模型，以速度換取更好的品質。",
+   "Developer running overnight batches",
+   "A developer has non-urgent summarisation jobs and lets AirLLM's generate() run a 70B model overnight on a low-memory GPU, trading speed for the quality of a larger model.",
+   "开发者夜间批处理任务",
+   "开发者有一批不着急的文本摘要任务，用 AirLLM 的 generate() 在夜间以小显存 GPU 慢慢运行 70B 模型，用速度换取更好的质量。"
+  ]
+ ],
+ "colibri": [
+  [
+   "玩家用電競主機跑 MoE",
+   "擁有遊戲顯示卡的 AI 愛好者想跑最新 MoE 大模型，colibri 可混用 CPU 與 GPU 推理，在家用電腦就能啟動本機伺服器。",
+   "Gamer running MoE at home",
+   "An AI hobbyist with a gaming graphics card wants to try the latest MoE models; colibri mixes CPU and GPU for inference, so a home PC can host a local model server.",
+   "玩家用游戏主机跑 MoE",
+   "拥有游戏显卡的 AI 爱好者想运行最新 MoE 大模型，colibri 可混合使用 CPU 与 GPU 推理，在家用电脑上就能启动本地服务器。"
+  ],
+  [
+   "開發者換接本機端點",
+   "開發者把既有應用的 API 位址改成 colibri 的 http://localhost:8080/v1，不必修改程式邏輯，就能用本機 MoE 模型進行測試。",
+   "Developer swapping in local endpoint",
+   "A developer points an existing app's API base URL to colibri's http://localhost:8080/v1 and tests against a local MoE model without changing any of the application's logic.",
+   "开发者换接本地端点",
+   "开发者把现有应用的 API 地址改为 colibri 的 http://localhost:8080/v1，无需修改程序逻辑，就能用本地 MoE 模型进行测试。"
+  ],
+  [
+   "一鍵面板直連測試",
+   "學習者啟動 colibri-server 後，在本頁一鍵面板填入端點與模型名稱即可直接對話，快速確認模型是否正常運作。",
+   "Quick chat in one-click panel",
+   "After starting colibri-server, a learner enters the endpoint and model name in this page's one-click panel and chats directly, quickly confirming the model works before building anything.",
+   "一键面板直连测试",
+   "学习者启动 colibri-server 后，在本页一键面板填入端点和模型名称即可直接对话，快速确认模型是否正常运行。"
+  ],
+  [
+   "實驗室善用混合硬體",
+   "預算有限的大學實驗室有多台 CPU 強、GPU 弱的機器，用 colibri 的異構推理在既有設備上執行 MoE 模型做研究。",
+   "Lab reusing mixed hardware",
+   "A budget-limited university lab owns machines with strong CPUs but modest GPUs; colibri's heterogeneous inference lets researchers run MoE models on that existing equipment for their studies.",
+   "实验室善用混合硬件",
+   "预算有限的高校实验室有多台 CPU 强、GPU 弱的机器，用 colibri 的异构推理在现有设备上运行 MoE 模型开展研究。"
+  ],
+  [
+   "事務所本機處理機密",
+   "處理客戶機密資料的會計事務所不想把內容送上雲端，用 colibri 在辦公室電腦本機推理，資料留在內部網路。",
+   "Accounting firm keeping data local",
+   "An accounting firm handling confidential client data avoids cloud AI services and runs colibri on office PCs, so prompts and documents stay on its internal network during inference.",
+   "事务所本地处理机密",
+   "处理客户机密数据的会计师事务所不想把内容传到云端，用 colibri 在办公室电脑上本地推理，数据留在内部网络。"
+  ]
+ ],
+ "deepspec": [
+  [
+   "新創加速推理服務",
+   "自架 DeepSeek 模型的新創團隊覺得回應太慢，導入 DeepSpec 推測解碼框架加速推理，應用端只需改打 OpenAI 相容端點。",
+   "Startup speeding up inference",
+   "A startup self-hosting DeepSeek finds responses too slow; it adopts DeepSpec's speculative-decoding framework to accelerate inference, and its apps simply switch to the OpenAI-compatible endpoint.",
+   "初创团队加速推理服务",
+   "自建 DeepSeek 模型的初创团队觉得响应太慢，引入 DeepSpec 推测解码框架加速推理，应用端只需改为调用 OpenAI 兼容端点。"
+  ],
+  [
+   "研究生研究推測解碼",
+   "研究推論最佳化的研究生閱讀 DeepSpec 原始碼，並在 CUDA 環境實際執行 deepspec.serve，觀察推測解碼對生成速度的影響。",
+   "Grad student studying speculative decoding",
+   "A graduate student researching inference optimisation reads DeepSpec's source code and runs deepspec.serve on a CUDA machine to observe how speculative decoding affects generation speed.",
+   "研究生研究推测解码",
+   "研究推理优化的研究生阅读 DeepSpec 源代码，并在 CUDA 环境中实际运行 deepspec.serve，观察推测解码对生成速度的影响。"
+  ],
+  [
+   "IT 部署內部模型服務",
+   "企業 IT 管理員要在內部 GPU 伺服器提供 DeepSeek-V3，用 DeepSpec 啟動服務，讓各部門應用透過相容端點呼叫。",
+   "IT admin serving models internally",
+   "An enterprise IT admin needs to offer DeepSeek-V3 on internal GPU servers; DeepSpec serves it, and departmental apps call it through the OpenAI-compatible endpoint they already know.",
+   "IT 部署内部模型服务",
+   "企业 IT 管理员要在内部 GPU 服务器上提供 DeepSeek-V3，用 DeepSpec 启动服务，让各部门应用通过兼容端点调用。"
+  ],
+  [
+   "照著指令一步步安裝",
+   "初學者在本頁一鍵面板逐行複製 git clone、pip install 與啟動指令，依序在終端機執行，減少打錯指令的機會。",
+   "Install with copyable commands",
+   "A beginner copies the git clone, pip install and serve commands line by line from this page's one-click panel and runs them in order, avoiding typos while setting up DeepSpec.",
+   "照着命令一步步安装",
+   "初学者在本页一键面板逐行复制 git clone、pip install 和启动命令，按顺序在终端执行，减少输错命令的可能。"
+  ],
+  [
+   "教師講解推理加速",
+   "開授 AI 系統課程的老師以 DeepSpec 為教材，說明推測解碼如何加速大模型生成，讓學生理解推理成本從何而來。",
+   "Teacher explaining inference speedups",
+   "A lecturer teaching AI systems uses DeepSpec as course material to explain how speculative decoding speeds up large-model generation and where inference costs actually come from.",
+   "教师讲解推理加速",
+   "讲授 AI 系统课程的老师以 DeepSpec 为教材，讲解推测解码如何加速大模型生成，让学生理解推理成本从何而来。"
+  ]
+ ],
+ "heretic": [
+  [
+   "安全研究員分析拒答",
+   "AI 安全研究員想了解模型拒答機制有多脆弱，在授權允許的開源模型上用 Heretic 進行 abliteration 實驗，作為改進對齊方法的依據。",
+   "Safety researcher probing refusals",
+   "An AI safety researcher studies how fragile refusal behaviour is by running Heretic's abliteration on models whose licences allow it, using the results to inform better alignment techniques.",
+   "安全研究员分析拒答",
+   "AI 安全研究员想了解模型拒答机制有多脆弱，在授权允许的开源模型上用 Heretic 进行 abliteration 实验，作为改进对齐方法的依据。"
+  ],
+  [
+   "可解釋性課程案例",
+   "大學教授在可解釋性課程中以 Heretic 為案例，說明拒答行為如何對應模型內部方向，並與學生討論倫理與法規責任。",
+   "Interpretability course case study",
+   "A professor uses Heretic as a case study in an interpretability course, showing how refusal behaviour maps to internal model directions and discussing the ethical and legal responsibilities involved.",
+   "可解释性课程案例",
+   "大学教授在可解释性课程中以 Heretic 为案例，讲解拒答行为如何对应模型内部方向，并与学生讨论伦理与法规责任。"
+  ],
+  [
+   "紅隊評估發布風險",
+   "準備發布開源權重的企業紅隊，用 Heretic 測試自家模型的安全調整是否容易被移除，作為發布前風險評估的一環。",
+   "Red team assessing release risk",
+   "A company's red team, preparing to release open weights, uses Heretic on its own model to check how easily safety tuning can be stripped, as part of a pre-release risk assessment.",
+   "红队评估发布风险",
+   "准备发布开源权重的企业红队，用 Heretic 测试自家模型的安全调整是否容易被移除，作为发布前风险评估的一部分。"
+  ],
+  [
+   "政策研究者認識風險",
+   "研究 AI 治理的政策研究者透過本頁一鍵面板提供的官方連結認識 Heretic，理解開源權重被修改的可能性，並寫入風險分析報告。",
+   "Policy analyst understanding risks",
+   "An AI-governance analyst follows the official link in this page's one-click panel to learn how Heretic works, then describes the risk of modified open weights in a policy report.",
+   "政策研究者认识风险",
+   "研究 AI 治理的政策研究者通过本页一键面板提供的官方链接了解 Heretic，理解开源权重被修改的可能性，并写入风险分析报告。"
+  ],
+  [
+   "法遵團隊審查授權",
+   "員工想使用修改過的模型前，企業法遵人員參考 Heretic 的說明，檢查模型授權條款與當地法規是否允許此類修改。",
+   "Compliance reviewing licence terms",
+   "Before staff use any modified model, a compliance officer reviews Heretic's documentation and checks whether the model licence and local regulations actually permit that kind of modification.",
+   "合规团队审查授权",
+   "员工想使用修改过的模型前，企业合规人员参考 Heretic 的说明，检查模型授权条款与当地法规是否允许此类修改。"
+  ]
+ ],
+ "jan": [
+  [
+   "家庭離線使用 AI",
+   "重視隱私的家長在家用電腦安裝 Jan，從 Hub 下載 Qwen3 4B 等模型，全家查資料、寫信都不必把內容送到雲端。",
+   "Family using AI offline",
+   "Privacy-minded parents install Jan on the family PC and download models such as Qwen3 4B from its Hub, so everyone can ask questions and draft letters without sending text to the cloud.",
+   "家庭离线使用 AI",
+   "注重隐私的家长在家用电脑上安装 Jan，从 Hub 下载 Qwen3 4B 等模型，全家查资料、写信都不必把内容传到云端。"
+  ],
+  [
+   "學生通勤離線讀書",
+   "常在通勤途中讀書的學生用 Jan 在筆電離線聊天，模型下載後即使沒有網路，也能請 AI 解釋概念、整理筆記。",
+   "Student studying without internet",
+   "A student who studies while commuting uses Jan on a laptop; once a model is downloaded it works without internet, explaining concepts and tidying notes on the go.",
+   "学生通勤离线学习",
+   "经常在通勤路上学习的学生用 Jan 在笔记本电脑上离线聊天，模型下载后即使没有网络，也能让 AI 解释概念、整理笔记。"
+  ],
+  [
+   "開發者測試本機 API",
+   "前端開發者在 Jan 開啟 Local API Server（預設 port 1337）並勾選 CORS，讓網頁程式直接呼叫本機 chat/completions 端點。",
+   "Developer testing a local API",
+   "A frontend developer enables Jan's Local API Server on the default port 1337 and ticks CORS, so web code can call the local chat/completions endpoint while building features.",
+   "开发者测试本地 API",
+   "前端开发者在 Jan 中开启 Local API Server（默认端口 1337）并勾选 CORS，让网页程序直接调用本地 chat/completions 端点。"
+  ],
+  [
+   "一鍵面板連 Jan 對話",
+   "啟動 Jan 的本機伺服器後，在本頁一鍵面板填入 http://localhost:1337/v1 與模型名稱，就能直接在網頁與本機模型對話。",
+   "Chat with Jan from the panel",
+   "After starting Jan's local server, enter http://localhost:1337/v1 and the model name in this page's one-click panel to chat with your local model straight from the web page.",
+   "一键面板连 Jan 对话",
+   "启动 Jan 的本地服务器后，在本页一键面板填入 http://localhost:1337/v1 和模型名称，就能直接在网页上与本地模型对话。"
+  ],
+  [
+   "診所撰寫敏感通知",
+   "診所行政人員需撰寫含病患資訊的通知草稿，改用可離線運作的 Jan 在本機處理，避免把敏感內容貼到線上服務。",
+   "Clinic staff drafting sensitive notes",
+   "Clinic administrators drafting notices that mention patient details use Jan offline on a local computer, so sensitive information is never pasted into online chat services or sent outside the clinic.",
+   "诊所撰写敏感通知",
+   "诊所行政人员需撰写含患者信息的通知草稿，改用可离线运行的 Jan 在本地处理，避免把敏感内容粘贴到在线服务。"
+  ]
+ ],
+ "librechat": [
+  [
+   "公司統一 AI 入口",
+   "中小企業 IT 人員用 docker compose 部署 LibreChat，員工以各自帳號在同一介面使用 OpenAI、Anthropic 或 Gemini 模型。",
+   "Company-wide AI portal",
+   "An SME's IT staff deploy LibreChat with docker compose, giving employees individual accounts to use OpenAI, Anthropic or Gemini models through one consistent interface.",
+   "公司统一 AI 入口",
+   "中小企业 IT 人员用 docker compose 部署 LibreChat，员工用各自账号在同一界面使用 OpenAI、Anthropic 或 Gemini 模型。"
+  ],
+  [
+   "研究者比較多家模型",
+   "研究者需比較不同模型的回答，在 LibreChat 切換 OpenAI、Gemini 與本機 Ollama，用同一介面測試同一個問題。",
+   "Researcher comparing providers",
+   "A researcher comparing model answers switches between OpenAI, Gemini and a local Ollama model in LibreChat, asking the same question in one interface to compare results fairly.",
+   "研究者比较多家模型",
+   "研究者需比较不同模型的回答，在 LibreChat 中切换 OpenAI、Gemini 和本地 Ollama，用同一界面测试同一个问题。"
+  ],
+  [
+   "補習班老師共享帳號",
+   "補習班老師在教室伺服器架設 LibreChat，為學生建立帳號並上傳講義檔案，讓學生課後針對教材提問。",
+   "Tutor sharing AI with students",
+   "A cram-school teacher hosts LibreChat on a classroom server, creates accounts for students and uploads handout files so they can ask questions about the material after class.",
+   "培训班老师共享账号",
+   "培训班老师在教室服务器上搭建 LibreChat，为学生创建账号并上传讲义文件，让学生课后针对教材提问。"
+  ],
+  [
+   "開發者測試 MCP 工具",
+   "開發者想讓聊天機器人呼叫自己寫的工具，在 LibreChat 設定 Agents 與 MCP，直接在網頁介面測試工具呼叫流程。",
+   "Developer testing MCP tools",
+   "A developer wants a chatbot to call their own tools, so they configure Agents and MCP in LibreChat and test the whole tool-calling flow directly in its web interface.",
+   "开发者测试 MCP 工具",
+   "开发者想让聊天机器人调用自己写的工具，在 LibreChat 中配置 Agents 和 MCP，直接在网页界面测试工具调用流程。"
+  ],
+  [
+   "確認部署是否成功",
+   "學習者照本頁一鍵面板顯示的 docker 指令啟動 LibreChat，面板會偵測本機服務是否已上線，確認後再開 http://localhost:3080。",
+   "Checking your deployment",
+   "A learner follows the docker commands shown in this page's one-click panel to start LibreChat; the panel detects whether the local service is up, then they open http://localhost:3080.",
+   "确认部署是否成功",
+   "学习者按本页一键面板显示的 docker 命令启动 LibreChat，面板会检测本地服务是否已上线，确认后再打开 http://localhost:3080。"
+  ]
+ ],
+ "llama-cpp": [
+  [
+   "開發者本機 API 後端",
+   "開發者用 llama-server -hf 一行下載並啟動 Qwen3 4B，應用程式改打 http://localhost:8080/v1 的 OpenAI 相容 API 進行開發測試。",
+   "Developer's local LLM backend",
+   "A developer runs llama-server -hf to fetch and serve Qwen3 4B in one line, then points their app at the OpenAI-compatible API on http://localhost:8080/v1 for development and testing.",
+   "开发者本地 API 后端",
+   "开发者用 llama-server -hf 一行命令下载并启动 Qwen3 4B，应用程序改为调用 http://localhost:8080/v1 的 OpenAI 兼容 API 进行开发测试。"
+  ],
+  [
+   "學生用內建聊天介面",
+   "學生在 Mac 用 brew 安裝 llama.cpp，啟動 llama-server 後直接開 http://localhost:8080 的網頁聊天介面，不必另裝前端。",
+   "Student using built-in chat UI",
+   "A student installs llama.cpp with brew on a Mac, starts llama-server and opens the built-in web chat at http://localhost:8080, with no separate frontend to install or configure.",
+   "学生用内置聊天界面",
+   "学生在 Mac 上用 brew 安装 llama.cpp，启动 llama-server 后直接打开 http://localhost:8080 的网页聊天界面，无需另装前端。"
+  ],
+  [
+   "IT 內網部署聊天服務",
+   "IT 管理員把預編譯的 llama-server 放到內部伺服器，為公司內網提供聊天介面與 API，不必建置 Python 環境。",
+   "IT admin serving the intranet",
+   "An IT admin drops a prebuilt llama-server binary onto an internal server, giving the company intranet a chat interface and API without setting up any Python environment.",
+   "IT 内网部署聊天服务",
+   "IT 管理员把预编译的 llama-server 部署到内部服务器，为公司内网提供聊天界面和 API，无需搭建 Python 环境。"
+  ],
+  [
+   "一鍵面板直連對話",
+   "在本頁一鍵面板填入 llama-server 的端點與模型名稱，即可從網頁直接對話，順便觀察 OpenAI 相容 API 的請求格式。",
+   "Chat via one-click panel",
+   "Enter your llama-server endpoint and model name in this page's one-click panel to chat from the browser, and see what an OpenAI-compatible request looks like along the way.",
+   "一键面板直连对话",
+   "在本页一键面板填入 llama-server 的端点和模型名称，即可在网页上直接对话，顺便观察 OpenAI 兼容 API 的请求格式。"
+  ],
+  [
+   "研究者比較量化版本",
+   "研究者想比較同一模型不同 GGUF 量化版本的回答差異，用 llama.cpp 依序載入各版本，在同一台電腦上測試。",
+   "Researcher comparing quantisations",
+   "A researcher compares answers from different GGUF quantisations of the same model by loading each one in llama.cpp in turn on a single machine, to see how much quality changes.",
+   "研究者比较量化版本",
+   "研究者想比较同一模型不同 GGUF 量化版本的回答差异，用 llama.cpp 依次加载各版本，在同一台电脑上测试。"
+  ]
+ ],
+ "localai": [
+  [
+   "新創開發期替換 API",
+   "原本呼叫 OpenAI API 的新創團隊在開發階段改用 LocalAI，同一個本機端點就能測試聊天、嵌入與語音功能。",
+   "Startup swapping the OpenAI API",
+   "A startup that normally calls the OpenAI API switches to LocalAI during development, testing chat, embeddings and speech features against a single local endpoint before going to production.",
+   "初创团队开发期替换 API",
+   "原本调用 OpenAI API 的初创团队在开发阶段改用 LocalAI，同一个本地端点就能测试聊天、嵌入和语音功能。"
+  ],
+  [
+   "Podcast 本機語音處理",
+   "Podcast 創作者用 LocalAI 的 TTS 與 STT 端點，在本機把講稿轉成語音、把錄音轉回文字，資料不必上傳。",
+   "Podcaster processing audio locally",
+   "A podcaster uses LocalAI's TTS and STT endpoints to turn scripts into speech and recordings back into text on their own machine, without uploading any audio anywhere.",
+   "Podcast 本地语音处理",
+   "Podcast 创作者用 LocalAI 的 TTS 和 STT 端点，在本地把讲稿转成语音、把录音转回文字，数据无需上传。"
+  ],
+  [
+   "IT 單一服務多種 AI",
+   "IT 管理員以一個 docker 容器部署 LocalAI，從 WebUI 模型庫安裝模型，讓內部系統共用 LLM、圖像與嵌入端點。",
+   "IT admin's one-container AI stack",
+   "An IT admin deploys LocalAI as a single docker container, installs models from the WebUI gallery, and lets internal systems share its LLM, image and embedding endpoints.",
+   "IT 单一服务多种 AI",
+   "IT 管理员用一个 docker 容器部署 LocalAI，从 WebUI 模型库安装模型，让内部系统共用 LLM、图像和嵌入端点。"
+  ],
+  [
+   "一鍵面板送出請求",
+   "從 LocalAI WebUI 安裝模型後，在本頁一鍵面板填入 http://localhost:8080/v1 與模型名稱，直接送出 chat/completions 請求測試。",
+   "Test requests in one-click panel",
+   "After installing a model from the LocalAI WebUI, enter http://localhost:8080/v1 and the model name in this page's one-click panel to send chat/completions requests directly.",
+   "一键面板发送请求",
+   "从 LocalAI WebUI 安装模型后，在本页一键面板填入 http://localhost:8080/v1 和模型名称，直接发送 chat/completions 请求测试。"
+  ],
+  [
+   "學生練習 RAG 嵌入",
+   "學習 RAG 的學生用 LocalAI 的嵌入端點在本機把筆記轉成向量，不必付費就能練習建立檢索流程。",
+   "Student practising RAG embeddings",
+   "A student learning RAG uses LocalAI's embeddings endpoint to turn notes into vectors on their own computer, practising how to build a retrieval pipeline without paying for an API.",
+   "学生练习 RAG 嵌入",
+   "学习 RAG 的学生用 LocalAI 的嵌入端点在本地把笔记转成向量，无需付费就能练习搭建检索流程。"
+  ]
+ ],
+ "needle": [
+  [
+   "App 端側工具呼叫",
+   "行動 App 開發者想讓手機離線理解「明早 7 點叫我」並呼叫鬧鐘函式，用 needle 這類極小模型處理工具呼叫。",
+   "Mobile dev doing on-device calls",
+   "A mobile developer wants a phone app to understand 'wake me at 7' offline and call the alarm function, so they use needle, a tiny model built specifically for tool calling.",
+   "App 端侧工具调用",
+   "移动 App 开发者想让手机离线理解「明早 7 点叫我」并调用闹钟函数，用 needle 这类极小模型处理工具调用。"
+  ],
+  [
+   "IoT 工程師邊緣控制",
+   "智慧家電工程師需在算力有限的邊緣裝置解析指令並呼叫控制函式，評估 needle 極小工具呼叫模型是否合用。",
+   "IoT engineer on edge devices",
+   "A smart-appliance engineer must parse commands and trigger control functions on low-power edge hardware, and evaluates whether needle's very small tool-calling model fits the job.",
+   "IoT 工程师边缘控制",
+   "智能家电工程师需要在算力有限的边缘设备上解析指令并调用控制函数，评估 needle 极小工具调用模型是否合适。"
+  ],
+  [
+   "瀏覽器體驗小模型",
+   "學習者在本頁一鍵面板用 wllama 於瀏覽器 CPU 執行小型 GGUF 模型，感受小模型的速度，再決定是否匯出 needle 部署。",
+   "Try a tiny model in the browser",
+   "A learner runs a small GGUF model on the browser CPU with wllama in this page's one-click panel, gets a feel for small-model speed, then decides whether to export needle for deployment.",
+   "浏览器体验小模型",
+   "学习者在本页一键面板用 wllama 在浏览器 CPU 上运行小型 GGUF 模型，感受小模型的速度，再决定是否导出 needle 部署。"
+  ],
+  [
+   "學生練習工具呼叫",
+   "學生用 n.call(tools, prompt) 練習定義工具清單，觀察小模型如何選擇函式與參數，理解 Agent 工具呼叫的基本原理。",
+   "Student learning function calling",
+   "A student practises defining a tool list and calling n.call(tools, prompt), watching how a small model chooses functions and arguments to understand the basics of agent tool calling.",
+   "学生练习工具调用",
+   "学生用 n.call(tools, prompt) 练习定义工具列表，观察小模型如何选择函数和参数，理解 Agent 工具调用的基本原理。"
+  ],
+  [
+   "研究者比較裝置延遲",
+   "研究邊緣 AI 的研究者把 needle 匯出成 GGUF 以 llama.cpp 執行，比較不同裝置上的工具呼叫延遲與準確度。",
+   "Researcher benchmarking devices",
+   "An edge-AI researcher exports needle to GGUF, runs it with llama.cpp on several devices, and compares tool-calling latency and accuracy across them for a study.",
+   "研究者比较设备延迟",
+   "研究边缘 AI 的研究者把 needle 导出为 GGUF 用 llama.cpp 运行，比较不同设备上的工具调用延迟和准确度。"
+  ]
+ ],
+ "ollama": [
+  [
+   "學生一行跑本機模型",
+   "剛入門 AI 的學生用 ollama pull qwen3:4b 下載模型，在自己電腦上練習提問與寫提示詞，不需申請 API 金鑰。",
+   "Student running models in one line",
+   "A student new to AI downloads a model with ollama pull qwen3:4b and practises prompting on their own computer, with no API key or account required.",
+   "学生一行命令跑本地模型",
+   "刚入门 AI 的学生用 ollama pull qwen3:4b 下载模型，在自己电脑上练习提问和写提示词，无需申请 API 密钥。"
+  ],
+  [
+   "開發者整合 REST API",
+   "開發者在本機開發聊天功能時改接 Ollama 的 REST 或 OpenAI 相容 API，輕鬆切換 Llama、Gemma 等模型比較效果。",
+   "Developer integrating the REST API",
+   "While building a chat feature locally, a developer connects to Ollama's REST or OpenAI-compatible API and switches between Llama, Gemma and other models to compare results.",
+   "开发者集成 REST API",
+   "开发者在本地开发聊天功能时改接 Ollama 的 REST 或 OpenAI 兼容 API，轻松切换 Llama、Gemma 等模型对比效果。"
+  ],
+  [
+   "一鍵面板直接對話",
+   "設定 OLLAMA_ORIGINS=* 並啟動 ollama serve 後，在本頁一鍵面板即可直接對 http://localhost:11434 對話，確認瀏覽器能呼叫本機模型。",
+   "Chat from the one-click panel",
+   "Set OLLAMA_ORIGINS=* and run ollama serve, then chat with http://localhost:11434 straight from this page's one-click panel to confirm the browser can reach your local model.",
+   "一键面板直接对话",
+   "设置 OLLAMA_ORIGINS=* 并启动 ollama serve 后，在本页一键面板即可直接与 http://localhost:11434 对话，确认浏览器能调用本地模型。"
+  ],
+  [
+   "小店離線寫文案",
+   "小店老闆用 Ollama 在店內電腦跑本機模型，撰寫商品介紹與活動公告草稿，顧客資料不必送到雲端。",
+   "Shop owner drafting copy offline",
+   "A small shop owner runs a local model with Ollama on the store PC to draft product descriptions and promotion notices, keeping customer information off cloud services.",
+   "小店离线写文案",
+   "小店老板用 Ollama 在店里电脑上运行本地模型，撰写商品介绍和活动公告草稿，顾客数据无需传到云端。"
+  ],
+  [
+   "教師準備電腦教室",
+   "資訊老師在電腦教室每台機器安裝 Ollama 並預先下載模型，讓學生在沒有外網的課堂環境也能做 AI 實作。",
+   "Teacher preparing a computer lab",
+   "An IT teacher installs Ollama and pre-downloads models on every lab machine, so students can do hands-on AI exercises even in a classroom without internet access.",
+   "教师准备机房",
+   "信息技术老师在机房每台电脑上安装 Ollama 并预先下载模型，让学生在没有外网的课堂环境中也能做 AI 实践。"
+  ]
+ ],
+ "omlx": [
+  [
+   "Mac 開發者本機 API",
+   "使用 M 系列 Mac 的開發者用 omlx serve 載入 MLX 格式的 Qwen3 4B，透過 localhost:8000/v1 的 OpenAI 相容 API 開發應用。",
+   "Mac developer's local API",
+   "A developer on an Apple Silicon Mac uses omlx serve to load an MLX build of Qwen3 4B and develops apps against the OpenAI-compatible API at localhost:8000/v1.",
+   "Mac 开发者本地 API",
+   "使用 M 系列 Mac 的开发者用 omlx serve 加载 MLX 格式的 Qwen3 4B，通过 localhost:8000/v1 的 OpenAI 兼容 API 开发应用。"
+  ],
+  [
+   "設計師離線寫提案",
+   "以 MacBook 工作的自由接案設計師用 omlx 跑本機模型，協助撰寫提案文字，客戶資料留在自己的電腦上。",
+   "Freelancer drafting proposals offline",
+   "A freelance designer working on a MacBook runs a local model with omlx to help write proposal text, keeping client details on their own machine rather than online.",
+   "设计师离线写提案",
+   "用 MacBook 工作的自由设计师用 omlx 运行本地模型，协助撰写提案文字，客户资料留在自己的电脑上。"
+  ],
+  [
+   "一鍵面板直接呼叫",
+   "啟動 omlx 後，在本頁一鍵面板的對話框直接呼叫 localhost:8000/v1，不寫程式就能確認模型回應是否正常。",
+   "Call it from the one-click panel",
+   "Once omlx is running, use the chat box in this page's one-click panel to call localhost:8000/v1 directly and check the model responds, without writing any code.",
+   "一键面板直接调用",
+   "启动 omlx 后，在本页一键面板的对话框中直接调用 localhost:8000/v1，无需写代码就能确认模型响应是否正常。"
+  ],
+  [
+   "學生探索 MLX 效能",
+   "對 Apple Silicon 機器學習有興趣的學生用 omlx 載入不同量化版本的模型，比較回應速度，認識 MLX 生態。",
+   "Student exploring MLX speed",
+   "A student curious about machine learning on Apple Silicon loads differently quantised models with omlx, compares response speed, and gets to know the MLX ecosystem.",
+   "学生探索 MLX 性能",
+   "对 Apple Silicon 机器学习感兴趣的学生用 omlx 加载不同量化版本的模型，比较响应速度，了解 MLX 生态。"
+  ],
+  [
+   "研究者分析訪談稿",
+   "處理受訪者逐字稿的社會科學研究者，在 Mac 上用 omlx 本機模型協助歸納重點，避免資料上傳雲端。",
+   "Researcher summarising interviews",
+   "A social scientist working with interview transcripts uses a local omlx model on a Mac to help summarise themes, so participants' words never leave the machine.",
+   "研究者分析访谈稿",
+   "处理受访者访谈文字稿的社会科学研究者，在 Mac 上用 omlx 本地模型协助归纳要点，避免数据上传云端。"
+  ]
+ ],
+ "open-webui": [
+  [
+   "家人共用 AI 介面",
+   "家中有一台跑 Ollama 的電腦，用 Docker 部署 Open WebUI 後，家人各自建立帳號，從手機或平板瀏覽器就能使用。",
+   "Family sharing one AI interface",
+   "A household with one Ollama PC deploys Open WebUI with Docker; each family member creates an account and uses it from a phone or tablet browser on the home network.",
+   "家人共用 AI 界面",
+   "家里有一台运行 Ollama 的电脑，用 Docker 部署 Open WebUI 后，家人各自创建账号，在手机或平板浏览器上就能使用。"
+  ],
+  [
+   "企業內部規章問答",
+   "公司 IT 部門部署 Open WebUI 連接本機模型，同仁上傳規章文件啟用 RAG，就能用問答方式查找內部規定。",
+   "Internal policy Q&A",
+   "A company's IT team deploys Open WebUI with a local model; staff upload policy documents to enable RAG and then find internal rules simply by asking questions.",
+   "企业内部规章问答",
+   "公司 IT 部门部署 Open WebUI 并连接本地模型，同事上传规章文档启用 RAG，就能通过问答方式查找内部规定。"
+  ],
+  [
+   "教師打造課堂助教",
+   "老師把課程講義上傳到 Open WebUI，讓學生透過 RAG 對講義內容提問，並用多使用者帳號管理全班。",
+   "Teacher building a class assistant",
+   "A teacher uploads course handouts to Open WebUI so students can ask questions about them via RAG, managing the whole class with separate multi-user accounts.",
+   "教师打造课堂助教",
+   "老师把课程讲义上传到 Open WebUI，让学生通过 RAG 对讲义内容提问，并用多用户账号管理全班。"
+  ],
+  [
+   "開發者切換多個端點",
+   "開發者在設定 → 連線同時接上 Ollama 與 OpenAI 相容端點，在同一介面比較本機與雲端模型的回答。",
+   "Developer switching endpoints",
+   "Under Settings → Connections, a developer adds both Ollama and an OpenAI-compatible endpoint, then compares local and cloud model answers side by side in one interface.",
+   "开发者切换多个端点",
+   "开发者在设置 → 连接中同时接入 Ollama 和 OpenAI 兼容端点，在同一界面比较本地与云端模型的回答。"
+  ],
+  [
+   "確認服務已上線",
+   "依本頁一鍵面板顯示的 docker run 指令啟動 Open WebUI，面板會偵測本機服務是否上線，再開 http://localhost:3000 建立帳號。",
+   "Verifying the deployment",
+   "Run the docker run command shown in this page's one-click panel to start Open WebUI; the panel detects when the local service is up, then open http://localhost:3000 to create an account.",
+   "确认服务已上线",
+   "按本页一键面板显示的 docker run 命令启动 Open WebUI，面板会检测本地服务是否上线，再打开 http://localhost:3000 创建账号。"
+  ]
+ ],
+ "web-llm": [
+  [
+   "前端做免伺服器 AI",
+   "前端工程師用 WebLLM 的 OpenAI 風格 JS API，在網頁內以 WebGPU 執行 Qwen3 小模型，做出不需後端的聊天功能。",
+   "Frontend dev shipping serverless AI",
+   "A frontend engineer uses WebLLM's OpenAI-style JavaScript API to run a small Qwen3 model on WebGPU inside the page, building a chat feature with no backend at all.",
+   "前端做免服务器 AI",
+   "前端工程师用 WebLLM 的 OpenAI 风格 JS API，在网页内用 WebGPU 运行 Qwen3 小模型，做出无需后端的聊天功能。"
+  ],
+  [
+   "一鍵面板瀏覽器試跑",
+   "使用 Chrome 或 Edge 的學習者在本頁一鍵面板直接以 WebGPU 跑模型，權重從 Hugging Face 下載後會快取，下次開啟更快。",
+   "Run it in the browser panel",
+   "A learner on Chrome or Edge runs a model on WebGPU right in this page's one-click panel; weights download from Hugging Face once and are cached for faster reloads.",
+   "一键面板浏览器试跑",
+   "使用 Chrome 或 Edge 的学习者在本页一键面板直接用 WebGPU 运行模型，权重从 Hugging Face 下载后会缓存，下次打开更快。"
+  ],
+  [
+   "教師零安裝教學",
+   "學校電腦不能安裝軟體，老師讓學生用支援 WebGPU 的瀏覽器開啟 WebLLM 範例，現場體驗本機 AI 推論。",
+   "Teacher's zero-install lesson",
+   "School computers can't install software, so a teacher has students open a WebLLM example in a WebGPU-capable browser and experience on-device AI inference during class.",
+   "教师零安装教学",
+   "学校电脑不能安装软件，老师让学生用支持 WebGPU 的浏览器打开 WebLLM 示例，现场体验本地 AI 推理。"
+  ],
+  [
+   "公益組織隱私寫作工具",
+   "非營利組織開發寫作輔助網頁，用 WebLLM 讓文字在使用者瀏覽器內處理，不必傳到組織的伺服器。",
+   "Non-profit building a private tool",
+   "A non-profit builds a writing-help web page with WebLLM so each user's text is processed inside their own browser rather than being sent to the organisation's servers.",
+   "公益组织隐私写作工具",
+   "非营利组织开发写作辅助网页，用 WebLLM 让文字在用户浏览器内处理，无需传到组织的服务器。"
+  ],
+  [
+   "研究者分享互動原型",
+   "研究者把模型互動原型做成靜態網頁，審查者打開就能在瀏覽器執行，無需架設推論伺服器。",
+   "Researcher sharing a live demo",
+   "A researcher packages an interactive model prototype as a static web page; reviewers open it and run it in their own browser, with no inference server to set up.",
+   "研究者分享交互原型",
+   "研究者把模型交互原型做成静态网页，审稿人打开就能在浏览器中运行，无需搭建推理服务器。"
+  ]
+ ],
+ "kimi-code": [
+  [
+   "開發者補單元測試",
+   "後端工程師在專案目錄執行 kimi「幫我加上單元測試」，讓 Kimi Code 讀取程式碼、寫入測試檔並執行命令驗證。",
+   "Developer adding unit tests",
+   "A backend engineer runs kimi with 'add unit tests' in the project folder; Kimi Code reads the code, writes test files and runs shell commands to verify them.",
+   "开发者补单元测试",
+   "后端工程师在项目目录执行 kimi「帮我加上单元测试」，让 Kimi Code 读取代码、写入测试文件并执行命令验证。"
+  ],
+  [
+   "學生理解陌生專案",
+   "剛加入開源專案的學生用 kimi 互動模式詢問各模組用途，代理讀取檔案後解釋架構，幫助更快上手。",
+   "Student exploring a new codebase",
+   "A student joining an open-source project asks about each module in kimi's interactive mode; the agent reads the files and explains the architecture to speed up onboarding.",
+   "学生理解陌生项目",
+   "刚加入开源项目的学生用 kimi 交互模式询问各模块用途，代理读取文件后解释架构，帮助更快上手。"
+  ],
+  [
+   "團隊接入 MCP 工具",
+   "開發團隊把內部文件查詢服務做成 MCP，接上 Kimi Code 後，代理寫程式時就能查詢公司的 API 規範。",
+   "Team connecting MCP tools",
+   "A dev team wraps its internal docs search as an MCP server and connects it to Kimi Code, so the agent can look up company API conventions while writing code.",
+   "团队接入 MCP 工具",
+   "开发团队把内部文档查询服务做成 MCP，接入 Kimi Code 后，代理写代码时就能查询公司的 API 规范。"
+  ],
+  [
+   "一鍵面板先試模型",
+   "取得 API key 後，學習者可先在本頁一鍵面板以 OpenAI 相容方式直連模型對話，熟悉回答風格再安裝 CLI。",
+   "Try the model in one-click panel",
+   "With an API key, a learner can first chat with the model through this page's OpenAI-compatible one-click panel, getting a feel for its answers before installing the CLI.",
+   "一键面板先试模型",
+   "获取 API key 后，学习者可以先在本页一键面板以 OpenAI 兼容方式直连模型对话，熟悉回答风格后再安装 CLI。"
+  ],
+  [
+   "獨立開發者修 bug",
+   "經營小型 SaaS 的獨立開發者把錯誤訊息交給 Kimi Code，讓代理在真實專案中定位問題、修改檔案並執行命令確認。",
+   "Indie developer fixing bugs",
+   "An indie developer running a small SaaS hands an error message to Kimi Code, which locates the problem in the real project, edits files and runs commands to confirm the fix.",
+   "独立开发者修 bug",
+   "经营小型 SaaS 的独立开发者把错误信息交给 Kimi Code，让代理在真实项目中定位问题、修改文件并执行命令确认。"
+  ]
+ ],
+ "agent-skills": [
+  [
+   "團隊統一審查標準",
+   "技術主管把 agent-skills 的審查 Skill 複製到 ~/.claude/skills/，並依 README 調整成團隊規範，讓 AI 審查程式時遵守一致標準。",
+   "Team standardising code review",
+   "A tech lead copies agent-skills' review skill into ~/.claude/skills/ and adapts it to team conventions per the README, so AI code reviews follow one consistent standard.",
+   "团队统一审查标准",
+   "技术主管把 agent-skills 的审查 Skill 复制到 ~/.claude/skills/，并按 README 调整为团队规范，让 AI 审查代码时遵守统一标准。"
+  ],
+  [
+   "前端效能調校",
+   "前端工程師在 Claude Code 以 / 指令呼叫效能相關 Skill，請代理依清單檢查網站載入效能並提出改善建議。",
+   "Frontend performance tuning",
+   "A frontend engineer invokes the performance skill with a slash command in Claude Code, asking the agent to audit page-load performance against its checklist and suggest improvements.",
+   "前端性能调优",
+   "前端工程师在 Claude Code 中用 / 命令调用性能相关 Skill，让代理按清单检查网站加载性能并提出改进建议。"
+  ],
+  [
+   "新手學工程實務",
+   "剛入行的工程師閱讀 agent-skills 中的測試與部署 Skill，把它當成資深工程師整理的實務清單來學習。",
+   "Junior learning engineering practice",
+   "A junior engineer reads the testing and deployment skills in agent-skills, treating them as a practical checklist written by a senior engineer to learn real-world habits.",
+   "新手学工程实践",
+   "刚入行的工程师阅读 agent-skills 中的测试和部署 Skill，把它当作资深工程师整理的实践清单来学习。"
+  ],
+  [
+   "一鍵面板瀏覽 Skill",
+   "在本頁一鍵面板可列出儲存庫中的 Skill 資料夾並複製安裝指令，快速挑選要放進 Claude Code 或 Codex 的 Skill。",
+   "Browse skills in one-click panel",
+   "This page's one-click panel lists the skill folders in the repository and gives copyable install commands, making it quick to pick skills for Claude Code or Codex.",
+   "一键面板浏览 Skill",
+   "在本页一键面板可以列出仓库中的 Skill 文件夹并复制安装命令，快速挑选要放进 Claude Code 或 Codex 的 Skill。"
+  ],
+  [
+   "新創上線前檢查",
+   "人手不足的新創團隊在上線前呼叫部署相關 Skill，讓 Agent 依步驟檢查設定，減少重要項目被遺漏。",
+   "Startup's pre-launch checklist",
+   "A short-staffed startup calls the deployment skill before launch so the agent walks through configuration checks step by step, reducing the chance of missing something important.",
+   "初创团队上线前检查",
+   "人手不足的初创团队在上线前调用部署相关 Skill，让 Agent 按步骤检查配置，减少重要事项被遗漏。"
+  ]
+ ],
+ "aider": [
+  [
+   "每次修改自動 commit",
+   "工程師在 git 專案中執行 aider，描述需求後 Aider 直接修改檔案並自動 commit，每次改動都能用 git 檢視或還原。",
+   "Developer with automatic commits",
+   "An engineer runs aider in a git repo and describes a change; Aider edits the files and commits automatically, so every change can be reviewed or reverted with git.",
+   "每次修改自动 commit",
+   "工程师在 git 项目中执行 aider，描述需求后 Aider 直接修改文件并自动 commit，每次改动都能用 git 查看或回退。"
+  ],
+  [
+   "用本機模型寫程式",
+   "公司禁止程式碼外流的開發者以 aider --model ollama/qwen3:8b 搭配本機模型，在終端機進行 AI 配對程式設計。",
+   "Pair programming with a local model",
+   "A developer whose company forbids sending code outside uses aider --model ollama/qwen3:8b with a local model, doing AI pair programming entirely in the terminal.",
+   "用本地模型写代码",
+   "公司禁止代码外泄的开发者用 aider --model ollama/qwen3:8b 搭配本地模型，在终端中进行 AI 结对编程。"
+  ],
+  [
+   "學生練習重構",
+   "資工系學生請 Aider 把冗長函式拆分重構，再從 git 紀錄逐一比較前後差異，學習重構技巧。",
+   "Student learning refactoring",
+   "A computer-science student asks Aider to split a long function, then compares each commit's diff in the git history to learn how good refactoring is done.",
+   "学生练习重构",
+   "计算机系学生让 Aider 把冗长函数拆分重构，再从 git 记录逐一比较前后差异，学习重构技巧。"
+  ],
+  [
+   "照指令安裝試用",
+   "初學者在本頁一鍵面板逐行複製 aider-install 等指令到終端機執行，幾分鐘內就能在自己的專案啟動 Aider。",
+   "Install from the one-click panel",
+   "A beginner copies aider-install and the other commands line by line from this page's one-click panel into a terminal, and has Aider running in their own project within minutes.",
+   "按命令安装试用",
+   "初学者在本页一键面板逐行复制 aider-install 等命令到终端执行，几分钟内就能在自己的项目中启动 Aider。"
+  ],
+  [
+   "維護者處理 issue",
+   "開源專案維護者把 issue 描述交給 Aider 修改相關檔案並提交，再審查 commit 後決定是否合併。",
+   "Maintainer tackling issues",
+   "An open-source maintainer gives Aider an issue description; it edits the relevant files and commits, and the maintainer reviews the commit before deciding whether to merge.",
+   "维护者处理 issue",
+   "开源项目维护者把 issue 描述交给 Aider 修改相关文件并提交，再审查 commit 后决定是否合并。"
+  ]
+ ],
+ "claude-code": [
+  [
+   "開發者跑測試修錯",
+   "後端工程師在專案目錄啟動 claude，請它執行測試並修正失敗案例，Claude Code 會讀寫檔案並重新跑測試確認。",
+   "Developer fixing failing tests",
+   "A backend engineer starts claude in the project folder and asks it to run the tests and fix failures; Claude Code edits files and reruns the tests to confirm.",
+   "开发者跑测试修错误",
+   "后端工程师在项目目录启动 claude，让它运行测试并修复失败用例，Claude Code 会读写文件并重新运行测试确认。"
+  ],
+  [
+   "團隊建立 CLAUDE.md",
+   "技術主管執行 /init 產生 CLAUDE.md，寫入專案規範與常用命令，讓每位成員的代理都遵守相同約定。",
+   "Team onboarding with CLAUDE.md",
+   "A tech lead runs /init to generate CLAUDE.md, adds project conventions and common commands, and every teammate's agent then follows the same agreed rules.",
+   "团队建立 CLAUDE.md",
+   "技术主管执行 /init 生成 CLAUDE.md，写入项目规范和常用命令，让每位成员的代理都遵守相同约定。"
+  ],
+  [
+   "研究者寫分析腳本",
+   "不擅長程式的研究人員用 Claude Code 撰寫資料清理與繪圖腳本，代理執行後回報結果，研究者再逐步調整需求。",
+   "Researcher writing analysis scripts",
+   "A researcher who rarely codes uses Claude Code to write data-cleaning and plotting scripts; the agent runs them and reports results, and the researcher refines the request step by step.",
+   "研究者写分析脚本",
+   "不擅长编程的研究人员用 Claude Code 编写数据清洗和绘图脚本，代理运行后反馈结果，研究者再逐步调整需求。"
+  ],
+  [
+   "一鍵面板複製指令",
+   "學習者在本頁一鍵面板依序複製 npm 安裝與啟動指令，在終端機執行後就能開始在專案中使用 Claude Code。",
+   "Get started from one-click panel",
+   "A learner copies the npm install and launch commands in order from this page's one-click panel, runs them in a terminal and starts using Claude Code in their project.",
+   "一键面板复制命令",
+   "学习者在本页一键面板依次复制 npm 安装和启动命令，在终端执行后就能开始在项目中使用 Claude Code。"
+  ],
+  [
+   "IT 以 Hooks 落實規範",
+   "企業 IT 管理員設定 Hooks，讓 Claude Code 每次修改檔案後自動執行格式化與檢查，確保產出符合內部規範。",
+   "IT admin enforcing hooks",
+   "An enterprise IT admin configures hooks so Claude Code automatically runs formatters and checks after every file edit, keeping the agent's output aligned with internal standards.",
+   "IT 用 Hooks 落实规范",
+   "企业 IT 管理员配置 Hooks，让 Claude Code 每次修改文件后自动运行格式化和检查，确保产出符合内部规范。"
+  ]
+ ],
+ "cline": [
+  [
+   "逐步核准每個操作",
+   "謹慎的工程師在 VS Code 側欄用 Cline 實作新功能，代理建立檔案或執行命令前都需核准，所有改動都在掌握中。",
+   "Developer approving each step",
+   "A careful engineer builds a feature with Cline in the VS Code sidebar; the agent asks for approval before creating files or running commands, so every change stays under control.",
+   "逐步批准每个操作",
+   "谨慎的工程师在 VS Code 侧边栏用 Cline 实现新功能，代理创建文件或执行命令前都需批准，所有改动都在掌控之中。"
+  ],
+  [
+   "前端用瀏覽器檢查畫面",
+   "前端開發者請 Cline 啟動開發伺服器並操作瀏覽器檢查畫面，發現版面錯誤後直接修改元件檔案。",
+   "Frontend dev checking in browser",
+   "A frontend developer asks Cline to start the dev server and use the browser to inspect the page; when it spots a layout bug, it edits the component file directly.",
+   "前端用浏览器检查页面",
+   "前端开发者让 Cline 启动开发服务器并操作浏览器检查页面，发现布局错误后直接修改组件文件。"
+  ],
+  [
+   "學生自選模型控成本",
+   "預算有限的學生在 Cline 選擇 OpenRouter 或本機 Ollama 作為 provider 以控制成本，在 VS Code 內練習 AI 協作開發。",
+   "Student choosing a cheap provider",
+   "A student on a budget picks OpenRouter or a local Ollama model as Cline's provider to control costs while practising AI-assisted development inside VS Code.",
+   "学生自选模型控成本",
+   "预算有限的学生在 Cline 中选择 OpenRouter 或本地 Ollama 作为 provider 以控制成本，在 VS Code 内练习 AI 协作开发。"
+  ],
+  [
+   "一鍵面板認識編輯器",
+   "學習者先在本頁一鍵面板載入 VS Code 的編輯器核心 Monaco，熟悉 Cline 所在的編輯環境，再到 VS Code 安裝擴充。",
+   "Meet the editor in one-click panel",
+   "A learner first loads Monaco, the editor core of VS Code, in this page's one-click panel to get familiar with the environment Cline runs in, then installs the extension in VS Code.",
+   "一键面板认识编辑器",
+   "学习者先在本页一键面板加载 VS Code 的编辑器核心 Monaco，熟悉 Cline 所在的编辑环境，再到 VS Code 安装扩展。"
+  ],
+  [
+   "團隊加入 MCP 工具",
+   "開發團隊從 Cline 的 MCP Marketplace 加入資料庫查詢等工具，讓代理寫程式時能直接查看測試資料庫結構。",
+   "Team adding MCP tools",
+   "A dev team adds tools such as database queries from Cline's MCP Marketplace, so the agent can inspect the test database schema while it writes and changes code.",
+   "团队加入 MCP 工具",
+   "开发团队从 Cline 的 MCP Marketplace 加入数据库查询等工具，让代理写代码时能直接查看测试数据库结构。"
+  ]
+ ],
+ "codebase-memory-mcp": [
+  [
+   "新人看懂大型專案",
+   "剛到職的工程師面對龐大程式庫，接上 codebase-memory-mcp 後直接問 Claude Code「這個函式被誰呼叫？」快速掌握呼叫關係。",
+   "New hire navigating a big codebase",
+   "A new engineer facing a huge repository connects codebase-memory-mcp and simply asks Claude Code 'who calls this function?', quickly mapping out the call relationships.",
+   "新人看懂大型项目",
+   "刚入职的工程师面对庞大代码库，接入 codebase-memory-mcp 后直接问 Claude Code「这个函数被谁调用？」快速掌握调用关系。"
+  ],
+  [
+   "重構前評估影響",
+   "資深工程師準備修改共用模組前，透過知識圖譜查詢所有依賴它的程式，評估重構會波及哪些地方。",
+   "Assessing refactor impact",
+   "Before changing a shared module, a senior engineer queries the knowledge graph for everything that depends on it, estimating which parts of the system a refactor would touch.",
+   "重构前评估影响",
+   "资深工程师准备修改公共模块前，通过知识图谱查询所有依赖它的代码，评估重构会波及哪些地方。"
+  ],
+  [
+   "貢獻者找切入點",
+   "想貢獻開源專案的學生用 codebase-memory-mcp 索引專案，再請 Codex 解釋模組關係，找到適合修改的位置。",
+   "Contributor finding entry points",
+   "A student who wants to contribute to an open-source project indexes it with codebase-memory-mcp, then asks Codex to explain module relationships and find a good place to start.",
+   "贡献者找切入点",
+   "想为开源项目做贡献的学生用 codebase-memory-mcp 索引项目，再让 Codex 解释模块关系，找到适合修改的位置。"
+  ],
+  [
+   "照指令設定 MCP",
+   "在本頁一鍵面板複製 npm 安裝與 claude mcp add 指令，首次執行會索引專案，之後就能用自然語言查詢程式結構。",
+   "Set up MCP from one-click panel",
+   "Copy the npm install and claude mcp add commands from this page's one-click panel; the first run indexes your project, and afterwards you can query code structure in plain language.",
+   "按命令配置 MCP",
+   "在本页一键面板复制 npm 安装和 claude mcp add 命令，首次运行会索引项目，之后就能用自然语言查询代码结构。"
+  ],
+  [
+   "顧問接手舊系統",
+   "接手客戶舊系統的外包顧問用知識圖譜整理模組與呼叫關係，縮短理解陌生程式碼所需的時間。",
+   "Consultant inheriting legacy code",
+   "A contractor taking over a client's legacy system uses the knowledge graph to map modules and call chains, cutting the time needed to understand unfamiliar code.",
+   "顾问接手旧系统",
+   "接手客户旧系统的外包顾问用知识图谱梳理模块和调用关系，缩短理解陌生代码所需的时间。"
+  ]
+ ],
+ "continue": [
+  [
+   "Java 工程師用 AI",
+   "習慣用 IntelliJ 的 Java 工程師安裝 Continue 擴充，在熟悉的 IDE 內用 Chat 模式詢問程式問題，不必換編輯器。",
+   "JetBrains user getting AI help",
+   "A Java engineer who lives in IntelliJ installs the Continue extension and asks coding questions in Chat mode inside the familiar IDE, without switching editors.",
+   "Java 工程师用 AI",
+   "习惯用 IntelliJ 的 Java 工程师安装 Continue 扩展，在熟悉的 IDE 内用 Chat 模式询问编程问题，无需更换编辑器。"
+  ],
+  [
+   "公司接內部模型",
+   "重視程式碼保密的公司在 config.yaml 把 Continue 指向內部 Ollama，工程師用 AI 輔助寫程式，程式碼不離開內網。",
+   "Company using in-house models",
+   "A company strict about code confidentiality points Continue's config.yaml at an internal Ollama server, so engineers get AI assistance while code never leaves the intranet.",
+   "公司接入内部模型",
+   "重视代码保密的公司在 config.yaml 中把 Continue 指向内部 Ollama，工程师用 AI 辅助写代码，代码不离开内网。"
+  ],
+  [
+   "團隊自訂 rules",
+   "技術主管為 Continue 撰寫團隊 rules，規定命名與錯誤處理風格，讓 Edit 模式的修改符合團隊慣例。",
+   "Team defining custom rules",
+   "A tech lead writes team rules for Continue covering naming and error-handling style, so changes made in Edit mode follow the team's established conventions.",
+   "团队自定义 rules",
+   "技术主管为 Continue 编写团队 rules，规定命名和错误处理风格，让 Edit 模式的修改符合团队惯例。"
+  ],
+  [
+   "一鍵面板體驗編輯器",
+   "在本頁一鍵面板載入 Monaco 編輯器，先熟悉 VS Code 的編輯體驗，再安裝 Continue 擴充使用 Chat、Edit 與 Agent 模式。",
+   "Try the editor core here",
+   "Load the Monaco editor in this page's one-click panel to get used to the VS Code editing experience, then install the Continue extension and use its Chat, Edit and Agent modes.",
+   "一键面板体验编辑器",
+   "在本页一键面板加载 Monaco 编辑器，先熟悉 VS Code 的编辑体验，再安装 Continue 扩展使用 Chat、Edit 和 Agent 模式。"
+  ],
+  [
+   "DevOps 終端機自動化",
+   "DevOps 工程師用 npm 安裝 Continue CLI 後執行 cn，在終端機請代理整理設定檔，不必開啟 IDE。",
+   "DevOps engineer using the CLI",
+   "A DevOps engineer installs the Continue CLI with npm and runs cn to have the agent tidy configuration files directly in the terminal, without opening an IDE.",
+   "DevOps 终端自动化",
+   "DevOps 工程师用 npm 安装 Continue CLI 后执行 cn，在终端中让代理整理配置文件，无需打开 IDE。"
+  ]
+ ],
+ "deepseek-harness": [
+  [
+   "研究者評測 Agent",
+   "AI 研究者用 deepseek-harness 的評測功能，在相同任務上比較不同提示與工具設定，系統化衡量 Agent 表現。",
+   "Researcher evaluating agents",
+   "An AI researcher uses deepseek-harness's evaluation tooling to compare prompts and tool setups on the same tasks, measuring agent performance systematically rather than by impression.",
+   "研究者评测 Agent",
+   "AI 研究者用 deepseek-harness 的评测功能，在相同任务上比较不同提示和工具配置，系统化衡量 Agent 表现。"
+  ],
+  [
+   "沙盒中修復測試",
+   "工程師以 dsh run --task「修復測試」讓 Agent 在沙盒中修改程式並執行測試，避免直接影響本機環境。",
+   "Fixing tests in a sandbox",
+   "An engineer runs dsh run --task with 'fix the tests', letting the agent modify code and run tests inside a sandbox instead of directly on the local environment.",
+   "沙盒中修复测试",
+   "工程师用 dsh run --task「修复测试」让 Agent 在沙盒中修改代码并运行测试，避免直接影响本地环境。"
+  ],
+  [
+   "面板直連 DeepSeek",
+   "在本頁一鍵面板填入 DeepSeek API 金鑰即可直連對話，金鑰只存在本次瀏覽器分頁，先熟悉模型再安裝 harness。",
+   "Chat with DeepSeek in the panel",
+   "Enter a DeepSeek API key in this page's one-click panel to chat directly—the key stays only in the current browser tab—and get to know the model before installing the harness.",
+   "面板直连 DeepSeek",
+   "在本页一键面板填入 DeepSeek API 密钥即可直连对话，密钥只保存在当前浏览器标签页，先熟悉模型再安装 harness。"
+  ],
+  [
+   "教師拆解 Agent 架構",
+   "教授以 deepseek-harness 為範例，向學生拆解 Agent 的工具、沙盒與評測三個組成，理解實務系統如何搭建。",
+   "Teacher dissecting agent design",
+   "A professor uses deepseek-harness to walk students through the three parts of an agent system—tools, sandbox and evaluation—showing how real setups are actually assembled.",
+   "教师拆解 Agent 架构",
+   "教授以 deepseek-harness 为例，向学生拆解 Agent 的工具、沙盒和评测三个组成部分，理解实际系统如何搭建。"
+  ],
+  [
+   "新創打造內部 Agent",
+   "小型團隊以 deepseek-harness 為基礎加入自家工具，打造處理例行工程任務的 Agent，並用評測確認改版沒有退步。",
+   "Startup building an internal agent",
+   "A small team builds on deepseek-harness with its own tools to create an agent for routine engineering chores, using the evaluation suite to confirm each revision doesn't regress.",
+   "初创团队打造内部 Agent",
+   "小团队以 deepseek-harness 为基础加入自有工具，打造处理日常工程任务的 Agent，并用评测确认改版没有退步。"
+  ]
+ ],
+ "deepseek-reasonix": [
+  [
+   "學生省錢做專題",
+   "預算有限的學生用 DeepSeek-Reasonix 在終端機完成畢業專題，搭配 DeepSeek 模型控制 API 花費。",
+   "Student coding on a budget",
+   "A student with little money for AI tools uses DeepSeek-Reasonix in the terminal to build a capstone project, keeping API spending low by relying on DeepSeek models.",
+   "学生省钱做毕设",
+   "预算有限的学生用 DeepSeek-Reasonix 在终端完成毕业设计，搭配 DeepSeek 模型控制 API 花费。"
+  ],
+  [
+   "獨立開發者日常重構",
+   "獨立開發者在專案目錄執行 reasonix，請代理重新命名變數、拆分模組，以較低成本處理大量瑣碎修改。",
+   "Indie dev's everyday refactors",
+   "An indie developer runs reasonix inside the project and asks the agent to rename variables and split modules, handling lots of small edits at a lower cost.",
+   "独立开发者日常重构",
+   "独立开发者在项目目录执行 reasonix，让代理重命名变量、拆分模块，以较低成本处理大量琐碎修改。"
+  ],
+  [
+   "一鍵面板試 DeepSeek",
+   "學習者在本頁一鍵面板的對話框以 OpenAI 相容方式直連 DeepSeek，先測試模型的程式能力，再決定是否安裝 Reasonix。",
+   "Test DeepSeek in one-click panel",
+   "A learner uses the chat box in this page's one-click panel to connect to DeepSeek via its OpenAI-compatible API, testing its coding ability before deciding to install Reasonix.",
+   "一键面板试 DeepSeek",
+   "学习者在本页一键面板的对话框中以 OpenAI 兼容方式直连 DeepSeek，先测试模型的编程能力，再决定是否安装 Reasonix。"
+  ],
+  [
+   "電商工程師寫腳本",
+   "小型電商的工程師請 Reasonix 撰寫訂單匯出與資料整理腳本，直接在終端機執行驗證，省下手動整理的時間。",
+   "E-commerce dev writing scripts",
+   "An engineer at a small online store asks Reasonix to write order-export and data-cleanup scripts, then runs and checks them right in the terminal, saving manual work.",
+   "电商工程师写脚本",
+   "小型电商的工程师让 Reasonix 编写订单导出和数据整理脚本，直接在终端运行验证，省下手动整理的时间。"
+  ],
+  [
+   "教師示範 AI 編程",
+   "程式設計老師在課堂上用 Reasonix 現場示範從需求到程式的流程，讓學生看到代理如何讀檔、修改與執行。",
+   "Teacher demoing AI coding",
+   "A programming teacher uses Reasonix live in class to go from requirement to working code, letting students watch how an agent reads files, edits them and runs commands.",
+   "教师演示 AI 编程",
+   "编程老师在课堂上用 Reasonix 现场演示从需求到代码的流程，让学生看到代理如何读取文件、修改和执行。"
+  ]
+ ],
+ "ecc": [
+  [
+   "新手快速完成設定",
+   "剛開始用 Claude Code 的工程師參考 ECC 複製現成的 .claude/ 設定，省去從零摸索 hooks 與 skills 的時間。",
+   "Beginner bootstrapping setup",
+   "An engineer new to Claude Code copies ready-made .claude/ settings from ECC, skipping the trial and error of figuring out hooks and skills from scratch.",
+   "新手快速完成配置",
+   "刚开始用 Claude Code 的工程师参考 ECC 复制现成的 .claude/ 配置，省去从零摸索 hooks 和 skills 的时间。"
+  ],
+  [
+   "團隊挑選工作流",
+   "技術主管瀏覽 ECC 收錄的工作流範例，挑選適合團隊的審查與測試流程，再調整成內部規範。",
+   "Team picking workflows",
+   "A tech lead browses ECC's workflow examples, picks review and testing flows that suit the team, and adapts them into internal guidelines everyone follows.",
+   "团队挑选工作流",
+   "技术主管浏览 ECC 收录的工作流示例，挑选适合团队的审查和测试流程，再调整为内部规范。"
+  ],
+  [
+   "一鍵面板搜尋 README",
+   "在本頁一鍵面板即時載入 ECC 的 README 並搜尋關鍵字，例如找 hooks 範例，不必先 clone 整個儲存庫。",
+   "Search README in one-click panel",
+   "This page's one-click panel loads ECC's README live and lets you search it—for example for hooks examples—so you can explore the collection without cloning the whole repository first.",
+   "一键面板搜索 README",
+   "在本页一键面板实时加载 ECC 的 README 并搜索关键词，例如查找 hooks 示例，无需先 clone 整个仓库。"
+  ],
+  [
+   "講師準備工作坊",
+   "開設 AI 編程工作坊的講師以 ECC 中的設定與 skills 為範例，向學員說明 Claude Code 的各種擴充機制。",
+   "Instructor preparing a workshop",
+   "An instructor running an AI-coding workshop uses ECC's configs and skills as worked examples to explain each of Claude Code's extension mechanisms to participants in a hands-on way.",
+   "讲师准备工作坊",
+   "开设 AI 编程工作坊的讲师以 ECC 中的配置和 skills 为示例，向学员讲解 Claude Code 的各种扩展机制。"
+  ],
+  [
+   "開發者研究 hooks",
+   "想自動化檢查流程的開發者閱讀 ECC 的 hooks 範例，學習如何在檔案修改後自動執行格式化或測試。",
+   "Developer studying hooks",
+   "A developer who wants automated quality checks studies ECC's hooks examples to learn how to run formatting or tests automatically after every file edit Claude Code makes.",
+   "开发者研究 hooks",
+   "想自动化检查流程的开发者阅读 ECC 的 hooks 示例，学习如何在文件修改后自动运行格式化或测试。"
+  ]
+ ],
+ "gemini-cli": [
+  [
+   "學生用免費額度",
+   "學生以個人 Google 帳號登入 Gemini CLI，利用免費額度在終端機請 AI 解釋程式錯誤、產生練習程式。",
+   "Student using the free tier",
+   "A student signs in to Gemini CLI with a personal Google account and uses the free tier to have the AI explain error messages and generate practice code in the terminal.",
+   "学生用免费额度",
+   "学生用个人 Google 账号登录 Gemini CLI，利用免费额度在终端让 AI 解释程序错误、生成练习代码。"
+  ],
+  [
+   "免安裝自動化任務",
+   "工程師用 npx 直接執行 Gemini CLI，請它分析專案結構並撰寫 shell 腳本，免全域安裝就能試用。",
+   "Developer trying it via npx",
+   "An engineer runs Gemini CLI directly with npx, asking it to analyse the project structure and write shell scripts, trying it out without a global install.",
+   "免安装自动化任务",
+   "工程师用 npx 直接运行 Gemini CLI，让它分析项目结构并编写 shell 脚本，无需全局安装就能试用。"
+  ],
+  [
+   "團隊擴充 MCP",
+   "開發團隊為 Gemini CLI 加入 MCP 伺服器與 extensions，讓代理能查詢內部工具，擴充終端機中的工作能力。",
+   "Team extending with MCP",
+   "A dev team adds MCP servers and extensions to Gemini CLI so the agent can query internal tools, extending what it can do for them in the terminal.",
+   "团队扩展 MCP",
+   "开发团队为 Gemini CLI 加入 MCP 服务器和 extensions，让代理能查询内部工具，扩展在终端中的工作能力。"
+  ],
+  [
+   "一鍵面板複製指令",
+   "在本頁一鍵面板逐行複製安裝與啟動指令，用 Google 帳號登入後即可開始輸入任務，幾分鐘內完成設定。",
+   "Install via one-click panel",
+   "Copy the install and launch commands line by line from this page's one-click panel, sign in with a Google account, and start typing tasks for the agent within minutes.",
+   "一键面板复制命令",
+   "在本页一键面板逐行复制安装和启动命令，用 Google 账号登录后即可开始输入任务，几分钟内完成配置。"
+  ],
+  [
+   "部落客整理文章檔案",
+   "部落客用 Gemini CLI 在終端機整理文章資料夾、批次重新命名檔案並產生摘要清單，省下手動處理時間。",
+   "Blogger tidying article files",
+   "A blogger uses Gemini CLI to organise article folders, batch-rename files and produce a summary list from the terminal, saving hours of manual housekeeping.",
+   "博主整理文章文件",
+   "博主用 Gemini CLI 在终端整理文章文件夹、批量重命名文件并生成摘要清单，省下手动处理的时间。"
+  ]
+ ],
+ "goose": [
+  [
+   "開發者交派工程任務",
+   "工程師在 goose session 中描述「建立 API 並寫測試」，Goose 在本機執行命令、修改檔案，逐步完成整個任務。",
+   "Developer delegating engineering tasks",
+   "An engineer describes 'build an API and write tests' in a goose session, and Goose runs commands and edits files on the local machine to complete the task step by step.",
+   "开发者交派工程任务",
+   "工程师在 goose session 中描述「创建 API 并编写测试」，Goose 在本地执行命令、修改文件，逐步完成整个任务。"
+  ],
+  [
+   "非工程師用桌面 App",
+   "不熟終端機的產品經理下載 Goose Desktop，透過圖形介面請代理整理資料、產生報表草稿，不必學命令列。",
+   "Non-coder using the desktop app",
+   "A product manager uncomfortable with terminals downloads Goose Desktop and uses its graphical interface to have the agent organise data and draft reports, without learning the command line.",
+   "非工程师用桌面 App",
+   "不熟悉终端的产品经理下载 Goose Desktop，通过图形界面让代理整理数据、生成报表草稿，无需学习命令行。"
+  ],
+  [
+   "顧問用本機模型保密",
+   "處理機密專案的顧問在 goose configure 選擇本機模型作為 provider，讓代理在自己電腦工作，資料不送往雲端。",
+   "Consultant keeping work private",
+   "A consultant on a confidential project picks a local model as the provider in goose configure, so the agent works on their own computer and project data is not sent to the cloud.",
+   "顾问用本地模型保密",
+   "处理机密项目的顾问在 goose configure 中选择本地模型作为 provider，让代理在自己电脑上工作，数据不传往云端。"
+  ],
+  [
+   "一鍵面板照做安裝",
+   "在本頁一鍵面板複製下載腳本與 goose configure 指令，依序在終端機執行後即可選擇 provider 開始互動。",
+   "Install from the one-click panel",
+   "Copy the download script and goose configure commands from this page's one-click panel, run them in order in a terminal, then choose a provider and start an interactive session.",
+   "一键面板照做安装",
+   "在本页一键面板复制下载脚本和 goose configure 命令，按顺序在终端执行后即可选择 provider 开始交互。"
+  ],
+  [
+   "IT 擴充 MCP 處理維運",
+   "IT 管理員為 Goose 加入 MCP 擴充，讓代理能查詢內部工單系統，協助處理例行維運任務。",
+   "IT admin adding MCP extensions",
+   "An IT admin adds MCP extensions to Goose so the agent can query the internal ticketing system and help with routine operations work such as triaging and summarising tickets.",
+   "IT 扩展 MCP 处理运维",
+   "IT 管理员为 Goose 加入 MCP 扩展，让代理能查询内部工单系统，协助处理日常运维任务。"
+  ]
+ ],
+ "i-have-adhd": [
+  [
+   "開發者要精簡回答",
+   "嫌 AI 回答太冗長的工程師把 PROMPT.md 內容加到 CLAUDE.md，讓編程助理直接給出結論與程式碼，少說客套話。",
+   "Developer wanting concise answers",
+   "An engineer tired of long-winded AI replies adds the PROMPT.md content to CLAUDE.md, so the coding assistant gets straight to the conclusion and the code with less filler.",
+   "开发者要精简回答",
+   "嫌 AI 回答太冗长的工程师把 PROMPT.md 内容加到 CLAUDE.md，让编程助理直接给出结论和代码，少说客套话。"
+  ],
+  [
+   "套在 AI 師傅上試試",
+   "在本頁一鍵面板讓 AI 師傅套用 i-have-adhd 的提示詞，用同一個問題比較套用前後的回答長度與直接程度。",
+   "Try it on the AI tutor",
+   "In this page's one-click panel, the AI tutor applies the i-have-adhd prompt, so you can ask the same question and compare how long and direct the answers are before and after.",
+   "套在 AI 师傅上试试",
+   "在本页一键面板让 AI 师傅套用 i-have-adhd 的提示词，用同一个问题比较套用前后的回答长度和直接程度。"
+  ],
+  [
+   "團隊統一 AGENTS.md",
+   "團隊把這份提示放入專案的 AGENTS.md，讓成員使用的不同 Agent 都以精簡風格回報進度，減少閱讀負擔。",
+   "Team sharing AGENTS.md",
+   "A team puts the prompt into the project's AGENTS.md, so the different agents teammates use all report progress in a concise style that is quicker to read.",
+   "团队统一 AGENTS.md",
+   "团队把这份提示放入项目的 AGENTS.md，让成员使用的不同 Agent 都以精简风格汇报进度，减少阅读负担。"
+  ],
+  [
+   "學生趕作業快速查錯",
+   "趕作業的學生把它放到 ~/.claude/skills/i-have-adhd，讓 Agent 直接指出錯誤所在與修正方式，不再先寫長篇鋪陳。",
+   "Student debugging quickly",
+   "A student racing a deadline installs it as ~/.claude/skills/i-have-adhd, so the agent points straight to the bug and the fix instead of opening with long explanations.",
+   "学生赶作业快速查错",
+   "赶作业的学生把它放到 ~/.claude/skills/i-have-adhd，让 Agent 直接指出错误所在和修改方法，不再先写长篇铺垫。"
+  ],
+  [
+   "學習提示詞設計",
+   "研究提示工程的學習者閱讀這份系統提示，分析它如何用簡短規則改變模型的回答風格，作為撰寫自訂提示的參考。",
+   "Learning prompt design",
+   "A learner studying prompt engineering reads this system prompt to see how a few short rules change a model's answering style, using it as a reference for writing their own prompts.",
+   "学习提示词设计",
+   "研究提示工程的学习者阅读这份系统提示，分析它如何用简短规则改变模型的回答风格，作为编写自定义提示的参考。"
+  ]
+ ],
+ "kimi-cli": [
+  [
+   "Zed 使用者整合代理",
+   "使用 Zed 編輯器的工程師透過 ACP 整合 Kimi Code CLI，在編輯器中直接與代理協作修改程式。",
+   "Zed user integrating the agent",
+   "An engineer who uses the Zed editor connects Kimi Code CLI through ACP integration, collaborating with the agent on code changes directly inside the editor instead of a separate terminal.",
+   "Zed 用户集成代理",
+   "使用 Zed 编辑器的工程师通过 ACP 集成 Kimi Code CLI，在编辑器中直接与代理协作修改代码。"
+  ],
+  [
+   "開發者切換模型",
+   "工程師在 kimi 中用 /setup 切換 Kimi K2、K3 或其他供應商，依任務難度選擇合適的模型。",
+   "Developer switching models",
+   "An engineer uses /setup inside kimi to switch between Kimi K2, K3 or another provider, choosing a model that fits how hard each task is.",
+   "开发者切换模型",
+   "工程师在 kimi 中用 /setup 切换 Kimi K2、K3 或其他供应商，根据任务难度选择合适的模型。"
+  ],
+  [
+   "一鍵面板複製安裝",
+   "在本頁一鍵面板複製 uv tool install 指令安裝，首次執行 kimi 會引導登入 Kimi 帳號或設定 API key。",
+   "Install via one-click panel",
+   "Copy the uv tool install command from this page's one-click panel; the first time you run kimi it guides you through logging in to a Kimi account or setting an API key.",
+   "一键面板复制安装",
+   "在本页一键面板复制 uv tool install 命令安装，首次运行 kimi 会引导登录 Kimi 账号或设置 API key。"
+  ],
+  [
+   "學生閱讀代理原始碼",
+   "想了解編程代理如何運作的學生閱讀 kimi-cli 的開源程式碼，學習代理如何呼叫工具與管理對話。",
+   "Student reading agent source",
+   "A student curious about how coding agents work reads kimi-cli's open-source code to learn how an agent calls tools, runs commands and manages the conversation.",
+   "学生阅读代理源代码",
+   "想了解编程代理如何运作的学生阅读 kimi-cli 的开源代码，学习代理如何调用工具和管理对话。"
+  ],
+  [
+   "接案者加速交付",
+   "接案工程師在客戶專案中執行 kimi，請代理根據需求說明產生初版程式，再自行審查調整後交付。",
+   "Freelancer shipping faster",
+   "A freelance engineer runs kimi in a client project, has the agent produce a first version of the code from the requirements, then reviews and adjusts it before delivery.",
+   "接单开发者加速交付",
+   "自由职业工程师在客户项目中执行 kimi，让代理根据需求说明生成初版代码，再自行审查调整后交付。"
+  ]
+ ],
+ "openai-codex": [
+  [
+   "開發者沙盒跑測試",
+   "工程師在專案中執行 codex 請它修正錯誤，Codex 在沙盒中執行測試，降低命令誤改系統的風險。",
+   "Developer testing in a sandbox",
+   "An engineer runs codex in a project to fix a bug; Codex runs the tests inside a sandbox, lowering the risk that a stray command changes the rest of the system.",
+   "开发者沙盒跑测试",
+   "工程师在项目中执行 codex 让它修复错误，Codex 在沙盒中运行测试，降低命令误改系统的风险。"
+  ],
+  [
+   "用本機模型寫程式",
+   "不想把程式碼送上雲端的開發者用 codex --provider ollama 接本機模型，在終端機使用編程代理。",
+   "Coding with a local model",
+   "A developer who doesn't want code leaving their machine runs codex --provider ollama to use a local model, getting a terminal coding agent without a cloud provider.",
+   "用本地模型写代码",
+   "不想把代码传到云端的开发者用 codex --provider ollama 接入本地模型，在终端中使用编程代理。"
+  ],
+  [
+   "學生學測試驅動",
+   "學生請 Codex 先為作業寫測試再實作功能，觀察代理如何反覆執行測試，學習測試驅動開發的節奏。",
+   "Student learning TDD",
+   "A student asks Codex to write tests for an assignment before implementing the feature, watching the agent rerun tests repeatedly to learn the rhythm of test-driven development.",
+   "学生学测试驱动",
+   "学生让 Codex 先为作业写测试再实现功能，观察代理如何反复运行测试，学习测试驱动开发的节奏。"
+  ],
+  [
+   "一鍵面板複製指令",
+   "在本頁一鍵面板逐行複製 npm 安裝與 codex login 指令，在終端機執行後就能在專案中啟動 Codex。",
+   "Setup via one-click panel",
+   "Copy the npm install and codex login commands line by line from this page's one-click panel, run them in a terminal, and you can start Codex inside your project.",
+   "一键面板复制命令",
+   "在本页一键面板逐行复制 npm 安装和 codex login 命令，在终端执行后就能在项目中启动 Codex。"
+  ],
+  [
+   "新創處理技術債",
+   "小團隊把升級套件版本等瑣碎任務交給 Codex，由代理修改檔案並跑測試，工程師專注審查結果。",
+   "Startup paying down tech debt",
+   "A small team hands chores like dependency upgrades to Codex; the agent edits files and runs the tests, while engineers focus on reviewing the results.",
+   "初创团队处理技术债",
+   "小团队把升级依赖版本等琐碎任务交给 Codex，由代理修改文件并运行测试，工程师专注审查结果。"
+  ]
+ ],
+ "opencode": [
+  [
+   "開發者自由換供應商",
+   "工程師在 OpenCode 用 /connect 切換不同模型供應商，在同一套 TUI 介面比較各模型處理任務的效果。",
+   "Developer switching providers",
+   "An engineer uses /connect in OpenCode to switch between model providers, comparing how each model handles the same task in one consistent terminal interface.",
+   "开发者自由换供应商",
+   "工程师在 OpenCode 中用 /connect 切换不同模型供应商，在同一套 TUI 界面比较各模型处理任务的效果。"
+  ],
+  [
+   "學生用免費本機模型",
+   "學生透過 /connect 連接 Ollama 本機模型，在 OpenCode 的終端機介面練習 AI 輔助開發，不需付費 API。",
+   "Student with free local models",
+   "A student uses /connect to hook OpenCode up to a local Ollama model and practises AI-assisted development in its terminal interface without paying for an API.",
+   "学生用免费本地模型",
+   "学生通过 /connect 连接 Ollama 本地模型，在 OpenCode 的终端界面练习 AI 辅助开发，无需付费 API。"
+  ],
+  [
+   "團隊自建前端",
+   "開發團隊執行 opencode serve 啟動 HTTP server，再自建網頁前端連線，讓不習慣終端機的同事也能使用代理。",
+   "Team building a custom frontend",
+   "A dev team runs opencode serve to start its HTTP server and connects a home-made web frontend, so colleagues who avoid terminals can still use the agent.",
+   "团队自建前端",
+   "开发团队执行 opencode serve 启动 HTTP server，再自建网页前端连接，让不习惯终端的同事也能使用代理。"
+  ],
+  [
+   "一鍵面板測試端點",
+   "在本頁一鍵面板填入 OpenAI 相容端點與模型名稱直接對話，先確認模型可用，再把它接進 OpenCode。",
+   "Testing endpoints in the panel",
+   "Enter an OpenAI-compatible endpoint and model name in this page's one-click panel and chat directly, confirming the model works before wiring it into OpenCode.",
+   "一键面板测试端点",
+   "在本页一键面板填入 OpenAI 兼容端点和模型名称直接对话，先确认模型可用，再把它接入 OpenCode。"
+  ],
+  [
+   "遠端伺服器上開發",
+   "在遠端 Linux 伺服器工作的工程師透過 SSH 使用 OpenCode 的完整 TUI，在沒有圖形介面的環境也能與代理協作。",
+   "Developer on a remote server",
+   "An engineer working on a remote Linux server uses OpenCode's full TUI over SSH, collaborating with the agent even where there is no graphical desktop.",
+   "远程服务器上开发",
+   "在远程 Linux 服务器上工作的工程师通过 SSH 使用 OpenCode 的完整 TUI，在没有图形界面的环境中也能与代理协作。"
+  ]
+ ],
+ "openhands": [
+  [
+   "開發者交派完整任務",
+   "工程師在 OpenHands 網頁輸入「新增登入頁並測試」，代理在 Docker 沙盒中寫程式、跑命令並回報結果。",
+   "Developer delegating full tasks",
+   "An engineer types 'add a login page and test it' into the OpenHands web UI; the agent writes code, runs commands inside a Docker sandbox and reports back.",
+   "开发者交派完整任务",
+   "工程师在 OpenHands 网页中输入「新增登录页并测试」，代理在 Docker 沙盒中写代码、运行命令并汇报结果。"
+  ],
+  [
+   "研究者評估自主代理",
+   "AI 研究者用 OpenHands 在隔離沙盒中執行軟體工程任務，觀察自主代理的成功率與常見失敗模式。",
+   "Researcher evaluating agents",
+   "An AI researcher runs software-engineering tasks through OpenHands in an isolated sandbox to observe how often autonomous agents succeed and how they typically fail.",
+   "研究者评估自主代理",
+   "AI 研究者用 OpenHands 在隔离沙盒中执行软件工程任务，观察自主代理的成功率和常见失败模式。"
+  ],
+  [
+   "學生安心做實驗",
+   "學生想體驗自主代理又擔心弄亂電腦，用 OpenHands 讓代理在沙盒中執行命令，降低影響主機環境的風險。",
+   "Student experimenting safely",
+   "A student curious about autonomous agents but worried about messing up their computer uses OpenHands, which runs the agent's commands in a sandbox to reduce risk to the host.",
+   "学生安心做实验",
+   "学生想体验自主代理又担心弄乱电脑，用 OpenHands 让代理在沙盒中执行命令，降低影响主机环境的风险。"
+  ],
+  [
+   "確認本機服務上線",
+   "依本頁一鍵面板的 docker 指令啟動 OpenHands，面板會偵測本機服務是否上線，再開 http://localhost:3000 設定 LLM 與 API key。",
+   "Checking the local service",
+   "Start OpenHands with the docker commands in this page's one-click panel; the panel detects when the local service is up, then open http://localhost:3000 to set the LLM and API key.",
+   "确认本地服务上线",
+   "按本页一键面板的 docker 命令启动 OpenHands，面板会检测本地服务是否上线，再打开 http://localhost:3000 设置 LLM 和 API key。"
+  ],
+  [
+   "團隊清理例行 issue",
+   "小型開發團隊把文件更新、依賴升級等例行 issue 交給 OpenHands，代理在沙盒完成後再由工程師審查。",
+   "Team clearing routine issues",
+   "A small dev team assigns routine issues such as documentation updates and dependency bumps to OpenHands; the agent completes them in the sandbox and engineers review the result.",
+   "团队清理日常 issue",
+   "小型开发团队把文档更新、依赖升级等日常 issue 交给 OpenHands，代理在沙盒完成后再由工程师审查。"
+  ]
+ ],
+ "planning-with-files": [
+  [
+   "長任務跨天不失憶",
+   "進行多天大型重構的工程師啟用 planning-with-files，Agent 把計畫寫進 task_plan.md，隔天開新對話也能接續進度。",
+   "Developer on multi-day tasks",
+   "An engineer doing a multi-day refactor enables planning-with-files; the agent writes its plan into task_plan.md, so a fresh session the next day picks up where it left off.",
+   "长任务跨天不失忆",
+   "进行多天大型重构的工程师启用 planning-with-files，Agent 把计划写进 task_plan.md，第二天开新对话也能接续进度。"
+  ],
+  [
+   "研究者記錄調查發現",
+   "研究人員請 Agent 做文獻調查時使用此 Skill，進度與結論持續記錄在 findings.md，方便隨時檢視與修正方向。",
+   "Researcher tracking findings",
+   "A researcher uses the skill while an agent surveys literature; progress and conclusions accumulate in findings.md, making it easy to review at any time and adjust direction.",
+   "研究者记录调查发现",
+   "研究人员让 Agent 做文献调研时使用此 Skill，进度和结论持续记录在 findings.md，方便随时查看和调整方向。"
+  ],
+  [
+   "一鍵面板安裝 Skill",
+   "在本頁一鍵面板複製 git clone 與安裝到 ~/.claude/skills/ 的指令，再在 Claude Code 說 use planning-with-files 啟用。",
+   "Install from the one-click panel",
+   "Copy the git clone and ~/.claude/skills/ install commands from this page's one-click panel, then say 'use planning-with-files' in Claude Code to switch the skill on.",
+   "一键面板安装 Skill",
+   "在本页一键面板复制 git clone 和安装到 ~/.claude/skills/ 的命令，再在 Claude Code 中说 use planning-with-files 启用。"
+  ],
+  [
+   "主管檢視代理進度",
+   "技術主管不必翻閱冗長對話，直接查看 task_plan.md 就能了解 Agent 完成哪些步驟、還剩哪些待辦。",
+   "Lead reviewing agent progress",
+   "Instead of scrolling through long chat logs, a tech lead opens task_plan.md to see which steps the agent has completed and which items are still outstanding.",
+   "主管查看代理进度",
+   "技术主管不必翻阅冗长对话，直接查看 task_plan.md 就能了解 Agent 完成了哪些步骤、还剩哪些待办。"
+  ],
+  [
+   "學生管理畢業專題",
+   "學生的畢業專題需多次與 Agent 協作，用此 Skill 把計畫保存在檔案中，每次重新開始都不必再說明背景。",
+   "Student managing a capstone",
+   "A student's capstone project involves many agent sessions; the skill keeps the plan in files, so each new session starts without re-explaining the whole background.",
+   "学生管理毕业设计",
+   "学生的毕业设计需要多次与 Agent 协作，用此 Skill 把计划保存在文件中，每次重新开始都不必再说明背景。"
+  ]
+ ],
+ "prime-agent": [
+  [
+   "研究者觀察策略演化",
+   "AI 研究者用 prime-agent 執行任務並觀察 evolve/ 目錄中的策略變化，研究自進化 Agent 如何調整解題方法。",
+   "Researcher studying self-evolution",
+   "An AI researcher runs tasks with prime-agent and watches strategy changes in the evolve/ directory to study how a self-evolving agent adjusts its problem-solving approach.",
+   "研究者观察策略演化",
+   "AI 研究者用 prime-agent 执行任务并观察 evolve/ 目录中的策略变化，研究自进化 Agent 如何调整解题方法。"
+  ],
+  [
+   "研究生做 RLM 實驗",
+   "研究 RLM 的研究生以 prime-agent init 建立實驗環境，對不同任務比較 Agent 的演化結果，作為論文實驗素材。",
+   "Grad student running RLM experiments",
+   "A graduate student working on RLMs sets up experiments with prime-agent init and compares how the agent evolves across different tasks, gathering material for a thesis.",
+   "研究生做 RLM 实验",
+   "研究 RLM 的研究生用 prime-agent init 搭建实验环境，在不同任务上比较 Agent 的演化结果，作为论文实验素材。"
+  ],
+  [
+   "開發者交派研究任務",
+   "工程師以 prime-agent run --task 交派資料蒐集與程式撰寫任務，再檢視 Agent 的輸出與策略紀錄。",
+   "Developer delegating research tasks",
+   "An engineer hands data-gathering and coding jobs to prime-agent run --task, then reviews both the agent's output and its recorded strategies to judge the result.",
+   "开发者交派研究任务",
+   "工程师用 prime-agent run --task 交派资料收集和代码编写任务，再查看 Agent 的输出和策略记录。"
+  ],
+  [
+   "一鍵面板照做執行",
+   "在本頁一鍵面板逐行複製 pip 安裝、init 與 run 指令，在終端機執行後即可觀察第一次任務的結果。",
+   "Follow along in one-click panel",
+   "Copy the pip install, init and run commands line by line from this page's one-click panel, run them in a terminal, and inspect the results of your first task.",
+   "一键面板照做运行",
+   "在本页一键面板逐行复制 pip 安装、init 和 run 命令，在终端执行后即可观察第一次任务的结果。"
+  ],
+  [
+   "教師講解自我改進",
+   "AI 課程老師以 prime-agent 的 evolve/ 紀錄為例，讓學生看見 Agent 策略如何隨任務迭代，並討論其潛力與限制。",
+   "Teacher explaining self-improvement",
+   "An AI lecturer uses prime-agent's evolve/ records to show students how an agent's strategy iterates across tasks, then discusses the approach's potential and its limits.",
+   "教师讲解自我改进",
+   "AI 课程老师以 prime-agent 的 evolve/ 记录为例，让学生看到 Agent 策略如何随任务迭代，并讨论其潜力与局限。"
+  ]
+ ],
+ "hindsight": [
+  [
+   "客服機器人記住客人",
+   "電商客服機器人的開發者用 Hindsight 的 observe() 記錄對話，客人再來時以 recall() 找回先前的問題與偏好。",
+   "Support bot remembering customers",
+   "A developer of an online shop's support bot records conversations with Hindsight's observe(), then uses recall() when a customer returns to retrieve earlier questions and preferences.",
+   "客服机器人记住顾客",
+   "电商客服机器人的开发者用 Hindsight 的 observe() 记录对话，顾客再来时用 recall() 找回之前的问题和偏好。"
+  ],
+  [
+   "個人助理長期記憶",
+   "開發者為自用 AI 助理加入 Hindsight，讓助理記住使用者的目標與習慣，不必每次對話都從頭說明。",
+   "Personal assistant with memory",
+   "A developer adds Hindsight to a personal AI assistant so it remembers the user's goals and habits, removing the need to explain everything again at the start of each chat.",
+   "个人助理长期记忆",
+   "开发者为自用 AI 助理加入 Hindsight，让助理记住用户的目标和习惯，不必每次对话都从头说明。"
+  ],
+  [
+   "研究者比較記憶分層",
+   "研究 Agent 記憶的學者比較 Hindsight 的事件、實體、反思三層記憶，觀察各層對長期任務表現的影響。",
+   "Researcher comparing memory layers",
+   "A scholar studying agent memory compares Hindsight's episodic, entity and reflective layers, observing how each one affects an agent's performance on long-running, multi-session tasks over time.",
+   "研究者比较记忆分层",
+   "研究 Agent 记忆的学者比较 Hindsight 的事件、实体、反思三层记忆，观察各层对长期任务表现的影响。"
+  ],
+  [
+   "一鍵面板快速上手",
+   "在本頁一鍵面板複製 pip 安裝指令與範例程式，用 SQLite 儲存在本機，就能試用 observe 與 recall。",
+   "Quick start via one-click panel",
+   "Copy the pip install command and sample code from this page's one-click panel, store memories locally in SQLite, and try observe and recall for yourself in minutes.",
+   "一键面板快速上手",
+   "在本页一键面板复制 pip 安装命令和示例代码，用 SQLite 存储在本地，就能试用 observe 和 recall。"
+  ],
+  [
+   "家教平台記住進度",
+   "線上家教平台的開發者用 Hindsight 記錄學生常錯的觀念，讓 AI 家教在後續對話中針對弱點加強複習。",
+   "Tutoring app tracking progress",
+   "An online tutoring platform's developer uses Hindsight to record concepts each student often gets wrong, so the AI tutor can revisit those weak spots in later sessions.",
+   "家教平台记住进度",
+   "在线家教平台的开发者用 Hindsight 记录学生常错的概念，让 AI 家教在后续对话中针对薄弱点加强复习。"
+  ]
+ ],
+ "orca": [
+  [
+   "開發者比較多個 Agent",
+   "工程師把同一個功能需求同時交給 Claude Code、Codex 與 Gemini CLI，Orca 讓它們在各自 worktree 實作，再挑最佳結果合併。",
+   "Developer comparing agents",
+   "An engineer gives the same feature request to Claude Code, Codex and Gemini CLI at once; Orca has each work in its own worktree, and the best result gets merged.",
+   "开发者比较多个 Agent",
+   "工程师把同一个功能需求同时交给 Claude Code、Codex 和 Gemini CLI，Orca 让它们在各自 worktree 中实现，再挑最佳结果合并。"
+  ],
+  [
+   "團隊並行處理任務",
+   "小團隊在 Orca 新增多個任務並分配給不同 Agent，各自在獨立的 git worktree 工作，彼此互不干擾。",
+   "Team parallelising tasks",
+   "A small team creates several tasks in Orca and assigns them to different agents, each working in a separate git worktree so their changes never collide.",
+   "团队并行处理任务",
+   "小团队在 Orca 中新增多个任务并分配给不同 Agent，各自在独立的 git worktree 中工作，彼此互不干扰。"
+  ],
+  [
+   "研究者評估代理表現",
+   "研究編程代理的研究者用 Orca 讓多個代理處理相同任務，比較各分支的程式品質與完成度。",
+   "Researcher benchmarking agents",
+   "A researcher studying coding agents uses Orca to give several agents the same task, then compares code quality and completeness across the resulting branches.",
+   "研究者评估代理表现",
+   "研究编程代理的研究者用 Orca 让多个代理处理相同任务，比较各分支的代码质量和完成度。"
+  ],
+  [
+   "一鍵面板安裝",
+   "在本頁一鍵面板複製 npm 安裝指令，在專案根目錄執行 orca，即可新增任務並選擇要用的 Agent。",
+   "Install via one-click panel",
+   "Copy the npm install command from this page's one-click panel, run orca in your project root, and you can create tasks and choose which agent should handle each one.",
+   "一键面板安装",
+   "在本页一键面板复制 npm 安装命令，在项目根目录执行 orca，即可新增任务并选择要用的 Agent。"
+  ],
+  [
+   "學生認識 worktree",
+   "學生透過 Orca 的運作方式認識 git worktree，觀察多個分支如何同時存在，並在完成後比較與合併。",
+   "Student learning git worktree",
+   "A student learns about git worktree by watching how Orca works, seeing several branches exist side by side and then being compared and merged when finished.",
+   "学生认识 worktree",
+   "学生通过 Orca 的运作方式认识 git worktree，观察多个分支如何同时存在，并在完成后比较与合并。"
+  ]
+ ],
+ "paperclip": [
+  [
+   "一人公司組 Agent 團隊",
+   "一人創業者在 Paperclip 建立行銷、客服等 Agent 職位並指派任務，透過審核機制確認產出後再採用。",
+   "Solo founder running an agent team",
+   "A solo founder sets up marketing and customer-service agent roles in Paperclip, assigns them tasks, and uses the approval step to check output before anything is used.",
+   "一人公司组 Agent 团队",
+   "一人创业者在 Paperclip 中建立营销、客服等 Agent 职位并指派任务，通过审核机制确认产出后再采用。"
+  ],
+  [
+   "小團隊控管 API 預算",
+   "擔心 API 費用失控的小團隊用 Paperclip 的預算設定限制各 Agent 用量，並在審核關卡把關重要動作。",
+   "Team controlling agent spending",
+   "A small team worried about runaway API bills uses Paperclip's budget settings to cap each agent's usage and adds approval gates before any important action.",
+   "小团队管控 API 预算",
+   "担心 API 费用失控的小团队用 Paperclip 的预算设置限制各 Agent 用量，并在审核环节把关重要操作。"
+  ],
+  [
+   "教師教專案管理",
+   "管理課程老師用 Paperclip 示範如何分派職位、任務與審核，讓學生以 AI Agent 團隊模擬專案運作。",
+   "Teacher teaching project management",
+   "A management lecturer uses Paperclip to demonstrate assigning roles, tasks and approvals, letting students simulate how a project runs with a team of AI agents.",
+   "教师教项目管理",
+   "管理课程老师用 Paperclip 演示如何分派职位、任务和审核，让学生用 AI Agent 团队模拟项目运作。"
+  ],
+  [
+   "確認本機工作空間",
+   "執行 npx paperclip dev 後，本頁一鍵面板會偵測本機服務是否啟動，確認後開 http://localhost:3100 建立 Agent 職位。",
+   "Checking the local workspace",
+   "After running npx paperclip dev, this page's one-click panel detects whether the local service has started; once it has, open http://localhost:3100 to begin creating agent roles.",
+   "确认本地工作空间",
+   "执行 npx paperclip dev 后，本页一键面板会检测本地服务是否启动，确认后打开 http://localhost:3100 建立 Agent 职位。"
+  ],
+  [
+   "研究者觀察多代理協作",
+   "研究多 Agent 系統的研究者用 Paperclip 設定不同職位與流程，觀察任務分派與審核如何影響最終成果。",
+   "Researcher observing agent teams",
+   "A multi-agent systems researcher configures different roles and processes in Paperclip to observe how task assignment and approval steps shape the quality of the team's final output.",
+   "研究者观察多代理协作",
+   "研究多 Agent 系统的研究者用 Paperclip 设置不同职位和流程，观察任务分派与审核如何影响最终成果。"
+  ]
+ ],
+ "apache-maka": [
+  [
+   "企業內網 Agent 工作台",
+   "重視資料主權的企業 IT 團隊用 docker compose 部署 Apache Maka，在內網建立工作流並接上本機模型。",
+   "Enterprise local-first agents",
+   "An enterprise IT team that cares about data sovereignty deploys Apache Maka with docker compose, building workflows on the intranet that connect to locally hosted models.",
+   "企业内网 Agent 工作台",
+   "重视数据主权的企业 IT 团队用 docker compose 部署 Apache Maka，在内网建立工作流并接入本地模型。"
+  ],
+  [
+   "Java 工程師自行建置",
+   "熟悉 Maven 的 Java 工程師用 ./mvnw package 自行建置 Maka，研究 Apache 專案如何設計 Agent 工作台。",
+   "Java developer building from source",
+   "A Java engineer comfortable with Maven builds Maka from source with ./mvnw package, studying the code to see how an Apache project designs and structures a local-first agent workbench.",
+   "Java 工程师自行构建",
+   "熟悉 Maven 的 Java 工程师用 ./mvnw package 自行构建 Maka，研究 Apache 项目如何设计 Agent 工作台。"
+  ],
+  [
+   "確認部署狀態",
+   "依本頁一鍵面板的指令以 docker compose 啟動後，面板會偵測本機服務是否上線，接著開 http://localhost:8080 建立工作流。",
+   "Checking the deployment",
+   "After starting Maka with docker compose as shown in this page's one-click panel, the panel detects whether the local service is up; then open http://localhost:8080 to build a workflow.",
+   "确认部署状态",
+   "按本页一键面板的命令用 docker compose 启动后，面板会检测本地服务是否上线，接着打开 http://localhost:8080 建立工作流。"
+  ],
+  [
+   "公益組織自動化流程",
+   "預算有限的非營利組織用 Maka 接本機模型，建立整理活動報名回覆的工作流，不必購買雲端 AI 服務。",
+   "Non-profit automating workflows",
+   "A non-profit on a tight budget connects Maka to a local model and builds a workflow that sorts event-registration replies, without paying for cloud AI services.",
+   "公益组织自动化流程",
+   "预算有限的非营利组织用 Maka 接入本地模型，建立整理活动报名回复的工作流，无需购买云端 AI 服务。"
+  ],
+  [
+   "學生學工作流設計",
+   "學生在 Maka 中建立簡單工作流並連接本機模型，學習 Agent 工作流的節點與步驟如何設計。",
+   "Student learning workflow design",
+   "A student builds a simple workflow in Maka connected to a local model, learning how the nodes and steps of an agent workflow are designed and linked together.",
+   "学生学工作流设计",
+   "学生在 Maka 中建立简单工作流并连接本地模型，学习 Agent 工作流的节点和步骤如何设计。"
+  ]
+ ],
+ "autogen": [
+  [
+   "研究者多代理實驗",
+   "研究者用 autogen-agentchat 建立多個代理互相討論與審查答案，研究多代理協作能否提升推理品質。",
+   "Researcher's multi-agent experiments",
+   "A researcher uses autogen-agentchat to set up several agents that debate and review each other's answers, studying whether this kind of multi-agent collaboration actually improves reasoning quality.",
+   "研究者多代理实验",
+   "研究者用 autogen-agentchat 建立多个代理互相讨论和审查答案，研究多代理协作能否提升推理质量。"
+  ],
+  [
+   "非工程師拖拉組隊",
+   "不寫程式的產品經理啟動 AutoGen Studio，在 http://localhost:8081 拖拉建構寫手與審稿代理團隊，快速驗證想法。",
+   "No-code team builder",
+   "A product manager who doesn't code launches AutoGen Studio and drags together a writer agent and a reviewer agent at http://localhost:8081 to quickly test an idea.",
+   "非工程师拖拽组队",
+   "不写代码的产品经理启动 AutoGen Studio，在 http://localhost:8081 拖拽搭建写手和审稿代理团队，快速验证想法。"
+  ],
+  [
+   "教師課堂示範",
+   "老師用 AutoGen Studio 的網頁介面現場示範代理之間的對話流程，讓學生直觀理解多代理系統如何運作。",
+   "Teacher's classroom demo",
+   "A teacher uses AutoGen Studio's web interface to show live how agents pass messages to one another, helping students grasp intuitively how multi-agent systems work.",
+   "教师课堂演示",
+   "老师用 AutoGen Studio 的网页界面现场演示代理之间的对话流程，让学生直观理解多代理系统如何运作。"
+  ],
+  [
+   "一鍵面板複製安裝",
+   "在本頁一鍵面板逐行複製 pip 安裝與 autogenstudio ui 指令，啟動後即可在瀏覽器開啟 Studio 介面。",
+   "Install via one-click panel",
+   "Copy the pip install and autogenstudio ui commands line by line from this page's one-click panel; once started, open the Studio interface in your browser.",
+   "一键面板复制安装",
+   "在本页一键面板逐行复制 pip 安装和 autogenstudio ui 命令，启动后即可在浏览器中打开 Studio 界面。"
+  ],
+  [
+   "開發者自動產生週報",
+   "工程師用 AutoGen 讓一個代理蒐集資料、一個撰寫摘要、另一個檢查錯誤，自動產生每週內部報告草稿。",
+   "Developer automating weekly reports",
+   "An engineer uses AutoGen so one agent gathers data, another writes a summary and a third checks for mistakes, producing a draft internal weekly report automatically.",
+   "开发者自动生成周报",
+   "工程师用 AutoGen 让一个代理收集数据、一个撰写摘要、另一个检查错误，自动生成每周内部报告草稿。"
+  ]
+ ],
+ "buzz": [
+  [
+   "團隊與 Agent 分工",
+   "開發團隊在 Buzz 看板上把任務指派給同事或 goose、Claude 等 Agent，大家在同一處追蹤進度。",
+   "Team splitting work with agents",
+   "A dev team assigns tasks on the Buzz board either to colleagues or to agents such as goose and Claude, so everyone tracks progress in one shared place.",
+   "团队与 Agent 分工",
+   "开发团队在 Buzz 看板上把任务指派给同事或 goose、Claude 等 Agent，大家在同一处跟踪进度。"
+  ],
+  [
+   "專案經理掌握進度",
+   "專案經理透過 Buzz 看板同時檢視人與 Agent 負責的工作，即時發現哪些任務卡住、需要人工介入。",
+   "PM tracking mixed work",
+   "A project manager uses the Buzz board to see work owned by both people and agents, spotting quickly which tasks are stuck and need a human to step in.",
+   "项目经理掌握进度",
+   "项目经理通过 Buzz 看板同时查看人和 Agent 负责的工作，及时发现哪些任务卡住、需要人工介入。"
+  ],
+  [
+   "確認本機服務啟動",
+   "照本頁一鍵面板的說明啟動 Buzz，面板會偵測本機服務是否已上線，接著再設定 goose 或 Claude 等 Agent 後端。",
+   "Checking the local service",
+   "Start Buzz following this page's one-click panel; the panel detects whether the local service is running, and then you configure agent backends such as goose or Claude.",
+   "确认本地服务启动",
+   "按本页一键面板的说明启动 Buzz，面板会检测本地服务是否已上线，接着再配置 goose 或 Claude 等 Agent 后端。"
+  ],
+  [
+   "小工作室協作交付",
+   "三人設計工作室把整理素材、撰寫初稿等工作交給 Agent，在 Buzz 看板上由人審查後再交付客戶。",
+   "Small studio collaborating",
+   "A three-person design studio hands asset sorting and first drafts to agents, then reviews everything on the Buzz board before delivering it to clients.",
+   "小工作室协作交付",
+   "三人设计工作室把整理素材、撰写初稿等工作交给 Agent，在 Buzz 看板上由人审查后再交付客户。"
+  ],
+  [
+   "研究人機協作模式",
+   "研究人機協作的學者用 Buzz 觀察人與多個 Agent 共用看板時的分工方式與溝通模式。",
+   "Researcher studying human-agent teams",
+   "A scholar of human-AI collaboration uses Buzz to observe how people and several agents divide work and communicate when they share the same task board.",
+   "研究人机协作模式",
+   "研究人机协作的学者用 Buzz 观察人与多个 Agent 共用看板时的分工方式和沟通模式。"
+  ]
+ ],
+ "crewai": [
+  [
+   "行銷人員組內容團隊",
+   "行銷人員用 CrewAI 定義研究員、寫手與編輯三個角色，在 agents.yaml 與 tasks.yaml 設定分工，自動產出部落格初稿。",
+   "Marketer building a content crew",
+   "A marketer defines researcher, writer and editor roles in CrewAI, sets their duties in agents.yaml and tasks.yaml, and lets the crew produce first drafts of blog posts.",
+   "营销人员组内容团队",
+   "营销人员用 CrewAI 定义研究员、写手和编辑三个角色，在 agents.yaml 和 tasks.yaml 中设置分工，自动产出博客初稿。"
+  ],
+  [
+   "開發者用 Flows 編排",
+   "工程師用 CrewAI 的 Flows 把多個 Crew 串成固定流程，例如先蒐集資料再分析，打造可重複執行的自動化。",
+   "Developer orchestrating with Flows",
+   "An engineer chains several crews into a fixed sequence with CrewAI Flows—gather data first, then analyse it—building automation that can be rerun reliably whenever new data arrives.",
+   "开发者用 Flows 编排",
+   "工程师用 CrewAI 的 Flows 把多个 Crew 串成固定流程，例如先收集数据再分析，打造可重复运行的自动化。"
+  ],
+  [
+   "一鍵面板建立專案",
+   "在本頁一鍵面板複製 crewai create crew 等指令產生範例專案，編輯 YAML 設定後再用 crewai run 執行。",
+   "Scaffold via one-click panel",
+   "Copy crewai create crew and the other commands from this page's one-click panel to generate a sample project, edit the YAML files, then run it with crewai run.",
+   "一键面板创建项目",
+   "在本页一键面板复制 crewai create crew 等命令生成示例项目，编辑 YAML 配置后再用 crewai run 运行。"
+  ],
+  [
+   "學生學角色分工",
+   "學生用 CrewAI 實作「出題者」與「解題者」兩個代理，理解角色、任務與協作在多代理系統中的意義。",
+   "Student learning role-based agents",
+   "A student builds a 'question setter' and a 'solver' agent with CrewAI to understand what roles, tasks and collaboration mean in a multi-agent system.",
+   "学生学角色分工",
+   "学生用 CrewAI 实现「出题者」和「解题者」两个代理，理解角色、任务与协作在多代理系统中的意义。"
+  ],
+  [
+   "分析師整理競品資訊",
+   "小企業分析師建立研究與摘要代理，讓 CrewAI 整理競品資訊並產出報告草稿，再由人工查證內容。",
+   "Analyst drafting market research",
+   "A small-business analyst sets up research and summary agents so CrewAI compiles competitor information into a draft report, which a person then fact-checks before it is shared.",
+   "分析师整理竞品信息",
+   "小企业分析师建立研究和摘要代理，让 CrewAI 整理竞品信息并产出报告草稿，再由人工核实内容。"
+  ]
+ ],
+ "dify": [
+  [
+   "客服知識庫機器人",
+   "中小企業把產品手冊上傳到 Dify 建立 RAG 知識庫，發布成網頁聊天機器人，讓顧客自助查詢常見問題。",
+   "Support chatbot from manuals",
+   "An SME uploads product manuals to Dify to build a RAG knowledge base and publishes it as a web chatbot, letting customers look up common questions themselves.",
+   "客服知识库机器人",
+   "中小企业把产品手册上传到 Dify 建立 RAG 知识库，发布成网页聊天机器人，让顾客自助查询常见问题。"
+  ],
+  [
+   "營運人員視覺化流程",
+   "不會寫程式的營運人員在 Dify 以拖拉方式設計工作流，例如自動分類客戶來信，再發布成 API 給系統串接。",
+   "Ops staff building visual workflows",
+   "An operations staffer who can't code designs a workflow in Dify by drag and drop—say, sorting customer emails—then publishes it as an API for other systems to call.",
+   "运营人员可视化流程",
+   "不会写代码的运营人员在 Dify 中用拖拽方式设计工作流，例如自动分类客户来信，再发布成 API 供系统对接。"
+  ],
+  [
+   "開發者快速取得 API",
+   "工程師在 Dify 做好 Agent 應用後一鍵發布，取得 API 直接串進既有 App，省下自建後端的時間。",
+   "Developer publishing an API",
+   "An engineer builds an agent app in Dify, publishes it in one click, and plugs the resulting API straight into an existing app, saving the time of writing a backend.",
+   "开发者快速获取 API",
+   "工程师在 Dify 中做好 Agent 应用后一键发布，获取 API 直接接入现有 App，省下自建后端的时间。"
+  ],
+  [
+   "確認部署並建管理員",
+   "依本頁一鍵面板顯示的 docker compose 指令啟動 Dify，面板會偵測本機服務，接著到 http://localhost/install 建立管理員。",
+   "Verify deployment, create admin",
+   "Start Dify with the docker compose commands shown in this page's one-click panel; the panel detects the local service, then visit http://localhost/install to create the admin account.",
+   "确认部署并建管理员",
+   "按本页一键面板显示的 docker compose 命令启动 Dify，面板会检测本地服务，接着到 http://localhost/install 创建管理员。"
+  ],
+  [
+   "學校建立行政問答",
+   "學校資訊組把選課與行政規定文件匯入 Dify，建立校內問答助理，減輕櫃台重複回答相同問題的負擔。",
+   "School building an FAQ assistant",
+   "A school's IT office imports course-selection and admin rules into Dify to build an on-campus Q&A assistant, easing the front desk's load of answering the same questions.",
+   "学校建立行政问答",
+   "学校信息中心把选课和行政规定文档导入 Dify，建立校内问答助理，减轻前台重复回答相同问题的负担。"
+  ]
+ ],
+ "everos": [
+  [
+   "助理處理偏好衝突",
+   "個人助理開發者用 EverOS 管理記憶，使用者先說愛喝茶、後來改喝咖啡時，衝突處理機制會更新舊記憶。",
+   "Assistant resolving conflicts",
+   "A personal-assistant developer manages memory with EverOS; when a user first says they like tea and later switches to coffee, conflict resolution updates the outdated memory.",
+   "助理处理偏好冲突",
+   "个人助理开发者用 EverOS 管理记忆，用户先说爱喝茶、后来改喝咖啡时，冲突处理机制会更新旧记忆。"
+  ],
+  [
+   "支援使用者要求遺忘",
+   "重視隱私的 App 開發者利用 EverOS 的遺忘功能，在使用者要求時刪除相關記憶，讓記憶管理更透明。",
+   "Supporting 'forget me' requests",
+   "A privacy-conscious app developer uses EverOS's forgetting feature to delete related memories whenever a user asks, making the way the app handles personal memory more transparent.",
+   "支持用户要求遗忘",
+   "重视隐私的 App 开发者利用 EverOS 的遗忘功能，在用户要求时删除相关记忆，让记忆管理更透明。"
+  ],
+  [
+   "本機嵌入模型",
+   "不想依賴雲端的開發者把 EverOS 接上 Ollama 本機嵌入模型，讓記憶的儲存與檢索都在自己電腦完成。",
+   "Local embeddings with Ollama",
+   "A developer avoiding cloud dependencies connects EverOS to a local Ollama embedding model, so storing and retrieving memories both happen on their own computer.",
+   "本地嵌入模型",
+   "不想依赖云端的开发者把 EverOS 接入 Ollama 本地嵌入模型，让记忆的存储和检索都在自己电脑上完成。"
+  ],
+  [
+   "一鍵面板試範例",
+   "在本頁一鍵面板複製 pip 安裝與 m.add、m.search 範例，親手體驗存入 user likes tea 後用 drink 檢索的效果。",
+   "Try the snippet from the panel",
+   "Copy the pip install and m.add / m.search sample from this page's one-click panel and see for yourself how storing 'user likes tea' can be found by searching 'drink'.",
+   "一键面板试示例",
+   "在本页一键面板复制 pip 安装和 m.add、m.search 示例，亲手体验存入 user likes tea 后用 drink 检索的效果。"
+  ],
+  [
+   "為多步驟 Agent 加記憶",
+   "用 LangGraph 或 CrewAI 開發多步驟 Agent 的工程師接上 EverOS，讓代理在不同任務之間保留重要資訊。",
+   "Adding memory to agent frameworks",
+   "An engineer building multi-step agents with LangGraph or CrewAI plugs in EverOS, so the agents keep important information as they move between different tasks.",
+   "为多步骤 Agent 加记忆",
+   "用 LangGraph 或 CrewAI 开发多步骤 Agent 的工程师接入 EverOS，让代理在不同任务之间保留重要信息。"
+  ]
+ ],
+ "flowise": [
+  [
+   "網店嵌入聊天小工具",
+   "網路商店老闆在 Flowise 拖拉建立商品問答 Chatflow，點 Embed 取得 script 嵌入碼貼到網站，顧客即可線上提問。",
+   "Shop embedding a chat widget",
+   "An online shop owner drags together a product Q&A chatflow in Flowise, clicks Embed to get the script snippet, and pastes it into the site so customers can ask questions.",
+   "网店嵌入聊天小工具",
+   "网店老板在 Flowise 中拖拽建立商品问答 Chatflow，点 Embed 获取 script 嵌入代码粘贴到网站，顾客即可在线提问。"
+  ],
+  [
+   "開發者呼叫預測 API",
+   "工程師把 Flowise 建好的流程透過 /api/v1/prediction/ 端點串進自家 App，不必重寫 LLM 串接邏輯。",
+   "Developer calling the prediction API",
+   "An engineer connects a finished Flowise flow to their own app through the /api/v1/prediction/ endpoint, avoiding rewriting all the LLM integration logic by hand.",
+   "开发者调用预测 API",
+   "工程师把 Flowise 建好的流程通过 /api/v1/prediction/ 端点接入自家 App，无需重写 LLM 对接逻辑。"
+  ],
+  [
+   "教師教 LLM 流程",
+   "老師用 Flowise 的拖拉介面讓學生把模型、提示與記憶節點連起來，視覺化理解 LLM 應用的組成。",
+   "Teacher teaching LLM pipelines",
+   "A teacher has students connect model, prompt and memory nodes in Flowise's drag-and-drop editor, giving them a visual understanding of how LLM applications are put together.",
+   "教师教 LLM 流程",
+   "老师用 Flowise 的拖拽界面让学生把模型、提示和记忆节点连起来，可视化理解 LLM 应用的组成。"
+  ],
+  [
+   "確認本機服務上線",
+   "用本頁一鍵面板提供的指令啟動 Flowise，面板會偵測本機服務是否上線，接著開 http://localhost:3000 建立 Chatflow。",
+   "Checking the local service",
+   "Start Flowise with the commands in this page's one-click panel; the panel detects whether the local service is up, then open http://localhost:3000 to build a chatflow.",
+   "确认本地服务上线",
+   "用本页一键面板提供的命令启动 Flowise，面板会检测本地服务是否上线，接着打开 http://localhost:3000 建立 Chatflow。"
+  ],
+  [
+   "公益團體 FAQ 機器人",
+   "志工團體用 Flowise 建立回答活動資訊的聊天機器人並嵌入官網，減少志工重複回覆訊息的時間。",
+   "Non-profit FAQ bot",
+   "A volunteer group builds a chatbot in Flowise that answers event questions and embeds it on its website, cutting the time volunteers spend replying to the same messages.",
+   "公益团体 FAQ 机器人",
+   "志愿者团体用 Flowise 建立回答活动信息的聊天机器人并嵌入官网，减少志愿者重复回复消息的时间。"
+  ]
+ ],
+ "google-ax": [
+  [
+   "平台工程師管 Agent",
+   "平台工程師用 agents.yaml 宣告多個 Agent，以 ax apply 部署並用 ax status 監看，像管理容器一樣管理 Agent。",
+   "Platform engineer managing agents",
+   "A platform engineer declares several agents in agents.yaml, deploys them with ax apply and monitors them with ax status, managing agents much like containers.",
+   "平台工程师管 Agent",
+   "平台工程师用 agents.yaml 声明多个 Agent，用 ax apply 部署并用 ax status 监控，像管理容器一样管理 Agent。"
+  ],
+  [
+   "SRE 查看日誌排錯",
+   "維運工程師發現研究型 Agent 運作異常時，執行 ax logs agent/researcher 查看日誌，快速定位問題。",
+   "SRE troubleshooting with logs",
+   "When a research agent misbehaves, an SRE runs ax logs agent/researcher to read its logs and pinpoint the problem quickly, instead of guessing or redeploying everything blindly.",
+   "SRE 查看日志排错",
+   "运维工程师发现研究型 Agent 运行异常时，执行 ax logs agent/researcher 查看日志，快速定位问题。"
+  ],
+  [
+   "K8s 團隊導入 Agent",
+   "已熟悉 Kubernetes 宣告式設定的團隊用 Google AX 編排 Agent 工作負載，沿用既有的維運思維。",
+   "Kubernetes team adopting agents",
+   "A team already fluent in Kubernetes-style declarative config uses Google AX to orchestrate agent workloads, carrying over the operational habits and review processes it already relies on.",
+   "K8s 团队引入 Agent",
+   "已熟悉 Kubernetes 声明式配置的团队用 Google AX 编排 Agent 工作负载，沿用既有的运维思路。"
+  ],
+  [
+   "一鍵面板複製指令",
+   "在本頁一鍵面板逐行複製 go install、ax init 與 ax apply 指令，在終端機依序執行即可部署第一個 Agent。",
+   "Commands from the one-click panel",
+   "Copy the go install, ax init and ax apply commands line by line from this page's one-click panel and run them in order to deploy your first agent.",
+   "一键面板复制命令",
+   "在本页一键面板逐行复制 go install、ax init 和 ax apply 命令，在终端按顺序执行即可部署第一个 Agent。"
+  ],
+  [
+   "學生學宣告式部署",
+   "雲端課程學生透過撰寫 agents.yaml 並觀察 ax status，學習宣告式部署的概念與實際操作。",
+   "Student learning declarative ops",
+   "A student in a cloud-computing course writes agents.yaml and watches ax status to learn both the idea and the hands-on practice of declarative deployment.",
+   "学生学声明式部署",
+   "云计算课程的学生通过编写 agents.yaml 并观察 ax status，学习声明式部署的概念和实际操作。"
+  ]
+ ],
+ "langgraph": [
+  [
+   "有狀態客服流程",
+   "工程師用 LangGraph 的 StateGraph 設計客服流程，依問題類型走不同節點，並保存對話狀態，中斷後能繼續。",
+   "Stateful support flow",
+   "An engineer designs a support flow with LangGraph's StateGraph, routing each question type to different nodes and persisting state so a conversation can resume after interruption.",
+   "有状态客服流程",
+   "工程师用 LangGraph 的 StateGraph 设计客服流程，按问题类型走不同节点，并保存对话状态，中断后能继续。"
+  ],
+  [
+   "金融流程人工審核",
+   "金融業開發者在 LangGraph 工作流中加入人工確認節點，重要動作執行前先由專人審核，讓流程更可控。",
+   "Human approval in finance flows",
+   "A developer in finance adds a human-confirmation node to a LangGraph workflow, so a staff member reviews important actions before they run and the process stays controllable.",
+   "金融流程人工审核",
+   "金融行业开发者在 LangGraph 工作流中加入人工确认节点，重要操作执行前先由专人审核，让流程更可控。"
+  ],
+  [
+   "用 Studio 視覺化除錯",
+   "開發者執行 langgraph dev 啟動本機 API server 與 Studio，以視覺化方式檢視各節點的狀態變化並除錯。",
+   "Debugging with Studio",
+   "A developer runs langgraph dev to start the local API server and Studio, then inspects how state changes at each node visually while debugging the graph.",
+   "用 Studio 可视化调试",
+   "开发者执行 langgraph dev 启动本地 API server 和 Studio，以可视化方式查看各节点的状态变化并调试。"
+  ],
+  [
+   "一鍵面板安裝",
+   "在本頁一鍵面板複製 pip 安裝與 langgraph dev 指令，幾分鐘內就能在本機啟動 port 2024 的 API server。",
+   "Install via one-click panel",
+   "Copy the pip install and langgraph dev commands from this page's one-click panel, and within minutes you have a local API server running on port 2024.",
+   "一键面板安装",
+   "在本页一键面板复制 pip 安装和 langgraph dev 命令，几分钟内就能在本地启动端口 2024 的 API server。"
+  ],
+  [
+   "JS 工程師建工作流",
+   "熟悉 TypeScript 的工程師用 npm 安裝 @langchain/langgraph，在 Node.js 專案中建立多步驟代理工作流。",
+   "JavaScript developer's workflows",
+   "A TypeScript engineer installs @langchain/langgraph with npm and builds a stateful, multi-step agent workflow inside an existing Node.js project, without having to switch the team over to Python.",
+   "JS 工程师建工作流",
+   "熟悉 TypeScript 的工程师用 npm 安装 @langchain/langgraph，在 Node.js 项目中建立多步骤代理工作流。"
+  ]
+ ],
+ "laya": [
+  [
+   "店家比較供應商",
+   "小店老闆把三家供應商列為 options、價格與交期列為 criteria，用 Laya 的 Decide 結構化比較，輔助採購決定。",
+   "Shop owner choosing suppliers",
+   "A shop owner lists three suppliers as options and price and delivery time as criteria, then uses Laya's Decide to compare them in a structured way before buying.",
+   "店家比较供应商",
+   "小店老板把三家供应商列为 options、价格和交期列为 criteria，用 Laya 的 Decide 结构化比较，辅助采购决策。"
+  ],
+  [
+   "學生選擇研究所",
+   "學生把目標學校與學費、研究方向、地點等條件輸入 Laya，取得結構化的比較結果，作為決策參考。",
+   "Student choosing grad schools",
+   "A student enters candidate schools and criteria such as tuition, research focus and location into Laya, getting a structured comparison to support the decision.",
+   "学生选择研究生院校",
+   "学生把目标院校和学费、研究方向、地点等条件输入 Laya，获得结构化的比较结果，作为决策参考。"
+  ],
+  [
+   "產品經理排優先序",
+   "產品經理把候選功能與影響、成本等準則交給 Laya 分析，讓排序過程有清楚依據，方便向團隊說明。",
+   "PM prioritising features",
+   "A product manager gives Laya the candidate features along with criteria like impact and cost, so the priority order has a clear rationale to explain to the team.",
+   "产品经理排优先级",
+   "产品经理把候选功能和影响、成本等准则交给 Laya 分析，让排序过程有清晰依据，方便向团队说明。"
+  ],
+  [
+   "本機模型保密決策",
+   "涉及內部財務考量的團隊把 Laya 接上本機 Ollama，讓決策分析在自己電腦完成，資料不外流。",
+   "Private decisions with Ollama",
+   "A team weighing confidential financial factors connects Laya to a local Ollama model, so the decision analysis runs on its own computers and the data stays in-house.",
+   "本地模型保密决策",
+   "涉及内部财务考量的团队把 Laya 接入本地 Ollama，让决策分析在自己电脑上完成，数据不外泄。"
+  ],
+  [
+   "一鍵面板試用",
+   "在本頁一鍵面板複製 pip 安裝與範例程式，填入自己的選項與準則，就能快速看到 Laya 的決策輸出。",
+   "Try it from the one-click panel",
+   "Copy the pip install command and sample code from this page's one-click panel, fill in your own options and criteria, and quickly see what Laya's decision output looks like.",
+   "一键面板试用",
+   "在本页一键面板复制 pip 安装和示例代码，填入自己的选项和准则，就能快速看到 Laya 的决策输出。"
+  ]
+ ],
+ "letta": [
+  [
+   "陪讀助理記住學生",
+   "教育 App 開發者用 Letta 建立有狀態代理，代理會自我編輯記憶，記住學生的程度與進度，長期陪伴學習。",
+   "Study buddy remembering students",
+   "An education-app developer builds stateful agents with Letta; each agent edits its own memory to track a student's level and progress, supporting learning over the long term.",
+   "陪读助理记住学生",
+   "教育 App 开发者用 Letta 建立有状态代理，代理会自我编辑记忆，记住学生的水平和进度，长期陪伴学习。"
+  ],
+  [
+   "開發者以 REST 整合",
+   "工程師以 POST /v1/agents/{id}/messages 把 Letta 代理串進自家服務，讓每位使用者都有保留記憶的專屬代理。",
+   "Developer integrating via REST",
+   "An engineer wires Letta agents into their own service through POST /v1/agents/{id}/messages, giving every user a dedicated agent that keeps its memory between separate conversations.",
+   "开发者通过 REST 集成",
+   "工程师通过 POST /v1/agents/{id}/messages 把 Letta 代理接入自家服务，让每位用户都有保留记忆的专属代理。"
+  ],
+  [
+   "在 ADE 檢視記憶",
+   "開發者在 app.letta.com 的 ADE 連到 localhost:8283，直接檢視代理的記憶內容與變化，找出回答異常的原因。",
+   "Inspecting memory in the ADE",
+   "A developer connects the ADE at app.letta.com to localhost:8283 to inspect the agent's memory and how it changed, tracking down why it gave an odd answer.",
+   "在 ADE 查看记忆",
+   "开发者在 app.letta.com 的 ADE 中连接 localhost:8283，直接查看代理的记忆内容和变化，找出回答异常的原因。"
+  ],
+  [
+   "研究者研究自編記憶",
+   "研究 LLM 記憶的研究者用 Letta（前身 MemGPT）實驗自我編輯記憶，比較它與一般對話歷史在長期任務的差異。",
+   "Researcher studying MemGPT memory",
+   "A researcher studying LLM memory experiments with Letta, formerly MemGPT, comparing its self-editing memory against plain chat history to see which works better on long-running tasks.",
+   "研究者研究自编记忆",
+   "研究 LLM 记忆的研究者用 Letta（前身 MemGPT）实验自我编辑记忆，比较它与普通对话历史在长期任务中的差异。"
+  ],
+  [
+   "確認本機伺服器",
+   "依本頁一鍵面板的 docker 指令啟動 Letta 伺服器，面板會偵測本機服務狀態，確認上線後再用 letta-client 建立代理。",
+   "Checking the local server",
+   "Start the Letta server with the docker command in this page's one-click panel; the panel detects the local service, and once it's up you create agents with letta-client.",
+   "确认本地服务器",
+   "按本页一键面板的 docker 命令启动 Letta 服务器，面板会检测本地服务状态，确认上线后再用 letta-client 创建代理。"
+  ]
+ ],
+ "macro": [
+  [
+   "新創共享團隊脈絡",
+   "新創團隊在 macro 連接 Slack 與 GitHub，讓 Agent 與成員共用團隊記憶，新同事也能快速查到過去的決策。",
+   "Startup sharing team context",
+   "A startup connects Slack and GitHub to macro so agents and people share one team memory, and new hires can quickly look up past decisions and their reasons.",
+   "初创团队共享团队背景",
+   "初创团队在 macro 中连接 Slack 和 GitHub，让 Agent 与成员共用团队记忆，新同事也能快速查到过去的决策。"
+  ],
+  [
+   "主管減少重複說明",
+   "工程主管不必反覆向每個 Agent 解釋專案背景，macro 的團隊記憶讓 Agent 自動讀取既有脈絡。",
+   "Lead cutting repeat explanations",
+   "An engineering lead no longer has to brief every agent on the project from scratch, because macro's team memory lets agents read the existing context automatically.",
+   "主管减少重复说明",
+   "工程主管不必反复向每个 Agent 解释项目背景，macro 的团队记忆让 Agent 自动读取已有背景。"
+  ],
+  [
+   "確認本機工作區",
+   "依本頁一鍵面板的 docker compose 指令啟動 macro，面板會偵測本機服務是否上線，再到 http://localhost:3000 建立工作區。",
+   "Checking the local workspace",
+   "Start macro with the docker compose command in this page's one-click panel; the panel detects whether the local service is up, then open http://localhost:3000 to create a workspace.",
+   "确认本地工作区",
+   "按本页一键面板的 docker compose 命令启动 macro，面板会检测本地服务是否上线，再到 http://localhost:3000 创建工作区。"
+  ],
+  [
+   "公益組織順利交接",
+   "志工流動率高的非營利組織用 macro 保存團隊記憶，新志工加入時可查詢過去活動的討論與決定。",
+   "Non-profit handling handovers",
+   "A non-profit with high volunteer turnover keeps its team memory in macro, so new volunteers can look up past event discussions and the decisions that came out of them.",
+   "公益组织顺利交接",
+   "志愿者流动率高的非营利组织用 macro 保存团队记忆，新志愿者加入时可以查询过去活动的讨论和决定。"
+  ],
+  [
+   "遠距團隊保持同步",
+   "跨時區的遠距團隊把討論與 GitHub 進度彙整在 macro，Agent 讀寫團隊記憶，協助整理每日進度摘要。",
+   "Remote team staying in sync",
+   "A remote team spread across time zones gathers discussions and GitHub progress in macro, where agents read and write team memory to help compile daily progress summaries.",
+   "远程团队保持同步",
+   "跨时区的远程团队把讨论和 GitHub 进度汇总在 macro，Agent 读写团队记忆，协助整理每日进度摘要。"
+  ]
+ ],
+ "mem0": [
+  [
+   "聊天機器人記住使用者",
+   "開發者用 Mem0 的 m.add() 與 m.search()，以 user_id 區分不同使用者，讓聊天機器人記得每個人的偏好。",
+   "Chatbot remembering users",
+   "A developer uses Mem0's m.add() and m.search() with a separate user_id for each person, so the chatbot remembers every individual user's preferences across many conversations.",
+   "聊天机器人记住用户",
+   "开发者用 Mem0 的 m.add() 和 m.search()，用 user_id 区分不同用户，让聊天机器人记得每个人的偏好。"
+  ],
+  [
+   "跨工具共享記憶",
+   "同時使用多個 AI 工具的工程師在本機執行 OpenMemory MCP，讓不同 MCP 用戶端共用同一份記憶。",
+   "Shared memory across AI tools",
+   "An engineer who uses several AI tools runs the OpenMemory MCP server locally, so different MCP clients can all read from and write to the same memory store.",
+   "跨工具共享记忆",
+   "同时使用多个 AI 工具的工程师在本地运行 OpenMemory MCP，让不同 MCP 客户端共用同一份记忆。"
+  ],
+  [
+   "健身 App 記住目標",
+   "健身 App 開發者用 Mem0 記錄使用者的目標與受傷部位，讓 AI 教練建議課表時避開不適合的動作。",
+   "Fitness app remembering goals",
+   "A fitness-app developer uses Mem0 to store each user's goals and past injuries, so the AI coach avoids suggesting unsuitable exercises when planning workouts.",
+   "健身 App 记住目标",
+   "健身 App 开发者用 Mem0 记录用户的目标和受伤部位，让 AI 教练推荐课表时避开不合适的动作。"
+  ],
+  [
+   "一鍵面板複製指令",
+   "在本頁一鍵面板複製 pip 安裝與 add、search 範例，或複製 OpenMemory 啟動指令，在本機開啟 http://localhost:3000 介面。",
+   "Commands in the one-click panel",
+   "Copy the pip install and add/search sample from this page's one-click panel, or the OpenMemory launch command, then open the local interface at http://localhost:3000.",
+   "一键面板复制命令",
+   "在本页一键面板复制 pip 安装和 add、search 示例，或复制 OpenMemory 启动命令，在本地打开 http://localhost:3000 界面。"
+  ],
+  [
+   "學生研究記憶效果",
+   "學 AI 應用的學生比較有無 Mem0 時聊天機器人的回答差異，理解長期記憶對使用體驗的影響。",
+   "Student studying memory effects",
+   "A student of AI applications compares chatbot answers with and without Mem0 enabled, learning first-hand how long-term memory changes the user experience of a conversational app.",
+   "学生研究记忆效果",
+   "学习 AI 应用的学生比较有无 Mem0 时聊天机器人的回答差异，理解长期记忆对使用体验的影响。"
+  ]
+ ],
+ "munder-difflin": [
+  [
+   "研究者觀察 Agent 辦公室",
+   "研究多 Agent 系統的學者執行 office.py，觀察不同部門 Agent 如何分工協作，並從日誌分析彼此的溝通模式。",
+   "Researcher observing an agent office",
+   "A multi-agent systems scholar runs office.py to watch how agents in different departments divide and coordinate work, then analyses the logs to study their communication patterns.",
+   "研究者观察 Agent 办公室",
+   "研究多 Agent 系统的学者运行 office.py，观察不同部门 Agent 如何分工协作，并从日志中分析彼此的沟通模式。"
+  ],
+  [
+   "企管課的模擬教材",
+   "企管課老師以 munder-difflin 的虛擬辦公室作為教材，讓學生分析各部門 Agent 處理業務的流程與問題。",
+   "Business class simulation",
+   "A business-management teacher uses munder-difflin's virtual office as course material, asking students to analyse how each department's agents handle work and where the process breaks down.",
+   "企管课的模拟教材",
+   "企业管理课老师以 munder-difflin 的虚拟办公室作为教材，让学生分析各部门 Agent 处理业务的流程和问题。"
+  ],
+  [
+   "開發者學多 Agent 架構",
+   "想打造多 Agent 系統的工程師閱讀這個專案的程式碼，學習如何為 Agent 分配角色、傳遞任務與整合結果。",
+   "Developer learning multi-agent design",
+   "An engineer planning a multi-agent system reads this project's code to learn how agents are given roles, how tasks are passed between them and how results come together.",
+   "开发者学多 Agent 架构",
+   "想打造多 Agent 系统的工程师阅读这个项目的代码，学习如何为 Agent 分配角色、传递任务和整合结果。"
+  ],
+  [
+   "一鍵面板照做執行",
+   "在本頁一鍵面板逐行複製 git clone、pip install 與 python office.py 指令，執行後就能觀察各 Agent 的日誌。",
+   "Run it from the one-click panel",
+   "Copy the git clone, pip install and python office.py commands line by line from this page's one-click panel, run them, and watch each agent's log as the office gets to work.",
+   "一键面板照做运行",
+   "在本页一键面板逐行复制 git clone、pip install 和 python office.py 命令，运行后就能观察各 Agent 的日志。"
+  ],
+  [
+   "科技頻道製作解說",
+   "科技 YouTuber 錄下 munder-difflin 的執行過程與日誌，製作介紹多 Agent 協作概念的解說影片。",
+   "Creator making an explainer",
+   "A tech YouTuber records munder-difflin running and its agent logs, turning the footage into an explainer video that introduces viewers to how multi-agent collaboration works.",
+   "科技频道制作解说",
+   "科技博主录下 munder-difflin 的运行过程和日志，制作介绍多 Agent 协作概念的解说视频。"
+  ]
+ ],
+ "switchyard": [
+  [
+   "新創節省模型成本",
+   "新創團隊用 Switchyard 把簡單問題路由到小模型、困難問題才送大模型，在 routes.yaml 設定規則以控制成本。",
+   "Startup cutting model costs",
+   "A startup uses Switchyard to send easy requests to a small model and only hard ones to a large model, defining the rules in routes.yaml to keep costs under control.",
+   "初创团队节省模型成本",
+   "初创团队用 Switchyard 把简单问题路由到小模型、困难问题才发给大模型，在 routes.yaml 中设置规则以控制成本。"
+  ],
+  [
+   "客服系統依難度分流",
+   "客服平台工程師讓常見問答交給小模型、複雜申訴交給大模型，應用端只需改打 Switchyard 的相容端點。",
+   "Support system routing by difficulty",
+   "A support-platform engineer lets a small model handle routine FAQs and a large model handle complex complaints; the app only needs to point at Switchyard's compatible endpoint.",
+   "客服系统按难度分流",
+   "客服平台工程师让常见问答交给小模型、复杂投诉交给大模型，应用端只需改为调用 Switchyard 的兼容端点。"
+  ],
+  [
+   "一鍵面板測試路由",
+   "啟動 switchyard serve 後，在本頁一鍵面板填入 http://localhost:8010/v1，送出簡單與困難的問題比較回應。",
+   "Test routing in one-click panel",
+   "After starting switchyard serve, enter http://localhost:8010/v1 in this page's one-click panel and send both simple and difficult questions to compare how the responses differ.",
+   "一键面板测试路由",
+   "启动 switchyard serve 后，在本页一键面板填入 http://localhost:8010/v1，发送简单和困难的问题比较响应。"
+  ],
+  [
+   "研究者評估路由策略",
+   "研究推論效率的研究者用 Switchyard 比較不同路由設定下的回答品質與成本，探討模型大小的取捨。",
+   "Researcher evaluating routing",
+   "A researcher studying inference efficiency uses Switchyard to compare answer quality and cost under different routing setups, exploring the trade-offs between small and large models.",
+   "研究者评估路由策略",
+   "研究推理效率的研究者用 Switchyard 比较不同路由配置下的回答质量和成本，探讨模型大小的取舍。"
+  ],
+  [
+   "IT 統一模型閘道",
+   "企業 IT 把多個內部模型端點集中在 Switchyard 後方，各部門應用只需連接一個 OpenAI 相容位址。",
+   "IT admin's single model gateway",
+   "An enterprise IT team places several internal model endpoints behind Switchyard, so every department's applications only need to connect to one OpenAI-compatible address instead of tracking many.",
+   "IT 统一模型网关",
+   "企业 IT 把多个内部模型端点集中在 Switchyard 后面，各部门应用只需连接一个 OpenAI 兼容地址。"
+  ]
+ ],
+ "tencentdb-agent-memory": [
+  [
+   "多 Agent 共享客戶資訊",
+   "開發團隊讓客服與訂單兩個 Agent 透過 TencentDB-Agent-Memory 共享客戶資訊，避免一再詢問使用者相同問題。",
+   "Agents sharing customer context",
+   "A dev team lets its support agent and order agent share customer information through TencentDB-Agent-Memory, so users aren't asked the same questions again and again.",
+   "多 Agent 共享客户信息",
+   "开发团队让客服和订单两个 Agent 通过 TencentDB-Agent-Memory 共享客户信息，避免反复询问用户相同问题。"
+  ],
+  [
+   "金融業權限控管記憶",
+   "金融業工程師利用權限設定，讓不同 Agent 只能讀取被授權的記憶內容，降低敏感資訊被誤用的風險。",
+   "Permission-controlled memory",
+   "An engineer at a financial firm uses permission settings so each agent can read only the memories it is authorised for, lowering the risk of sensitive information being misused.",
+   "金融业权限管控记忆",
+   "金融行业工程师利用权限设置，让不同 Agent 只能读取被授权的记忆内容，降低敏感信息被误用的风险。"
+  ],
+  [
+   "追蹤記憶版本變化",
+   "記憶內容被更新後，開發者透過版本功能查看先前狀態，找出 Agent 回答突然改變的原因。",
+   "Tracking memory versions",
+   "After a memory is updated, a developer uses the version feature to look at earlier states and work out why an agent's answers suddenly changed between releases.",
+   "跟踪记忆版本变化",
+   "记忆内容被更新后，开发者通过版本功能查看之前的状态，找出 Agent 回答突然改变的原因。"
+  ],
+  [
+   "一鍵面板快速啟動",
+   "在本頁一鍵面板複製 docker compose 與 pip 安裝指令，接著用 client.remember() 與 recall() 測試寫入與讀取記憶。",
+   "Quick start via one-click panel",
+   "Copy the docker compose and pip install commands from this page's one-click panel, then test writing and reading memories yourself with client.remember() and client.recall() in a short script.",
+   "一键面板快速启动",
+   "在本页一键面板复制 docker compose 和 pip 安装命令，接着用 client.remember() 和 recall() 测试写入和读取记忆。"
+  ],
+  [
+   "研究共享記憶效果",
+   "研究多 Agent 協作的研究者用此系統比較共享記憶與各自獨立記憶，對團隊任務表現的影響。",
+   "Researcher comparing shared memory",
+   "A researcher studying multi-agent collaboration uses the system to compare shared memory against separate per-agent memory, measuring how each affects performance on team tasks.",
+   "研究共享记忆效果",
+   "研究多 Agent 协作的研究者用此系统比较共享记忆与各自独立记忆对团队任务表现的影响。"
+  ]
+ ],
+ "affine": [
+  [
+   "學生整理期末重點",
+   "大學生在 AFFiNE 用文件寫筆記、用白板畫概念圖，同一份內容在兩種模式間切換，整理期末考重點。",
+   "Student organising exam notes",
+   "A university student writes notes as documents in AFFiNE and sketches concept maps on its whiteboard, switching the same content between both modes to prepare for finals.",
+   "学生整理期末重点",
+   "大学生在 AFFiNE 中用文档写笔记、用白板画概念图，同一份内容在两种模式间切换，整理期末考试重点。"
+  ],
+  [
+   "團隊自架協作空間",
+   "重視資料主權的小公司用 docker compose 自架 AFFiNE，讓團隊在自家伺服器上協作文件與白板。",
+   "Team self-hosting a workspace",
+   "A small company that cares about data ownership self-hosts AFFiNE with docker compose, so its team collaborates on documents and whiteboards on the company's own server.",
+   "团队自建协作空间",
+   "重视数据主权的小公司用 docker compose 自建 AFFiNE，让团队在自家服务器上协作文档和白板。"
+  ],
+  [
+   "一鍵面板線上試用",
+   "在本頁一鍵面板直接載入 AFFiNE 官方線上版，不用安裝就能體驗文件、白板與資料庫之間的切換。",
+   "Try it online in the panel",
+   "Load AFFiNE's official hosted version directly in this page's one-click panel and try switching between docs, whiteboard and databases in the browser, without installing or signing up for anything first.",
+   "一键面板在线试用",
+   "在本页一键面板直接加载 AFFiNE 官方在线版，无需安装就能体验文档、白板和数据库之间的切换。"
+  ],
+  [
+   "接案設計師管專案",
+   "接案設計師用 AFFiNE 的資料庫功能追蹤各客戶案件狀態，並在白板上排列提案草圖。",
+   "Freelancer managing projects",
+   "A freelance designer tracks the status of each client job with AFFiNE's database feature and lays out proposal sketches on the whiteboard alongside the project notes.",
+   "自由设计师管项目",
+   "自由职业设计师用 AFFiNE 的数据库功能跟踪各客户项目状态，并在白板上排列提案草图。"
+  ],
+  [
+   "教師備課與上課",
+   "老師在 AFFiNE 撰寫教案，上課時切換到白板模式邊講邊畫，課後再整理成講義給學生。",
+   "Teacher planning and teaching",
+   "A teacher writes lesson plans in AFFiNE, switches to whiteboard mode to draw while explaining in class, and afterwards tidies everything into handouts for students.",
+   "教师备课与上课",
+   "老师在 AFFiNE 中撰写教案，上课时切换到白板模式边讲边画，课后再整理成讲义给学生。"
+  ]
+ ],
+ "anything-llm": [
+  [
+   "事務所文件問答",
+   "小型律師事務所把合約範本拖進 AnythingLLM 的 Workspace，搭配 Ollama 本機模型對文件提問，資料留在辦公室電腦。",
+   "Law office document Q&A",
+   "A small law office drags contract templates into an AnythingLLM workspace and queries them with a local Ollama model, so client documents stay on the office's own computers.",
+   "事务所文档问答",
+   "小型律师事务所把合同模板拖进 AnythingLLM 的 Workspace，搭配 Ollama 本地模型对文档提问，数据留在办公室电脑上。"
+  ],
+  [
+   "研究生文獻問答",
+   "研究生把數十篇論文 PDF 上傳到工作區，用 RAG 對話快速查找各篇的方法與結論，再回原文核對。",
+   "Grad student literature review",
+   "A graduate student uploads dozens of paper PDFs to a workspace and uses RAG chat to find each paper's methods and conclusions quickly, then checks the original text.",
+   "研究生文献问答",
+   "研究生把几十篇论文 PDF 上传到工作区，用 RAG 对话快速查找各篇的方法和结论，再回到原文核对。"
+  ],
+  [
+   "開發者串接工作區 API",
+   "工程師在設定 > API Keys 產生金鑰，透過 /api/v1/workspace/{slug}/chat 把文件問答功能串進內部系統。",
+   "Developer using the workspace API",
+   "An engineer generates a key under Settings > API Keys and connects document Q&A to an internal system through the /api/v1/workspace/{slug}/chat endpoint, so colleagues can query files from tools they already use.",
+   "开发者对接工作区 API",
+   "工程师在设置 > API Keys 中生成密钥，通过 /api/v1/workspace/{slug}/chat 把文档问答功能接入内部系统。"
+  ],
+  [
+   "行政人員用桌面版",
+   "不熟 Docker 的行政人員直接下載 AnythingLLM 桌面版，拖入公司規章文件後就能用對話方式查詢內容。",
+   "Office admin on the desktop app",
+   "An office administrator unfamiliar with Docker simply downloads the AnythingLLM desktop app, drops in company policy files, and looks things up by chatting with them.",
+   "行政人员用桌面版",
+   "不熟悉 Docker 的行政人员直接下载 AnythingLLM 桌面版，拖入公司规章文档后就能用对话方式查询内容。"
+  ],
+  [
+   "確認本機服務上線",
+   "用本頁一鍵面板顯示的 docker run 指令啟動 AnythingLLM，面板會偵測服務是否上線，再開 http://localhost:3001 建立 Workspace。",
+   "Checking the local service",
+   "Start AnythingLLM with the docker run command shown in this page's one-click panel; the panel detects when it's up, then open http://localhost:3001 to create a workspace.",
+   "确认本地服务上线",
+   "用本页一键面板显示的 docker run 命令启动 AnythingLLM，面板会检测服务是否上线，再打开 http://localhost:3001 创建 Workspace。"
+  ]
+ ],
+ "khoj": [
+  [
+   "Obsidian 筆記問答",
+   "長期用 Obsidian 寫筆記的工程師安裝 Khoj 外掛，直接用自然語言詢問過去的筆記內容，不必記得檔名。",
+   "Obsidian user querying notes",
+   "An engineer with years of Obsidian notes installs the Khoj plugin and asks about old notes in plain language, without needing to remember which file anything was in.",
+   "Obsidian 笔记问答",
+   "长期用 Obsidian 写笔记的工程师安装 Khoj 插件，直接用自然语言询问过去的笔记内容，不必记住文件名。"
+  ],
+  [
+   "研究者結合網路搜尋",
+   "研究人員在 Khoj 中同時查詢自己的文件與網路資料，整理某個主題的背景資訊，再回頭驗證來源。",
+   "Researcher combining web search",
+   "A researcher uses Khoj to search both personal documents and the web at once, gathering background on a topic and then going back to verify the original sources.",
+   "研究者结合网络搜索",
+   "研究人员在 Khoj 中同时查询自己的文档和网络资料，整理某个主题的背景信息，再回头核实来源。"
+  ],
+  [
+   "創作者自訂寫作 Agent",
+   "內容創作者在 Khoj 建立專門整理寫作素材的自訂 agent，讓它根據既有筆記提出文章大綱。",
+   "Writer with a custom agent",
+   "A content creator sets up a custom agent in Khoj dedicated to writing material, asking it to propose article outlines based on the notes the creator has already collected.",
+   "创作者自定义写作 Agent",
+   "内容创作者在 Khoj 中建立专门整理写作素材的自定义 agent，让它根据已有笔记提出文章大纲。"
+  ],
+  [
+   "自架保護個人隱私",
+   "注重隱私的使用者用 docker compose 自架 Khoj，在設定 > 模型選擇 Ollama，讓個人筆記與對話留在自己的伺服器。",
+   "Self-hosting for privacy",
+   "A privacy-minded user self-hosts Khoj with docker compose and picks Ollama under Settings > Models, keeping personal notes and conversations on their own server.",
+   "自建保护个人隐私",
+   "注重隐私的用户用 docker compose 自建 Khoj，在设置 > 模型中选择 Ollama，让个人笔记和对话留在自己的服务器上。"
+  ],
+  [
+   "確認本機服務上線",
+   "依本頁一鍵面板的指令啟動 Khoj，面板會偵測本機服務是否上線，接著開 http://localhost:42110 上傳文件並開始對話。",
+   "Checking the local service",
+   "Start Khoj with the commands in this page's one-click panel; the panel detects when the local service is up, then open http://localhost:42110 to upload documents and start chatting.",
+   "确认本地服务上线",
+   "按本页一键面板的命令启动 Khoj，面板会检测本地服务是否上线，接着打开 http://localhost:42110 上传文档并开始对话。"
+  ]
+ ],
+ "logseq": [
+  [
+   "學生寫每日日誌",
+   "大學生用 Logseq 的每日日誌記錄課堂與讀書心得，透過 [[雙向連結]] 把同一主題的筆記串起來複習。",
+   "Student keeping a daily journal",
+   "A university student records lectures and reading notes in Logseq's daily journal, using [[bidirectional links]] to tie notes on the same topic together for revision.",
+   "学生写每日日志",
+   "大学生用 Logseq 的每日日志记录课堂和读书心得，通过 [[双向链接]] 把同一主题的笔记串起来复习。"
+  ],
+  [
+   "研究者串連想法",
+   "研究人員在 Logseq 以大綱記錄文獻重點並建立雙向連結，日後從某個概念頁就能看到所有相關筆記。",
+   "Researcher linking ideas",
+   "A researcher outlines key points from papers in Logseq and links them bidirectionally, so opening any concept page later shows every related note in one place.",
+   "研究者串联想法",
+   "研究人员在 Logseq 中以大纲记录文献要点并建立双向链接，日后从某个概念页就能看到所有相关笔记。"
+  ],
+  [
+   "一鍵面板試網頁版",
+   "在本頁一鍵面板直接載入 Logseq 的網頁版 demo，不必安裝就能練習大綱寫作與雙向連結。",
+   "Try the web demo here",
+   "Load Logseq's web demo directly in this page's one-click panel and practise outline writing, daily journals and bidirectional links without installing the desktop app first.",
+   "一键面板试网页版",
+   "在本页一键面板直接加载 Logseq 的网页版 demo，无需安装就能练习大纲写作和双向链接。"
+  ],
+  [
+   "工程師記錄工作日誌",
+   "軟體工程師每天在 Logseq 日誌記下待辦與遇到的問題，筆記以 Markdown 檔存在本機資料夾，可用 git 備份。",
+   "Engineer's work log",
+   "A software engineer jots down to-dos and problems in Logseq's journal every day; the notes are Markdown files in a local folder that can be backed up with git.",
+   "工程师记录工作日志",
+   "软件工程师每天在 Logseq 日志中记下待办和遇到的问题，笔记以 Markdown 文件保存在本地文件夹，可用 git 备份。"
+  ],
+  [
+   "私人知識庫不上雲",
+   "不想把日記放上雲端的使用者選擇本機資料夾作為 Graph，所有內容都以 Markdown 檔案保存在自己電腦。",
+   "Private knowledge base offline",
+   "Someone who doesn't want a diary in the cloud chooses a local folder as their Logseq graph, so every entry is stored as a Markdown file on their own computer.",
+   "私人知识库不上云",
+   "不想把日记放到云端的用户选择本地文件夹作为 Graph，所有内容都以 Markdown 文件保存在自己电脑上。"
+  ]
+ ],
+ "ragflow": [
+  [
+   "設備手冊精準查詢",
+   "製造業 IT 人員把含大量表格的設備手冊匯入 RAGFlow 知識庫，藉助深度文件理解，讓員工查詢規格內容。",
+   "Querying equipment manuals",
+   "A manufacturer's IT staff import table-heavy equipment manuals into a RAGFlow knowledge base, using its deep document understanding so employees can look up specifications by asking.",
+   "设备手册精准查询",
+   "制造业 IT 人员把含大量表格的设备手册导入 RAGFlow 知识库，借助深度文档理解，让员工查询规格内容。"
+  ],
+  [
+   "官網嵌入問答小工具",
+   "軟體公司在 RAGFlow 建立 Chat Assistant 並把聊天小工具嵌入官網，讓客戶根據產品文件直接提問。",
+   "Embedding a chat widget",
+   "A software company builds a Chat Assistant in RAGFlow and embeds the chat widget on its website, so customers can ask questions answered from the product documentation.",
+   "官网嵌入问答小工具",
+   "软件公司在 RAGFlow 中建立 Chat Assistant 并把聊天小工具嵌入官网，让客户根据产品文档直接提问。"
+  ],
+  [
+   "開發者呼叫問答 API",
+   "工程師取得 API key 後，透過 /api/v1/chats/{id}/completions 把 RAGFlow 的問答能力串進內部系統。",
+   "Developer calling the chat API",
+   "After getting an API key, an engineer connects RAGFlow's question-answering to an internal system through the /api/v1/chats/{id}/completions endpoint, so staff can query the knowledge base from the tools they already use every day.",
+   "开发者调用问答 API",
+   "工程师获取 API key 后，通过 /api/v1/chats/{id}/completions 把 RAGFlow 的问答能力接入内部系统。"
+  ],
+  [
+   "政策團隊檢索報告",
+   "政策研究團隊把歷年研究報告建成知識庫，用對話方式查找相關段落，引用前再回原文核對。",
+   "Policy team searching reports",
+   "A policy research team turns years of past reports into a knowledge base, finds relevant passages by asking questions, and checks the original text before quoting anything.",
+   "政策团队检索报告",
+   "政策研究团队把历年研究报告建成知识库，用对话方式查找相关段落，引用前再回到原文核对。"
+  ],
+  [
+   "確認本機部署",
+   "依本頁一鍵面板的 docker compose 指令啟動 RAGFlow，面板會偵測本機服務是否上線，再開 http://localhost 建立知識庫。",
+   "Checking the local deployment",
+   "Start RAGFlow with the docker compose command in this page's one-click panel; the panel detects whether the local service is up, then open http://localhost to create a knowledge base.",
+   "确认本地部署",
+   "按本页一键面板的 docker compose 命令启动 RAGFlow，面板会检测本地服务是否上线，再打开 http://localhost 创建知识库。"
+  ]
+ ],
+ "semantica": [
+  [
+   "法遵打造可審計 AI",
+   "金融機構法遵人員用 semantica 把規章文件轉成語義圖譜，讓 AI 回答能追溯到對應的實體與關係，便於稽核。",
+   "Compliance building auditable AI",
+   "A financial institution's compliance team uses semantica to turn regulations into a semantic graph, so AI answers can be traced back to specific entities and relationships for audits.",
+   "合规打造可审计 AI",
+   "金融机构合规人员用 semantica 把规章文档转成语义图谱，让 AI 回答能追溯到对应的实体和关系，便于审计。"
+  ],
+  [
+   "研究者釐清概念關係",
+   "研究者以 semantica ingest 匯入文獻資料夾，再用 query 查詢概念之間的關聯，協助釐清研究脈絡。",
+   "Researcher mapping concepts",
+   "A researcher ingests a folder of literature with semantica ingest, then uses query to explore how concepts relate, helping to clarify the structure of the research field.",
+   "研究者理清概念关系",
+   "研究者用 semantica ingest 导入文献文件夹，再用 query 查询概念之间的关联，协助理清研究脉络。"
+  ],
+  [
+   "一鍵面板渲染圖譜",
+   "把 semantica 匯出的 Mermaid 原始碼貼到本頁一鍵面板即時渲染，直接檢視知識圖譜結構，也能用文字描述請 AI 畫出。",
+   "Render graphs in one-click panel",
+   "Paste the Mermaid source exported by semantica into this page's one-click panel to render the knowledge graph live, or describe a diagram in words and let the AI draw it.",
+   "一键面板渲染图谱",
+   "把 semantica 导出的 Mermaid 源代码粘贴到本页一键面板实时渲染，直接查看知识图谱结构，也能用文字描述让 AI 画出。"
+  ],
+  [
+   "開發者接圖譜後端",
+   "工程師把 semantica 匯出的 JSON 圖譜接進自家 AI 應用，作為比純向量檢索更容易追溯的知識來源。",
+   "Developer adding a graph backend",
+   "An engineer feeds the JSON graph exported by semantica into their AI application as a knowledge source that is easier to trace and audit than pure vector search.",
+   "开发者接入图谱后端",
+   "工程师把 semantica 导出的 JSON 图谱接入自家 AI 应用，作为比纯向量检索更容易追溯的知识来源。"
+  ],
+  [
+   "教師講解知識圖譜",
+   "資訊課老師讓學生匯入一組文章並匯出 Mermaid 圖，透過視覺化理解實體、關係與知識圖譜的概念。",
+   "Teacher explaining knowledge graphs",
+   "A computing teacher has students ingest a set of articles and export a Mermaid diagram, using the visual to explain entities, relationships and what a knowledge graph is.",
+   "教师讲解知识图谱",
+   "信息技术课老师让学生导入一组文章并导出 Mermaid 图，通过可视化理解实体、关系和知识图谱的概念。"
+  ]
+ ],
+ "tolaria": [
+  [
+   "作家整理角色設定",
+   "小說作者用 Tolaria 把角色與場景筆記以 [[雙鏈]] 互相連結，從圖譜檢視人物關係，避免設定前後矛盾。",
+   "Novelist organising characters",
+   "A novelist links character and setting notes in Tolaria with [[backlinks]] and checks relationships in the graph view, avoiding contradictions in the story's world-building.",
+   "作家整理角色设定",
+   "小说作者用 Tolaria 把角色和场景笔记用 [[双链]] 互相连接，从图谱查看人物关系，避免设定前后矛盾。"
+  ],
+  [
+   "學生用 AI 問答複習",
+   "學生把各科筆記放在同一個 vault，用 AI 問答詢問「這章重點是什麼」，再透過雙鏈回到原始筆記。",
+   "Student revising with AI Q&A",
+   "A student keeps notes for every subject in one vault, asks the AI Q&A feature for a chapter's key points, then follows the backlinks back to the original notes.",
+   "学生用 AI 问答复习",
+   "学生把各科笔记放在同一个 vault，用 AI 问答询问「这章重点是什么」，再通过双链回到原始笔记。"
+  ],
+  [
+   "一鍵面板寫 Markdown",
+   "在本頁一鍵面板直接用瀏覽器編輯 Markdown 並即時預覽，內容存在瀏覽器中，先熟悉語法再下載 Tolaria。",
+   "Write Markdown in one-click panel",
+   "Edit Markdown with live preview right in this page's one-click panel—content is stored in your browser—to get comfortable with the syntax before downloading Tolaria.",
+   "一键面板写 Markdown",
+   "在本页一键面板直接用浏览器编辑 Markdown 并实时预览，内容保存在浏览器中，先熟悉语法再下载 Tolaria。"
+  ],
+  [
+   "工程師技術筆記",
+   "軟體工程師把技術筆記以 Markdown 存在本機資料夾，用 Tolaria 的圖譜找出相關主題，檔案也能直接用 git 備份。",
+   "Engineer's technical notes",
+   "A software engineer keeps technical notes as Markdown in a local folder, uses Tolaria's graph view to discover related topics, and backs up the files directly with git.",
+   "工程师技术笔记",
+   "软件工程师把技术笔记以 Markdown 保存在本地文件夹，用 Tolaria 的图谱找出相关主题，文件也能直接用 git 备份。"
+  ],
+  [
+   "顧問保存機密筆記",
+   "處理客戶機密資訊的顧問選擇本地優先的 Tolaria，筆記保存在自己電腦的資料夾，不必上傳雲端。",
+   "Consultant keeping notes private",
+   "A consultant handling confidential client information chooses local-first Tolaria, so all notes live in a folder on their own computer instead of being uploaded to the cloud.",
+   "顾问保存机密笔记",
+   "处理客户机密信息的顾问选择本地优先的 Tolaria，笔记保存在自己电脑的文件夹里，无需上传云端。"
+  ]
+ ],
+ "weknora": [
+  [
+   "企業內部知識庫",
+   "企業 IT 用 docker compose 部署 WeKnora，上傳產品規格與流程文件，讓員工以問答方式快速查找資訊。",
+   "Internal knowledge base",
+   "An enterprise IT team deploys WeKnora with docker compose and uploads product specs and process documents, so employees can find information quickly by asking questions.",
+   "企业内部知识库",
+   "企业 IT 用 docker compose 部署 WeKnora，上传产品规格和流程文档，让员工用问答方式快速查找信息。"
+  ],
+  [
+   "客服系統串接問答",
+   "工程師透過 WeKnora 的 API 把文件問答整合進客服系統，讓客服人員回覆時能快速查詢文件內容。",
+   "Support desk using the API",
+   "An engineer integrates WeKnora's document Q&A into the customer-service system through its API, so agents can look up documentation quickly while replying to customers.",
+   "客服系统对接问答",
+   "工程师通过 WeKnora 的 API 把文档问答集成进客服系统，让客服人员回复时能快速查询文档内容。"
+  ],
+  [
+   "研究者比較 RAG 框架",
+   "研究文件理解的研究者用相同文件集測試 WeKnora 與其他 RAG 框架，比較文件解析與回答品質。",
+   "Researcher comparing RAG frameworks",
+   "A document-understanding researcher tests WeKnora and other RAG frameworks on the same document set, comparing how well each parses the files and answers questions.",
+   "研究者比较 RAG 框架",
+   "研究文档理解的研究者用相同文档集测试 WeKnora 和其他 RAG 框架，比较文档解析和回答质量。"
+  ],
+  [
+   "確認本機服務上線",
+   "照本頁一鍵面板的 docker compose 指令啟動 WeKnora，面板會偵測服務是否上線，再到 http://localhost:8080 上傳文件。",
+   "Checking the local service",
+   "Start WeKnora with the docker compose command in this page's one-click panel; the panel detects when the service is up, then go to http://localhost:8080 to upload documents.",
+   "确认本地服务上线",
+   "按本页一键面板的 docker compose 命令启动 WeKnora，面板会检测服务是否上线，再到 http://localhost:8080 上传文档。"
+  ],
+  [
+   "學校查詢行政規章",
+   "學校行政人員把各處室規章匯入 WeKnora，讓同仁以問答方式查詢流程，不必翻閱大量 PDF。",
+   "School admin rules lookup",
+   "A school's administrative staff import every office's regulations into WeKnora, letting colleagues simply ask about procedures instead of digging through stacks of PDF files to find the right rule.",
+   "学校查询行政规章",
+   "学校行政人员把各部门规章导入 WeKnora，让同事用问答方式查询流程，不必翻阅大量 PDF。"
+  ]
+ ],
+ "hyperframes": [
+  [
+   "行銷做動態廣告",
+   "會寫網頁的行銷人員用 HTML/CSS 設計產品動畫，以 hyperframes render 逐幀輸出 mp4，放上社群平台。",
+   "Marketer making animated ads",
+   "A marketer who knows web basics designs a product animation in HTML/CSS and uses hyperframes render to output an mp4 frame by frame for social media posts.",
+   "营销做动态广告",
+   "会写网页的营销人员用 HTML/CSS 设计产品动画，用 hyperframes render 逐帧输出 mp4，发布到社交平台。"
+  ],
+  [
+   "Agent 寫網頁變影片",
+   "開發者讓 AI 生成含 CSS 動畫的 scene.html，再交給 HyperFrames 渲染成影片，打造自動化影片產線。",
+   "Agent turning pages into video",
+   "A developer has an AI generate scene.html with CSS animations, then passes it to HyperFrames to render as video, building an automated video production line.",
+   "Agent 写网页变视频",
+   "开发者让 AI 生成含 CSS 动画的 scene.html，再交给 HyperFrames 渲染成视频，打造自动化视频生产线。"
+  ],
+  [
+   "一鍵面板錄成 WebM",
+   "在本頁一鍵面板用瀏覽器 MediaRecorder 把 HTML 動畫直接錄成 WebM，不必安裝就能體驗「寫網頁變影片」。",
+   "Record WebM in one-click panel",
+   "Use the browser's MediaRecorder in this page's one-click panel to record an HTML animation straight to WebM, experiencing the 'write a page, get a video' idea with no install.",
+   "一键面板录成 WebM",
+   "在本页一键面板用浏览器 MediaRecorder 把 HTML 动画直接录成 WebM，无需安装就能体验「写网页变视频」。"
+  ],
+  [
+   "教師做演算法動畫",
+   "資訊老師用 CSS 動畫做出演算法步驟示意，透過 HyperFrames 輸出成影片，放進線上課程。",
+   "Teacher animating algorithms",
+   "A computing teacher builds CSS animations that show each step of an algorithm and renders them to video with HyperFrames for use in an online course.",
+   "教师做算法动画",
+   "信息技术老师用 CSS 动画做出算法步骤示意，通过 HyperFrames 输出成视频，放进在线课程。"
+  ],
+  [
+   "前端做新功能介紹",
+   "前端工程師用熟悉的 HTML/CSS 製作新功能介紹動畫，渲染成影片附在產品更新公告中。",
+   "Developer making release videos",
+   "A frontend engineer uses familiar HTML and CSS to animate a new-feature walkthrough, renders it to video, and attaches it to the product's release announcement.",
+   "前端做新功能介绍",
+   "前端工程师用熟悉的 HTML/CSS 制作新功能介绍动画，渲染成视频附在产品更新公告中。"
+  ]
+ ],
+ "openmontage": [
+  [
+   "YouTuber 產出初剪",
+   "知識型 YouTuber 用 OpenMontage 輸入主題，系統串起腳本、素材、剪輯與配音產出初版影片，再由本人修飾。",
+   "YouTuber automating a first cut",
+   "An educational YouTuber gives OpenMontage a topic; it chains script, assets, editing and voice-over into a first-draft video, which the creator then polishes by hand.",
+   "博主产出初剪",
+   "知识类博主用 OpenMontage 输入主题，系统串起脚本、素材、剪辑和配音产出初版视频，再由本人润色。"
+  ],
+  [
+   "小店做商品短片",
+   "沒有剪輯經驗的小店老闆設定 LLM 與 TTS 金鑰後執行 main.py，快速產生商品介紹短片的草稿。",
+   "Shop owner drafting product videos",
+   "A small shop owner with no editing experience sets LLM and TTS keys, runs main.py, and quickly gets a draft short video introducing a product.",
+   "小店做商品短片",
+   "没有剪辑经验的小店老板设置 LLM 和 TTS 密钥后运行 main.py，快速生成商品介绍短片的草稿。"
+  ],
+  [
+   "一鍵面板裁剪轉檔",
+   "在本頁一鍵面板用 ffmpeg.wasm 在瀏覽器裁剪或轉檔 OpenMontage 產出的影片，不必另外安裝剪輯軟體。",
+   "Trim clips in one-click panel",
+   "Use ffmpeg.wasm in this page's one-click panel to trim or convert videos produced by OpenMontage right in the browser, without installing separate editing software.",
+   "一键面板裁剪转码",
+   "在本页一键面板用 ffmpeg.wasm 在浏览器中裁剪或转码 OpenMontage 产出的视频，无需另外安装剪辑软件。"
+  ],
+  [
+   "開發者研究影片管線",
+   "工程師閱讀 OpenMontage 原始碼，學習如何讓 Agent 協調 LLM、TTS 與 ffmpeg，組成自動化影片生產流程。",
+   "Developer studying the pipeline",
+   "An engineer reads OpenMontage's source code to learn how an agent coordinates an LLM, text-to-speech and ffmpeg into one automated video production pipeline, from script to finished mp4.",
+   "开发者研究视频管线",
+   "工程师阅读 OpenMontage 源代码，学习如何让 Agent 协调 LLM、TTS 和 ffmpeg，组成自动化视频生产流程。"
+  ],
+  [
+   "公益團體宣傳影片",
+   "人力有限的公益團體用 OpenMontage 依活動主題產生宣傳影片初稿，再由志工檢查內容正確後發布。",
+   "Non-profit awareness videos",
+   "A short-staffed non-profit uses OpenMontage to draft promotional videos for its campaigns, and volunteers carefully check the facts and wording before anything is published online.",
+   "公益团体宣传视频",
+   "人手有限的公益团体用 OpenMontage 按活动主题生成宣传视频初稿，再由志愿者检查内容无误后发布。"
+  ]
+ ],
+ "awesome-gpt-image-2": [
+  [
+   "設計師找提示靈感",
+   "平面設計師瀏覽 awesome-gpt-image-2 的分類提示詞，找到海報風格模板後替換主題，快速產出提案草圖。",
+   "Designer finding prompt ideas",
+   "A graphic designer browses awesome-gpt-image-2's categorised prompts, finds a poster-style template, swaps in the client's subject, and quickly produces draft visuals for a pitch.",
+   "设计师找提示灵感",
+   "平面设计师浏览 awesome-gpt-image-2 的分类提示词，找到海报风格模板后替换主题，快速产出提案草图。"
+  ],
+  [
+   "網拍賣家做商品圖",
+   "網拍賣家複製提示詞模板並換成自家商品描述，用 GPT-Image-2 產生社群宣傳用的圖片。",
+   "Online seller making visuals",
+   "An online seller copies a prompt template, replaces the description with their own product, and uses GPT-Image-2 to create images for social media promotion.",
+   "网店卖家做商品图",
+   "网店卖家复制提示词模板并换成自家商品描述，用 GPT-Image-2 生成社交媒体宣传用的图片。"
+  ],
+  [
+   "一鍵面板即時搜尋",
+   "在本頁一鍵面板即時載入清單並搜尋關鍵字，例如「插畫」或「產品」，快速找到需要的提示詞範例。",
+   "Search the list in the panel",
+   "Load the list live in this page's one-click panel and search keywords such as 'illustration' or 'product' to find the prompt examples you need in seconds.",
+   "一键面板实时搜索",
+   "在本页一键面板实时加载清单并搜索关键词，例如「插画」或「产品」，快速找到需要的提示词示例。"
+  ],
+  [
+   "老師教提示詞技巧",
+   "美術老師用清單中的範例並排對比不同提示詞寫法，教學生如何精準描述構圖、光線與風格。",
+   "Teacher teaching prompt writing",
+   "An art teacher compares different prompt styles from the collection's examples side by side to teach students how to describe composition, lighting and visual style precisely when generating images.",
+   "老师教提示词技巧",
+   "美术老师用清单中的示例并排对比不同提示词写法，教学生如何准确描述构图、光线和风格。"
+  ],
+  [
+   "開發者裝 Agent Skill",
+   "工程師把專案附的 Agent Skill 裝進編程代理，讓 Agent 生成圖片時參考整理好的提示詞模板。",
+   "Developer using the agent skill",
+   "An engineer installs the bundled agent skill into a coding agent, so when the agent generates images it draws on the curated prompt templates instead of improvising.",
+   "开发者装 Agent Skill",
+   "工程师把项目附带的 Agent Skill 装进编程代理，让 Agent 生成图片时参考整理好的提示词模板。"
+  ]
+ ],
+ "comfyui": [
+  [
+   "插畫家固定風格流程",
+   "插畫家在 ComfyUI 以節點串接模型、LoRA 與放大步驟，存成工作流後每次都能穩定重現相同風格。",
+   "Illustrator building workflows",
+   "An illustrator chains model, LoRA and upscaling nodes in ComfyUI and saves the workflow, so the same visual style can be reproduced reliably every time.",
+   "插画师固定风格流程",
+   "插画师在 ComfyUI 中用节点串联模型、LoRA 和放大步骤，保存为工作流后每次都能稳定复现相同风格。"
+  ],
+  [
+   "開發者 API 批次生圖",
+   "工程師把工作流匯出成 JSON，透過 HTTP API 批次送出不同提示詞，自動產生大量素材供遊戲原型使用。",
+   "Developer batch-generating via API",
+   "An engineer exports a workflow as JSON and sends it through the HTTP API with many different prompts, automatically producing lots of assets for a game prototype.",
+   "开发者 API 批量出图",
+   "工程师把工作流导出为 JSON，通过 HTTP API 批量提交不同提示词，自动生成大量素材供游戏原型使用。"
+  ],
+  [
+   "一鍵面板送出工作流",
+   "以 --enable-cors-header 啟動 ComfyUI 後，在本頁一鍵面板直接把工作流 JSON 送到 /prompt，並顯示生成結果。",
+   "Send a workflow from the panel",
+   "Start ComfyUI with --enable-cors-header, then post a workflow JSON to /prompt directly from this page's one-click panel and watch the generated image appear on the page once it finishes.",
+   "一键面板提交工作流",
+   "用 --enable-cors-header 启动 ComfyUI 后，在本页一键面板直接把工作流 JSON 提交到 /prompt，并显示生成结果。"
+  ],
+  [
+   "研究者比較生成模型",
+   "研究生成模型的研究者在 ComfyUI 固定其他參數、只更換 Stable Diffusion 與 Flux 模型，比較兩者的輸出差異。",
+   "Researcher comparing models",
+   "A generative-model researcher keeps every other parameter fixed in ComfyUI and swaps only between Stable Diffusion and Flux checkpoints to compare their outputs fairly.",
+   "研究者比较生成模型",
+   "研究生成模型的研究者在 ComfyUI 中固定其他参数、只更换 Stable Diffusion 和 Flux 模型，比较两者的输出差异。"
+  ],
+  [
+   "短影音創作者做片頭",
+   "短影音創作者用 ComfyUI 的影片模型工作流產生片頭素材，再匯入剪輯軟體與實拍內容組合。",
+   "Creator making video intros",
+   "A short-video creator uses a ComfyUI workflow with a video model to generate intro footage, then imports it into an editor to combine with live-action clips.",
+   "短视频创作者做片头",
+   "短视频创作者用 ComfyUI 的视频模型工作流生成片头素材，再导入剪辑软件与实拍内容组合。"
+  ]
+ ],
+ "fooocus": [
+  [
+   "新手免調參生圖",
+   "沒接觸過 Stable Diffusion 的上班族下載 Fooocus 解壓後執行 run.bat，輸入 prompt 就能生成圖片，不必研究參數。",
+   "Beginner generating with no tuning",
+   "An office worker new to Stable Diffusion downloads Fooocus, unzips it, runs run.bat and gets images just by typing a prompt, without studying any parameters.",
+   "新手免调参出图",
+   "没接触过 Stable Diffusion 的上班族下载 Fooocus 解压后运行 run.bat，输入 prompt 就能生成图片，无需研究参数。"
+  ],
+  [
+   "部落客離線做配圖",
+   "部落客用 Fooocus 在自己電腦離線產生文章配圖，不必依賴需要上傳內容的線上生圖服務。",
+   "Blogger making illustrations offline",
+   "A blogger uses Fooocus to create article illustrations offline on their own computer, without relying on online image services that require uploading content or paying per image.",
+   "博主离线做配图",
+   "博主用 Fooocus 在自己电脑上离线生成文章配图，无需依赖需要上传内容的在线出图服务。"
+  ],
+  [
+   "咖啡店做活動海報",
+   "咖啡店老闆用 Fooocus 產生季節活動海報的背景圖，再加上店名與文字完成宣傳素材。",
+   "Café owner making promo art",
+   "A café owner uses Fooocus to generate background art for a seasonal promotion poster, then adds the shop name and text to finish the marketing material.",
+   "咖啡店做活动海报",
+   "咖啡店老板用 Fooocus 生成季节活动海报的背景图，再加上店名和文字完成宣传素材。"
+  ],
+  [
+   "確認本機服務上線",
+   "啟動 Fooocus 後，本頁一鍵面板會偵測本機服務是否上線，也可直接開 http://localhost:7865 開始輸入 prompt。",
+   "Checking the local service",
+   "Once Fooocus is running, this page's one-click panel detects whether the local service is up, or you can open http://localhost:7865 directly and start typing prompts.",
+   "确认本地服务上线",
+   "启动 Fooocus 后，本页一键面板会检测本地服务是否上线，也可以直接打开 http://localhost:7865 开始输入 prompt。"
+  ],
+  [
+   "美術課示範與討論",
+   "美術老師在教室電腦離線執行 Fooocus，示範提示詞如何影響畫面風格，並與學生討論 AI 生圖的著作權議題。",
+   "Art teacher's classroom demo",
+   "An art teacher runs Fooocus offline on a classroom PC to show how prompts change an image's style, then discusses copyright questions around AI-generated images with students.",
+   "美术课演示与讨论",
+   "美术老师在教室电脑上离线运行 Fooocus，演示提示词如何影响画面风格，并与学生讨论 AI 生成图片的版权问题。"
+  ]
+ ],
+ "img2threejs": [
+  [
+   "前端快速建 3D 場景",
+   "前端工程師上傳設計參考圖，用 img2threejs 產生 Three.js 場景程式碼作為起點，再手動調整材質與燈光。",
+   "Frontend dev prototyping scenes",
+   "A frontend engineer uploads a design reference image, lets img2threejs generate Three.js scene code as a starting point, then fine-tunes materials and lighting by hand.",
+   "前端快速建 3D 场景",
+   "前端工程师上传设计参考图，用 img2threejs 生成 Three.js 场景代码作为起点，再手动调整材质和灯光。"
+  ],
+  [
+   "學生學 Three.js",
+   "學生把喜歡的場景圖片交給 img2threejs，閱讀產生的程式碼，了解幾何體、材質與相機的寫法。",
+   "Student learning Three.js",
+   "A student feeds a favourite scene image to img2threejs and studies the generated code to learn how geometries, materials and cameras are written in Three.js.",
+   "学生学 Three.js",
+   "学生把喜欢的场景图片交给 img2threejs，阅读生成的代码，了解几何体、材质和相机的写法。"
+  ],
+  [
+   "一鍵面板 3D 檢視",
+   "在本頁一鍵面板載入 three.js 即時 3D 檢視器，可上傳 GLB、STL 或 OBJ 模型旋轉觀察，熟悉 3D 場景操作。",
+   "View 3D in the one-click panel",
+   "Open the live three.js viewer in this page's one-click panel, upload a GLB, STL or OBJ model and orbit around it to get comfortable with how 3D scenes behave.",
+   "一键面板 3D 查看",
+   "在本页一键面板加载 three.js 实时 3D 查看器，可上传 GLB、STL 或 OBJ 模型旋转观察，熟悉 3D 场景操作。"
+  ],
+  [
+   "設計師做互動提案",
+   "網頁設計師把概念圖轉成可旋轉的 3D 場景，提案時讓客戶直接在瀏覽器中體驗實際效果。",
+   "Designer pitching interactive ideas",
+   "A web designer turns a concept image into a rotatable 3D scene, letting the client experience the idea directly in the browser during the pitch meeting.",
+   "设计师做交互提案",
+   "网页设计师把概念图转成可旋转的 3D 场景，提案时让客户直接在浏览器中体验效果。"
+  ],
+  [
+   "老師示範圖轉 3D",
+   "多媒體課程老師示範從一張圖片產生 3D 程式碼的流程，讓學生討論 AI 產出的優點與需要修正之處。",
+   "Teacher demoing image-to-3D",
+   "A multimedia teacher demonstrates going from one picture to 3D code, then has students discuss what the AI got right and what still needs manual correction.",
+   "老师演示图转 3D",
+   "多媒体课程老师演示从一张图片生成 3D 代码的流程，让学生讨论 AI 产出的优点和需要修正之处。"
+  ]
+ ],
+ "invokeai": [
+  [
+   "插畫家畫布修圖",
+   "插畫家在 InvokeAI 的統一畫布上局部重繪與擴圖，把 AI 生成內容與手繪草稿整合成同一張作品。",
+   "Illustrator on the unified canvas",
+   "An illustrator uses InvokeAI's unified canvas for inpainting and outpainting, blending AI-generated areas with their own hand-drawn sketches into a single finished piece of artwork.",
+   "插画师画布修图",
+   "插画师在 InvokeAI 的统一画布上局部重绘和扩图，把 AI 生成内容与手绘草稿整合成同一张作品。"
+  ],
+  [
+   "設計師控制構圖",
+   "產品設計師用 ControlNet 依線稿或姿勢控制生成構圖，讓 AI 產出的概念圖符合原本設計方向。",
+   "Designer controlling composition",
+   "A product designer uses ControlNet to steer composition from line art or poses, so the AI-generated concept images stay true to the original design direction.",
+   "设计师控制构图",
+   "产品设计师用 ControlNet 根据线稿或姿势控制生成构图，让 AI 产出的概念图符合原本的设计方向。"
+  ],
+  [
+   "開發者串 REST API",
+   "工程師參考 /docs 的 API 文件，把 InvokeAI 的生成功能串進內部素材管理系統。",
+   "Developer using the REST API",
+   "An engineer follows the API documentation at /docs to connect InvokeAI's generation features to an internal digital-asset management system used by the design team.",
+   "开发者对接 REST API",
+   "工程师参考 /docs 的 API 文档，把 InvokeAI 的生成功能接入内部素材管理系统。"
+  ],
+  [
+   "確認本機服務上線",
+   "啟動 invokeai-web 後，本頁一鍵面板會偵測本機服務狀態，確認上線後再開 http://localhost:9090 開始創作。",
+   "Checking the local service",
+   "After launching invokeai-web, this page's one-click panel detects whether the local service is running; once it's up, open http://localhost:9090 in the browser and start creating images.",
+   "确认本地服务上线",
+   "启动 invokeai-web 后，本页一键面板会检测本地服务状态，确认上线后再打开 http://localhost:9090 开始创作。"
+  ],
+  [
+   "遊戲工作室離線創作",
+   "處理未公開專案的遊戲美術工作室在內部電腦安裝 InvokeAI，概念圖生成過程不必上傳外部服務。",
+   "Game studio working offline",
+   "A game art studio working on an unannounced title installs InvokeAI on internal machines, so concept-art generation never requires uploading anything to outside services.",
+   "游戏工作室离线创作",
+   "处理未公开项目的游戏美术工作室在内部电脑上安装 InvokeAI，概念图生成过程无需上传外部服务。"
+  ]
+ ],
+ "minimax-h3": [
+  [
+   "創作者做有聲短片",
+   "短影音創作者輸入文字描述，用 MiniMax-H3 一次產生含聲音的影片片段，作為作品素材或分鏡參考。",
+   "Creator making clips with sound",
+   "A short-video creator types a text description and uses MiniMax-H3 to generate a clip with sound in one go, using it as raw material or a storyboard reference.",
+   "创作者做有声短片",
+   "短视频创作者输入文字描述，用 MiniMax-H3 一次生成带声音的视频片段，作为作品素材或分镜参考。"
+  ],
+  [
+   "一鍵面板官方入口",
+   "沒有大顯存 GPU 的學習者可在本頁一鍵面板開啟官方 Space 入口，直接體驗文字生成有聲影片。",
+   "Try the official Space here",
+   "A learner without a high-memory GPU can open the official Space entry in this page's one-click panel and try text-to-video-with-sound generation directly, without downloading any model weights.",
+   "一键面板官方入口",
+   "没有大显存 GPU 的学习者可以在本页一键面板打开官方 Space 入口，直接体验文字生成有声视频。"
+  ],
+  [
+   "研究者評估全模態",
+   "研究多模態生成的研究者下載 MiniMax-H3 權重，在 GPU 伺服器上測試畫面與聲音的同步表現。",
+   "Researcher evaluating omni-modal output",
+   "A multimodal-generation researcher downloads the MiniMax-H3 weights and tests how well picture and sound stay in sync when generated together on a GPU server.",
+   "研究者评估全模态",
+   "研究多模态生成的研究者下载 MiniMax-H3 权重，在 GPU 服务器上测试画面与声音的同步表现。"
+  ],
+  [
+   "廣告團隊做概念片",
+   "廣告公司提案前用 MiniMax-H3 快速產出有聲概念影片，讓客戶先感受創意方向，正式拍攝前再調整。",
+   "Ad agency pitching concepts",
+   "Before a pitch, an ad agency uses MiniMax-H3 to quickly produce concept videos with sound, giving the client a feel for the creative direction before any real shoot.",
+   "广告团队做概念片",
+   "广告公司提案前用 MiniMax-H3 快速产出有声概念视频，让客户先感受创意方向，正式拍摄前再调整。"
+  ],
+  [
+   "媒體素養課討論",
+   "媒體素養課老師展示 MiniMax-H3 產生的影片，引導學生討論如何辨識 AI 生成內容與相關倫理。",
+   "Media literacy discussion",
+   "A media-literacy teacher shows videos generated by MiniMax-H3 and leads students in discussing how to recognise AI-generated content and the ethics around using it.",
+   "媒体素养课讨论",
+   "媒体素养课老师展示 MiniMax-H3 生成的视频，引导学生讨论如何识别 AI 生成内容及相关伦理。"
+  ]
+ ],
+ "nvidia-cosmos": [
+  [
+   "機器人團隊補訓練資料",
+   "機器人新創用 Cosmos 產生符合物理的情境影片，補足實際拍攝困難的場景，作為訓練與測試資料。",
+   "Robotics team generating training data",
+   "A robotics startup uses Cosmos to generate physics-consistent scenario videos, filling gaps where real footage is hard to capture, as data for training and testing.",
+   "机器人团队补训练数据",
+   "机器人初创团队用 Cosmos 生成符合物理规律的场景视频，补足实际拍摄困难的场景，作为训练和测试数据。"
+  ],
+  [
+   "自駕研究模擬場景",
+   "自駕車研究者以 text2world 輸入「雨夜路口」等描述生成影片，用來評估感知模型在少見情境的表現。",
+   "AV researcher simulating scenarios",
+   "An autonomous-driving researcher uses text2world with prompts like 'rainy intersection at night' to generate video for checking how perception models cope with rare, hard-to-film situations.",
+   "自动驾驶模拟场景",
+   "自动驾驶研究者用 text2world 输入「雨夜路口」等描述生成视频，用来评估感知模型在少见场景下的表现。"
+  ],
+  [
+   "一鍵面板認識平台",
+   "沒有 NVIDIA GPU 的學生可透過本頁一鍵面板開啟官方入口，先了解 Cosmos 世界模型能做什麼。",
+   "Explore via the one-click panel",
+   "A student without an NVIDIA GPU can open the official entry point through this page's one-click panel to see what the Cosmos world models can do before setting anything up.",
+   "一键面板认识平台",
+   "没有 NVIDIA GPU 的学生可以通过本页一键面板打开官方入口，先了解 Cosmos 世界模型能做什么。"
+  ],
+  [
+   "研究生研究物理 AI",
+   "研究具身智慧的研究生下載 Cosmos 權重並執行範例，評估生成影片的物理合理性，作為論文題材。",
+   "Grad student studying physical AI",
+   "A graduate student in embodied AI downloads the Cosmos weights, runs the examples and evaluates how physically plausible the generated videos are as part of thesis research.",
+   "研究生研究物理 AI",
+   "研究具身智能的研究生下载 Cosmos 权重并运行示例，评估生成视频的物理合理性，作为论文选题。"
+  ],
+  [
+   "教師介紹世界模型",
+   "AI 課程老師用 Cosmos 範例說明世界模型如何協助機器人與自駕訓練，讓學生理解模擬資料的價值與限制。",
+   "Teacher introducing world models",
+   "An AI lecturer uses Cosmos examples to explain how world models help train robots and self-driving systems, helping students see both the value and limits of simulated data.",
+   "教师介绍世界模型",
+   "AI 课程老师用 Cosmos 示例讲解世界模型如何帮助机器人和自动驾驶训练，让学生理解模拟数据的价值与局限。"
+  ]
+ ],
+ "opencut": [
+  [
+   "學生剪報告影片",
+   "學生在 OpenCut 網頁版用時間軸剪輯小組報告影片並加上字幕，影片不必上傳到伺服器。",
+   "Student editing a project video",
+   "A student edits a group-project video on OpenCut's web timeline and adds captions, all in the browser, without uploading the footage to any server.",
+   "学生剪报告视频",
+   "学生在 OpenCut 网页版用时间轴剪辑小组报告视频并加上字幕，视频无需上传到服务器。"
+  ],
+  [
+   "創作者多軌剪輯",
+   "短影音創作者在 OpenCut 使用多軌放置畫面、音樂與字幕，免費完成日常短片的剪輯。",
+   "Creator doing multi-track edits",
+   "A short-video creator uses OpenCut's multiple tracks to arrange footage, music and captions, finishing everyday clips for free in the browser without buying a paid editing app.",
+   "创作者多轨剪辑",
+   "短视频创作者在 OpenCut 中使用多轨放置画面、音乐和字幕，免费完成日常短片的剪辑。"
+  ],
+  [
+   "一鍵面板直接剪輯",
+   "在本頁一鍵面板直接載入 OpenCut 線上版，不用安裝軟體就能開始在瀏覽器剪輯影片。",
+   "Edit right in the one-click panel",
+   "Load the hosted OpenCut directly in this page's one-click panel and start editing video in the browser straight away, with no software to install.",
+   "一键面板直接剪辑",
+   "在本页一键面板直接加载 OpenCut 在线版，无需安装软件就能开始在浏览器中剪辑视频。"
+  ],
+  [
+   "學校自架剪輯工具",
+   "學校資訊組用 bun 自架 OpenCut，讓學生在校內電腦以瀏覽器剪輯影片，不必安裝商業軟體。",
+   "School self-hosting an editor",
+   "A school's IT team self-hosts OpenCut with bun, so students can edit videos in the browser on campus computers without the school installing or licensing commercial editing software.",
+   "学校自建剪辑工具",
+   "学校信息中心用 bun 自建 OpenCut，让学生在校内电脑上用浏览器剪辑视频，无需安装商业软件。"
+  ],
+  [
+   "公益團體活動回顧",
+   "志工團體用 OpenCut 把活動影片剪成精華並加上字幕，素材留在本機處理，不必上傳參與者的影像。",
+   "Non-profit event recap",
+   "A volunteer group cuts event footage into a highlights video with captions in OpenCut, processing everything locally in the browser rather than uploading participants' images to a server.",
+   "公益团体活动回顾",
+   "志愿者团体用 OpenCut 把活动视频剪成精华并加上字幕，素材在本地处理，无需上传参与者的影像。"
+  ]
+ ],
+ "remotion": [
+  [
+   "開發者批次產影片",
+   "工程師用 Remotion 以 React 元件做影片範本，替換資料中的文字與圖片，批次輸出個人化的 mp4。",
+   "Developer generating videos at scale",
+   "An engineer builds a video template from React components with Remotion, swaps in text and images from data, and renders batches of personalised mp4 files.",
+   "开发者批量产视频",
+   "工程师用 Remotion 以 React 组件做视频模板，替换数据中的文字和图片，批量输出个性化的 mp4。"
+  ],
+  [
+   "網站嵌入即時預覽",
+   "產品團隊用 Remotion 的 Player 元件把影片預覽嵌入網頁，使用者調整內容時可即時看到效果。",
+   "Embedding live previews",
+   "A product team embeds video previews in its web app with Remotion's Player component, so users see changes immediately as they adjust the content.",
+   "网站嵌入实时预览",
+   "产品团队用 Remotion 的 Player 组件把视频预览嵌入网页，用户调整内容时可以实时看到效果。"
+  ],
+  [
+   "一鍵面板錄 HTML 動畫",
+   "在本頁一鍵面板用瀏覽器把 HTML/CSS 動畫錄成 WebM，先體驗用程式產生影片的概念，再用 Remotion 進階製作。",
+   "Try code-to-video in the panel",
+   "Record an HTML/CSS animation to WebM in this page's one-click panel to get a feel for making video with code, then move on to Remotion for more advanced work.",
+   "一键面板录 HTML 动画",
+   "在本页一键面板用浏览器把 HTML/CSS 动画录成 WebM，先体验用代码生成视频的概念，再用 Remotion 进阶制作。"
+  ],
+  [
+   "資料記者做動態圖表",
+   "資料記者用 Remotion 把統計數據寫成 React 動畫圖表，輸出影片放進新聞報導與社群貼文。",
+   "Data journalist animating charts",
+   "A data journalist turns statistics into animated React charts with Remotion and exports them as videos for news stories and social media posts, updating them easily when new figures arrive.",
+   "数据记者做动态图表",
+   "数据记者用 Remotion 把统计数据写成 React 动画图表，输出视频放进新闻报道和社交媒体帖子。"
+  ],
+  [
+   "講師做課程片頭範本",
+   "線上課程講師用 Remotion Studio 製作片頭範本，每堂課只改標題就能輸出風格一致的影片。",
+   "Instructor templating course intros",
+   "An online-course instructor creates an intro template in Remotion Studio, then changes only the title for each lesson to render videos with a consistent look.",
+   "讲师做课程片头模板",
+   "在线课程讲师用 Remotion Studio 制作片头模板，每节课只改标题就能输出风格一致的视频。"
+  ]
+ ],
+ "stable-diffusion-webui": [
+  [
+   "愛好者本機創作",
+   "喜歡 AI 繪圖的愛好者把模型放進 models/Stable-diffusion/，在 http://localhost:7860 的介面調整參數生成作品。",
+   "Hobbyist creating locally",
+   "An AI-art hobbyist drops checkpoint files into models/Stable-diffusion/ and adjusts prompts and parameters in the interface at http://localhost:7860 to generate their own artwork entirely on their own PC.",
+   "爱好者本地创作",
+   "喜欢 AI 绘图的爱好者把模型放进 models/Stable-diffusion/，在 http://localhost:7860 的界面调整参数生成作品。"
+  ],
+  [
+   "開發者串接 txt2img",
+   "工程師以 --api 啟動後呼叫 POST /sdapi/v1/txt2img，把生圖功能串進自家網站或聊天機器人。",
+   "Developer integrating txt2img",
+   "An engineer launches the WebUI with --api and calls POST /sdapi/v1/txt2img, adding image generation to their own website or chatbot without having to build a separate generation interface.",
+   "开发者对接 txt2img",
+   "工程师用 --api 启动后调用 POST /sdapi/v1/txt2img，把出图功能接入自家网站或聊天机器人。"
+  ],
+  [
+   "一鍵面板呼叫 API",
+   "以 --api --cors-allow-origins=* 啟動 WebUI 後，在本頁一鍵面板輸入提示詞，直接呼叫本機 txt2img API 生成圖片。",
+   "Call the API from the panel",
+   "Start the WebUI with --api --cors-allow-origins=*, then type a prompt in this page's one-click panel to call your local txt2img API and generate an image.",
+   "一键面板调用 API",
+   "用 --api --cors-allow-origins=* 启动 WebUI 后，在本页一键面板输入提示词，直接调用本地 txt2img API 生成图片。"
+  ],
+  [
+   "獨立遊戲探索美術",
+   "獨立遊戲開發者用 WebUI 產生角色與場景概念圖，作為探索美術風格的起點，再交由美術調整。",
+   "Indie game dev exploring art",
+   "An indie game developer generates character and environment concept images in the WebUI as a starting point for exploring art direction, before an artist refines them.",
+   "独立游戏探索美术",
+   "独立游戏开发者用 WebUI 生成角色和场景概念图，作为探索美术风格的起点，再交给美术调整。"
+  ],
+  [
+   "老師講解擴散模型",
+   "老師在課堂上調整取樣步數與 CFG 等參數，讓學生觀察圖像如何變化，理解擴散模型的運作。",
+   "Teacher explaining diffusion",
+   "A teacher adjusts sampling steps, CFG and other settings live in class so students can watch the image change and understand how diffusion models work.",
+   "老师讲解扩散模型",
+   "老师在课堂上调整采样步数和 CFG 等参数，让学生观察图像如何变化，理解扩散模型的运作。"
+  ]
+ ],
+ "video-use": [
+  [
+   "用一句話剪影片",
+   "Vlog 創作者用 video-use 下達「把前 10 秒剪掉並加字幕」，讓 Agent 呼叫 ffmpeg 完成剪輯，不必記指令。",
+   "Creator editing by description",
+   "A vlogger tells video-use to 'cut the first 10 seconds and add subtitles', and the agent drives ffmpeg to do the edit, with no commands to memorise.",
+   "用一句话剪视频",
+   "Vlog 创作者用 video-use 下达「把前 10 秒剪掉并加字幕」，让 Agent 调用 ffmpeg 完成剪辑，不必记命令。"
+  ],
+  [
+   "開發者自動化影片處理",
+   "工程師把 video-use 整合進內容管理流程，讓 Agent 依文字指示批次裁切使用者上傳的影片。",
+   "Developer automating video tasks",
+   "An engineer integrates video-use into a content-management pipeline, letting the agent batch-trim and tidy user-uploaded videos according to plain-text instructions instead of hand-written ffmpeg scripts.",
+   "开发者自动化视频处理",
+   "工程师把 video-use 集成进内容管理流程，让 Agent 按文字指示批量裁剪用户上传的视频。"
+  ],
+  [
+   "一鍵面板瀏覽器剪輯",
+   "在本頁一鍵面板上傳影片，用 ffmpeg.wasm 直接在瀏覽器裁剪或轉檔，體驗 video-use 背後使用的工具。",
+   "Trim in the browser via the panel",
+   "Upload a video in this page's one-click panel and trim or convert it right in the browser with ffmpeg.wasm, trying the same tool that video-use relies on.",
+   "一键面板浏览器剪辑",
+   "在本页一键面板上传视频，用 ffmpeg.wasm 直接在浏览器中裁剪或转码，体验 video-use 背后使用的工具。"
+  ],
+  [
+   "老師整理課程錄影",
+   "老師錄完線上課程後，請 video-use 剪掉開頭的空白與準備時間，更快完成課程影片上架。",
+   "Teacher tidying lecture recordings",
+   "After recording an online lesson, a teacher asks video-use to cut the dead air and setup time at the start, getting course videos published faster.",
+   "老师整理课程录像",
+   "老师录完在线课程后，让 video-use 剪掉开头的空白和准备时间，更快完成课程视频上线。"
+  ],
+  [
+   "社群小編轉換格式",
+   "公司社群小編以自然語言請 Agent 把長影片剪成數個短片段，並轉成適合社群平台的格式。",
+   "Social media manager repurposing",
+   "A company's social media manager asks the agent in plain language to cut a long video into several short clips and convert them to formats suited to social platforms.",
+   "社媒小编转换格式",
+   "公司社交媒体小编用自然语言让 Agent 把长视频剪成几个短片段，并转成适合社交平台的格式。"
+  ]
+ ],
+ "cosyvoice": [
+  [
+   "創作者多語旁白",
+   "YouTuber 用 CosyVoice 的跨語言合成，以本人授權的聲音樣本產生中文與英文旁白，製作多語版本的影片。",
+   "Creator voicing multilingual videos",
+   "A YouTuber uses CosyVoice's cross-lingual synthesis with a sample of their own voice to produce Chinese and English narration, publishing the same video in several languages.",
+   "创作者多语旁白",
+   "博主用 CosyVoice 的跨语言合成，以本人授权的声音样本生成中文和英文旁白，制作多语言版本的视频。"
+  ],
+  [
+   "語言老師做聽力教材",
+   "語言老師用 CosyVoice 把課文轉成自然的語音檔，讓學生課後反覆聆聽練習，補充課堂上的朗讀。",
+   "Teacher producing audio lessons",
+   "A language teacher uses CosyVoice to turn textbook passages into natural-sounding audio files, giving students recordings they can replay for listening practice at home after each class.",
+   "语言老师做听力教材",
+   "语言老师用 CosyVoice 把课文转成自然的语音文件，让学生课后反复听练，补充课堂上的朗读。"
+  ],
+  [
+   "一鍵面板線上試聽",
+   "在本頁一鍵面板開啟 CosyVoice 官方線上版，輸入文字即可試聽合成效果，不必先下載模型與安裝環境。",
+   "Try the hosted demo here",
+   "Open CosyVoice's official hosted version in this page's one-click panel, type some text and listen to the result, without downloading models or setting up an environment first.",
+   "一键面板在线试听",
+   "在本页一键面板打开 CosyVoice 官方在线版，输入文字即可试听合成效果，无需先下载模型和安装环境。"
+  ],
+  [
+   "開發者做語音助理",
+   "工程師以 webui.py 啟動 CosyVoice2-0.5B，為客服語音助理產生自然的中文回覆語音。",
+   "Developer building a voice assistant",
+   "An engineer launches CosyVoice2-0.5B with webui.py and uses it to generate natural Chinese speech for the spoken replies of a customer-service voice assistant prototype the team is testing.",
+   "开发者做语音助理",
+   "工程师用 webui.py 启动 CosyVoice2-0.5B，为客服语音助理生成自然的中文回复语音。"
+  ],
+  [
+   "研究者比較語音合成",
+   "語音研究者以取得授權的錄音比較 CosyVoice 2 與 3 的零樣本克隆表現，作為語音合成研究的基準。",
+   "Researcher benchmarking TTS",
+   "A speech researcher uses properly licensed recordings to compare zero-shot cloning in CosyVoice 2 and 3, establishing a baseline for their own speech-synthesis research.",
+   "研究者比较语音合成",
+   "语音研究者用获得授权的录音比较 CosyVoice 2 和 3 的零样本克隆表现，作为语音合成研究的基准。"
+  ]
+ ],
+ "f5-tts": [
+  [
+   "Podcast 主持人補錄",
+   "Podcast 主持人以自己的錄音為參考，用 F5-TTS 補上講錯的句子，不必為一兩句話重新進錄音室。",
+   "Podcaster patching flubbed lines",
+   "A podcaster uses a recording of their own voice as the reference and has F5-TTS regenerate a few misspoken sentences, avoiding a return to the studio for one or two lines.",
+   "Podcast 主持人补录",
+   "Podcast 主持人以自己的录音为参考，用 F5-TTS 补上说错的句子，不必为一两句话重新进录音棚。"
+  ],
+  [
+   "開發者 CLI 批次合成",
+   "工程師用 f5-tts_infer-cli 指定 ref_audio 與 gen_text，批次把文字腳本轉成同一聲線的語音檔。",
+   "Developer batch-synthesising via CLI",
+   "An engineer uses f5-tts_infer-cli with --ref_audio and --gen_text to batch-convert a folder of text scripts into audio files that all share one consistent voice the speaker has authorised.",
+   "开发者 CLI 批量合成",
+   "工程师用 f5-tts_infer-cli 指定 ref_audio 和 gen_text，批量把文字脚本转成同一声线的语音文件。"
+  ],
+  [
+   "一鍵面板線上體驗",
+   "在本頁一鍵面板開啟官方線上版，上傳經授權的參考音檔並輸入文字，即可體驗零樣本聲音克隆。",
+   "Try it in the one-click panel",
+   "Open the official hosted version in this page's one-click panel, upload a reference clip you have permission to use, type text, and hear zero-shot voice cloning in action.",
+   "一键面板在线体验",
+   "在本页一键面板打开官方在线版，上传经授权的参考音频并输入文字，即可体验零样本声音克隆。"
+  ],
+  [
+   "語言治療保存聲音",
+   "語言治療師協助可能失去說話能力的病友事先錄下聲音樣本，經本人同意後用 F5-TTS 合成個人化語音。",
+   "Therapist helping bank a voice",
+   "A speech therapist helps a patient who may lose the ability to speak record voice samples in advance, then, with the patient's consent, uses F5-TTS to synthesise a personal voice.",
+   "言语治疗保存声音",
+   "言语治疗师协助可能失去说话能力的患者提前录下声音样本，经本人同意后用 F5-TTS 合成个性化语音。"
+  ],
+  [
+   "研究生剖析模型架構",
+   "語音研究生研究 F5-TTS 的 Flow Matching 架構，用 Gradio 介面比較不同參考音檔對合成品質的影響。",
+   "Grad student studying flow matching",
+   "A speech graduate student examines F5-TTS's flow-matching architecture and uses the Gradio app to compare how different authorised reference clips affect the quality of the synthesised speech.",
+   "研究生剖析模型架构",
+   "语音方向研究生研究 F5-TTS 的 Flow Matching 架构，用 Gradio 界面比较不同参考音频对合成质量的影响。"
+  ]
+ ],
+ "gpt-sovits": [
+  [
+   "創作者訓練自己聲音",
+   "配音創作者用自己約 1 分鐘的錄音在 GPT-SoVITS 微調模型，為系列影片產生聲線一致的旁白。",
+   "Creator training their own voice",
+   "A voice-over creator fine-tunes GPT-SoVITS on about one minute of their own recordings, then produces narration with a consistent voice across a whole video series.",
+   "创作者训练自己声音",
+   "配音创作者用自己约 1 分钟的录音在 GPT-SoVITS 中微调模型，为系列视频生成声线一致的旁白。"
+  ],
+  [
+   "獨立遊戲角色配音",
+   "獨立遊戲團隊在配音員書面授權下，用少量錄音訓練角色語音，開發期間透過 api_v2.py 即時產生台詞。",
+   "Indie game character voices",
+   "With a voice actor's written permission, an indie game team trains character voices from a small set of recordings and generates lines on demand through api_v2.py during development.",
+   "独立游戏角色配音",
+   "独立游戏团队在配音演员书面授权下，用少量录音训练角色语音，开发期间通过 api_v2.py 实时生成台词。"
+  ],
+  [
+   "開發者串 TTS API",
+   "工程師以 api_v2.py 啟動服務，用 GET /tts 帶入 text 與 ref_audio_path，把語音合成整合進聊天機器人。",
+   "Developer calling the TTS API",
+   "An engineer starts the service with api_v2.py and calls GET /tts with text and ref_audio_path parameters, adding natural speech synthesis to a chatbot's replies without writing a TTS engine.",
+   "开发者对接 TTS API",
+   "工程师用 api_v2.py 启动服务，用 GET /tts 带入 text 和 ref_audio_path，把语音合成集成进聊天机器人。"
+  ],
+  [
+   "確認 WebUI 已上線",
+   "啟動 webui.py 後，本頁一鍵面板會偵測本機服務是否上線，接著開 http://localhost:9874 開始訓練與推論。",
+   "Checking the local WebUI",
+   "After starting webui.py, this page's one-click panel detects whether the local service is up; then open http://localhost:9874 in the browser to begin training and inference.",
+   "确认 WebUI 已上线",
+   "启动 webui.py 后，本页一键面板会检测本地服务是否上线，接着打开 http://localhost:9874 开始训练和推理。"
+  ],
+  [
+   "老師做有聲講義",
+   "老師用自己的聲音訓練模型，把講義轉成語音檔，讓請假的學生也能聽到熟悉的講解。",
+   "Teacher making audio handouts",
+   "A teacher trains a model on their own voice and converts handouts into audio files, so students who miss class can still hear the explanation in a familiar voice.",
+   "老师做有声讲义",
+   "老师用自己的声音训练模型，把讲义转成语音文件，让请假的学生也能听到熟悉的讲解。"
+  ]
+ ],
+ "kokoro": [
+  [
+   "一鍵面板瀏覽器合成",
+   "在本頁一鍵面板直接用瀏覽器執行 Kokoro 合成語音並下載，首次約下載 90MB 權重，完全不需伺服器。",
+   "Synthesise speech in the panel",
+   "Run Kokoro right in your browser from this page's one-click panel to synthesise and download speech; the first run fetches about 90 MB of weights, and no server is needed.",
+   "一键面板浏览器合成",
+   "在本页一键面板直接用浏览器运行 Kokoro 合成语音并下载，首次约下载 90MB 权重，完全无需服务器。"
+  ],
+  [
+   "開發者相容語音 API",
+   "工程師用 docker 啟動 kokoro-fastapi-cpu，透過 OpenAI 相容的 /v1/audio/speech 為 App 加入朗讀功能，只需 CPU。",
+   "Developer using an OpenAI-style API",
+   "An engineer starts kokoro-fastapi-cpu with docker and adds read-aloud to an app through the OpenAI-compatible /v1/audio/speech endpoint, running entirely on CPU without any graphics card.",
+   "开发者兼容语音 API",
+   "工程师用 docker 启动 kokoro-fastapi-cpu，通过 OpenAI 兼容的 /v1/audio/speech 为 App 加入朗读功能，只需 CPU。"
+  ],
+  [
+   "協助視障者聽文章",
+   "服務視障者的非營利組織用 Kokoro 在一般電腦把文章轉成語音，CPU 就能執行，降低設備門檻。",
+   "Reading aid for visually impaired",
+   "A non-profit serving visually impaired people uses Kokoro to turn articles into speech on ordinary computers; because it runs on CPU, no expensive hardware is required.",
+   "协助视障者听文章",
+   "服务视障人士的非营利组织用 Kokoro 在普通电脑上把文章转成语音，CPU 就能运行，降低设备门槛。"
+  ],
+  [
+   "學生練英文聽力",
+   "學英文的學生把課文貼進 Kokoro 產生英文朗讀音檔，通勤時反覆聆聽，練習發音與聽力。",
+   "Student practising listening",
+   "A student learning English pastes textbook passages into Kokoro to create English read-aloud audio, then replays it while commuting to practise listening and pronunciation.",
+   "学生练英语听力",
+   "学英语的学生把课文粘贴进 Kokoro 生成英文朗读音频，通勤时反复收听，练习发音和听力。"
+  ],
+  [
+   "創作者批次旁白",
+   "影片創作者用 Kokoro 的 KPipeline 批次產生中英文旁白，替教學影片快速配上清楚的解說聲音。",
+   "Creator batch-making voice-overs",
+   "A video creator uses Kokoro's KPipeline to batch-generate Chinese and English narration, quickly giving a series of tutorial videos a clear, consistent explanatory voice track.",
+   "创作者批量旁白",
+   "视频创作者用 Kokoro 的 KPipeline 批量生成中英文旁白，为教学视频快速配上清晰的讲解声音。"
+  ]
+ ],
+ "moss-transcribe-diarize": [
+  [
+   "秘書整理會議紀錄",
+   "行政秘書把長時間會議錄音交給 moss-transcribe --diarize，取得標記說話人的逐字稿，更快整理會議紀錄。",
+   "Secretary writing meeting minutes",
+   "An executive assistant runs a long meeting recording through moss-transcribe --diarize and gets a speaker-labelled transcript, making it much faster to write up the minutes.",
+   "秘书整理会议纪要",
+   "行政秘书把长时间会议录音交给 moss-transcribe --diarize，获得标记说话人的文字稿，更快整理会议纪要。"
+  ],
+  [
+   "研究者訪談逐字稿",
+   "質性研究者把多人焦點團體訪談錄音轉成帶說話人標記的字幕，方便分析每位受訪者的發言。",
+   "Researcher transcribing focus groups",
+   "A qualitative researcher converts multi-person focus-group recordings into speaker-labelled transcripts, making it much easier to analyse what each participant actually said during the session.",
+   "研究者访谈文字稿",
+   "质性研究者把多人焦点小组访谈录音转成带说话人标记的字幕，方便分析每位受访者的发言。"
+  ],
+  [
+   "一鍵面板瀏覽器轉寫",
+   "在本頁一鍵面板用瀏覽器版 Whisper（transformers.js）即時轉寫，音訊不離開裝置，先體驗語音辨識再安裝 MOSS。",
+   "Transcribe in the browser panel",
+   "Use the in-browser Whisper (transformers.js) in this page's one-click panel to transcribe audio on your own device, trying speech recognition first before installing MOSS for multi-speaker audio.",
+   "一键面板浏览器转写",
+   "在本页一键面板用浏览器版 Whisper（transformers.js）实时转写，音频不离开设备，先体验语音识别再安装 MOSS。"
+  ],
+  [
+   "Podcast 雙人逐字稿",
+   "雙人對談 Podcast 主持人用 MOSS 產生分辨主持人與來賓的逐字稿，作為節目筆記與字幕。",
+   "Podcast host and guest transcripts",
+   "The host of a two-person interview podcast uses MOSS to produce transcripts that separate host and guest, then uses them for show notes and subtitles.",
+   "Podcast 双人文字稿",
+   "双人对谈 Podcast 主持人用 MOSS 生成区分主持人和嘉宾的文字稿，作为节目笔记和字幕。"
+  ],
+  [
+   "記者整理座談內容",
+   "記者把座談會錄音轉寫並分辨講者，快速找出各與談人的發言段落，再回聽原音查證。",
+   "Journalist covering a panel",
+   "A journalist transcribes a panel discussion with speaker separation, quickly finds each panellist's remarks, and then listens back to the original audio to verify quotes.",
+   "记者整理座谈内容",
+   "记者把座谈会录音转写并区分发言人，快速找出各嘉宾的发言段落，再回听原音核实。"
+  ]
+ ],
+ "piper": [
+  [
+   "智慧家庭語音播報",
+   "自架智慧家庭的玩家在樹莓派上執行 Piper，讓系統以中文語音播報提醒，語音合成全在本機完成。",
+   "Smart home announcements",
+   "A smart-home tinkerer runs Piper on a Raspberry Pi so the system speaks reminders aloud in Chinese, with all speech synthesis happening locally on the device.",
+   "智能家居语音播报",
+   "自建智能家居的玩家在树莓派上运行 Piper，让系统用中文语音播报提醒，语音合成全部在本地完成。"
+  ],
+  [
+   "開發者 HTTP 語音服務",
+   "工程師以 piper.http_server 在 port 5000 啟動服務，讓內部系統透過 HTTP 請求產生語音通知。",
+   "Developer running an HTTP TTS service",
+   "An engineer starts piper.http_server on port 5000 so internal systems can generate spoken notifications simply by sending an HTTP request containing the text to be read aloud.",
+   "开发者 HTTP 语音服务",
+   "工程师用 piper.http_server 在端口 5000 启动服务，让内部系统通过 HTTP 请求生成语音通知。"
+  ],
+  [
+   "一鍵面板體驗 TTS",
+   "在本頁一鍵面板體驗瀏覽器內的 Kokoro 神經網路 TTS，感受本機語音合成，再安裝 Piper 部署到自己的裝置。",
+   "Try browser TTS in the panel",
+   "Try the in-browser Kokoro neural TTS in this page's one-click panel to get a feel for local speech synthesis, then install Piper and deploy it on your own device.",
+   "一键面板体验 TTS",
+   "在本页一键面板体验浏览器内的 Kokoro 神经网络 TTS，感受本地语音合成，再安装 Piper 部署到自己的设备。"
+  ],
+  [
+   "志工為長輩朗讀公告",
+   "社區志工用 Piper 把社區公告轉成語音檔，讓視力不佳的長輩也能收聽重要消息。",
+   "Volunteers reading notices aloud",
+   "Community volunteers use Piper to turn neighbourhood notices into audio files, so elderly residents with poor eyesight can still hear important announcements at home or at the community centre.",
+   "志愿者为老人朗读公告",
+   "社区志愿者用 Piper 把社区公告转成语音文件，让视力不好的老人也能收听重要消息。"
+  ],
+  [
+   "學生做語音機器人",
+   "學生在樹莓派語音機器人專題中用 Piper 產生中文回應，即使展示場地沒有網路也能正常運作。",
+   "Student building a voice robot",
+   "A student uses Piper to give a Raspberry Pi voice-robot project spoken Chinese replies, so it keeps working at the demo venue even without an internet connection.",
+   "学生做语音机器人",
+   "学生在树莓派语音机器人项目中用 Piper 生成中文回应，即使展示现场没有网络也能正常运行。"
+  ]
+ ],
+ "voicestudio": [
+  [
+   "Podcast 一站處理",
+   "Podcast 主持人在 VoiceStudio 用 ASR 轉錄節目、用 TTS 補錄片段，所有處理都在自己電腦完成。",
+   "Podcaster's all-in-one workstation",
+   "A podcaster uses VoiceStudio's ASR to transcribe episodes and its TTS to patch in missing segments, with every step handled on their own computer.",
+   "Podcast 一站处理",
+   "Podcast 主持人在 VoiceStudio 中用 ASR 转录节目、用 TTS 补录片段，所有处理都在自己电脑上完成。"
+  ],
+  [
+   "診所本機轉錄錄音",
+   "診所人員需要轉錄內部會議錄音，選擇資料不出本機的 VoiceStudio，避免敏感內容上傳雲端。",
+   "Clinic transcribing locally",
+   "Clinic staff who need to transcribe internal meeting recordings choose VoiceStudio because nothing leaves the machine, keeping sensitive discussions off cloud services and inside the clinic.",
+   "诊所本地转录录音",
+   "诊所人员需要转录内部会议录音，选择数据不出本地的 VoiceStudio，避免敏感内容上传云端。"
+  ],
+  [
+   "一鍵面板瀏覽器 TTS",
+   "在本頁一鍵面板直接用瀏覽器執行真實開源權重的 Kokoro TTS，無需伺服器，先體驗再安裝 VoiceStudio。",
+   "Browser TTS in the one-click panel",
+   "Run Kokoro TTS with real open-source weights directly in your browser from this page's one-click panel—no server needed—to try local speech synthesis before installing the full VoiceStudio app.",
+   "一键面板浏览器 TTS",
+   "在本页一键面板直接用浏览器运行真实开源权重的 Kokoro TTS，无需服务器，先体验再安装 VoiceStudio。"
+  ],
+  [
+   "創作者克隆自己聲音",
+   "影片創作者用自己的聲音在 VoiceStudio 做克隆，為影片產生旁白，素材與模型都保留在本機。",
+   "Creator cloning their own voice",
+   "A video creator clones their own voice in VoiceStudio to generate narration for videos, with both the source recordings and the resulting model kept on their own machine.",
+   "创作者克隆自己声音",
+   "视频创作者用自己的声音在 VoiceStudio 中做克隆，为视频生成旁白，素材和模型都保留在本地。"
+  ],
+  [
+   "學生做語音課專題",
+   "資工系學生用 python app.py 啟動 VoiceStudio，在 http://localhost:7860 比較 TTS 與 ASR 效果，作為語音課程專題。",
+   "Student's speech-course project",
+   "A computer-science student starts VoiceStudio with python app.py and compares TTS and ASR results side by side at http://localhost:7860 as a hands-on project for a speech-processing course.",
+   "学生做语音课项目",
+   "计算机系学生用 python app.py 启动 VoiceStudio，在 http://localhost:7860 比较 TTS 和 ASR 效果，作为语音课程项目。"
+  ]
+ ],
+ "whisper": [
+  [
+   "學生轉錄課堂錄音",
+   "大學生用 whisper audio.mp3 --model turbo --language zh 把課堂錄音轉成文字，期末複習時直接搜尋重點。",
+   "Student transcribing lectures",
+   "A university student runs whisper audio.mp3 --model turbo --language zh to turn lecture recordings into text, then searches the transcripts for key points before exams.",
+   "学生转录课堂录音",
+   "大学生用 whisper audio.mp3 --model turbo --language zh 把课堂录音转成文字，期末复习时直接搜索重点。"
+  ],
+  [
+   "YouTuber 產生字幕",
+   "YouTuber 用 Whisper 轉錄影片語音並產生字幕檔，再人工校對專有名詞後上傳。",
+   "Creator generating subtitles",
+   "A YouTuber transcribes a video's audio with Whisper to produce a subtitle file, then manually corrects names and technical terms before uploading it with the video.",
+   "博主生成字幕",
+   "博主用 Whisper 转录视频语音并生成字幕文件，再人工校对专有名词后与视频一起上传。"
+  ],
+  [
+   "一鍵面板瀏覽器轉寫",
+   "在本頁一鍵面板用 transformers.js 在裝置上執行 Whisper，錄音或上傳音訊即可轉寫，資料不離開瀏覽器。",
+   "Transcribe in the browser panel",
+   "Run Whisper on your own device with transformers.js in this page's one-click panel; record or upload audio to transcribe it, and the data never leaves the browser.",
+   "一键面板浏览器转写",
+   "在本页一键面板用 transformers.js 在设备上运行 Whisper，录音或上传音频即可转写，数据不离开浏览器。"
+  ],
+  [
+   "研究者翻譯外語訪談",
+   "研究人員用 Whisper 的翻譯功能把外語訪談錄音轉成英文文字，加速初步整理，再請專人校對。",
+   "Researcher translating interviews",
+   "A researcher uses Whisper's translate feature to turn foreign-language interview recordings into English text, speeding up the first pass before a professional checks it.",
+   "研究者翻译外语访谈",
+   "研究人员用 Whisper 的翻译功能把外语访谈录音转成英文文字，加快初步整理，再请专人校对。"
+  ],
+  [
+   "開發者加語音輸入",
+   "工程師以 Python 的 whisper.load_model('turbo').transcribe() 為筆記 App 加入語音轉文字功能。",
+   "Developer adding voice input",
+   "An engineer adds speech-to-text to a note-taking app with a few lines of Python, calling whisper.load_model('turbo').transcribe() on recorded clips so users can dictate notes instead of typing.",
+   "开发者加语音输入",
+   "工程师用 Python 的 whisper.load_model('turbo').transcribe() 为笔记 App 加入语音转文字功能。"
+  ]
+ ],
+ "whisper-cpp": [
+  [
+   "一般筆電離線轉錄",
+   "沒有 GPU 的行政人員用 whisper.cpp 在一般筆電轉錄會議錄音，只靠 CPU 就能執行，錄音也不必上傳。",
+   "Offline transcription on a laptop",
+   "An office administrator without a GPU uses whisper.cpp to transcribe meeting recordings on an ordinary laptop; it runs on CPU alone and nothing has to be uploaded.",
+   "普通笔记本离线转录",
+   "没有 GPU 的行政人员用 whisper.cpp 在普通笔记本电脑上转录会议录音，只靠 CPU 就能运行，录音也无需上传。"
+  ],
+  [
+   "開發者建轉錄服務",
+   "工程師以 whisper-server 啟動轉錄服務，讓內部系統把錄音 POST 到服務即可取得文字結果。",
+   "Developer hosting a transcription API",
+   "An engineer runs whisper-server as an internal transcription service, so other systems can simply POST audio recordings to it over HTTP and receive the transcribed text back.",
+   "开发者建转录服务",
+   "工程师用 whisper-server 启动转录服务，让内部系统把录音 POST 到服务即可获得文字结果。"
+  ],
+  [
+   "一鍵面板上傳轉寫",
+   "啟動本機 whisper-server 後，在本頁一鍵面板上傳音訊，網頁會送到 /inference 並顯示轉寫結果。",
+   "Upload audio via the panel",
+   "With whisper-server running locally, upload an audio file in this page's one-click panel; the page sends it to /inference and shows you the transcription.",
+   "一键面板上传转写",
+   "启动本地 whisper-server 后，在本页一键面板上传音频，网页会发送到 /inference 并显示转写结果。"
+  ],
+  [
+   "學生做離線語音專題",
+   "學生把 whisper.cpp 編譯到小型 Linux 裝置上，打造離線語音指令專題，學習 C/C++ 推論部署。",
+   "Student's offline voice project",
+   "A student compiles whisper.cpp onto a small Linux board to build an offline voice-command project, learning how C/C++ inference is deployed on modest hardware.",
+   "学生做离线语音项目",
+   "学生把 whisper.cpp 编译到小型 Linux 设备上，打造离线语音指令项目，学习 C/C++ 推理部署。"
+  ],
+  [
+   "前端研究 WASM 辨識",
+   "前端工程師參考 whisper.cpp 的 WebAssembly 範例，研究如何在瀏覽器內直接執行語音辨識。",
+   "Web developer exploring WASM",
+   "A frontend engineer studies whisper.cpp's WebAssembly examples to learn how speech recognition can run directly inside a web browser, without sending audio to any backend server.",
+   "前端研究 WASM 识别",
+   "前端工程师参考 whisper.cpp 的 WebAssembly 示例，研究如何在浏览器内直接运行语音识别。"
+  ]
+ ],
+ "docling": [
+  [
+   "RAG 開發者前處理",
+   "工程師用 Docling 把 PDF、DOCX 與 PPTX 轉成結構化 Markdown，再切塊放入向量資料庫，讓檢索更容易對準內容。",
+   "RAG developer preprocessing",
+   "An engineer uses Docling to convert PDF, DOCX and PPTX files into structured Markdown, then chunks it into a vector database so retrieval lines up better with the content.",
+   "RAG 开发者预处理",
+   "工程师用 Docling 把 PDF、DOCX 和 PPTX 转成结构化 Markdown，再分块放入向量数据库，让检索更容易对准内容。"
+  ],
+  [
+   "研究生轉換論文",
+   "研究生執行 docling 並帶入 arXiv PDF 網址，直接取得 Markdown 版論文，方便摘錄與做筆記。",
+   "Grad student converting papers",
+   "A graduate student runs docling with an arXiv PDF URL and gets the paper back as Markdown, making it easy to quote passages and take structured notes.",
+   "研究生转换论文",
+   "研究生运行 docling 并带入 arXiv PDF 网址，直接获得 Markdown 版论文，方便摘录和做笔记。"
+  ],
+  [
+   "一鍵面板預覽 PDF",
+   "在本頁一鍵面板用 PDF.js 於瀏覽器開啟 PDF 並抽取前 8 頁文字，先檢查文件內容，再交給 Docling 精細解析。",
+   "Preview a PDF in the panel",
+   "Open a PDF in your browser with PDF.js in this page's one-click panel and extract text from the first eight pages to check the content before handing it to Docling.",
+   "一键面板预览 PDF",
+   "在本页一键面板用 PDF.js 在浏览器中打开 PDF 并提取前 8 页文字，先检查文档内容，再交给 Docling 精细解析。"
+  ],
+  [
+   "IT 建文件轉換服務",
+   "IT 人員部署 docling-serve，讓各部門系統透過 POST /v1/convert/source 把文件轉成結構化格式。",
+   "IT running a conversion service",
+   "An IT team deploys docling-serve as a shared service, so systems across different departments can convert their documents into structured formats simply by calling POST /v1/convert/source.",
+   "IT 建文档转换服务",
+   "IT 人员部署 docling-serve，让各部门系统通过 POST /v1/convert/source 把文档转成结构化格式。"
+  ],
+  [
+   "會計整理報表表格",
+   "會計人員把 PDF 財報轉成 Markdown，保留表格結構後再匯入試算表核對數字。",
+   "Accountant extracting report tables",
+   "An accountant converts PDF financial reports into Markdown that keeps the table structure, then imports the tables into a spreadsheet to check the figures.",
+   "会计整理报表表格",
+   "会计人员把 PDF 财报转成 Markdown，保留表格结构后再导入电子表格核对数字。"
+  ]
+ ],
+ "marker": [
+  [
+   "學生轉換公式講義",
+   "理工科學生用 marker_single 把含數學公式的講義 PDF 轉成 Markdown，在筆記軟體中編輯與複習。",
+   "Student converting maths handouts",
+   "A science student runs marker_single on lecture PDFs full of equations, converting them to Markdown that can be edited and reviewed in a note-taking app.",
+   "学生转换公式讲义",
+   "理工科学生用 marker_single 把含数学公式的讲义 PDF 转成 Markdown，在笔记软件中编辑和复习。"
+  ],
+  [
+   "讀者轉換電子書",
+   "喜歡做讀書筆記的讀者把自己購買的 EPUB 電子書轉成 Markdown，方便摘錄重點到個人知識庫。",
+   "Reader converting EPUB books",
+   "A reader who keeps reading notes converts EPUB books they own into Markdown, making it easy to pull highlights into a personal knowledge base.",
+   "读者转换电子书",
+   "喜欢做读书笔记的读者把自己购买的 EPUB 电子书转成 Markdown，方便摘录要点到个人知识库。"
+  ],
+  [
+   "一鍵面板先預覽",
+   "在本頁一鍵面板用 PDF.js 在瀏覽器抽取 PDF 前幾頁文字，先確認內容，再用 Marker 轉成保留表格與公式的 Markdown。",
+   "Preview first in the panel",
+   "Extract text from the first pages of a PDF in your browser with PDF.js in this page's one-click panel, then use Marker for Markdown that keeps tables and equations.",
+   "一键面板先预览",
+   "在本页一键面板用 PDF.js 在浏览器中提取 PDF 前几页文字，先确认内容，再用 Marker 转成保留表格和公式的 Markdown。"
+  ],
+  [
+   "開發者架轉換服務",
+   "工程師以 marker_server 啟動服務，讓文件處理流程自動把上傳的 PDF 轉成 JSON 供後續分析。",
+   "Developer running marker_server",
+   "An engineer runs marker_server so a document pipeline automatically converts every uploaded PDF into JSON that downstream analysis and search steps can consume without manual cleanup.",
+   "开发者搭转换服务",
+   "工程师用 marker_server 启动服务，让文档处理流程自动把上传的 PDF 转成 JSON 供后续分析。"
+  ],
+  [
+   "研究者用 LLM 增強",
+   "研究者處理排版複雜的論文時開啟 Marker 的 LLM 增強選項，改善表格轉換，再人工檢查重要數據。",
+   "Researcher using LLM enhancement",
+   "A researcher handling papers with complex layouts turns on Marker's optional LLM enhancement to improve table conversion, then still manually checks the key numbers against the original.",
+   "研究者用 LLM 增强",
+   "研究者处理排版复杂的论文时开启 Marker 的 LLM 增强选项，改善表格转换，再人工检查重要数据。"
+  ]
+ ],
+ "mineru": [
+  [
+   "行政人員轉中文文件",
+   "處理中文公文與報告的行政人員用 MinerU 轉成 Markdown，中文版面與表格處理表現佳，方便後續編輯。",
+   "Admin converting Chinese documents",
+   "An administrator who handles Chinese official documents and reports converts them to Markdown with MinerU, which handles CJK layouts and tables well, ready for further editing.",
+   "行政人员转中文文档",
+   "处理中文公文和报告的行政人员用 MinerU 转成 Markdown，中文版面和表格处理表现好，方便后续编辑。"
+  ],
+  [
+   "研究生轉公式論文",
+   "數學系研究生用 mineru -p 把充滿公式的論文轉成 Markdown，讓公式保留為可編輯的格式。",
+   "Grad student with formula-heavy papers",
+   "A mathematics graduate student runs mineru -p on papers dense with formulas, converting them into Markdown in which the equations remain editable for notes and later writing.",
+   "研究生转公式论文",
+   "数学系研究生用 mineru -p 把满是公式的论文转成 Markdown，让公式保留为可编辑的格式。"
+  ],
+  [
+   "網頁介面給同事用",
+   "IT 人員啟動 mineru-gradio 網頁介面，讓不會用命令列的同事在瀏覽器上傳檔案即可轉換。",
+   "Web UI for non-technical colleagues",
+   "An IT staffer launches the mineru-gradio web interface so colleagues who don't use the command line can convert files just by uploading them in a browser.",
+   "网页界面给同事用",
+   "IT 人员启动 mineru-gradio 网页界面，让不会用命令行的同事在浏览器中上传文件即可转换。"
+  ],
+  [
+   "一鍵面板檢視 PDF",
+   "在本頁一鍵面板用 PDF.js 在瀏覽器檢視 PDF 並抽取文字，先判斷文件結構，再決定交給 MinerU 處理。",
+   "Inspect a PDF in the panel",
+   "View a PDF and extract its text in the browser with PDF.js in this page's one-click panel, judging the document's structure before deciding to process it with MinerU.",
+   "一键面板查看 PDF",
+   "在本页一键面板用 PDF.js 在浏览器中查看 PDF 并提取文字，先判断文档结构，再决定交给 MinerU 处理。"
+  ],
+  [
+   "開發者整合 REST API",
+   "工程師用 mineru-api 啟動 REST 服務，把 PDF 轉換整合進知識庫的建置流程。",
+   "Developer integrating the REST API",
+   "An engineer starts the REST service with mineru-api and wires PDF conversion into the automated pipeline that builds and updates the team's internal knowledge base.",
+   "开发者集成 REST API",
+   "工程师用 mineru-api 启动 REST 服务，把 PDF 转换集成进知识库的构建流程。"
+  ]
+ ],
+ "paddleocr": [
+  [
+   "會計辨識發票收據",
+   "小公司會計用 PaddleOCR 辨識掃描的發票與收據圖片，轉出文字後整理進帳務表格，減少手動輸入。",
+   "Accountant digitising receipts",
+   "A small company's accountant uses PaddleOCR to read scanned invoices and receipts, then moves the extracted text into bookkeeping spreadsheets, cutting down manual typing.",
+   "会计识别发票收据",
+   "小公司会计用 PaddleOCR 识别扫描的发票和收据图片，转出文字后整理进账务表格，减少手动输入。"
+  ],
+  [
+   "跨境電商多語辨識",
+   "跨境電商工程師用 PaddleOCR().predict() 辨識多國語言的商品標籤圖片，自動擷取文字資訊。",
+   "Developer adding multilingual OCR",
+   "A cross-border e-commerce engineer uses PaddleOCR().predict() to read product-label photos printed in many different languages and automatically extract the text needed for the shop's product listings.",
+   "跨境电商多语识别",
+   "跨境电商工程师用 PaddleOCR().predict() 识别多国语言的商品标签图片，自动提取文字信息。"
+  ],
+  [
+   "一鍵面板瀏覽器辨識",
+   "在本頁一鍵面板上傳圖片，用 tesseract.js 直接在瀏覽器辨識文字，先體驗 OCR，再安裝 PaddleOCR 處理複雜版面。",
+   "Browser OCR in the panel",
+   "Upload an image in this page's one-click panel to OCR it in the browser with tesseract.js, getting a feel for OCR before installing PaddleOCR for complex layouts.",
+   "一键面板浏览器识别",
+   "在本页一键面板上传图片，用 tesseract.js 直接在浏览器中识别文字，先体验 OCR，再安装 PaddleOCR 处理复杂版面。"
+  ],
+  [
+   "文史工作室數位化",
+   "地方文史工作室用 PP-StructureV3 解析舊刊物掃描檔的版面，把文字與表格轉成可搜尋的數位資料。",
+   "Local archive digitisation",
+   "A local-history workshop uses PP-StructureV3 to analyse the layout of scanned old periodicals, turning their text and tables into searchable digital records for researchers and visitors.",
+   "文史工作室数字化",
+   "地方文史工作室用 PP-StructureV3 解析旧刊物扫描件的版面，把文字和表格转成可搜索的数字资料。"
+  ],
+  [
+   "IT 部署 OCR 服務",
+   "IT 人員以 paddlex --serve 部署 OCR 服務，讓公司內部系統都能透過 API 辨識上傳的圖片。",
+   "IT deploying an OCR service",
+   "An IT team deploys an OCR service with paddlex --serve, so every internal company system can send uploaded images to the API and get recognised text back.",
+   "IT 部署 OCR 服务",
+   "IT 人员用 paddlex --serve 部署 OCR 服务，让公司内部系统都能通过 API 识别上传的图片。"
+  ]
+ ],
+ "pdf-inspector": [
+  [
+   "開發者分流掃描檔",
+   "工程師在文件管線中先用 pdf-inspector 判斷是否為掃描檔，掃描檔才送 OCR，文字型 PDF 直接抽取，節省處理時間。",
+   "Developer routing scanned PDFs",
+   "An engineer adds pdf-inspector to a document pipeline to detect scans first: only scanned files go to OCR, while text PDFs are extracted directly, saving processing time.",
+   "开发者分流扫描件",
+   "工程师在文档管线中先用 pdf-inspector 判断是否为扫描件，扫描件才送 OCR，文字型 PDF 直接提取，节省处理时间。"
+  ],
+  [
+   "知識庫匯入前處理",
+   "建置知識庫的工程師用 r.text 與 r.tables 快速抽出 PDF 文字與表格，再送入向量資料庫。",
+   "Preparing PDFs for RAG",
+   "An engineer building a knowledge base uses r.text and r.tables to pull text and tables out of PDFs quickly before loading them into a vector database.",
+   "知识库导入预处理",
+   "构建知识库的工程师用 r.text 和 r.tables 快速提取 PDF 文字和表格，再送入向量数据库。"
+  ],
+  [
+   "一鍵面板抽取文字",
+   "在本頁一鍵面板用 PDF.js 在瀏覽器開啟 PDF 並抽取文字，親自看看文字型與掃描型 PDF 的差異。",
+   "Extract text in the panel",
+   "Open a PDF with PDF.js in this page's one-click panel and extract its text in the browser, seeing first-hand how text-based and scanned PDFs differ.",
+   "一键面板提取文字",
+   "在本页一键面板用 PDF.js 在浏览器中打开 PDF 并提取文字，亲自看看文字型与扫描型 PDF 的区别。"
+  ],
+  [
+   "法務助理分類文件",
+   "面對大量收到的 PDF，法務助理用 pdf-inspector 先分出需要 OCR 的掃描檔，安排後續處理順序。",
+   "Legal assistant triaging files",
+   "Faced with a pile of incoming PDFs, a legal assistant uses pdf-inspector to separate out the scans that need OCR and plan the order in which files are processed.",
+   "法务助理分类文件",
+   "面对大量收到的 PDF，法务助理用 pdf-inspector 先分出需要 OCR 的扫描件，安排后续处理顺序。"
+  ],
+  [
+   "學生抽取公開報告",
+   "做資料分析專題的學生用 pdf-inspector 從政府公開的 PDF 報告抽出表格，整理成可分析的資料。",
+   "Student extracting public data",
+   "A student doing a data-analysis project uses pdf-inspector to pull tables out of government PDF reports and tidy them into data that can actually be analysed.",
+   "学生提取公开报告",
+   "做数据分析项目的学生用 pdf-inspector 从政府公开的 PDF 报告中提取表格，整理成可分析的数据。"
+  ]
+ ],
+ "ppt-master": [
+  [
+   "業務快速做提案",
+   "業務人員用 npx ppt-master 輸入提案主題，產生可直接編輯的原生 PowerPoint，再補上報價與客戶案例。",
+   "Sales rep drafting a pitch deck",
+   "A salesperson runs npx ppt-master with the pitch topic and gets a native, editable PowerPoint, then adds pricing and customer case studies by hand.",
+   "销售快速做提案",
+   "销售人员用 npx ppt-master 输入提案主题，生成可直接编辑的原生 PowerPoint，再补上报价和客户案例。"
+  ],
+  [
+   "一鍵面板生成 .pptx",
+   "在本頁一鍵面板請 AI 師傅產生大綱，或自行輸入標題與重點，再用 PptxGenJS 在瀏覽器下載原生 .pptx 檔。",
+   "Generate a .pptx in the panel",
+   "In this page's one-click panel, let the AI tutor write an outline or type your own headings and bullets, then download a native .pptx built in the browser with PptxGenJS.",
+   "一键面板生成 .pptx",
+   "在本页一键面板让 AI 师傅生成大纲，或自行输入标题和要点，再用 PptxGenJS 在浏览器中下载原生 .pptx 文件。"
+  ],
+  [
+   "老師準備課程簡報",
+   "老師用 ppt-master 依單元主題產生簡報初稿，由於是可編輯格式，能再加入自己的圖片與例題。",
+   "Teacher preparing lesson slides",
+   "A teacher uses ppt-master to draft slides for each unit; because the output is editable, they can add their own images and worked examples afterwards.",
+   "老师准备课程 PPT",
+   "老师用 ppt-master 按单元主题生成演示文稿初稿，由于是可编辑格式，可以再加入自己的图片和例题。"
+  ],
+  [
+   "工程師做週會簡報",
+   "工程師在 Claude Code 以 /ppt-master 把專案進度整理成簡報，方便在週會上報告。",
+   "Engineer making status slides",
+   "An engineer runs /ppt-master inside Claude Code to turn project progress into a slide deck, ready to present at the weekly team meeting without manual layout.",
+   "工程师做周会 PPT",
+   "工程师在 Claude Code 中用 /ppt-master 把项目进度整理成演示文稿，方便在周会上汇报。"
+  ],
+  [
+   "公益團體成果簡報",
+   "公益團體志工用 ppt-master 產生活動成果簡報的架構，再填入實際數據與照片對外說明。",
+   "Non-profit results presentation",
+   "A non-profit volunteer uses ppt-master to generate the structure of an impact presentation, then fills in real figures and photos before sharing it with supporters.",
+   "公益团体成果 PPT",
+   "公益团体志愿者用 ppt-master 生成活动成果演示文稿的框架，再填入实际数据和照片对外说明。"
+  ]
+ ],
+ "stirling-pdf": [
+  [
+   "行政合併拆分 PDF",
+   "行政人員在公司自架的 Stirling-PDF 用瀏覽器合併、拆分與壓縮 PDF，機密文件不必上傳到外部網站。",
+   "Office staff merging and splitting",
+   "Office staff use the company's self-hosted Stirling-PDF in a browser to merge, split and compress PDFs, so confidential documents never go to outside websites.",
+   "行政合并拆分 PDF",
+   "行政人员在公司自建的 Stirling-PDF 中用浏览器合并、拆分和压缩 PDF，机密文件无需上传到外部网站。"
+  ],
+  [
+   "一鍵面板合併 PDF",
+   "用 docker 啟動 Stirling-PDF 後，在本頁一鍵面板選擇多個 PDF，網頁會呼叫本機 REST API 合併成一個檔案。",
+   "Merge PDFs from the panel",
+   "After starting Stirling-PDF with docker, pick several PDFs in this page's one-click panel; the page calls your local REST API and merges them into a single file.",
+   "一键面板合并 PDF",
+   "用 docker 启动 Stirling-PDF 后，在本页一键面板选择多个 PDF，网页会调用本地 REST API 合并成一个文件。"
+  ],
+  [
+   "開發者自動合併報告",
+   "工程師參考 swagger-ui 的 API 文件，在報表系統中呼叫 /api/v1/general/merge-pdfs 自動合併每月報告。",
+   "Developer automating report merges",
+   "An engineer follows the swagger-ui API documentation and has the company's reporting system call /api/v1/general/merge-pdfs every month, combining departmental reports into one file automatically.",
+   "开发者自动合并报告",
+   "工程师参考 swagger-ui 的 API 文档，在报表系统中调用 /api/v1/general/merge-pdfs 自动合并每月报告。"
+  ],
+  [
+   "教務處 OCR 舊公文",
+   "學校教務處用 Stirling-PDF 的 OCR 功能把掃描的舊公文轉成可搜尋的 PDF，方便日後查找。",
+   "School making scans searchable",
+   "A school's academic office uses Stirling-PDF's OCR feature to turn scanned old documents into searchable PDFs, making records far easier to find when staff need them later.",
+   "教务处 OCR 旧公文",
+   "学校教务处用 Stirling-PDF 的 OCR 功能把扫描的旧公文转成可搜索的 PDF，方便日后查找。"
+  ],
+  [
+   "家庭整理保單帳單",
+   "家中有 NAS 的使用者自架 Stirling-PDF，把保單與帳單掃描檔壓縮、合併，整理成家庭文件檔案夾。",
+   "Family organising paperwork",
+   "A household with a NAS self-hosts Stirling-PDF to compress and merge scanned insurance policies and bills, organising them into a tidy family document archive.",
+   "家庭整理保单账单",
+   "家里有 NAS 的用户自建 Stirling-PDF，把保单和账单扫描件压缩、合并，整理归档成家庭文档库。"
+  ]
+ ],
+ "umi-ocr": [
+  [
+   "上班族截圖辨識",
+   "上班族用 Umi-OCR 截圖辨識無法複製文字的圖片或簡報畫面，直接把文字貼到文件中，不必重新打字。",
+   "Office worker using screenshot OCR",
+   "An office worker uses Umi-OCR to screenshot images or slides whose text can't be copied, then pastes the recognised text straight into a document instead of retyping it.",
+   "上班族截图识别",
+   "上班族用 Umi-OCR 截图识别无法复制文字的图片或演示画面，直接把文字粘贴到文档中，不必重新打字。"
+  ],
+  [
+   "檔案室批次辨識",
+   "檔案室人員用 Umi-OCR 的批次功能一次辨識大量掃描圖片，全程離線，資料不會外流。",
+   "Archive clerk batch OCR",
+   "An archive clerk uses Umi-OCR's batch mode to recognise large numbers of scanned images in one go, working fully offline so no records leave the office.",
+   "档案室批量识别",
+   "档案室人员用 Umi-OCR 的批量功能一次识别大量扫描图片，全程离线，数据不会外泄。"
+  ],
+  [
+   "開發者呼叫本機 API",
+   "工程師在全域設定啟用 HTTP 服務，讓自動化腳本把圖片 POST 到 http://127.0.0.1:1224/api/ocr 取得文字。",
+   "Developer calling the local API",
+   "An engineer enables the HTTP service in Umi-OCR's global settings, so automation scripts can POST images to http://127.0.0.1:1224/api/ocr and receive the recognised text, all offline.",
+   "开发者调用本地 API",
+   "工程师在全局设置中启用 HTTP 服务，让自动化脚本把图片 POST 到 http://127.0.0.1:1224/api/ocr 获取文字。"
+  ],
+  [
+   "一鍵面板體驗 OCR",
+   "在本頁一鍵面板上傳圖片，用 tesseract.js 在瀏覽器辨識文字，先體驗 OCR 效果，再下載 Umi-OCR 離線使用。",
+   "Try OCR in the one-click panel",
+   "Upload an image in this page's one-click panel to recognise its text in the browser with tesseract.js, then download Umi-OCR for everyday offline use.",
+   "一键面板体验 OCR",
+   "在本页一键面板上传图片，用 tesseract.js 在浏览器中识别文字，先体验 OCR 效果，再下载 Umi-OCR 离线使用。"
+  ],
+  [
+   "學生數位化紙本講義",
+   "學生把紙本講義拍照後用 Umi-OCR 辨識成文字整理成可搜尋筆記，也能讀取講義上的 QR 碼連結。",
+   "Student digitising handouts",
+   "A student photographs paper handouts, uses Umi-OCR to turn them into searchable notes, and also reads the QR-code links printed on them to reach the teacher's extra materials.",
+   "学生数字化纸质讲义",
+   "学生把纸质讲义拍照后用 Umi-OCR 识别成文字整理成可搜索笔记，也能读取讲义上的二维码链接。"
+  ]
+ ],
+ "univer": [
+  [
+   "ERP 嵌入試算表",
+   "開發 ERP 系統的工程師用 @univerjs/presets 在網頁嵌入試算表，讓使用者以熟悉的 Excel 公式計算資料。",
+   "Embedding sheets in an ERP",
+   "An engineer building an ERP system uses @univerjs/presets to embed a spreadsheet in the web app, letting users work with the Excel formulas they already know.",
+   "ERP 嵌入电子表格",
+   "开发 ERP 系统的工程师用 @univerjs/presets 在网页中嵌入电子表格，让用户用熟悉的 Excel 公式计算数据。"
+  ],
+  [
+   "一鍵面板試用試算表",
+   "在本頁一鍵面板從 CDN 載入真實的 Univer 試算表，輸入資料與公式即可體驗，首次載入約 3MB。",
+   "Try a real sheet in the panel",
+   "Load a real Univer spreadsheet from the CDN in this page's one-click panel and type in data and formulas to try it; the first load is about 3 MB.",
+   "一键面板试用电子表格",
+   "在本页一键面板从 CDN 加载真实的 Univer 电子表格，输入数据和公式即可体验，首次加载约 3MB。"
+  ],
+  [
+   "IT 打造內部報表",
+   "公司 IT 人員用 Univer 打造內部報表頁面，讓財務同仁在瀏覽器編輯表格，不必來回寄送檔案。",
+   "IT building internal reports",
+   "A company's IT team builds internal reporting pages with Univer, so finance colleagues can edit tables in the browser instead of emailing files back and forth.",
+   "IT 打造内部报表",
+   "公司 IT 人员用 Univer 打造内部报表页面，让财务同事在浏览器中编辑表格，不必来回发送文件。"
+  ],
+  [
+   "學習平台嵌入練習",
+   "線上學習平台開發者用 Univer 在課程頁面嵌入試算表，讓學生直接在頁面上練習 Excel 函數。",
+   "EdTech spreadsheet exercises",
+   "An online-learning platform's developer embeds Univer spreadsheets in course pages, so students can practise Excel functions directly on the lesson page without opening another program.",
+   "学习平台嵌入练习",
+   "在线学习平台开发者用 Univer 在课程页面嵌入电子表格，让学生直接在页面上练习 Excel 函数。"
+  ],
+  [
+   "開發者撰寫擴充外掛",
+   "工程師利用 Univer 的可擴充架構撰寫自訂功能，打造符合產業需求的線上文件與簡報編輯器。",
+   "Developer writing custom plugins",
+   "An engineer uses Univer's extensible plugin architecture to write custom features, building online document and slide editors tailored to the needs of a specific industry's users.",
+   "开发者编写扩展插件",
+   "工程师利用 Univer 的可扩展架构编写自定义功能，打造符合行业需求的在线文档和演示文稿编辑器。"
+  ]
+ ],
+ "design-md": [
+  [
+   "前端團隊統一風格",
+   "前端團隊在專案根目錄建立 DESIGN.md，寫入色票、字體與間距，讓 Claude Code 或 Codex 產生的介面符合品牌規範。",
+   "Frontend team keeping UI consistent",
+   "A frontend team adds DESIGN.md to the project root with colour tokens, fonts and spacing, so interfaces generated by Claude Code or Codex follow the brand guidelines.",
+   "前端团队统一风格",
+   "前端团队在项目根目录创建 DESIGN.md，写入色板、字体和间距，让 Claude Code 或 Codex 生成的界面符合品牌规范。"
+  ],
+  [
+   "一鍵面板生成範例",
+   "在本頁一鍵面板請 AI 師傅依本站配色生成一份 DESIGN.md 範例，了解格式後再改成自己的品牌規範。",
+   "Generate a sample in the panel",
+   "In this page's one-click panel, ask the AI tutor to generate a sample DESIGN.md from this site's colour scheme, then adapt the format to your own brand rules.",
+   "一键面板生成示例",
+   "在本页一键面板让 AI 师傅按本站配色生成一份 DESIGN.md 示例，了解格式后再改成自己的品牌规范。"
+  ],
+  [
+   "設計師交付設計規範",
+   "UI 設計師把設計系統整理成 DESIGN.md 交給工程團隊，讓 AI 編程代理生成元件時直接參考。",
+   "Designer handing off to agents",
+   "A UI designer writes the design system up as DESIGN.md and hands it to the engineering team, so AI coding agents refer to it directly when generating components.",
+   "设计师交付设计规范",
+   "UI 设计师把设计系统整理成 DESIGN.md 交给工程团队，让 AI 编程代理生成组件时直接参考。"
+  ],
+  [
+   "小店網站風格一致",
+   "用 AI 建立網路商店的小老闆先寫好品牌色與字體的 DESIGN.md，讓每次生成的新頁面風格保持一致。",
+   "Shop owner's consistent site",
+   "A small business owner building an online store with AI writes a DESIGN.md with brand colours and fonts first, so every newly generated page keeps the same look.",
+   "小店网站风格统一",
+   "用 AI 搭建网店的小老板先写好品牌色和字体的 DESIGN.md，让每次生成的新页面风格保持一致。"
+  ],
+  [
+   "學生練習設計系統",
+   "學設計的學生依模板填寫 DESIGN.md，從色票、字體到元件規範，練習把設計系統轉化成文字。",
+   "Student learning design systems",
+   "A design student fills in a DESIGN.md template covering colour tokens, typography and component rules, practising how to put a design system into words.",
+   "学生练习设计系统",
+   "学设计的学生按模板填写 DESIGN.md，从色板、字体到组件规范，练习把设计系统转化为文字。"
+  ]
+ ],
+ "impeccable": [
+  [
+   "前端去除 AI 感",
+   "前端工程師覺得 AI 生成的頁面千篇一律，安裝 impeccable 後在生成時說 make it impeccable，讓介面更有設計感。",
+   "Frontend dev removing the AI look",
+   "A frontend engineer tired of samey AI-generated pages installs impeccable and says 'make it impeccable' when generating UI, getting interfaces with more design character.",
+   "前端去除 AI 感",
+   "前端工程师觉得 AI 生成的页面千篇一律，安装 impeccable 后在生成时说 make it impeccable，让界面更有设计感。"
+  ],
+  [
+   "一鍵面板改寫 CSS",
+   "在本頁一鍵面板貼上自己的 CSS，請 AI 師傅依 impeccable 原則改寫，比較前後的視覺差異。",
+   "Rewrite CSS in the panel",
+   "Paste your own CSS into this page's one-click panel and ask the AI tutor to rewrite it following impeccable's principles, then compare the before and after.",
+   "一键面板改写 CSS",
+   "在本页一键面板粘贴自己的 CSS，让 AI 师傅按 impeccable 原则改写，比较前后的视觉差异。"
+  ],
+  [
+   "新創修飾登陸頁",
+   "沒有專職設計師的新創團隊用 impeccable，讓 Claude Code 產生的 landing page 少一點模板感、更貼近品牌調性。",
+   "Startup polishing a landing page",
+   "A startup without a full-time designer uses impeccable so the landing page Claude Code generates looks less like a template and closer to the brand's tone.",
+   "初创团队润色落地页",
+   "没有专职设计师的初创团队用 impeccable，让 Claude Code 生成的落地页少一点模板感、更贴近品牌调性。"
+  ],
+  [
+   "資深設計師帶新人",
+   "資深設計師以 impeccable 的設計語言規則為教材，向新進同仁說明哪些介面細節容易顯得制式。",
+   "Senior designer coaching juniors",
+   "A senior designer uses impeccable's design-language rules as teaching material, showing new colleagues which interface details tend to look generic and how to make them feel intentional.",
+   "资深设计师带新人",
+   "资深设计师以 impeccable 的设计语言规则为教材，向新同事说明哪些界面细节容易显得千篇一律。"
+  ],
+  [
+   "學生打造作品集",
+   "學生用 Codex 製作個人作品集網站時套用 impeccable，讓排版與字體更精緻，求職時更能展現品味。",
+   "Student building a portfolio",
+   "A student building a portfolio site with Codex applies impeccable for more refined layout and typography, making the site better show off their taste to employers.",
+   "学生打造作品集",
+   "学生用 Codex 制作个人作品集网站时套用 impeccable，让排版和字体更精致，求职时更能展现品味。"
+  ]
+ ],
+ "archify": [
+  [
+   "工程師更新架構文件",
+   "工程師在 Claude Code 輸入 /archify 畫出本專案架構，AI 先讀真實程式碼再產生 Mermaid 圖，放進 README 讓文件與程式一致。",
+   "Engineer updating architecture docs",
+   "An engineer types /archify in Claude Code to diagram the project; the AI reads the real code first, produces a Mermaid diagram, and it goes into the README so docs match the code.",
+   "工程师更新架构文档",
+   "工程师在 Claude Code 中输入 /archify 画出本项目架构，AI 先读真实代码再生成 Mermaid 图，放进 README 让文档与代码一致。"
+  ],
+  [
+   "一鍵面板即時渲染",
+   "把 archify 產出的 Mermaid 原始碼貼到本頁一鍵面板即時渲染，確認架構圖內容後再匯出 SVG 或 PNG。",
+   "Render it in the one-click panel",
+   "Paste the Mermaid source archify produces into this page's one-click panel to render it live, check the diagram, and then export it as SVG or PNG.",
+   "一键面板实时渲染",
+   "把 archify 生成的 Mermaid 源代码粘贴到本页一键面板实时渲染，确认架构图内容后再导出 SVG 或 PNG。"
+  ],
+  [
+   "新人快速上手",
+   "剛加入團隊的工程師用 archify 產生系統架構圖，對照程式碼快速了解模組與服務之間的關係。",
+   "New hire getting oriented",
+   "An engineer who just joined the team generates a system diagram with archify and reads it alongside the code to quickly understand how modules and services relate.",
+   "新人快速上手",
+   "刚加入团队的工程师用 archify 生成系统架构图，对照代码快速了解模块和服务之间的关系。"
+  ],
+  [
+   "顧問撰寫評估報告",
+   "技術顧問為客戶評估既有系統時，用 archify 產生依據程式碼繪製的架構圖，放進評估報告中。",
+   "Consultant writing an assessment",
+   "A technical consultant assessing a client's existing system uses archify to produce architecture diagrams grounded in the actual code and includes them in the report.",
+   "顾问撰写评估报告",
+   "技术顾问为客户评估现有系统时，用 archify 生成依据代码绘制的架构图，放进评估报告中。"
+  ],
+  [
+   "老師講解真實專案",
+   "軟體工程課老師對開源專案執行 archify，用產出的架構圖帶學生理解真實專案的分層設計。",
+   "Teacher explaining real projects",
+   "A software-engineering teacher runs archify on an open-source project and uses the resulting diagram to walk students through how a real codebase is layered.",
+   "老师讲解真实项目",
+   "软件工程课老师对开源项目运行 archify，用生成的架构图带学生理解真实项目的分层设计。"
+  ]
+ ]
+}

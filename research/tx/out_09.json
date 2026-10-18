@@ -1,0 +1,1634 @@
+{
+ "mypy": [
+  "Python 靜態型別檢查器。",
+  "Python 静态类型检查器。"
+ ],
+ "ty": [
+  "極速的 Python 型別檢查器與語言伺服器。",
+  "极速的 Python 类型检查器和语言服务器。"
+ ],
+ "pyright": [
+  "Microsoft 推出的功能完整 Python 靜態型別檢查器，也是 Pylance 背後的引擎。",
+  "Microsoft 推出的功能完整的 Python 静态类型检查器，也是 Pylance 背后的引擎。"
+ ],
+ "pyrefly": [
+  "快速的 Python 型別檢查器與語言伺服器。",
+  "快速的 Python 类型检查器和语言服务器。"
+ ],
+ "pytest": [
+  "成熟且功能完整的 Python 測試工具。",
+  "成熟且功能完整的 Python 测试工具。"
+ ],
+ "hypothesis": [
+  "Hypothesis 是進階的 Quickcheck 風格屬性測試函式庫。",
+  "Hypothesis 是高级的 Quickcheck 风格基于属性的测试库。"
+ ],
+ "robotframework": [
+  "通用的測試自動化框架。",
+  "通用的测试自动化框架。"
+ ],
+ "tox-tox-dev": [
+  "在多個 Python 版本中自動建置與測試發行套件。",
+  "在多个 Python 版本中自动构建和测试发行包。"
+ ],
+ "nox": [
+  "彈性的 Python 測試自動化工具。",
+  "灵活的 Python 测试自动化工具。"
+ ],
+ "playwright-python": [
+  "Playwright 測試與自動化函式庫的 Python 版本。",
+  "Playwright 测试与自动化库的 Python 版本。"
+ ],
+ "selenium": [
+  "Selenium WebDriver 的 Python 綁定。",
+  "Selenium WebDriver 的 Python 绑定。"
+ ],
+ "seleniumbase": [
+  "用於網頁自動化與測試的 Python 框架，具隱匿選項。",
+  "用于网页自动化与测试的 Python 框架，带隐匿选项。"
+ ],
+ "locust": [
+  "以 Python 撰寫、可擴展的使用者負載測試工具。",
+  "用 Python 编写、可扩展的用户负载测试工具。"
+ ],
+ "schemathesis": [
+  "依據 OpenAPI 或 GraphQL schema 自動對 Web API 進行屬性測試的工具。",
+  "根据 OpenAPI 或 GraphQL schema 自动对 Web API 进行基于属性测试的工具。"
+ ],
+ "unittest-mock": [
+  "（Python 標準函式庫）模擬與修補函式庫。",
+  "（Python 标准库）模拟与打补丁库。"
+ ],
+ "responses": [
+  "用於模擬 Python requests 函式庫的工具函式庫。",
+  "用于模拟 Python requests 库的工具库。"
+ ],
+ "vcrpy": [
+  "在測試中錄製並重播 HTTP 互動。",
+  "在测试中录制并回放 HTTP 交互。"
+ ],
+ "respx": [
+  "以強大的請求模式與回應副作用模擬 HTTPX。",
+  "通过强大的请求模式和响应副作用模拟 HTTPX。"
+ ],
+ "time-machine": [
+  "在 C 層級模擬目前時間，讓你在測試中穿越時空。",
+  "在 C 层级模拟当前时间，让你在测试中穿越时空。"
+ ],
+ "factory-boy": [
+  "Python 的測試 fixture 替代方案。",
+  "Python 的测试 fixture 替代方案。"
+ ],
+ "polyfactory": [
+  "基於型別提示的模擬資料產生函式庫（pydantic-factories 的延續）。",
+  "基于类型提示的模拟数据生成库（pydantic-factories 的延续）。"
+ ],
+ "coverage": [
+  "程式碼覆蓋率量測。",
+  "代码覆盖率测量。"
+ ],
+ "faker": [
+  "產生假資料的 Python 套件。",
+  "生成假数据的 Python 包。"
+ ],
+ "mimesis": [
+  "以多種語言與地區產生虛構但逼真資料的 Python 函式庫。",
+  "以多种语言和地区生成虚构但逼真数据的 Python 库。"
+ ],
+ "ipdb": [
+  "支援 IPython 的 pdb。",
+  "支持 IPython 的 pdb。"
+ ],
+ "pudb": [
+  "全螢幕、主控台式的 Python 除錯器。",
+  "全屏、控制台式的 Python 调试器。"
+ ],
+ "viztracer": [
+  "低負擔的工具，可追蹤並視覺化 Python 程式碼執行過程。",
+  "低开销的工具，可跟踪并可视化 Python 代码执行过程。"
+ ],
+ "py-spy": [
+  "Python 程式的取樣分析器，以 Rust 撰寫。",
+  "Python 程序的采样分析器，用 Rust 编写。"
+ ],
+ "memray": [
+  "記憶體分析器，追蹤 Python 程式碼、原生擴充模組與直譯器本身的記憶體配置。",
+  "内存分析器，跟踪 Python 代码、原生扩展和解释器本身的内存分配。"
+ ],
+ "pyinstrument": [
+  "低負擔的統計式實際時間分析器，輸出易讀的呼叫樹。",
+  "低开销的统计式挂钟时间分析器，输出易读的调用树。"
+ ],
+ "scalene": [
+  "高效能、高精確度的 Python CPU、GPU 與記憶體分析器。",
+  "高性能、高精度的 Python CPU、GPU 和内存分析器。"
+ ],
+ "django-debug-toolbar": [
+  "顯示 Django 的各種除錯資訊。",
+  "显示 Django 的各种调试信息。"
+ ],
+ "django-silk": [
+  "即時分析與檢視 Django 的 HTTP 請求與資料庫查詢。",
+  "实时分析和检查 Django 的 HTTP 请求和数据库查询。"
+ ],
+ "icecream": [
+  "只需一次簡單的函式呼叫，即可檢視變數、運算式與程式執行。",
+  "只需一次简单的函数调用，即可检查变量、表达式和程序执行。"
+ ],
+ "flask-debugtoolbar": [
+  "django-debug-toolbar 的 Flask 移植版。",
+  "django-debug-toolbar 的 Flask 移植版。"
+ ],
+ "invoke": [
+  "管理以 shell 為主的子行程，並將可執行的 Python 程式碼整理成可從 CLI 呼叫之任務的工具。",
+  "管理面向 shell 的子进程，并将可执行的 Python 代码组织成可从 CLI 调用的任务的工具。"
+ ],
+ "poethepoet": [
+  "在 pyproject.toml 中定義任務的任務執行器，可搭配 poetry 或 uv 使用。",
+  "在 pyproject.toml 中定义任务的任务运行器，可配合 poetry 或 uv 使用。"
+ ],
+ "scons": [
+  "軟體建置工具。",
+  "软件构建工具。"
+ ],
+ "doit": [
+  "任務執行器與建置工具。",
+  "任务运行器与构建工具。"
+ ],
+ "sphinx": [
+  "Python 文件產生器。",
+  "Python 文档生成器。"
+ ],
+ "mkdocs-material": [
+  "基於 MkDocs 的文件框架與 Material Design 佈景主題。",
+  "基于 MkDocs 的文档框架与 Material Design 主题。"
+ ],
+ "diagrams": [
+  "以程式碼繪製圖表（Diagram as Code）。",
+  "以代码绘制图表（Diagram as Code）。"
+ ],
+ "pdoc": [
+  "自動為 Python 專案產生 API 文件。",
+  "自动为 Python 项目生成 API 文档。"
+ ],
+ "zensical": [
+  "用於技術文件的現代靜態網站產生器。",
+  "用于技术文档的现代静态网站生成器。"
+ ],
+ "boto3": [
+  "Amazon Web Services 的 Python 介面。",
+  "Amazon Web Services 的 Python 接口。"
+ ],
+ "awscli": [
+  "Amazon Web Services 的通用命令列介面；PyPI 上的套件為 v1，處於維護模式，v2 則以 AWS 的整合安裝程式發布。",
+  "Amazon Web Services 的通用命令行界面；PyPI 上的包为 v1，处于维护模式，v2 则以 AWS 的捆绑安装程序发布。"
+ ],
+ "azure-sdk-for-python": [
+  "Microsoft Azure 的 Python SDK，依各服務分別發布套件。",
+  "Microsoft Azure 的 Python SDK，按各服务分别发布包。"
+ ],
+ "google-cloud-python": [
+  "Google Cloud 的 Python 用戶端函式庫，依各服務分別發布套件。",
+  "Google Cloud 的 Python 客户端库，按各服务分别发布包。"
+ ],
+ "ansible": [
+  "極為簡單的 IT 自動化平台。",
+  "极其简单的 IT 自动化平台。"
+ ],
+ "cloud-init": [
+  "跨多種發行版的套件，負責處理雲端執行個體的早期初始化。",
+  "跨多种发行版的软件包，负责处理云实例的早期初始化。"
+ ],
+ "pyinfra": [
+  "將 Python 程式碼轉為 shell 指令並在你的伺服器上執行。",
+  "将 Python 代码转为 shell 命令并在你的服务器上执行。"
+ ],
+ "salt": [
+  "基礎架構自動化與管理系統。",
+  "基础设施自动化与管理系统。"
+ ],
+ "fabric": [
+  "簡單、Pythonic 的遠端執行與部署工具。",
+  "简单、Pythonic 的远程执行与部署工具。"
+ ],
+ "chalice": [
+  "AWS 的 Python 無伺服器微框架。",
+  "AWS 的 Python 无服务器微框架。"
+ ],
+ "psutil": [
+  "跨平台的行程與系統工具模組。",
+  "跨平台的进程与系统工具模块。"
+ ],
+ "sentry-sdk": [
+  "Sentry 的 Python SDK。",
+  "Sentry 的 Python SDK。"
+ ],
+ "supervisor": [
+  "適用於 UNIX 的 Supervisor 行程控制系統。",
+  "适用于 UNIX 的 Supervisor 进程控制系统。"
+ ],
+ "flower": [
+  "Celery 任務佇列的即時監控與網頁管理工具。",
+  "Celery 任务队列的实时监控与网页管理工具。"
+ ],
+ "sh": [
+  "功能完整的 Python subprocess 替代方案。",
+  "功能完整的 Python subprocess 替代方案。"
+ ],
+ "borgbackup": [
+  "具壓縮與加密功能的重複資料刪除封存工具。",
+  "具有压缩和加密功能的去重归档工具。"
+ ],
+ "pyspark": [
+  "Apache Spark 的 Python API。",
+  "Apache Spark 的 Python API。"
+ ],
+ "dask": [
+  "用於分析運算的彈性平行運算函式庫。",
+  "用于分析计算的灵活并行计算库。"
+ ],
+ "ray": [
+  "用於擴展 AI 與 Python 應用程式的統一框架。",
+  "用于扩展 AI 和 Python 应用的统一框架。"
+ ],
+ "joblib": [
+  "為 Python 函式提供平行運算與硬碟快取。",
+  "为 Python 函数提供并行计算和磁盘缓存。"
+ ],
+ "mpi4py": [
+  "MPI 的 Python 綁定。",
+  "MPI 的 Python 绑定。"
+ ],
+ "celery": [
+  "基於分散式訊息傳遞的非同步任務佇列／工作佇列。",
+  "基于分布式消息传递的异步任务队列/作业队列。"
+ ],
+ "rq": [
+  "簡單的 Python 工作佇列。",
+  "简单的 Python 作业队列。"
+ ],
+ "dramatiq": [
+  "快速可靠的 Python 3 背景任務處理函式庫。",
+  "快速可靠的 Python 3 后台任务处理库。"
+ ],
+ "huey": [
+  "小巧的任務佇列，支援多行程、多執行緒或 greenlet worker。",
+  "小巧的任务队列，支持多进程、多线程或 greenlet worker。"
+ ],
+ "taskiq": [
+  "原生支援 asyncio 並可插拔 broker 的分散式任務佇列。",
+  "原生支持 asyncio 并可插拔 broker 的分布式任务队列。"
+ ],
+ "confluent-kafka": [
+  "Confluent 推出的 Apache Kafka Python 用戶端，基於 librdkafka。",
+  "Confluent 推出的 Apache Kafka Python 客户端，基于 librdkafka。"
+ ],
+ "pika-pika": [
+  "純 Python 的 RabbitMQ/AMQP 0-9-1 用戶端函式庫。",
+  "纯 Python 的 RabbitMQ/AMQP 0-9-1 客户端库。"
+ ],
+ "paho-mqtt": [
+  "Eclipse Paho 的 Python MQTT 用戶端。",
+  "Eclipse Paho 的 Python MQTT 客户端。"
+ ],
+ "faststream": [
+  "透過 Apache Kafka、RabbitMQ、NATS、MQTT 與 Redis 建構非同步服務的框架。",
+  "基于 Apache Kafka、RabbitMQ、NATS、MQTT 和 Redis 构建异步服务的框架。"
+ ],
+ "apscheduler": [
+  "輕巧但強大的行程內任務排程器，可排程執行函式。",
+  "轻巧但强大的进程内任务调度器，可调度执行函数。"
+ ],
+ "schedule": [
+  "為人類設計的 Python 工作排程。",
+  "为人类设计的 Python 作业调度。"
+ ],
+ "temporalio": [
+  "Temporal SDK，用於建構能在當機與重試後存續的持久、容錯工作流程。",
+  "Temporal SDK，用于构建能在崩溃和重试后存续的持久、容错工作流。"
+ ],
+ "dagster": [
+  "用於開發、上線與觀察資料資產的編排平台。",
+  "用于开发、生产和观测数据资产的编排平台。"
+ ],
+ "prefect": [
+  "現代化工作流程編排框架，讓你輕鬆建構、排程與監控穩健的資料管線。",
+  "现代化工作流编排框架，让你轻松构建、调度和监控稳健的数据管道。"
+ ],
+ "logging": [
+  "（Python 標準函式庫）Python 的日誌功能。",
+  "（Python 标准库）Python 的日志功能。"
+ ],
+ "structlog": [
+  "讓結構化日誌變得簡單。",
+  "让结构化日志变得简单。"
+ ],
+ "loguru": [
+  "旨在讓 Python 日誌記錄變得愉快的函式庫。",
+  "旨在让 Python 日志记录变得愉快的库。"
+ ],
+ "logfire": [
+  "Pydantic 團隊打造的 Python 可觀測性平台。",
+  "Pydantic 团队打造的 Python 可观测性平台。"
+ ],
+ "scapy": [
+  "出色的封包操作函式庫。",
+  "出色的数据包操作库。"
+ ],
+ "netmiko": [
+  "簡化網路裝置 CLI 連線的多廠牌函式庫。",
+  "简化网络设备 CLI 连接的多厂商库。"
+ ],
+ "napalm": [
+  "操作網路裝置的跨廠牌 API。",
+  "操作网络设备的跨厂商 API。"
+ ],
+ "argparse": [
+  "（Python 標準函式庫）命令列選項與引數解析。",
+  "（Python 标准库）命令行选项与参数解析。"
+ ],
+ "click": [
+  "以可組合方式建立美觀命令列介面的套件。",
+  "以可组合方式创建美观命令行界面的包。"
+ ],
+ "typer": [
+  "使用 Python 型別提示的現代 CLI 框架，基於 Click 打造。",
+  "使用 Python 类型提示的现代 CLI 框架，基于 Click 构建。"
+ ],
+ "prompt-toolkit": [
+  "用於建構強大互動式命令列的函式庫。",
+  "用于构建强大交互式命令行的库。"
+ ],
+ "cyclopts": [
+  "從具型別提示的函式建構 CLI，並以 docstring 產生說明。",
+  "从带类型提示的函数构建 CLI，并以 docstring 生成帮助信息。"
+ ],
+ "rich": [
+  "在終端機中呈現豐富文字與美觀格式的 Python 函式庫，也提供好用的 RichHandler 日誌處理器。",
+  "在终端中呈现富文本和美观格式的 Python 库，还提供好用的 RichHandler 日志处理器。"
+ ],
+ "tqdm": [
+  "適用於迴圈與 CLI 的快速、可擴充進度條。",
+  "适用于循环和 CLI 的快速、可扩展进度条。"
+ ],
+ "colorama": [
+  "跨平台的終端機彩色文字。",
+  "跨平台的终端彩色文本。"
+ ],
+ "alive-progress": [
+  "新型進度條，具即時吞吐量、預估剩餘時間與超酷動畫。",
+  "新型进度条，具有实时吞吐量、预计剩余时间和超酷动画。"
+ ],
+ "textual-textualize": [
+  "用於建構可在終端機與瀏覽器中執行之互動式使用者介面的框架。",
+  "用于构建可在终端和浏览器中运行的交互式用户界面的框架。"
+ ],
+ "urwid": [
+  "建立終端機 GUI 應用程式的函式庫，對元件、事件、豐富色彩等有完善支援。",
+  "创建终端 GUI 应用的库，对控件、事件、丰富色彩等有完善支持。"
+ ],
+ "asciimatics": [
+  "建立全螢幕文字 UI 的套件（從互動式表單到 ASCII 動畫）。",
+  "创建全屏文本 UI 的包（从交互式表单到 ASCII 动画）。"
+ ],
+ "litecli": [
+  "具自動完成與語法突顯的 SQLite CLI。",
+  "带自动补全和语法高亮的 SQLite CLI。"
+ ],
+ "httpie-httpie": [
+  "命令列 HTTP 用戶端，易於使用的 cURL 替代品。",
+  "命令行 HTTP 客户端，易于使用的 cURL 替代品。"
+ ],
+ "cookiecutter-cookiecutter": [
+  "從 cookiecutter（專案範本）建立專案的命令列工具程式。",
+  "从 cookiecutter（项目模板）创建项目的命令行工具。"
+ ],
+ "copier": [
+  "用於渲染專案範本的函式庫與命令列工具程式。",
+  "用于渲染项目模板的库和命令行工具。"
+ ],
+ "xonsh": [
+  "以 Python 驅動的 shell，功能完整且跨平台。",
+  "由 Python 驱动的 shell，功能完整且跨平台。"
+ ],
+ "tmuxp": [
+  "tmux 工作階段管理工具。",
+  "tmux 会话管理工具。"
+ ],
+ "pygobject": [
+  "GLib/GObject/GIO/GTK 的 Python 綁定。",
+  "GLib/GObject/GIO/GTK 的 Python 绑定。"
+ ],
+ "dearpygui": [
+  "簡單的 GPU 加速 Python GUI 框架。",
+  "简单的 GPU 加速 Python GUI 框架。"
+ ],
+ "kivy": [
+  "開源框架，用於開發可在桌面、行動與嵌入式平台執行的跨平台 GUI 應用程式。",
+  "开源框架，用于开发可在桌面、移动和嵌入式平台运行的跨平台 GUI 应用。"
+ ],
+ "wxpython": [
+  "封裝 wxWidgets C++ 函式庫的跨平台 GUI 工具組。",
+  "封装 wxWidgets C++ 库的跨平台 GUI 工具包。"
+ ],
+ "toga": [
+  "Python 原生、作業系統原生的 GUI 工具組。",
+  "Python 原生、操作系统原生的 GUI 工具包。"
+ ],
+ "pyside6": [
+  "Qt for Python 提供 Qt 的官方 Python 綁定，API 與 PyQt6 大致相容，但授權方式不同。",
+  "Qt for Python 提供 Qt 的官方 Python 绑定，API 与 PyQt6 基本兼容，但许可方式不同。"
+ ],
+ "pyqt6": [
+  "Qt 跨平台應用程式與 UI 框架的 Python 綁定。",
+  "Qt 跨平台应用与 UI 框架的 Python 绑定。"
+ ],
+ "tkinter": [
+  "（Python 標準函式庫）Tcl/Tk GUI 工具組的標準 Python 介面。",
+  "（Python 标准库）Tcl/Tk GUI 工具包的标准 Python 接口。"
+ ],
+ "customtkinter": [
+  "基於 Tkinter 的現代化、可自訂 Python UI 函式庫。",
+  "基于 Tkinter 的现代化、可自定义 Python UI 库。"
+ ],
+ "pywebview": [
+  "包裝 webview 元件的輕量級跨平台原生外殼。",
+  "封装 webview 组件的轻量级跨平台原生外壳。"
+ ],
+ "nicegui": [
+  "易於使用、以 Python 為基礎的 UI 框架，介面顯示在你的網頁瀏覽器中。",
+  "易于使用、基于 Python 的 UI 框架，界面显示在你的网页浏览器中。"
+ ],
+ "flet": [
+  "完全以 Python 建構現代應用程式的跨平台 GUI 框架。",
+  "完全用 Python 构建现代应用的跨平台 GUI 框架。"
+ ],
+ "charset-normalizer": [
+  "通用字元編碼偵測器，也是 requests 的相依套件。",
+  "通用字符编码检测器，也是 requests 的依赖。"
+ ],
+ "chardet": [
+  "Python 字元編碼偵測器。",
+  "Python 字符编码检测器。"
+ ],
+ "ftfy": [
+  "自動讓 Unicode 文字少些亂碼、更加一致。",
+  "自动让 Unicode 文本减少乱码、更加一致。"
+ ],
+ "rapidfuzz": [
+  "使用多種字串度量的快速模糊字串比對，核心以 C++ 實作。",
+  "使用多种字符串度量的快速模糊字符串匹配，核心用 C++ 实现。"
+ ],
+ "difflib": [
+  "（Python 標準函式庫）計算差異的輔助工具。",
+  "（Python 标准库）计算差异的辅助工具。"
+ ],
+ "pyfiglet": [
+  "以 Python 撰寫的 figlet 實作。",
+  "用 Python 编写的 figlet 实现。"
+ ],
+ "babel": [
+  "Python 國際化函式庫。",
+  "Python 国际化库。"
+ ],
+ "pygments": [
+  "通用語法突顯工具。",
+  "通用语法高亮工具。"
+ ],
+ "pyparsing": [
+  "用於建立 PEG 解析器的 Python 函式庫。",
+  "用于创建 PEG 解析器的 Python 库。"
+ ],
+ "sqlparse": [
+  "不做驗證的 SQL 解析器。",
+  "不做验证的 SQL 解析器。"
+ ],
+ "phonenumbers": [
+  "解析、格式化、儲存與驗證國際電話號碼。",
+  "解析、格式化、存储和验证国际电话号码。"
+ ],
+ "parsy": [
+  "簡單、通用的解析器組合子函式庫，用於建立解析器。",
+  "简单、通用的解析器组合子库，用于创建解析器。"
+ ],
+ "python-slugify": [
+  "將 Unicode 轉為 ASCII 的 Python slugify 函式庫。",
+  "将 Unicode 转为 ASCII 的 Python slugify 库。"
+ ],
+ "unidecode": [
+  "Unicode 文字的 ASCII 音譯。",
+  "Unicode 文本的 ASCII 音译。"
+ ],
+ "shortuuid": [
+  "產生簡潔、無歧義且 URL 安全之 UUID 的函式庫。",
+  "生成简洁、无歧义且 URL 安全的 UUID 的库。"
+ ],
+ "lxml": [
+  "處理 HTML 與 XML 的高速、易用且多功能函式庫。",
+  "处理 HTML 和 XML 的高速、易用且多功能的库。"
+ ],
+ "beautifulsoup4": [
+  "提供 Pythonic 慣用寫法，用於走訪、搜尋與修改 HTML 或 XML。",
+  "提供 Pythonic 惯用写法，用于遍历、搜索和修改 HTML 或 XML。"
+ ],
+ "xmltodict": [
+  "讓處理 XML 感覺就像在處理 JSON。",
+  "让处理 XML 感觉就像在处理 JSON。"
+ ],
+ "markupsafe": [
+  "將不受信任的字串安全地加入 HTML/XML 標記。",
+  "将不受信任的字符串安全地加入 HTML/XML 标记。"
+ ],
+ "justhtml": [
+  "純 Python 的 HTML5 解析器，預設會清理不受信任的 HTML。",
+  "纯 Python 的 HTML5 解析器，默认会清理不受信任的 HTML。"
+ ],
+ "pyelftools": [
+  "解析與分析 ELF 檔案及 DWARF 除錯資訊。",
+  "解析和分析 ELF 文件及 DWARF 调试信息。"
+ ],
+ "tablib": [
+  "處理 XLS、CSV、JSON、YAML 表格資料集的模組。",
+  "处理 XLS、CSV、JSON、YAML 表格数据集的模块。"
+ ],
+ "markitdown-microsoft": [
+  "將檔案與 Office 文件轉換為 Markdown 的 Python 工具。",
+  "将文件和 Office 文档转换为 Markdown 的 Python 工具。"
+ ],
+ "pypandoc": [
+  "通用文件轉換工具 pandoc 的輕量封裝。",
+  "通用文档转换工具 pandoc 的轻量封装。"
+ ],
+ "openpyxl": [
+  "讀寫 Excel 2010 xlsx/xlsm/xltx/xltm 檔案的函式庫。",
+  "读写 Excel 2010 xlsx/xlsm/xltx/xltm 文件的库。"
+ ],
+ "xlsxwriter": [
+  "建立 Excel .xlsx 檔案的 Python 模組。",
+  "创建 Excel .xlsx 文件的 Python 模块。"
+ ],
+ "python-docx": [
+  "建立、讀取與更新 Microsoft Word（.docx）檔案。",
+  "创建、读取和更新 Microsoft Word（.docx）文件。"
+ ],
+ "python-pptx": [
+  "建立與更新 PowerPoint（.pptx）檔案的 Python 函式庫。",
+  "创建和更新 PowerPoint（.pptx）文件的 Python 库。"
+ ],
+ "pypdf": [
+  "能分割、合併、裁切與轉換 PDF 頁面的函式庫。",
+  "能拆分、合并、裁剪和转换 PDF 页面的库。"
+ ],
+ "pymupdf": [
+  "基於 MuPDF 的高速函式庫，用於擷取、渲染與編輯 PDF 及其他文件格式。",
+  "基于 MuPDF 的高速库，用于提取、渲染和编辑 PDF 及其他文档格式。"
+ ],
+ "reportlab": [
+  "產生 PDF 與圖形的開源函式庫。",
+  "生成 PDF 和图形的开源库。"
+ ],
+ "pdfminer-six": [
+  "社群維護的 PDFMiner 分支，用於從 PDF 文件擷取資訊。",
+  "社区维护的 PDFMiner 分支，用于从 PDF 文档提取信息。"
+ ],
+ "weasyprint": [
+  "可匯出為 PDF 的 HTML 與 CSS 視覺渲染引擎。",
+  "可导出为 PDF 的 HTML 和 CSS 可视化渲染引擎。"
+ ],
+ "markdown-it-py": [
+  "100% 支援 CommonMark 的 Markdown 解析器，具擴充功能與語法外掛。",
+  "100% 支持 CommonMark 的 Markdown 解析器，带扩展和语法插件。"
+ ],
+ "markdown": [
+  "John Gruber 所提出之 Markdown 的 Python 實作。",
+  "John Gruber 提出的 Markdown 的 Python 实现。"
+ ],
+ "mistune": [
+  "快速而強大的 Python Markdown 解析器，具渲染器與外掛。",
+  "快速而强大的 Python Markdown 解析器，带渲染器和插件。"
+ ],
+ "tomllib": [
+  "（Python 標準函式庫）解析 TOML 檔案。",
+  "（Python 标准库）解析 TOML 文件。"
+ ],
+ "pyyaml": [
+  "功能完整的 Python YAML 框架。",
+  "功能完整的 Python YAML 框架。"
+ ],
+ "pathlib": [
+  "（Python 標準函式庫）跨平台、物件導向的路徑函式庫。",
+  "（Python 标准库）跨平台、面向对象的路径库。"
+ ],
+ "watchfiles": [
+  "簡單、現代且快速的 Python 檔案監看與程式碼重新載入。",
+  "简单、现代且快速的 Python 文件监视与代码重载。"
+ ],
+ "watchdog": [
+  "監控檔案系統事件的 API 與 shell 工具。",
+  "监控文件系统事件的 API 和 shell 工具。"
+ ],
+ "mimetypes": [
+  "（Python 標準函式庫）將檔名對應到 MIME 類型。",
+  "（Python 标准库）将文件名映射到 MIME 类型。"
+ ],
+ "python-magic": [
+  "libmagic 檔案類型辨識函式庫的 Python 介面。",
+  "libmagic 文件类型识别库的 Python 接口。"
+ ],
+ "magika": [
+  "使用深度學習模型偵測檔案內容類型。",
+  "使用深度学习模型检测文件内容类型。"
+ ],
+ "qrcode": [
+  "純 Python 的 QR Code 產生器。",
+  "纯 Python 的二维码生成器。"
+ ],
+ "python-barcode": [
+  "在 Python 中建立條碼，無需額外相依套件。",
+  "在 Python 中创建条形码，无需额外依赖。"
+ ],
+ "pillow": [
+  "Pillow 是友善的 PIL 分支。",
+  "Pillow 是友好的 PIL 分支。"
+ ],
+ "scikit-image": [
+  "用於（科學）影像處理的 Python 函式庫。",
+  "用于（科学）图像处理的 Python 库。"
+ ],
+ "rembg": [
+  "移除圖片背景的工具。",
+  "去除图片背景的工具。"
+ ],
+ "wand": [
+  "MagickWand（ImageMagick 的 C API）的 Python 綁定。",
+  "MagickWand（ImageMagick 的 C API）的 Python 绑定。"
+ ],
+ "pyvips": [
+  "libvips 的綁定；libvips 是記憶體需求低的高速影像處理函式庫。",
+  "libvips 的绑定；libvips 是内存需求低的高速图像处理库。"
+ ],
+ "soundfile": [
+  "讀寫音訊檔案的音訊函式庫，基於 libsndfile、CFFI 與 NumPy。",
+  "读写音频文件的音频库，基于 libsndfile、CFFI 和 NumPy。"
+ ],
+ "librosa": [
+  "音訊與音樂分析的 Python 函式庫。",
+  "音频与音乐分析的 Python 库。"
+ ],
+ "pydub": [
+  "透過簡單易用的高階介面處理音訊。",
+  "通过简单易用的高级接口处理音频。"
+ ],
+ "av": [
+  "FFmpeg 函式庫的 Pythonic 綁定。",
+  "FFmpeg 库的 Pythonic 绑定。"
+ ],
+ "moviepy": [
+  "以指令碼剪輯影片的模組，支援多種格式，包括動畫 GIF。",
+  "以脚本剪辑视频的模块，支持多种格式，包括动画 GIF。"
+ ],
+ "mutagen": [
+  "處理音訊中繼資料的 Python 模組。",
+  "处理音频元数据的 Python 模块。"
+ ],
+ "tinytag": [
+  "讀取 MP3、MP4、WAV、OGG、FLAC、WMA 與 AIFF 音訊檔案中繼資料的函式庫。",
+  "读取 MP3、MP4、WAV、OGG、FLAC、WMA 和 AIFF 音频文件元数据的库。"
+ ],
+ "panda3d": [
+  "由 Disney 與世界各地貢獻者共同開發的 3D 遊戲引擎。",
+  "由 Disney 与世界各地贡献者共同开发的 3D 游戏引擎。"
+ ],
+ "pyglet": [
+  "Python 跨平台視窗與多媒體函式庫。",
+  "Python 跨平台窗口与多媒体库。"
+ ],
+ "pygame-ce": [
+  "積極開發中的直接替代品，帶來新功能與效能改進（pygame 分支）。",
+  "积极开发中的直接替代品，带来新功能和性能改进（pygame 分支）。"
+ ],
+ "pygame": [
+  "Pygame 是一組專為撰寫遊戲而設計的 Python 模組。",
+  "Pygame 是一组专为编写游戏而设计的 Python 模块。"
+ ],
+ "arcade": [
+  "易於使用、用於製作 2D 街機遊戲的函式庫。",
+  "易于使用、用于制作 2D 街机游戏的库。"
+ ],
+ "renpy": [
+  "視覺小說引擎。",
+  "视觉小说引擎。"
+ ],
+ "micropython": [
+  "為微控制器與資源受限系統打造的精簡高效 Python 實作。",
+  "为微控制器和资源受限系统打造的精简高效 Python 实现。"
+ ],
+ "pypy": [
+  "非常快速且高度相容的 Python 語言實作。",
+  "非常快速且高度兼容的 Python 语言实现。"
+ ],
+ "cython": [
+  "Python 的最佳化靜態編譯器。",
+  "Python 的优化静态编译器。"
+ ],
+ "attrs": [
+  "取代類別定義中 init、eq、repr 等樣板程式碼。",
+  "替代类定义中 init、eq、repr 等样板代码。"
+ ],
+ "bidict": [
+  "高效、Pythonic 的雙向映射資料結構與相關功能。",
+  "高效、Pythonic 的双向映射数据结构及相关功能。"
+ ],
+ "uuid-utils": [
+  "以 Rust 實作的快速替代品，可直接取代 Python 內建的 uuid 模組。",
+  "基于 Rust 的快速替代品，可直接替换 Python 内置的 uuid 模块。"
+ ],
+ "python-box": [
+  "支援進階點號存取的 Python 字典。",
+  "支持高级点号访问的 Python 字典。"
+ ],
+ "functools": [
+  "（Python 標準函式庫）高階函式與可呼叫物件的操作。",
+  "（Python 标准库）高阶函数与可调用对象的操作。"
+ ],
+ "more-itertools": [
+  "在 itertools 之外，提供更多操作可迭代物件的函式。",
+  "在 itertools 之外，提供更多操作可迭代对象的函数。"
+ ],
+ "toolz": [
+  "適用於迭代器、函式與字典的函數式工具合集；也有以 Cython 加速的 cytoolz 版本。",
+  "适用于迭代器、函数和字典的函数式工具合集；也有用 Cython 加速的 cytoolz 版本。"
+ ],
+ "funcy": [
+  "花俏又實用的函數式工具。",
+  "花哨又实用的函数式工具。"
+ ],
+ "returns": [
+  "一組型別安全的 monad、轉換器與組合工具。",
+  "一组类型安全的 monad、转换器和组合工具。"
+ ],
+ "asyncio": [
+  "（Python 標準函式庫）非同步 I/O、事件迴圈、協程與任務。",
+  "（Python 标准库）异步 I/O、事件循环、协程和任务。"
+ ],
+ "anyio": [
+  "高階非同步並行與網路框架，可在 asyncio 或 trio 之上運作。",
+  "高级异步并发与网络框架，可在 asyncio 或 trio 之上运行。"
+ ],
+ "uvloop": [
+  "超高速的 asyncio 事件迴圈。",
+  "超高速的 asyncio 事件循环。"
+ ],
+ "trio": [
+  "友善的非同步並行與 I/O 函式庫。",
+  "友好的异步并发与 I/O 库。"
+ ],
+ "gevent": [
+  "使用 greenlet、以協程為基礎的 Python 網路函式庫。",
+  "使用 greenlet、基于协程的 Python 网络库。"
+ ],
+ "twisted": [
+  "事件驅動的網路引擎。",
+  "事件驱动的网络引擎。"
+ ],
+ "concurrent-futures": [
+  "（Python 標準函式庫）非同步執行可呼叫物件的高階介面。",
+  "（Python 标准库）异步执行可调用对象的高级接口。"
+ ],
+ "multiprocessing": [
+  "（Python 標準函式庫）以行程為基礎的平行處理。",
+  "（Python 标准库）基于进程的并行处理。"
+ ],
+ "zoneinfo": [
+  "（Python 標準函式庫）IANA 時區支援，將 tz 資料庫帶入 Python。",
+  "（Python 标准库）IANA 时区支持，将 tz 数据库引入 Python。"
+ ],
+ "python-dateutil": [
+  "Python 標準 datetime 模組的擴充。",
+  "Python 标准 datetime 模块的扩展。"
+ ],
+ "dateparser": [
+  "解析人類可讀日期的 Python 解析器，支援 200 多種語言地區設定。",
+  "解析人类可读日期的 Python 解析器，支持 200 多种语言区域设置。"
+ ],
+ "pendulum": [
+  "讓 Python 日期時間變得簡單。",
+  "让 Python 日期时间变得简单。"
+ ],
+ "whenever": [
+  "現代化日期時間函式庫，型別安全且能正確處理日光節約時間，提供 Rust 或純 Python 版本。",
+  "现代化日期时间库，类型安全且能正确处理夏令时，提供 Rust 或纯 Python 版本。"
+ ],
+ "virtualenv": [
+  "建立隔離 Python 環境的工具。",
+  "创建隔离 Python 环境的工具。"
+ ],
+ "uv": [
+  "以 Rust 撰寫的極速 Python 版本、套件與專案管理工具。",
+  "用 Rust 编写的极速 Python 版本、包和项目管理工具。"
+ ],
+ "pyenv": [
+  "簡單的 Python 版本管理。",
+  "简单的 Python 版本管理。"
+ ],
+ "mise": [
+  "多語言工具版本管理器，可安裝 Python 版本並讀取 .python-version 檔案。",
+  "多语言工具版本管理器，可安装 Python 版本并读取 .python-version 文件。"
+ ],
+ "pip": [
+  "Python 的套件安裝程式。",
+  "Python 的包安装程序。"
+ ],
+ "poetry": [
+  "讓 Python 相依管理與封裝變得簡單。",
+  "让 Python 依赖管理与打包变得简单。"
+ ],
+ "hatch": [
+  "現代化、可擴充的 Python 專案管理工具，涵蓋環境、建置與發布。",
+  "现代化、可扩展的 Python 项目管理工具，涵盖环境、构建和发布。"
+ ],
+ "pipx": [
+  "在隔離環境中安裝並執行 Python 應用程式，類似 Node.js 的 npx。",
+  "在隔离环境中安装并运行 Python 应用，类似 Node.js 的 npx。"
+ ],
+ "conda": [
+  "跨平台、不限於 Python 的二進位套件管理工具。",
+  "跨平台、不限于 Python 的二进制包管理器。"
+ ],
+ "setuptools": [
+  "歷史悠久且至今仍最廣泛使用的 pyproject 建置後端。",
+  "历史悠久且至今仍最广泛使用的 pyproject 构建后端。"
+ ],
+ "poetry-core": [
+  "Poetry 的 PEP 517 建置後端，不需 Poetry 本身即可使用。",
+  "Poetry 的 PEP 517 构建后端，无需 Poetry 本身即可使用。"
+ ],
+ "flit-core": [
+  "適用於純 Python 套件的極簡、無相依建置後端。",
+  "适用于纯 Python 包的极简、无依赖构建后端。"
+ ],
+ "pypiserver": [
+  "極簡的 PyPI 伺服器，可透過 pip 上傳與安裝套件。",
+  "极简的 PyPI 服务器，可通过 pip 上传和安装包。"
+ ],
+ "devpi": [
+  "PyPI 伺服器及封裝／測試／發布工具。",
+  "PyPI 服务器及打包/测试/发布工具。"
+ ],
+ "bandersnatch": [
+  "由 Python Packaging Authority（PyPA）提供的 PyPI 鏡像工具。",
+  "由 Python Packaging Authority（PyPA）提供的 PyPI 镜像工具。"
+ ],
+ "pyinstaller": [
+  "將 Python 程式轉換為獨立執行檔（跨平台）。",
+  "将 Python 程序转换为独立可执行文件（跨平台）。"
+ ],
+ "nuitka": [
+  "將 Python 程式編譯為高效能的獨立執行檔（跨平台）。",
+  "将 Python 程序编译为高性能的独立可执行文件（跨平台）。"
+ ],
+ "pex": [
+  "建構自給自足的 Python 可執行環境（PEP 441 zipapp）的工具。",
+  "构建自包含的 Python 可执行环境（PEP 441 zipapp）的工具。"
+ ],
+ "cx-freeze": [
+  "將 Python 指令碼轉換為 Windows、macOS 與 Linux 的獨立執行檔與安裝程式。",
+  "将 Python 脚本转换为 Windows、macOS 和 Linux 的独立可执行文件和安装程序。"
+ ],
+ "pyarmor": [
+  "用於混淆 Python 指令碼的工具，可將混淆後的指令碼綁定至特定機器，或讓其到期失效。",
+  "用于混淆 Python 脚本的工具，可将混淆后的脚本绑定到特定机器，或使其到期失效。"
+ ],
+ "configparser": [
+  "（Python 標準函式庫）INI 檔案解析器。",
+  "（Python 标准库）INI 文件解析器。"
+ ],
+ "python-dotenv": [
+  "從 .env 檔案讀取鍵值對，並設為環境變數。",
+  "从 .env 文件读取键值对，并设置为环境变量。"
+ ],
+ "pydantic-settings": [
+  "使用 Pydantic 模型進行設定管理，具驗證功能，可從環境變數與機密檔案載入。",
+  "使用 Pydantic 模型进行设置管理，带验证功能，可从环境变量和密钥文件加载。"
+ ],
+ "hydra-core": [
+  "Hydra 是能優雅設定複雜應用程式的框架。",
+  "Hydra 是能优雅配置复杂应用的框架。"
+ ],
+ "dynaconf": [
+  "Dynaconf 是附有 Django 與 Flask 外掛的設定管理工具。",
+  "Dynaconf 是带有 Django 和 Flask 插件的配置管理器。"
+ ],
+ "cryptography": [
+  "旨在為 Python 開發者提供密碼學基本元件與實作範式的套件。",
+  "旨在为 Python 开发者提供密码学原语和实现方案的包。"
+ ],
+ "pynacl": [
+  "libsodium 的 Python 綁定；libsodium 是 Networking and Cryptography（NaCl）函式庫的分支。",
+  "libsodium 的 Python 绑定；libsodium 是 Networking and Cryptography（NaCl）库的分支。"
+ ],
+ "paramiko": [
+  "領先的原生 Python SSHv2 協定函式庫。",
+  "领先的原生 Python SSHv2 协议库。"
+ ],
+ "itsdangerous": [
+  "安全地將受信任的資料傳遞到不受信任的環境，再安全取回。",
+  "安全地将受信任的数据传递到不受信任的环境，再安全取回。"
+ ],
+ "mitmproxy": [
+  "支援 TLS 的互動式攔截 HTTP 代理，供滲透測試人員與軟體開發者使用。",
+  "支持 TLS 的交互式拦截 HTTP 代理，供渗透测试人员和软件开发者使用。"
+ ],
+ "impacket": [
+  "處理網路協定的 Python 類別合集，廣泛用於 Windows 與 Active Directory 測試。",
+  "处理网络协议的 Python 类合集，广泛用于 Windows 和 Active Directory 测试。"
+ ],
+ "sqlmap": [
+  "自動化 SQL 注入與資料庫接管工具。",
+  "自动化 SQL 注入与数据库接管工具。"
+ ],
+ "pwntools": [
+  "CTF 框架與漏洞利用開發函式庫。",
+  "CTF 框架与漏洞利用开发库。"
+ ],
+ "sherlock-project": [
+  "依使用者名稱在各社群網路中追查社群媒體帳號。",
+  "按用户名在各社交网络中追查社交媒体账号。"
+ ],
+ "pip-audit": [
+  "使用 Python Packaging Advisory Database 或 OSV，稽核 Python 環境與相依樹中的已知漏洞。",
+  "使用 Python Packaging Advisory Database 或 OSV，审计 Python 环境和依赖树中的已知漏洞。"
+ ],
+ "betterleaks": [
+  "在 git 歷史、目錄與檔案中找出外洩的機密資訊，出自 gitleaks 原作者之手。",
+  "在 git 历史、目录和文件中查找泄露的密钥信息，出自 gitleaks 原作者之手。"
+ ],
+ "nh3": [
+  "ammonia HTML 清理器的 Python 綁定，是 bleach 的快速替代品。",
+  "ammonia HTML 清理器的 Python 绑定，是 bleach 的快速替代品。"
+ ],
+ "secure": [
+  "為 Python Web 應用程式提供 HTTP 安全標頭，附 ASGI 與 WSGI 中介軟體。",
+  "为 Python Web 应用提供 HTTP 安全头，附带 ASGI 和 WSGI 中间件。"
+ ],
+ "pyserial": [
+  "適用於 Windows、macOS、Linux 與 BSD 的 Python 序列埠存取函式庫。",
+  "适用于 Windows、macOS、Linux 和 BSD 的 Python 串口访问库。"
+ ],
+ "pynput": [
+  "控制與監控輸入裝置的函式庫。",
+  "控制和监控输入设备的库。"
+ ],
+ "bleak": [
+  "使用 asyncio 的跨平台 Python 低功耗藍牙用戶端。",
+  "使用 asyncio 的跨平台 Python 低功耗蓝牙客户端。"
+ ],
+ "jumpstarter": [
+  "硬體迴路（hardware-in-the-loop）測試框架，附 Python 用戶端函式庫，可在實體與虛擬硬體上進行自動化測試。",
+  "硬件在环（hardware-in-the-loop）测试框架，附带 Python 客户端库，可在真实和虚拟硬件上进行自动化测试。"
+ ],
+ "pywin32": [
+  "Windows 的 Python 擴充功能。",
+  "Windows 的 Python 扩展。"
+ ],
+ "pythonnet": [
+  "Python 與 .NET 通用語言執行環境（CLR）的整合。",
+  "Python 与 .NET 公共语言运行时（CLR）的集成。"
+ ],
+ "pyenv-win": [
+  "Windows 的 Python 版本管理工具（rbenv-win 分支）。",
+  "Windows 的 Python 版本管理器（rbenv-win 分支）。"
+ ],
+ "winpython": [
+  "Windows 的可攜式 Python 發行版。",
+  "Windows 的便携式 Python 发行版。"
+ ],
+ "blinker": [
+  "快速的 Python 行程內訊號／事件派送系統。",
+  "快速的 Python 进程内信号/事件分发系统。"
+ ],
+ "boltons": [
+  "一組純 Python 工具程式。",
+  "一组纯 Python 实用工具。"
+ ],
+ "the-magician-ia-reader-ai-powered-nlp-tarot-insights": [
+  "歡迎使用 The Magician IA Reader！此專案提供一款獨特的應用程式，結合人工智慧的力量與塔羅占卜的神秘感。",
+  "欢迎使用 The Magician IA Reader！该项目提供一款独特的应用，将人工智能的力量与塔罗占卜的神秘感相结合。"
+ ],
+ "excaliflow": [
+  "附即時動畫流程的手繪風格圖表。像在 Excalidraw 中一樣勾勒 AI 代理、RAG 管線或系統架構，並即時觀看資料沿著箭頭流動。可連接圖形、自訂顏色與手繪風格，並匯出清晰的 2 倍 PNG 或 60fps 循環影片。",
+  "带实时动画流程的手绘风格图表。像在 Excalidraw 中一样勾勒 AI 代理、RAG 管道或系统架构，并实时观看数据沿着箭头流动。可连接图形、自定义颜色和手绘风格，并导出清晰的 2 倍 PNG 或 60fps 循环视频。"
+ ],
+ "gpt-oss-advanced-critique-improvement-loop": [
+  "透過 Groq 使用 GPT-OSS，展示「自動評論＋改進循環」模式的 Streamlit 應用程式。",
+  "通过 Groq 使用 GPT-OSS，展示“自动批评＋改进循环”模式的 Streamlit 应用。"
+ ],
+ "llm-optimization-tools": [
+  "一系列最佳化 LLM 應用程式的工具與技巧：降低成本、提升效能並最大化效率。",
+  "一系列优化 LLM 应用的工具与技巧：降低成本、提升性能并最大化效率。"
+ ],
+ "multimodal-video-moment-finder": [
+  "使用圖片或文字找出影片中的任何片刻。放入截圖即可找出它出現的位置，或用文字描述一個場景。純視覺比對，完全不需轉錄。",
+  "使用图片或文本找到视频中的任何时刻。拖入截图即可找出它出现的位置，或用文字描述一个场景。纯视觉匹配，完全无需转录。"
+ ],
+ "needle-a-new-way-to-find": [
+  "全新的搜尋方式：找到你想表達的意思，而不只是字面相符的內容。用自己的話描述你要找的東西，不必知道頁面上用的字詞。Needle 會找出相關段落，並直接在原文中標示出關鍵句子。可透過 Chrome 擴充功能在網頁上使用。",
+  "全新的搜索方式：找到你想表达的意思，而不只是字面匹配的内容。用自己的话描述你要找的东西，无需知道页面上用的词语。Needle 会找出相关段落，并直接在原文中高亮关键句子。可通过 Chrome 扩展在网页上使用。"
+ ],
+ "resume-job-matcher": [
+  "協助求職者針對每次應徵最佳化履歷的好工具。",
+  "帮助求职者针对每次申请优化简历的好工具。"
+ ],
+ "ripple-change-one-thing-find-what-else-needs-to-change": [
+  "改動一處，就找出其他所有需要跟著修改的地方，並提供修正建議。Ripple 會在你編輯時，直接在 Google 文件中抓出相關的不一致之處。修改日期、計畫或需求，即可看到哪些其他句子需要留意。快速、近乎即時的檢查會標示受影響的內容。",
+  "改动一处，就找出其他所有需要跟着修改的地方，并提供修正建议。Ripple 会在你编辑时，直接在 Google 文档中找出相关的不一致之处。修改日期、计划或需求，即可看到哪些其他句子需要注意。快速、近乎实时的检查会高亮受影响的内容。"
+ ],
+ "thinkpath-chatbot": [
+  "相關標章：MIT 授權、Node.js、Electron、Ollama。",
+  "相关徽章：MIT 许可证、Node.js、Electron、Ollama。"
+ ],
+ "advisor-orchestrator-worker": [
+  "單一模型是瓶頸；但一個擁有一顆大腦、二十雙手與一位董事會顧問的團隊則不是。",
+  "单一模型是瓶颈；但一个拥有一个大脑、二十双手和一位董事会顾问的团队则不是。"
+ ],
+ "commit-archaeologist-agent-skill": [
+  "git blame 告訴你誰最後修改了某一行；Commit Archaeologist 則重建這一行存在的原因。",
+  "git blame 告诉你谁最后修改了某一行；Commit Archaeologist 则重建这一行存在的原因。"
+ ],
+ "dependency-doctor-agent-skill": [
+  "Dependency Doctor 會檢查單一相依清單檔中表層、直接位於清單內的隱患。它能抓出未鎖定的版本、遮蔽標準函式庫的套件、過時的向後移植套件，以及清單內明顯的衝突；但不會診斷失敗的 pip 或 uv 相依解析。它在本機執行，由使用者主動呼叫。",
+  "Dependency Doctor 会检查单个依赖清单文件中表层、直接位于清单内的隐患。它能找出未锁定的版本、遮蔽标准库的包、过时的向后移植包，以及清单内明显的冲突；但不会诊断失败的 pip 或 uv 依赖解析。它在本地运行，由用户主动调用。"
+ ],
+ "skill-evals": [
+  "說明此儲存庫如何在技能發布前及之後每次變更時，檢查技能是否確實有效。結構：每個技能一個資料夾，位於 evals/ 下並與技能名稱對應。這些檔案絕不會隨安裝一起發布；技能資料夾只包含執行時所需的內容。",
+  "说明此仓库如何在技能发布前及之后每次变更时，检查技能是否确实有效。结构：每个技能一个文件夹，位于 evals/ 下并与技能名称对应。这些文件绝不会随安装一起发布；技能文件夹只包含运行时所需的内容。"
+ ],
+ "first-reader": [
+  "多數偵測 AI 垃圾內容的技能只看文字本身：禁用詞、句子長度、破折號，卻無法告訴你真實讀者是否會繼續讀下去。此技能模擬兩位讀者逐段閱讀你的草稿，並回報他們的閱讀經過：在哪裡開始感興趣、在哪裡……",
+  "多数检测 AI 垃圾内容的技能只看文本本身：禁用词、句子长度、破折号，却无法告诉你真实读者是否会继续读下去。此技能模拟两位读者逐段阅读你的草稿，并报告他们的阅读经过：在哪里开始感兴趣、在哪里……"
+ ],
+ "project-graveyard-agent-skill": [
+  "每位開發者都有這樣一個資料夾：二十幾個已死的專案，每個被放棄的原因都沒人寫下來。",
+  "每个开发者都有这样一个文件夹：二十几个已死的项目，每个被放弃的原因都没人写下来。"
+ ],
+ "scope-creep-detector": [
+  "將工作區、暫存、已儲存或分支的 diff 與一行意圖說明進行比對。它會標示無關路徑、新增相依套件、公開 API 重新命名、設定或 CI 修改、過大的區塊、僅格式變更的檔案，以及跨子系統擴散。輸出為本機 JSON 報告，供你決定保留、拆分或說明理由。",
+  "将工作区、暂存、已保存或分支的 diff 与一行意图说明进行比对。它会标记无关路径、新增依赖、公共 API 重命名、配置或 CI 修改、过大的代码块、仅格式变更的文件，以及跨子系统扩散。输出为本地 JSON 报告，供你决定保留、拆分或说明理由。"
+ ],
+ "self-improving-agent-skills": [
+  "使用以 Google ADK（Agent Development Kit）與 Gemini 打造的多代理系統，自動最佳化你的代理技能。上傳技能後，讓代理產生測試情境與評估標準，再看三個專門的 ADK 代理協作，透過反覆迭代改進你的技能。",
+  "使用基于 Google ADK（Agent Development Kit）和 Gemini 构建的多代理系统，自动优化你的代理技能。上传技能后，让代理生成测试场景和评估标准，再看三个专门的 ADK 代理协作，通过反复迭代改进你的技能。"
+ ],
+ "thinking-out-loud": [
+  "用語音對你的代理滔滔不絕，並在它行動前檢查它聽到了什麼。",
+  "用语音对你的代理滔滔不绝，并在它行动前检查它听到了什么。"
+ ],
+ "google-adk-crash-course": [
+  "完整的教學系列，從基礎到進階概念學習 Google 的 Agent Development Kit（ADK）。此速成課程旨在帶你從零到精通，使用 Google ADK 建構 AI 代理。",
+  "完整的教程系列，从基础到高级概念学习 Google 的 Agent Development Kit（ADK）。此速成课程旨在带你从零到精通，使用 Google ADK 构建 AI 代理。"
+ ],
+ "openai-agents-sdk-crash-course": [
+  "完整的教學系列，從基礎到進階概念學習 OpenAI 的 Agents SDK。此速成課程旨在帶你從零到精通，使用 OpenAI Agents SDK 建構 AI 代理。",
+  "完整的教程系列，从基础到高级概念学习 OpenAI 的 Agents SDK。此速成课程旨在带你从零到精通，使用 OpenAI Agents SDK 构建 AI 代理。"
+ ],
+ "always-on-hacker-news-briefing-agent": [
+  "AgentScout 是以 Google ADK 打造、全天候運作的 Hacker News 簡報代理。它會掃描 Hacker News 上關於 AI 代理、MCP、程式設計代理、工作流程自動化與 LLM 應用程式的高價值文章，再將最佳連結整理成精簡的工程簡報。",
+  "AgentScout 是基于 Google ADK 构建、全天候运行的 Hacker News 简报代理。它会扫描 Hacker News 上关于 AI 代理、MCP、编程代理、工作流自动化和 LLM 应用的高价值文章，再将最佳链接整理成精简的工程简报。"
+ ],
+ "release-radar-agent": [
+  "Release Radar 是以 Google ADK 打造、全天候運作的相依套件簡報代理。它會讀取 requirements.txt 或 package.json，將對應的相依套件與 GitHub 版本發布進行比對，只回報需要注意的變更：破壞性變更、棄用、安全修補、被撤回的版本，以及主版本變更。",
+  "Release Radar 是基于 Google ADK 构建、全天候运行的依赖简报代理。它会读取 requirements.txt 或 package.json，将对应的依赖与 GitHub 版本发布进行比对，只报告需要注意的变更：破坏性变更、弃用、安全修复、被撤回的版本，以及主版本变更。"
+ ],
+ "ai-dashboard-canvas-agent": [
+  "https://github.com/user-attachments/assets/9201d528-573f-43cc-9d31-571c362318a7",
+  "https://github.com/user-attachments/assets/9201d528-573f-43cc-9d31-571c362318a7"
+ ],
+ "ai-deep-research-agent": [
+  "深度研究助理，能規劃、搜尋網路、寫入虛擬檔案系統，並將每次工具呼叫以即時卡片呈現在工作區面板中。以 CopilotKit、Deep Agents、AG-UI 與 Tavily 打造，建構於 Next.js + LangGraph（Python）之上。",
+  "深度研究助手，能规划、搜索网络、写入虚拟文件系统，并将每次工具调用以实时卡片呈现在工作区面板中。基于 CopilotKit、Deep Agents、AG-UI 和 Tavily 构建，运行在 Next.js + LangGraph（Python）之上。"
+ ],
+ "ai-financial-coach-agent": [
+  "多代理財務教練，能分析你的預算、規劃儲蓄並制定還債策略，結果以互動式 UI 卡片呈現在獨立的報告分頁中。以 CopilotKit、AG-UI 與 Google 的 ADK 打造，建構於 Next.js 之上。",
+  "多代理财务教练，能分析你的预算、规划储蓄并制定还债策略，结果以交互式 UI 卡片呈现在独立的报告标签页中。基于 CopilotKit、AG-UI 和 Google 的 ADK 构建，运行在 Next.js 之上。"
+ ],
+ "ai-knowledge-explorer": [
+  "將檔案（文件或原始碼）丟進聊天機器人。代理會擷取實體、概念與關係（或模組、類別、函式與相依關係），再渲染出可供探索的互動式知識圖譜。",
+  "将文件（文档或源代码）拖入聊天机器人。代理会提取实体、概念和关系（或模块、类、函数和依赖关系），再渲染出可供探索的交互式知识图谱。"
+ ],
+ "ai-mcp-app-builder": [
+  "在聊天中描述一個 MCP 應用程式，即可取得一個即時運作的沙箱執行個體。以 CopilotKit、AG-UI、Mastra 與 E2B 沙箱打造。",
+  "在聊天中描述一个 MCP 应用，即可获得一个实时运行的沙箱实例。基于 CopilotKit、AG-UI、Mastra 和 E2B 沙箱构建。"
+ ],
+ "ai-shadcn-component-generator": [
+  "移植自上游的 CopilotKit/shadify 儲存庫。",
+  "移植自上游的 CopilotKit/shadify 仓库。"
+ ],
+ "generative-ui-starter-project": [
+  "以聊天驅動的看板，你與代理在同一份任務清單上協作。以 CopilotKit、AG-UI 與 LangGraph 打造，建構於 Next.js 之上。也可作為透過 A2UI 實現宣告式生成式 UI 的入門專案（內含航班搜尋範例）。",
+  "以聊天驱动的看板，你与代理在同一份任务清单上协作。基于 CopilotKit、AG-UI 和 LangGraph 构建，运行在 Next.js 之上。也可作为通过 A2UI 实现声明式生成式 UI 的入门项目（内含航班搜索示例）。"
+ ],
+ "mcp-apps-generative-ui-showcase": [
+  "https://github.com/user-attachments/assets/48eeab8d-7845-4d06-83ef-d518a807da03",
+  "https://github.com/user-attachments/assets/48eeab8d-7845-4d06-83ef-d518a807da03"
+ ],
+ "ai-travel-planner-mcp-agent-team": [
+  "精緻的 Streamlit AI 旅遊規劃應用程式，運用多個 MCP 伺服器與 Google Maps 整合，打造極為詳細的個人化旅遊行程。此應用程式使用 Airbnb MCP 取得真實住宿資料，並以自訂的 Google Maps MCP 進行精確的距離計算。",
+  "精致的 Streamlit AI 旅行规划应用，借助多个 MCP 服务器和 Google Maps 集成，打造极其详细的个性化旅行行程。该应用使用 Airbnb MCP 获取真实住宿数据，并通过自定义的 Google Maps MCP 进行精确的距离计算。"
+ ],
+ "browser-mcp-agent": [
+  "https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3",
+  "https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3"
+ ],
+ "github-mcp-agent": [
+  "透過 Model Context Protocol（MCP），讓你以自然語言查詢探索並分析 GitHub 儲存庫的 Streamlit 應用程式。",
+  "通过 Model Context Protocol（MCP），让你以自然语言查询探索并分析 GitHub 仓库的 Streamlit 应用。"
+ ],
+ "multi-mcp-intelligent-assistant": [
+  "Multi-MCP Intelligent Assistant 是一款強大的生產力工具，整合多個 Model Context Protocol（MCP）伺服器，透過自然語言互動無縫存取 GitHub、Perplexity、行事曆與 Gmail 服務。這個進階 AI 助理由 Agno 驅動。",
+  "Multi-MCP Intelligent Assistant 是一款强大的生产力工具，集成多个 Model Context Protocol（MCP）服务器，通过自然语言交互无缝访问 GitHub、Perplexity、日历和 Gmail 服务。这个高级 AI 助手由 Agno 驱动。"
+ ],
+ "multi-mcp-agent-router": [
+  "展示多代理＋MCP 模式的 Streamlit 應用程式：各個專門的 AI 代理分別連接不同的 MCP 伺服器，處理特定領域的任務。",
+  "展示多代理＋MCP 模式的 Streamlit 应用：各个专门的 AI 代理分别连接不同的 MCP 服务器，处理特定领域的任务。"
+ ],
+ "notion-mcp-agent": [
+  "在終端機中執行的 Notion 代理，透過 Notion MCP（Model Context Protocol）伺服器，以自然語言與你的 Notion 頁面互動。",
+  "在终端中运行的 Notion 代理，通过 Notion MCP（Model Context Protocol）服务器，以自然语言与你的 Notion 页面交互。"
+ ],
+ "openai-remote-mcp-tool-bridge": [
+  "學習如何在不使用代理框架的情況下，將單純的 OpenAI 函式呼叫迴圈連接到託管的 Streamable HTTP MCP 伺服器。",
+  "学习如何在不使用代理框架的情况下，将简单的 OpenAI 函数调用循环连接到托管的 Streamable HTTP MCP 服务器。"
+ ],
+ "agentic-rag-embedding-gemma": [
+  "此 Streamlit 應用程式展示代理式檢索增強生成（RAG）代理，使用 Google 的 EmbeddingGemma 產生嵌入向量、Llama 3.2 作為語言模型，全部透過 Ollama 在本機執行。",
+  "此 Streamlit 应用展示代理式检索增强生成（RAG）代理，使用 Google 的 EmbeddingGemma 生成嵌入向量、Llama 3.2 作为语言模型，全部通过 Ollama 在本地运行。"
+ ],
+ "agentic-rag-with-gpt-5": [
+  "以 Agno 框架打造的代理式 RAG 應用程式，採用 GPT-5 與 LanceDB，實現高效的知識檢索與問答。",
+  "基于 Agno 框架构建的代理式 RAG 应用，采用 GPT-5 和 LanceDB，实现高效的知识检索与问答。"
+ ],
+ "math-tutor-agent-agentic-rag-with-feedback-loop": [
+  "此專案實作 Agentic-RAG 架構，模擬一位能以逐步解說解答 JEE 等級數學題的數學教授。系統會在向量資料庫與網路搜尋之間智慧分派查詢、套用輸入／輸出防護機制，並納入人工回饋以持續改進。",
+  "该项目实现 Agentic-RAG 架构，模拟一位能以逐步讲解解答 JEE 级别数学题的数学教授。系统会在向量数据库和网络搜索之间智能分派查询、应用输入/输出防护机制，并纳入人工反馈以持续改进。"
+ ],
+ "agentic-rag-with-reasoning": [
+  "精緻的 RAG 系統，使用 Agno、Gemini 與 OpenAI 展示 AI 代理的逐步推理過程。使用者可新增網路來源、提出問題，並即時觀察代理具推理能力的思考過程。",
+  "精致的 RAG 系统，使用 Agno、Gemini 和 OpenAI 展示 AI 代理的逐步推理过程。用户可添加网络来源、提出问题，并实时观察代理具备推理能力的思考过程。"
+ ],
+ "typed-agentic-rag-with-pydantic-ai": [
+  "此 Streamlit 應用程式根據上傳的 PDF 或文件 URL 回答問題。每個回應都是經過驗證的 Answer 物件，包含精確的來源引文、區塊 ID、信心分數與是否作答的判定。若檢索結果太弱，應用程式會在呼叫語言模型之前就拒絕回答。",
+  "此 Streamlit 应用根据上传的 PDF 或文档 URL 回答问题。每个回应都是经过验证的 Answer 对象，包含精确的来源引文、分块 ID、置信度分数和是否作答的判定。若检索结果太弱，应用会在调用语言模型之前就拒绝回答。"
+ ],
+ "agentic-rag-with-langgraph-ai-blog-search": [
+  "2. 執行應用程式：bash streamlit run app.py",
+  "2. 运行应用程序：bash streamlit run app.py"
+ ],
+ "autorag-autonomous-rag-with-gpt-4o-and-vector-database": [
+  "點此跟著我們完整的逐步教學，透過詳細的程式碼解說、說明與最佳實務，學習如何從零打造此專案。",
+  "点击此处跟随我们完整的分步教程，通过详细的代码讲解、说明和最佳实践，学习如何从零构建该项目。"
+ ],
+ "contextual-ai-rag-agent": [
+  "整合 Contextual AI 託管式 RAG 平台的 Streamlit 應用程式。建立資料儲存區、匯入文件、啟動代理，並以你的資料為依據進行聊天。",
+  "集成 Contextual AI 托管式 RAG 平台的 Streamlit 应用。创建数据存储、导入文档、启动代理，并基于你的数据进行聊天。"
+ ],
+ "corrective-rag-agent": [
+  "智慧文件檢索：使用 Qdrant 向量儲存高效檢索文件；文件相關性評分：使用 Claude 4.5 sonnet 評估文件相關性；查詢轉換：必要時最佳化查詢以改善搜尋結果；網路搜尋備援：使用 Tavily API 進行網路搜尋。",
+  "智能文档检索：使用 Qdrant 向量存储高效检索文档；文档相关性评分：使用 Claude 4.5 sonnet 评估文档相关性；查询转换：必要时优化查询以改善搜索结果；网络搜索兜底：使用 Tavily API 进行网络搜索。"
+ ],
+ "deepseek-local-rag-reasoning-agent": [
+  "強大的推理代理，結合本機 Deepseek 模型與 RAG 功能。此應用程式使用 Deepseek（透過 Ollama）、以 Snowflake 產生嵌入向量、以 Qdrant 進行向量儲存，並以 Agno 進行代理編排，同時提供簡單的本機聊天與進階的 RAG 增強互動。",
+  "强大的推理代理，结合本地 Deepseek 模型与 RAG 功能。该应用使用 Deepseek（通过 Ollama）、以 Snowflake 生成嵌入向量、以 Qdrant 进行向量存储，并以 Agno 进行代理编排，同时提供简单的本地聊天和高级的 RAG 增强交互。"
+ ],
+ "agentic-rag-with-gemini-flash-thinking": [
+  "以全新 Gemini 2.0 Flash Thinking 模型與 gemini-exp-1206 打造的代理式 RAG 系統，使用 Qdrant 進行向量儲存、Agno（前身為 phidata）進行代理編排。此應用程式具備智慧查詢改寫、文件處理與網路搜尋備援功能，以提供全面的回答。",
+  "基于全新 Gemini 2.0 Flash Thinking 模型和 gemini-exp-1206 构建的代理式 RAG 系统，使用 Qdrant 进行向量存储、Agno（前身为 phidata）进行代理编排。该应用具备智能查询改写、文档处理和网络搜索兜底功能，以提供全面的回答。"
+ ],
+ "rag-app-with-hybrid-search": [
+  "強大的文件問答應用程式，運用混合搜尋（RAG）與 Claude 的進階語言能力提供全面的答案。以 RAGLite 進行穩健的文件處理與檢索、以 Streamlit 提供直覺的聊天介面，此系統能無縫結合文件內容。",
+  "强大的文档问答应用，借助混合搜索（RAG）和 Claude 的高级语言能力提供全面的答案。以 RAGLite 进行稳健的文档处理与检索、以 Streamlit 提供直观的聊天界面，该系统能无缝结合文档内容。"
+ ],
+ "knowledge-graph-rag-with-verifiable-citations": [
+  "展示以知識圖譜為基礎的檢索增強生成（RAG）如何提供多跳推理，並具完全可驗證之來源歸屬的 Streamlit 應用程式。",
+  "展示基于知识图谱的检索增强生成（RAG）如何提供多跳推理，并具备完全可验证的来源归属的 Streamlit 应用。"
+ ],
+ "llama3-1-local-rag": [
+  "應用程式使用 WebBaseLoader 載入網頁資料，並以 RecursiveCharacterTextSplitter 切分成區塊；使用 Chroma 建立 Ollama 嵌入向量與向量儲存；並建立 RAG（檢索增強生成）鏈，依據使用者的查詢檢索相關文件。",
+  "应用使用 WebBaseLoader 加载网页数据，并用 RecursiveCharacterTextSplitter 切分成块；使用 Chroma 创建 Ollama 嵌入向量和向量存储；并建立 RAG（检索增强生成）链，根据用户的查询检索相关文档。"
+ ],
+ "local-rag-app-with-hybrid-search": [
+  "強大的文件問答應用程式，運用混合搜尋（RAG）與本機 LLM 提供全面的答案。以 RAGLite 進行穩健的文件處理與檢索、以 Streamlit 提供直覺的聊天介面，此系統結合文件專屬知識與本機 LLM 的能力。",
+  "强大的文档问答应用，借助混合搜索（RAG）和本地 LLM 提供全面的答案。以 RAGLite 进行稳健的文档处理与检索、以 Streamlit 提供直观的聊天界面，该系统结合文档专属知识与本地 LLM 的能力。"
+ ],
+ "local-rag-agent": [
+  "此應用程式使用透過 Ollama 執行的 Llama 3.2 實作檢索增強生成（RAG）系統，並以 Qdrant 作為向量資料庫。以 Agno v2.0 打造。",
+  "该应用使用通过 Ollama 运行的 Llama 3.2 实现检索增强生成（RAG）系统，并以 Qdrant 作为向量数据库。基于 Agno v2.0 构建。"
+ ],
+ "multimodal-agentic-rag": [
+  "以 Gemini Embedding 2 與 Google ADK 打造的多模態 RAG 應用程式。加入文字、URL、PDF、圖片、音訊或影片並提出問題，即可獲得有所依據、附明確引用來源的答案。",
+  "基于 Gemini Embedding 2 和 Google ADK 构建的多模态 RAG 应用。添加文本、URL、PDF、图片、音频或视频并提出问题，即可获得有据可依、附明确引用来源的答案。"
+ ],
+ "qwen-3-local-rag-reasoning-agent": [
+  "此 RAG 應用程式示範如何透過 Ollama 使用本機執行的 Qwen 3 與 Gemma 3 模型，建構強大的檢索增強生成（RAG）系統。它結合文件處理、向量搜尋與網路搜尋功能，為使用者查詢提供準確且具脈絡感知的回應。",
+  "该 RAG 应用演示如何通过 Ollama 使用本地运行的 Qwen 3 和 Gemma 3 模型，构建强大的检索增强生成（RAG）系统。它结合文档处理、向量搜索和网络搜索功能，为用户查询提供准确且具备上下文感知的回应。"
+ ],
+ "rag-as-a-service": [
+  "使用 Claude 3.5 Sonnet 與 Ragie.ai 建構並部署可用於正式環境的檢索增強生成（RAG）服務。此實作讓你以不到 50 行 Python 程式碼，建立具友善 Streamlit 介面的文件查詢系統。",
+  "使用 Claude 3.5 Sonnet 和 Ragie.ai 构建并部署可用于生产环境的检索增强生成（RAG）服务。此实现让你用不到 50 行 Python 代码，创建带有友好 Streamlit 界面的文档查询系统。"
+ ],
+ "rag-agent-with-cohere-r": [
+  "以 Cohere 新模型 Command-r7b-12-2024 打造的代理式 RAG 系統，使用 Qdrant 進行向量儲存、Langchain 處理 RAG、LangGraph 進行編排。使用者可上傳文件、針對文件提問，並獲得 AI 驅動的回應，必要時會改用網路搜尋。",
+  "基于 Cohere 新模型 Command-r7b-12-2024 构建的代理式 RAG 系统，使用 Qdrant 进行向量存储、Langchain 处理 RAG、LangGraph 进行编排。用户可上传文档、针对文档提问，并获得 AI 驱动的回应，必要时会改用网络搜索。"
+ ],
+ "pharmaquery": [
+  "2. 執行應用程式：bash streamlit run app.py",
+  "2. 运行应用程序：bash streamlit run app.py"
+ ],
+ "rag-agent-with-database-routing": [
+  "展示具智慧查詢路由之進階 RAG 代理實作的 Streamlit 應用程式。系統結合多個專門資料庫與智慧備援機制，確保對使用者查詢提供可靠且準確的回應。",
+  "展示带智能查询路由的高级 RAG 代理实现的 Streamlit 应用。系统结合多个专用数据库与智能兜底机制，确保对用户查询提供可靠且准确的回应。"
+ ],
+ "rag-failure-diagnostics-clinic": [
+  "小型、與框架無關的 RAG 失敗診斷診所。",
+  "小型、与框架无关的 RAG 故障诊断诊所。"
+ ],
+ "vision-rag-with-cohere-embed-4": [
+  "強大的視覺檢索增強生成（RAG）系統，使用 Cohere 最先進的 Embed-4 模型進行多模態嵌入，並以 Google 高效的 Gemini 2.5 Flash 模型回答關於圖片與 PDF 頁面的問題。",
+  "强大的视觉检索增强生成（RAG）系统，使用 Cohere 最先进的 Embed-4 模型进行多模态嵌入，并以 Google 高效的 Gemini 2.5 Flash 模型回答关于图片和 PDF 页面的问题。"
+ ],
+ "ai-blog-to-podcast-agent": [
+  "部落格擷取：使用 Firecrawl API 擷取任何公開部落格 URL 的完整內容。",
+  "博客抓取：使用 Firecrawl API 抓取任何公开博客 URL 的完整内容。"
+ ],
+ "breakup-recovery-agent-team": [
+  "這是一款 AI 驅動的應用程式，由一組專門的 AI 代理提供支持、指引與情緒抒發訊息，協助使用者在情緒上走出分手。此應用程式以 Streamlit 與 Agno 打造，並運用 Gemini 2.0 Flash（Google Vision Model）。",
+  "这是一款 AI 驱动的应用，由一组专门的 AI 代理提供支持、指导和情绪宣泄消息，帮助用户在情绪上走出分手。该应用基于 Streamlit 和 Agno 构建，并使用 Gemini 2.0 Flash（Google Vision Model）。"
+ ],
+ "ai-data-analysis-agent": [
+  "以 Agno Agent 框架與 OpenAI 的 gpt-4o 模型打造的 AI 資料分析代理。此代理透過自然語言查詢協助使用者分析 CSV、Excel 等資料檔案，由 OpenAI 語言模型與 DuckDB 提供高效資料處理，讓資料分析更容易上手。",
+  "基于 Agno Agent 框架和 OpenAI 的 gpt-4o 模型构建的 AI 数据分析代理。该代理通过自然语言查询帮助用户分析 CSV、Excel 等数据文件，由 OpenAI 语言模型和 DuckDB 提供高效数据处理，让数据分析更易上手。"
+ ],
+ "ai-data-visualization-agent": [
+  "由 LLM 驅動、扮演你個人資料視覺化專家的 Streamlit 應用程式。只要上傳資料集並以自然語言提問，AI 代理就會分析你的資料、產生合適的視覺化圖表，並透過圖表與統計等方式提供洞察。",
+  "由 LLM 驱动、充当你个人数据可视化专家的 Streamlit 应用。只需上传数据集并以自然语言提问，AI 代理就会分析你的数据、生成合适的可视化图表，并通过图表和统计等方式提供洞察。"
+ ],
+ "life-insurance-coverage-advisor-agent": [
+  "協助使用者估算可能需要的定期壽險保額，並列出目前可選保單方案的 Streamlit 應用程式。此應用程式由 Agno 代理框架驅動，使用 OpenAI GPT-5 作為 LLM、E2B 沙箱進行確定性的保額計算，並使用 Firecrawl。",
+  "帮助用户估算可能需要的定期寿险保额，并列出当前可选保单方案的 Streamlit 应用。该应用由 Agno 代理框架驱动，使用 OpenAI GPT-5 作为 LLM、E2B 沙箱进行确定性的保额计算，并使用 Firecrawl。"
+ ],
+ "medical-imaging-diagnosis-agent": [
+  "以 agno 打造、由 Gemini 2.0 Flash 驅動的醫學影像診斷代理，針對各類掃描的醫學影像提供 AI 輔助分析。此代理扮演醫學影像診斷專家，分析各種類型的醫學影像與影片，提供詳細的診斷洞察與說明。",
+  "基于 agno 构建、由 Gemini 2.0 Flash 驱动的医学影像诊断代理，针对各类扫描的医学影像提供 AI 辅助分析。该代理充当医学影像诊断专家，分析各种类型的医学影像和视频，提供详细的诊断洞察与解释。"
+ ],
+ "ai-meme-generator-agent-browser-use": [
+  "AI Meme Generator Agent 是一款強大的瀏覽器自動化工具，使用 AI 代理製作迷因。此應用程式結合多 LLM 能力與自動化瀏覽器互動，透過直接操作網站，依文字提示產生迷因。",
+  "AI Meme Generator Agent 是一款强大的浏览器自动化工具，使用 AI 代理制作梗图。该应用结合多 LLM 能力与自动化浏览器交互，通过直接操作网站，根据文本提示生成梗图。"
+ ],
+ "ai-music-generator-agent": [
+  "這是一款基於 Streamlit 的應用程式，讓使用者透過 ModelsLab API 與 OpenAI 的 GPT-4 模型產生音樂。使用者可輸入描述想要音樂類型的提示，應用程式便會依提示產生 MP3 格式的音樂曲目。",
+  "这是一款基于 Streamlit 的应用，让用户通过 ModelsLab API 和 OpenAI 的 GPT-4 模型生成音乐。用户可输入描述想要的音乐类型的提示，应用便会根据提示生成 MP3 格式的音乐曲目。"
+ ],
+ "ai-reasoning-agent": [
+  "AI Reasoning Agent 運用進階 AI 模型，提供具洞察力的推理與決策能力。此代理旨在透過處理資訊並產生結構化輸出，協助使用者完成各種分析任務。",
+  "AI Reasoning Agent 借助高级 AI 模型，提供富有洞察力的推理与决策能力。该代理旨在通过处理信息并生成结构化输出，帮助用户完成各种分析任务。"
+ ],
+ "ai-startup-trend-analysis-agent": [
+  "AI Startup Trend Analysis Agent 是為新手創業者打造的工具，透過辨識特定產業中的新興趨勢、潛在市場缺口與成長機會，產生可付諸行動的洞察。創業者可運用這些資料驅動的洞察來驗證構想、發掘市場機會。",
+  "AI Startup Trend Analysis Agent 是为新手创业者打造的工具，通过识别特定行业中的新兴趋势、潜在市场空白和增长机会，生成可落地的洞察。创业者可利用这些数据驱动的洞察来验证想法、发现市场机会。"
+ ],
+ "full-agent-natural-language-question-paid-data-answer": [
+  "擁有自己加密貨幣錢包、會自行付費取得所需資料的 AI 代理：不需 API 金鑰、不需訂閱、不需註冊。",
+  "拥有自己加密货币钱包、会自行付费获取所需数据的 AI 代理：无需 API 密钥、无需订阅、无需注册。"
+ ],
+ "multimodal-ai-agent": [
+  "使用 Google Gemini 2.5 模型、結合影片分析與網路搜尋能力的 Streamlit 應用程式。此代理可分析上傳的影片，並結合視覺理解與網路搜尋來回答問題。",
+  "使用 Google Gemini 2.5 模型、结合视频分析与网络搜索能力的 Streamlit 应用。该代理可分析上传的视频，并结合视觉理解与网络搜索来回答问题。"
+ ],
+ "openai-researcher-agent": [
+  "多代理架構：分流代理（Triage Agent）規劃研究方法並協調工作流程；研究代理（Research Agent）搜尋網路並蒐集相關資訊；編輯代理（Editor Agent）將蒐集到的事實彙整成完整報告。",
+  "多代理架构：分诊代理（Triage Agent）规划研究方法并协调工作流；研究代理（Research Agent）搜索网络并收集相关信息；编辑代理（Editor Agent）将收集到的事实汇编成完整报告。"
+ ],
+ "web-scraping-ai-agent": [
+  "使用 ScrapeGraphAI 的 AI 驅動網頁擷取：以自然語言提示從網站擷取結構化資料。此代理使用開源的 scrapegraphai 函式庫在本機執行。",
+  "使用 ScrapeGraphAI 的 AI 驱动网页抓取：以自然语言提示从网站提取结构化数据。该代理使用开源的 scrapegraphai 库在本地运行。"
+ ],
+ "xai-finance-agent": [
+  "此應用程式建立由 xAI Grok 模型驅動的財務分析代理，結合即時股票資料與網路搜尋能力，並透過互動式 playground 介面提供結構化的財務洞察。",
+  "该应用创建由 xAI Grok 模型驱动的财务分析代理，结合实时股票数据与网络搜索能力，并通过交互式 playground 界面提供结构化的财务洞察。"
+ ],
+ "self-guided-ai-audio-tour-agent": [
+  "對話式語音代理系統，依據使用者的位置、感興趣的領域與導覽時長，產生沉浸式的自助語音導覽。基於使用 OpenAI Agents SDK 的多代理架構、即時資訊檢索與富表現力的 TTS，輸出自然的語音。",
+  "对话式语音代理系统，根据用户的位置、感兴趣的领域和导览时长，生成沉浸式的自助语音导览。基于使用 OpenAI Agents SDK 的多代理架构、实时信息检索和富有表现力的 TTS，输出自然的语音。"
+ ],
+ "customer-support-voice-agent": [
+  "由 OpenAI SDK 驅動的客服代理應用程式，運用 OpenAI 的 GPT-4o 與 TTS 能力，以語音回答關於你知識庫的問題。系統使用 Firecrawl 爬取文件網站，並將內容處理成可搜尋的知識庫。",
+  "由 OpenAI SDK 驱动的客服代理应用，借助 OpenAI 的 GPT-4o 和 TTS 能力，以语音回答关于你知识库的问题。系统使用 Firecrawl 爬取文档网站，并将内容处理成可搜索的知识库。"
+ ],
+ "insurance-claim-live-agent-team": [
+  "能說話、聆聽、透過你的攝影機查看損壞情況，並在對話持續進行時繪製事故示意圖的保險理賠代理。以 Gemini 3.8 Live 打造，並可選用即時虛擬化身，同步呈現語音與影像。",
+  "能说话、聆听、通过你的摄像头查看损坏情况，并在对话持续进行时绘制事故示意图的保险理赔代理。基于 Gemini 3.8 Live 构建，并可选用实时虚拟形象，同步呈现语音和视频。"
+ ],
+ "voice-rag-openaisdk": [
+  "此指令碼示範如何使用 OpenAI 的 SDK 與 Streamlit 建構支援語音的檢索增強生成（RAG）系統。使用者可上傳 PDF 文件、提出問題，並透過 OpenAI 的文字轉語音功能同時取得文字與語音回應。",
+  "该脚本演示如何使用 OpenAI 的 SDK 和 Streamlit 构建支持语音的检索增强生成（RAG）系统。用户可上传 PDF 文档、提出问题，并通过 OpenAI 的文本转语音功能同时获得文本和语音回应。"
+ ],
+ "ai-3d-pygame-visualizer-with-deepseek-r1": [
+  "此專案透過 PyGame 程式碼產生器與結合瀏覽器操作的視覺化工具，展示 R1 的程式設計能力。系統使用 DeepSeek 進行推理、OpenAI 擷取程式碼，並以瀏覽器自動化代理在 Trinket.io 上將程式碼視覺化。",
+  "该项目通过 PyGame 代码生成器和结合浏览器操作的可视化工具，展示 R1 的编程能力。系统使用 DeepSeek 进行推理、OpenAI 提取代码，并以浏览器自动化代理在 Trinket.io 上将代码可视化。"
+ ],
+ "agent-white-vs-agent-black-chess-game": [
+  "進階西洋棋遊戲系統，兩個 AI 代理在 Streamlit 應用程式中使用 Autogen 彼此對弈，具備穩健的走步驗證與遊戲狀態管理。",
+  "高级国际象棋游戏系统，两个 AI 代理在 Streamlit 应用中使用 Autogen 相互对弈，具备稳健的走子验证和游戏状态管理。"
+ ],
+ "agent-x-vs-agent-o-tic-tac-toe-game": [
+  "互動式井字遊戲，由不同語言模型驅動的兩個 AI 代理彼此對戰，以 Agno Agent 框架打造，並以 Streamlit 作為 UI。",
+  "交互式井字棋游戏，由不同语言模型驱动的两个 AI 代理相互对战，基于 Agno Agent 框架构建，并以 Streamlit 作为 UI。"
+ ],
+ "aqi-analysis-agent": [
+  "AQI Analysis Agent 是由 Firecrawl 與 Agno 的 AI Agent 框架驅動的強大空氣品質監測與健康建議工具。此應用程式分析即時空氣品質資料並提供個人化健康建議，協助使用者對戶外活動做出明智決定。",
+  "AQI Analysis Agent 是由 Firecrawl 和 Agno 的 AI Agent 框架驱动的强大空气质量监测与健康建议工具。该应用分析实时空气质量数据并提供个性化健康建议，帮助用户对户外活动做出明智决定。"
+ ],
+ "codebase-migration-refactor-planner-langgraph": [
+  "以 LangGraph 與 Streamlit 打造、AI 驅動的多代理程式碼庫遷移助理，可規劃逐檔重構任務、執行人機協作（HITL）風險審查、分派平行的重構 worker，並彙整完整的 diff 與視覺化風險圖表。",
+  "基于 LangGraph 和 Streamlit 构建、AI 驱动的多代理代码库迁移助手，可规划逐文件重构任务、执行人机协同（HITL）风险审查、分派并行的重构 worker，并汇总完整的 diff 与可视化风险图表。"
+ ],
+ "ai-domain-deep-research-agent": [
+  "以 Agno Agent 框架、Together AI 的 Qwen 模型與 Composio 工具打造的進階 AI 研究代理。此代理透過產生研究問題、經由多個搜尋引擎尋找答案並彙整成專業報告，協助使用者針對任何主題進行全面研究。",
+  "基于 Agno Agent 框架、Together AI 的 Qwen 模型和 Composio 工具构建的高级 AI 研究代理。该代理通过生成研究问题、借助多个搜索引擎查找答案并汇编成专业报告，帮助用户针对任何主题进行全面研究。"
+ ],
+ "ai-email-gtm-outreach-agent": [
+  "端到端的多代理 Streamlit 應用程式，使用 GPT-5 與 Exa 自動化 B2B 外聯。它會找出相關公司、找到合適的聯絡人（創辦人辦公室、GTM／銷售主管、合作夥伴／BD、產品行銷），研究網站與 Reddit 洞察，並草擬量身打造的郵件。",
+  "端到端的多代理 Streamlit 应用，使用 GPT-5 和 Exa 自动化 B2B 外联。它会找出相关公司、找到合适的联系人（创始人办公室、GTM/销售负责人、合作伙伴/BD、产品营销），研究网站和 Reddit 洞察，并起草量身定制的邮件。"
+ ],
+ "ai-financial-coach-agent-with-google-adk": [
+  "AI Financial Coach 是由 Google ADK（Agent Development Kit）框架驅動的個人化財務顧問。此應用程式根據使用者輸入的收入、支出、債務與財務目標，提供全面的財務分析與建議。",
+  "AI Financial Coach 是由 Google ADK（Agent Development Kit）框架驱动的个性化财务顾问。该应用根据用户输入的收入、支出、债务和财务目标，提供全面的财务分析与建议。"
+ ],
+ "ai-home-renovation-planner-agent": [
+  "以 Google ADK 打造的多代理系統，運用 Gemini 3 Flash 與 Gemini 3 Pro 的多模態能力，分析你的空間照片、建立個人化裝修計畫，並產生擬真渲染圖。",
+  "基于 Google ADK 构建的多代理系统，借助 Gemini 3 Flash 和 Gemini 3 Pro 的多模态能力，分析你的空间照片、制定个性化装修方案，并生成照片级渲染图。"
+ ],
+ "ai-mental-wellbeing-agent-team": [
+  "AI Mental Wellbeing Agent Team 是由 AG2（前身為 AutoGen）AI Agent 框架驅動、給予支持的心理健康評估與指引系統。此應用程式透過協調多個專門的 AI 代理提供個人化的心理健康支持，每個代理各自專注於心理健康的不同面向。",
+  "AI Mental Wellbeing Agent Team 是由 AG2（前身为 AutoGen）AI Agent 框架驱动、给予支持的心理健康评估与指导系统。该应用通过协调多个专门的 AI 代理提供个性化的心理健康支持，每个代理各自专注于心理健康的不同方面。"
+ ],
+ "ai-negotiation-battle-simulator": [
+  "觀看兩個 AI 代理在一場史詩級二手車議價中一決高下！後端代理以 Google ADK 打造，並以 AG-UI + CopilotKit 打造令人驚豔的響應式前端。",
+  "观看两个 AI 代理在一场史诗级二手车议价中一决高下！后端代理基于 Google ADK 构建，并以 AG-UI + CopilotKit 打造令人惊艳的响应式前端。"
+ ],
+ "self-evolving-ai-agent": [
+  "以 EvoAgentX 打造的多代理應用程式，可將單一自然語言目標轉為可運作的程式。它會自動產生多代理工作流程並執行以產出程式碼，再用第二個模型驗證並修復程式碼，完全不需手動串接代理。",
+  "基于 EvoAgentX 构建的多代理应用，可将单个自然语言目标转为可运行的程序。它会自动生成多代理工作流并执行以产出代码，再用第二个模型验证并修复代码，完全无需手动连接代理。"
+ ],
+ "ai-speech-trainer-agent": [
+  "無論你是在準備 TED 演講、面試或學校報告，AI Speech Trainer 都能提供個人化回饋，協助你提升公開演說技巧：指出你的優缺點，並給予寶貴建議，讓你說得更好、更清楚。",
+  "无论你是在准备 TED 演讲、面试还是学校演示，AI Speech Trainer 都能提供个性化反馈，帮助你提升公开演讲技巧：指出你的优缺点，并给出宝贵建议，让你讲得更好、更清楚。"
+ ],
+ "devpulseai-multi-agent-signal-intelligence": [
+  "參考實作，示範如何建構多代理管線：彙整多個來源的技術訊號、評分其相關性、評估風險，並綜合產出可付諸行動的情報摘要。",
+  "参考实现，演示如何构建多代理管道：汇总多个来源的技术信号、为其相关性评分、评估风险，并综合生成可落地的情报摘要。"
+ ],
+ "multi-agent-researcher": [
+  "此 Streamlit 應用程式讓你使用由 GPT-4o 驅動的 AI 助理團隊，研究 HackerNews 上的熱門文章與使用者。",
+  "该 Streamlit 应用让你使用由 GPT-4o 驱动的 AI 助手团队，研究 HackerNews 上的热门文章和用户。"
+ ],
+ "multi-agent-trust-layer-secure-agent-to-agent-communication": [
+  "學習如何為多代理系統建構信任層，讓 AI 代理之間能進行安全委派、信任評分與政策執行。",
+  "学习如何为多代理系统构建信任层，让 AI 代理之间能够进行安全委派、信任评分和策略执行。"
+ ],
+ "ai-product-launch-intelligence-agent": [
+  "為上市（GTM）與產品行銷團隊打造的精簡情報中心。以 Streamlit + Agno（GPT-4o）+ Firecrawl 打造，將分散的公開網路資料轉為精簡、可付諸行動的產品發布洞察。",
+  "为上市（GTM）和产品营销团队打造的精简情报中心。基于 Streamlit + Agno（GPT-4o）+ Firecrawl 构建，将分散的公开网络数据转为精简、可落地的产品发布洞察。"
+ ],
+ "trust-gated-multi-agent-research-team": [
+  "建構多代理研究管線：每個 AI 代理參與前都必須通過信任驗證，且每個動作都會記錄在可獨立驗證的雜湊鏈稽核軌跡中。",
+  "构建多代理研究管道：每个 AI 代理参与前都必须通过信任验证，且每个操作都会记录在可独立验证的哈希链审计追踪中。"
+ ],
+ "ai-agent-governance-policy-based-sandboxing": [
+  "學習如何建構治理層，對 AI 代理強制套用確定性政策，在危險動作執行前就加以阻止。",
+  "学习如何构建治理层，对 AI 代理强制执行确定性策略，在危险操作执行前就加以阻止。"
+ ],
+ "ai-consultant-agent-with-google-adk": [
+  "由 Google Agent Development Kit 驅動的強大商業顧問，透過即時網路研究提供全面的市場分析、策略規劃與可付諸行動的商業建議。",
+  "由 Google Agent Development Kit 驱动的强大商业顾问，通过实时网络研究提供全面的市场分析、战略规划和可落地的商业建议。"
+ ],
+ "ai-customer-support-agent": [
+  "此 Streamlit 應用程式實作 AI 驅動的客服代理，針對以 GPT-4o 產生的合成資料提供服務。代理使用 OpenAI 的 GPT-4o 模型，並透過 Mem0 函式庫搭配 Qdrant 向量儲存，保存過往互動的記憶。",
+  "该 Streamlit 应用实现 AI 驱动的客服代理，针对用 GPT-4o 生成的合成数据提供服务。代理使用 OpenAI 的 GPT-4o 模型，并通过 Mem0 库配合 Qdrant 向量存储，保存过往交互的记忆。"
+ ],
+ "deep-research-agent-with-openai-agents-sdk-and-firecrawl": [
+  "強大的研究助理，運用 OpenAI 的 Agents SDK 與 Firecrawl 的深度研究能力，針對任何主題與問題進行全面的網路研究。",
+  "强大的研究助手，借助 OpenAI 的 Agents SDK 和 Firecrawl 的深度研究能力，针对任何主题和问题进行全面的网络研究。"
+ ],
+ "ai-email-gtm-reachout-agent": [
+  "智慧、全自動的 B2B 外聯系統，使用 AI 代理找出公司、找到決策者、研究公司情報，並產生個人化的陌生開發郵件。",
+  "智能、全自动的 B2B 外联系统，使用 AI 代理发现公司、找到决策者、研究公司情报，并生成个性化的冷启动邮件。"
+ ],
+ "ai-fraud-investigation-agent": [
+  "AI 驅動的自主詐欺調查代理，將托育業者的執照紀錄與實體建築資料交叉比對以偵測異常。此代理使用公開資料（Cook County 不動產紀錄、Illinois DCFS 執照、Google Maps 與州務卿資料）來找出相關設施。",
+  "AI 驱动的自主欺诈调查代理，将托育机构的执照记录与实体建筑数据交叉比对以检测异常。该代理使用公开数据（Cook County 房产记录、Illinois DCFS 执照、Google Maps 和州务卿数据）来找出相关设施。"
+ ],
+ "ai-health-fitness-planner-agent": [
+  "AI Health & Fitness Planner 是由 Agno AI Agent 框架驅動的個人化健康與健身代理。此應用程式根據使用者輸入的年齡、體重、身高、活動量、飲食偏好與健身目標，產生量身打造的飲食與健身計畫。",
+  "AI Health & Fitness Planner 是由 Agno AI Agent 框架驱动的个性化健康与健身代理。该应用根据用户输入的年龄、体重、身高、活动水平、饮食偏好和健身目标，生成量身定制的饮食与健身计划。"
+ ],
+ "ai-investment-agent": [
+  "這個 AI 驅動的投資代理以 Agno 的 AgentOS 框架打造，可分析股票並產生詳細的投資報告。透過結合 GPT-5.2 與 Yahoo Finance 資料，此應用程式提供有價值的洞察，協助你做出明智的投資決策。",
+  "这个 AI 驱动的投资代理基于 Agno 的 AgentOS 框架构建，可分析股票并生成详细的投资报告。通过结合 GPT-5.2 与 Yahoo Finance 数据，该应用提供有价值的洞察，帮助你做出明智的投资决策。"
+ ],
+ "ai-journalist-agent": [
+  "此 Streamlit 應用程式是 AI 驅動的記者代理，使用 OpenAI GPT-4o 產生高品質文章。它將研究、撰寫與編輯文章的流程自動化，讓你輕鬆針對任何主題創作引人入勝的內容。",
+  "该 Streamlit 应用是 AI 驱动的记者代理，使用 OpenAI GPT-4o 生成高质量文章。它将研究、撰写和编辑文章的流程自动化，让你轻松针对任何主题创作引人入胜的内容。"
+ ],
+ "ai-meeting-agent": [
+  "此 Streamlit 應用程式運用多個 AI 代理建立完整的會議準備資料。它使用 OpenAI 的 GPT-4、Anthropic 的 Claude，以及用於網路搜尋的 Serper API，產生背景分析、產業洞察、會議策略與主管簡報。",
+  "该 Streamlit 应用借助多个 AI 代理创建完整的会议准备材料。它使用 OpenAI 的 GPT-4、Anthropic 的 Claude，以及用于网络搜索的 Serper API，生成背景分析、行业洞察、会议策略和高管简报。"
+ ],
+ "ai-movie-production-agent": [
+  "此 Streamlit 應用程式是 AI 驅動的電影製作助理，使用 Claude 3.5 Sonnet 模型協助實現你的電影構想。它將劇本撰寫與選角流程自動化，讓你輕鬆打造引人入勝的電影概念。",
+  "该 Streamlit 应用是 AI 驱动的电影制作助手，使用 Claude 3.5 Sonnet 模型帮助实现你的电影构想。它将剧本创作和选角流程自动化，让你轻松打造引人入胜的电影概念。"
+ ],
+ "ai-personal-finance-agent": [
+  "此 Streamlit 應用程式是 AI 驅動的個人理財規劃工具，使用 OpenAI GPT-4o 產生個人化財務計畫。它將研究、規劃與制定量身打造的預算、投資策略與儲蓄目標的流程自動化，讓你掌控自己的財務。",
+  "该 Streamlit 应用是 AI 驱动的个人理财规划工具，使用 OpenAI GPT-4o 生成个性化财务计划。它将研究、规划和制定量身定制的预算、投资策略与储蓄目标的流程自动化，让你掌控自己的财务。"
+ ],
+ "ai-recipe-meal-planning-agent": [
+  "以 Agno 打造的智慧餐點規劃代理，可根據你的食材與飲食偏好，協助你發掘食譜、分析營養、估算成本並建立每週餐點計畫。",
+  "基于 Agno 构建的智能膳食规划代理，可根据你的食材和饮食偏好，帮助你发现食谱、分析营养、估算成本并制定每周膳食计划。"
+ ],
+ "ai-startup-insight-with-firecrawl-fire-1-agent": [
+  "以 Firecrawl 的 FIRE-1 代理＋extract v1 端點與 Agno Agent 框架打造的進階網頁擷取與分析工具，可立即取得新創公司的詳細資訊！此應用程式會自動從新創網站擷取結構化資料，並提供 AI 驅動的商業分析。",
+  "基于 Firecrawl 的 FIRE-1 代理＋extract v1 端点和 Agno Agent 框架构建的高级网页提取与分析工具，可即时获取初创公司的详细信息！该应用会自动从初创公司网站提取结构化数据，并提供 AI 驱动的商业分析。"
+ ],
+ "ai-system-architect-advisor-with-r1": [
+  "Agno 代理式系統，採用結合 DeepSeek R1 推理與 Claude 的雙模型方法，提供專家級軟體架構分析與建議。系統為複雜軟體系統提供詳細的技術分析、實作路線圖與架構決策。",
+  "Agno 代理式系统，采用结合 DeepSeek R1 推理与 Claude 的双模型方法，提供专家级软件架构分析与建议。系统为复杂软件系统提供详细的技术分析、实施路线图和架构决策。"
+ ],
+ "earnings-call-analyst-agent": [
+  "投資人等級的財報電話會議助手，可將任何 YouTube 財報電話會議轉為與播放同步的分析師工作區。貼上會議 URL、觀看影片，讓 ADK 代理找出即時會議中容易錯過的數字、語氣轉變、申報文件脈絡與足以影響市場的意外消息。",
+  "投资者级的财报电话会议助手，可将任何 YouTube 财报电话会议转为与播放同步的分析师工作区。粘贴会议 URL、观看视频，让 ADK 代理找出实时会议中容易错过的数字、语气变化、申报文件背景和足以影响市场的意外消息。"
+ ],
+ "ai-research-planner-executor-agent-with-google-s-interaction": [
+  "以 Google 的 Interactions API 打造的精簡多階段研究代理，展示有狀態對話、模型混用、背景執行與自動產生資訊圖表。",
+  "基于 Google 的 Interactions API 构建的精简多阶段研究代理，展示有状态对话、模型混用、后台执行和自动生成信息图。"
+ ],
+ "main-py": [
+  "Windows-Use 是一款強大的自動化代理，直接在 GUI 層與 Windows 互動。它在 AI 代理與 Windows 作業系統之間架起橋樑，可執行開啟應用程式、點擊按鈕、打字、執行 shell 指令與擷取 UI 狀態等任務，而不依賴傳統做法。",
+  "Windows-Use 是一款强大的自动化代理，直接在 GUI 层与 Windows 交互。它在 AI 代理与 Windows 操作系统之间架起桥梁，可执行打开应用、点击按钮、输入文字、执行 shell 命令和捕获 UI 状态等任务，而不依赖传统做法。"
+ ],
+ "chat-with-github": [
+  "僅用 30 行 Python 程式碼、具 RAG 的 LLM 應用程式，可與 GitHub 儲存庫聊天。此應用程式使用檢索增強生成（RAG），根據指定 GitHub 儲存庫的內容準確回答問題。",
+  "仅用 30 行 Python 代码、带 RAG 的 LLM 应用，可与 GitHub 仓库聊天。该应用使用检索增强生成（RAG），根据指定 GitHub 仓库的内容准确回答问题。"
+ ],
+ "chat-with-gmail": [
+  "僅用 30 行 Python 程式碼、具 RAG 的 LLM 應用程式，可與 Gmail 聊天。此應用程式使用檢索增強生成（RAG），根據你 Gmail 收件匣的內容準確回答問題。",
+  "仅用 30 行 Python 代码、带 RAG 的 LLM 应用，可与 Gmail 聊天。该应用使用检索增强生成（RAG），根据你 Gmail 收件箱的内容准确回答问题。"
+ ],
+ "chat-with-pdf": [
+  "僅用 30 行 Python 程式碼、具 RAG 的 LLM 應用程式，可與 PDF 聊天。此應用程式使用檢索增強生成（RAG），根據上傳 PDF 的內容準確回答問題。",
+  "仅用 30 行 Python 代码、带 RAG 的 LLM 应用，可与 PDF 聊天。该应用使用检索增强生成（RAG），根据上传 PDF 的内容准确回答问题。"
+ ],
+ "chat-with-research-papers": [
+  "註冊 OpenAI 帳號（或你選擇的 LLM 供應商），並取得你的 API 金鑰。",
+  "注册 OpenAI 账号（或你选择的 LLM 提供商），并获取你的 API 密钥。"
+ ],
+ "chat-with-substack": [
+  "註冊 OpenAI 帳號（或你選擇的 LLM 供應商），並取得你的 API 金鑰。",
+  "注册 OpenAI 账号（或你选择的 LLM 提供商），并获取你的 API 密钥。"
+ ],
+ "chat-with-youtube-videos": [
+  "具 RAG 的 LLM 應用程式，可與 YouTube 影片聊天，使用 OpenAI 的 gpt-4o、以 mem0/embedchain 作為記憶，並搭配 youtube-transcript-api。此應用程式使用檢索增強生成（RAG），根據上傳影片的內容準確回答問題。",
+  "带 RAG 的 LLM 应用，可与 YouTube 视频聊天，使用 OpenAI 的 gpt-4o、以 mem0/embedchain 作为记忆，并配合 youtube-transcript-api。该应用使用检索增强生成（RAG），根据上传视频的内容准确回答问题。"
+ ],
+ "streaming-ai-chatbot": [
+  "使用 Motia 框架、示範即時 AI 串流與對話狀態管理的極簡範例。",
+  "使用 Motia 框架、演示实时 AI 流式输出与对话状态管理的极简示例。"
+ ],
+ "llm-router-app": [
+  "注意：此專案受開源 RouteLLM 函式庫啟發，該函式庫可在不同語言模型之間進行智慧路由。",
+  "注意：该项目受开源 RouteLLM 库启发，该库可在不同语言模型之间进行智能路由。"
+ ],
+ "local-chatgpt-clone": [
+  "4. 在 LM Studio 中啟動伺服器，將 Llama-3 模型以 OpenAI API 形式公開。請觀看此影片導覽。",
+  "4. 在 LM Studio 中启动服务器，将 Llama-3 模型以 OpenAI API 形式暴露。请观看此视频演示。"
+ ],
+ "adk-career-coach-agent-memory": [
+  "重點不只是在各專家之間路由，而是你用得越久，建議就真的會跟著改變。在第一次工作階段問「我該專注在什麼？」，你會得到泛泛的建議；兩個月後再問同樣的問題，應用程式已經知道你的目標職位、你的技術堆疊，以及……",
+  "重点不只是在各专家之间路由，而是你用得越久，建议就真的会随之改变。在第一次会话中问“我该专注于什么？”，你会得到泛泛的建议；两个月后再问同样的问题，应用已经知道你的目标职位、你的技术栈，以及……"
+ ],
+ "ai-arxiv-agent-memory": [
+  "此 Streamlit 應用程式實作 AI 驅動的研究助理，協助使用者在 arXiv 上搜尋學術論文，同時記住使用者的興趣與過往互動。它使用 OpenAI 的 GPT-4o-mini 模型處理搜尋結果、MultiOn 進行網頁瀏覽，並使用搭配 Qdrant 的 Mem0。",
+  "该 Streamlit 应用实现 AI 驱动的研究助手，帮助用户在 arXiv 上搜索学术论文，同时记住用户的兴趣和过往交互。它使用 OpenAI 的 GPT-4o-mini 模型处理搜索结果、MultiOn 进行网页浏览，并使用配合 Qdrant 的 Mem0。"
+ ],
+ "ai-travel-agent-memory": [
+  "1. 複製 GitHub 儲存庫：bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/llmappswithmemorytutorials/aitravelagentmemory",
+  "1. 克隆 GitHub 仓库：bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/llmappswithmemorytutorials/aitravelagentmemory"
+ ],
+ "llm-app-personalized-memory": [
+  "使用 OpenAI 的 GPT-4o 模型產生回應；使用 Mem0 與 Qdrant 向量儲存實作持久記憶；讓使用者檢視對話歷史；以 Streamlit 提供友善的使用者介面。",
+  "使用 OpenAI 的 GPT-4o 模型生成回应；使用 Mem0 和 Qdrant 向量存储实现持久记忆；让用户查看对话历史；以 Streamlit 提供友好的用户界面。"
+ ],
+ "local-chatgpt-with-memory": [
+  "1. 複製 GitHub 儲存庫：bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/advancedllmapps/llmappswithmemorytutorials/localchatgptwithmemory",
+  "1. 克隆 GitHub 仓库：bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/advancedllmapps/llmappswithmemorytutorials/localchatgptwithmemory"
+ ],
+ "multi-llm-memory": [
+  "支援多種 LLM：OpenAI 的 GPT-4o、Anthropic 的 Claude 3.5 Sonnet。",
+  "支持多种 LLM：OpenAI 的 GPT-4o、Anthropic 的 Claude 3.5 Sonnet。"
+ ],
+ "or-latest-unsloth-per-their-guidance": [
+  "使用 Unsloth 以 4-bit 載入＋LoRA 微調 Google Gemma 3 Instruct 模型的極簡範例。精簡、易讀，可在 CUDA GPU 上執行。",
+  "使用 Unsloth 以 4-bit 加载＋LoRA 微调 Google Gemma 3 Instruct 模型的极简示例。精简、易读，可在 CUDA GPU 上运行。"
+ ],
+ "run-the-entire-script": [
+  "此指令碼示範如何使用 Unsloth 函式庫微調 Llama 3.2 模型，讓流程簡單又快速。你可以在 Google Colab 上免費執行此範例，微調 Llama 3.1 1B 與 3B 模型。",
+  "该脚本演示如何使用 Unsloth 库微调 Llama 3.2 模型，让流程简单又快速。你可以在 Google Colab 上免费运行此示例，微调 Llama 3.1 1B 和 3B 模型。"
+ ],
+ "headroom-context-optimization-layer": [
+  "透過智慧脈絡壓縮，將 LLM API 成本降低 50-90%。工具輸出中有 70-95% 是冗餘的樣板內容，Headroom 會將其壓縮掉，同時維持準確度。",
+  "通过智能上下文压缩，将 LLM API 成本降低 50-90%。工具输出中有 70-95% 是冗余的样板内容，Headroom 会将其压缩掉，同时保持准确性。"
+ ],
+ "toonify-token-optimization": [
+  "使用 TOON（Token-Oriented Object Notation）格式進行結構化資料序列化，將 LLM API 成本降低 30-60%。",
+  "使用 TOON（Token-Oriented Object Notation）格式进行结构化数据序列化，将 LLM API 成本降低 30-60%。"
+ ],
+ "or": [
+  "這是使用 create-next-app 建立的 Next.js 專案。",
+  "这是使用 create-next-app 创建的 Next.js 项目。"
+ ],
+ "tutorial-1-your-first-adk-agent": [
+  "歡迎踏出 Google ADK 之旅的第一步！本教學介紹使用 Google 的 Agent Development Kit 建立簡單 AI 代理的基本概念。",
+  "欢迎踏出 Google ADK 之旅的第一步！本教程介绍使用 Google 的 Agent Development Kit 创建简单 AI 代理的基本概念。"
+ ],
+ "tutorial-2-model-agnostic-agent": [
+  "學習如何使用 OpenRouter 建立可搭配不同 AI 模型運作的代理。此範例展示 ADK 如何透過各自獨立的代理實作來使用 OpenAI 與 Anthropic 模型。",
+  "学习如何使用 OpenRouter 创建可配合不同 AI 模型运行的代理。此示例展示 ADK 如何通过各自独立的代理实现来使用 OpenAI 和 Anthropic 模型。"
+ ],
+ "tutorial-3-structured-output-agent": [
+  "歡迎來到結構化輸出！本教學教你如何建立回傳型別安全的結構化資料、而非純文字的代理。這對於建構需要可預期資料格式的可靠應用程式至關重要。",
+  "欢迎来到结构化输出！本教程教你如何创建返回类型安全的结构化数据、而非纯文本的代理。这对于构建需要可预期数据格式的可靠应用至关重要。"
+ ],
+ "tutorial-4-tool-using-agent": [
+  "歡迎來到工具的世界！本教學教你如何建立能使用不同類型工具執行特定任務的代理。從這裡開始，你的代理將變得真正強大，能夠在真實世界中採取行動。",
+  "欢迎来到工具的世界！本教程教你如何创建能使用不同类型工具执行特定任务的代理。从这里开始，你的代理将变得真正强大，能够在真实世界中采取行动。"
+ ],
+ "tutorial-5-memory-agents-sessions-state-events": [
+  "歡迎來到記憶與工作階段管理教學！本教學教你如何建立能記住對話、維持脈絡，並在多次互動中提供個人化體驗的 AI 代理。",
+  "欢迎来到记忆与会话管理教程！本教程教你如何创建能记住对话、保持上下文，并在多次交互中提供个性化体验的 AI 代理。"
+ ],
+ "tutorial-6-callbacks": [
+  "回呼是在代理執行期間特定時間點執行的函式，讓你能在不修改核心邏輯的情況下監控、記錄並控制代理的行為。",
+  "回调是在代理执行期间特定时间点执行的函数，让你能在不修改核心逻辑的情况下监控、记录并控制代理的行为。"
+ ],
+ "tutorial-7-plugins": [
+  "Google ADK 中的外掛是自訂程式碼模組，可透過回呼 hook 在代理工作流程生命週期的各個階段執行。與設定在個別代理或工具上的一般回呼不同，外掛只需在 Runner 上註冊一次，就會全域套用到每個代理、工具與……",
+  "Google ADK 中的插件是自定义代码模块，可通过回调 hook 在代理工作流生命周期的各个阶段执行。与配置在单个代理或工具上的普通回调不同，插件只需在 Runner 上注册一次，就会全局应用到每个代理、工具和……"
+ ],
+ "tutorial-8-simple-multi-agent-researcher-runs-with-adk": [
+  "重要：請將 youraistudiokeyhere 替換為你從 https://aistudio.google.com/ 取得的實際 Google AI Studio API 金鑰。",
+  "重要：请将 youraistudiokeyhere 替换为你从 https://aistudio.google.com/ 获取的实际 Google AI Studio API 密钥。"
+ ],
+ "tutorial-8-tracing-observability": [
+  "透過內建追蹤功能精通監控與除錯！本教學教你如何使用 OpenAI Agents SDK 完整的追蹤系統，在開發與正式環境中視覺化、除錯並監控你的代理工作流程。",
+  "通过内置追踪功能精通监控与调试！本教程教你如何使用 OpenAI Agents SDK 完整的追踪系统，在开发和生产环境中可视化、调试并监控你的代理工作流。"
+ ],
+ "tutorial-11-voice-agents": [
+  "使用 OpenAI Agents SDK 精通支援語音的 AI 代理！本教學示範如何運用語音轉文字、文字轉語音與智慧代理工作流程，建構可自然語音互動的對話式語音代理。",
+  "使用 OpenAI Agents SDK 精通支持语音的 AI 代理！本教程演示如何利用语音转文本、文本转语音和智能代理工作流，构建可自然语音交互的对话式语音代理。"
+ ],
+ "tutorial-1-your-first-openai-agent": [
+  "歡迎踏出 OpenAI Agents SDK 之旅的第一步！本教學介紹使用 OpenAI 的 Agents SDK 建立簡單 AI 代理的基本概念。",
+  "欢迎踏出 OpenAI Agents SDK 之旅的第一步！本教程介绍使用 OpenAI 的 Agents SDK 创建简单 AI 代理的基本概念。"
+ ],
+ "tutorial-2-structured-output-agent": [
+  "學習如何使用 Pydantic 模型建立回傳型別安全結構化資料的代理。本教學教你如何確保代理回傳一致且經驗證的 JSON 回應，讓你的應用程式能可靠地處理。",
+  "学习如何使用 Pydantic 模型创建返回类型安全结构化数据的代理。本教程教你如何确保代理返回一致且经过验证的 JSON 响应，让你的应用能够可靠地处理。"
+ ],
+ "tutorial-3-tool-using-agent": [
+  "歡迎來到工具的世界！本教學教你如何建立能使用自訂函式與內建工具執行特定任務的代理。從這裡開始，你的代理將變得真正強大，能夠在真實世界中採取行動。",
+  "欢迎来到工具的世界！本教程教你如何创建能使用自定义函数和内置工具执行特定任务的代理。从这里开始，你的代理将变得真正强大，能够在真实世界中采取行动。"
+ ],
+ "tutorial-4-running-agents": [
+  "精通 OpenAI Agents SDK 完整的執行系統！本教學依據官方的 running agents 文件，涵蓋執行代理的各個面向，包括執行方法、串流、代理迴圈、例外處理與進階設定。",
+  "精通 OpenAI Agents SDK 完整的执行系统！本教程依据官方的 running agents 文档，涵盖运行代理的各个方面，包括执行方法、流式输出、代理循环、异常处理和高级配置。"
+ ],
+ "tutorial-5-context-management": [
+  "使用 OpenAI Agents SDK 精通具脈絡感知的代理開發！本教學教你如何使用 RunContextWrapper 傳遞自訂脈絡物件，讓代理在整個執行過程中都能存取使用者資料、工作階段資訊與狀態。",
+  "使用 OpenAI Agents SDK 精通上下文感知的代理开发！本教程教你如何使用 RunContextWrapper 传递自定义上下文对象，让代理在整个执行过程中都能访问用户数据、会话信息和状态。"
+ ],
+ "tutorial-6-guardrails-validation": [
+  "使用 OpenAI Agents SDK 精通 AI 安全與驗證！本教學教你如何實作輸入與輸出防護機制，打造在代理執行前後驗證請求與回應的安全、可靠 AI 代理。",
+  "使用 OpenAI Agents SDK 精通 AI 安全与验证！本教程教你如何实现输入和输出防护机制，打造在代理执行前后验证请求与响应的安全、可靠 AI 代理。"
+ ],
+ "tutorial-7-sessions-memory-management": [
+  "透過 Sessions 精通自動對話記憶！本教學教你如何使用 OpenAI Agents SDK 內建的工作階段記憶，在多次代理執行之間維持對話歷史，無需手動管理記憶。",
+  "通过 Sessions 精通自动对话记忆！本教程教你如何使用 OpenAI Agents SDK 内置的会话记忆，在多次代理运行之间保持对话历史，无需手动管理记忆。"
+ ],
+ "tutorial-8-handoffs-delegation": [
+  "精通代理之間的任務委派！本教學教你如何使用 OpenAI Agents SDK 的 handoff 系統，建立能彼此智慧委派任務的專門代理，打造強大的多代理工作流程。",
+  "精通代理之间的任务委派！本教程教你如何使用 OpenAI Agents SDK 的 handoff 系统，创建能相互智能委派任务的专门代理，打造强大的多代理工作流。"
+ ],
+ "tutorial-9-multi-agent-orchestration": [
+  "精通複雜的多代理工作流程！本教學教你如何運用平行執行、agents-as-tools 模式與進階編排技巧協調多個代理，建構精密的 AI 系統。",
+  "精通复杂的多代理工作流！本教程教你如何利用并行执行、agents-as-tools 模式和高级编排技巧协调多个代理，构建精密的 AI 系统。"
+ ]
+}

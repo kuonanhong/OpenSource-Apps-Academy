@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>vmn · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="Stamp semantic versions into git tags and restore any release across repos.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">vmn</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>vmn</h1><p class="sub">將語意化版本號寫入 git 標籤，並可跨儲存庫還原任一發行版。</p><p class="sub">Stamp semantic versions into git tags and restore any release across repos.</p><p><a href="https://github.com/progovoy/vmn" rel="noopener">https://github.com/progovoy/vmn</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"vmn","name":"vmn","repo":"https://github.com/progovoy/vmn","homepage":null,"forge":"github","cat":"devops","catIcon":"☁️","sub":"Release tools","subIdx":240,"subN":["版本發布工具","版本发布工具"],"s":{"en":"Stamp semantic versions into git tags and restore any release across repos.","zh":"將語意化版本號寫入 git 標籤，並可跨儲存庫還原任一發行版。","cn":"将语义化版本号写入 git 标签，并可跨仓库还原任一发布版。"},"platforms":["cli"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["clog","clog"],["np","np"],["release","release"],["release-it","release-it"],["semantic-release","semantic-release"]],"otherCats":["automation","data-dashboard","finance"],"flags":64,"tags":["Release"],"howT":[["readme"],["cli"],["cliRun"],["ask"]],"uc":[["套件作者一鍵發版","npm 套件作者用 release-it 自動更新版本號、建立 Git 標籤並發布，避免漏掉步驟。","Package author releases in one step","An npm package author uses release-it to bump the version, create a Git tag and publish automatically, so no step is forgotten.","包作者一键发版","npm 包作者用 release-it 自动更新版本号、创建 Git 标签并发布，避免漏掉步骤。"],["自動產生變更紀錄","開源專案依提交訊息規範自動產生 CHANGELOG，使用者每次升級都能清楚看到新功能與修正。","Generate changelogs automatically","An open-source project generates its CHANGELOG from conventional commit messages, so users see new features and fixes clearly with each upgrade.","自动生成变更日志","开源项目根据提交信息规范自动生成 CHANGELOG，用户每次升级都能清楚看到新功能与修复。"],["發布前自動檢查","前端團隊用發布工具在推送到套件庫前自動跑測試與檢查分支狀態，降低發出壞版本的機會。","Pre-publish safety checks","A frontend team uses a publish tool that runs tests and checks branch status before pushing to the registry, reducing broken releases.","发布前自动检查","前端团队用发布工具在推送到包仓库前自动跑测试与检查分支状态，降低发出坏版本的几率。"]],"ucFrom":true,"srcList":["awesome-cli-apps","https://github.com/agarrharr/awesome-cli-apps"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

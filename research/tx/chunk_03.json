@@ -1,0 +1,2067 @@
+[
+{
+"id": "supysonic",
+"name": "Supysonic",
+"en": "Python implementation of the Subsonic server API."
+},
+{
+"id": "sure",
+"name": "Sure",
+"en": "Personal finance application for everyone (fork of Maybe)."
+},
+{
+"id": "surfer",
+"name": "Surfer",
+"en": "Simple static file server with webui to manage files."
+},
+{
+"id": "surmai",
+"name": "Surmai",
+"en": "Collaborative personal and family travel organizer."
+},
+{
+"id": "suroi",
+"name": "Suroi",
+"en": "2D battle royale game inspired by surviv.io."
+},
+{
+"id": "svix",
+"name": "Svix",
+"en": "Webhooks as a service that makes it super easy for API providers to send webhooks."
+},
+{
+"id": "swag-secure-web-application-gateway",
+"name": "SWAG (Secure Web Application Gateway)",
+"en": "Nginx webserver and reverse proxy with PHP support, built-in Certbot (Let's Encrypt) client and fail2ban integration."
+},
+{
+"id": "swetrix",
+"name": "Swetrix",
+"en": "Web analytics which track your site's traffic, monitor your site's speed, analyse user sessions and pageflows, see the user flows and more (alternative to Google Analytics)."
+},
+{
+"id": "swingmusic",
+"name": "SwingMusic",
+"en": "Swing Music is a beautiful, self-hosted music player and streaming server for your local audio files. Like a cooler Spotify ... but bring your own music."
+},
+{
+"id": "sylius",
+"name": "Sylius",
+"en": "Symfony2 powered open source full-stack platform for eCommerce."
+},
+{
+"id": "sympa",
+"name": "Sympa",
+"en": "Mailing list manager."
+},
+{
+"id": "synapse",
+"name": "Synapse",
+"en": "Server for Matrix, an open standard for decentralized persistent communication."
+},
+{
+"id": "sync-in",
+"name": "Sync-in",
+"en": "File storage, syncing, sharing, and collaboration with real-time editing, permission management, and desktop/CLI clients."
+},
+{
+"id": "syncloud",
+"name": "Syncloud",
+"en": "OS with an app store and automatic updates for apps such as Nextcloud, Jellyfin, Bitwarden and Paperless, including HTTPS, a domain name and remote access without a public IP."
+},
+{
+"id": "syncmarks",
+"name": "SyncMarks",
+"en": "Sync and manage your browser bookmarks from Edge, Firefox and Chromium."
+},
+{
+"id": "syncthing",
+"name": "Syncthing",
+"en": "Syncthing is an open source peer-to-peer file synchronisation tool."
+},
+{
+"id": "synctube",
+"name": "SyncTube",
+"en": "Lightweight and very simple to setup CyTube alternative to watch videos with friends and chat."
+},
+{
+"id": "tagspaces",
+"name": "TagSpaces",
+"en": "TagSpaces is an offline, cross-platform file manager and organiser that also can function as a note taking app. The WebDAV version of the application can be installed on top of a WebDAV servers such as Nextcloud or ownCloud."
+},
+{
+"id": "taiga",
+"name": "Taiga",
+"en": "Agile Project Management Tool based on the Kanban and Scrum methods."
+},
+{
+"id": "talkyard",
+"name": "Talkyard",
+"en": "Create a community, where your users can suggest ideas and get questions answered. And have friendly open-ended discussions and chat (Slack/StackOverflow/Discourse/Reddit/Disqus hybrid)."
+},
+{
+"id": "tamari",
+"name": "Tamari",
+"en": "Recipe manager web app with a built-in collection of recipes. Organize by favorites and categories, create shopping lists, and plan meals."
+},
+{
+"id": "tandoor-recipes",
+"name": "Tandoor Recipes",
+"en": "Django application to manage, tag and search recipes using either built-in models or external storage providers hosting PDFs, Images or other files."
+},
+{
+"id": "task-keeper",
+"name": "Task Keeper",
+"en": "List editor for power users, backed by a self-hosted server."
+},
+{
+"id": "tasks-md",
+"name": "Tasks.md",
+"en": "A self-hosted, file based task management board that supports Markdown syntax."
+},
+{
+"id": "taskwarrior",
+"name": "Taskwarrior",
+"en": "Taskwarrior is Free and Open Source Software that manages your TODO list from your command line. It is flexible, fast, efficient, and unobtrusive. It does its job then gets out of your way."
+},
+{
+"id": "tasmota",
+"name": "Tasmota",
+"en": "Open source firmware for ESP devices. Total local control with quick setup and updates. Control using MQTT, Web UI, HTTP or serial. Automate using timers, rules or scripts. Integration with home automation solutions."
+},
+{
+"id": "teammapper",
+"name": "TeamMapper",
+"en": "Host and create your own mindmaps. Share your mindmap sessions with your team and collaborate live on mindmaps."
+},
+{
+"id": "teampass",
+"name": "Teampass",
+"en": "Password manager dedicated for managing passwords in a collaborative way. One symmetric key is used to encrypt all shared/team passwords and stored server side in a file and the database. works on any server Apache, MySQL and PHP."
+},
+{
+"id": "technitium-dns-server",
+"name": "Technitium DNS Server",
+"en": "Authoritative/recursive DNS server with ad blocking functionality."
+},
+{
+"id": "teikei",
+"name": "teikei",
+"en": "A web application that maps out community-supported agriculture based on crowdsourced data."
+},
+{
+"id": "telebugs",
+"name": "Telebugs",
+"en": "Lightweight error tracker without a subscription (alternative to Sentry)."
+},
+{
+"id": "teleport",
+"name": "Teleport",
+"en": "Certificate authority and access plane for SSH, Kubernetes, web applications, and databases."
+},
+{
+"id": "tellor",
+"name": "Tellor",
+"en": "Minimalist single-user kanban todo app. Clean, simplified, and compact UI. Can import boards from Trello."
+},
+{
+"id": "termix",
+"name": "Termix",
+"en": "Clientless web-based server management platform with SSH terminal, tunneling, and file editing capabilities."
+},
+{
+"id": "teslamate",
+"name": "TeslaMate",
+"en": "A powerful data logger for Tesla vehicles."
+},
+{
+"id": "textpattern",
+"name": "Textpattern",
+"en": "Flexible, elegant and easy-to-use CMS."
+},
+{
+"id": "the-battle-for-wesnoth",
+"name": "The Battle for Wesnoth",
+"en": "The Battle for Wesnoth is an Open Source, turn-based tactical strategy game with a high fantasy theme, featuring both singleplayer and online/hotseat multiplayer combat."
+},
+{
+"id": "the-lounge",
+"name": "The Lounge",
+"en": "Self-hosted web IRC client."
+},
+{
+"id": "thelia",
+"name": "Thelia",
+"en": "Thelia is an open source and flexible e-commerce solution."
+},
+{
+"id": "thingsboard",
+"name": "Thingsboard",
+"en": "IoT Platform - Device management, data collection, processing and visualization."
+},
+{
+"id": "this-week-in-past",
+"name": "This week in past",
+"en": "Aggregates images taken this week, from previous years and presents them on a web page with a simple slideshow."
+},
+{
+"id": "thumbor",
+"name": "Thumbor",
+"en": "A smart imaging service and enables on-demand cropping, resizing, applying filters and optimizing images."
+},
+{
+"id": "tiddlywiki",
+"name": "TiddlyWiki",
+"en": "Reusable non-linear personal web notebook."
+},
+{
+"id": "tigase",
+"name": "Tigase",
+"en": "XMPP server implementation in Java."
+},
+{
+"id": "tiki",
+"name": "Tiki",
+"en": "Wiki CMS Groupware with the most built-in features."
+},
+{
+"id": "tiledesk",
+"name": "Tiledesk",
+"en": "All-in-one customer engagement platform from lead-gen to post-sales, from WhatsApp to your website. With omni-channel live agents and AI-powered chatbots (alternative to Intercom, Zendesk, Tawk.to and Tidio)."
+},
+{
+"id": "tileserver-gl",
+"name": "TileServer GL",
+"en": "Vector and raster maps with GL styles. Server side rendering by Mapbox GL Native. Map tile server for Mapbox GL JS, Android, iOS, Leaflet, OpenLayers, GIS via WMTS, etc."
+},
+{
+"id": "timetagger",
+"name": "TimeTagger",
+"en": "An open source time-tracker based on an interactive timeline and powerful reporting."
+},
+{
+"id": "timetracker",
+"name": "TimeTracker",
+"en": "Track time across projects and clients, with timers, kanban tasks, CRM, expense tracking, multi-currency invoicing (PDF, Peppol/ZugFerd e-invoicing), reports, OIDC/SSO, and a REST API."
+},
+{
+"id": "tine",
+"name": "Tine",
+"en": "Software for digital collaboration in companies and organizations. From powerful groupware functionalities to clever add-ons, tine combines everything to make daily team collaboration easier."
+},
+{
+"id": "tinode",
+"name": "Tinode",
+"en": "Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots."
+},
+{
+"id": "tiny-file-manager",
+"name": "Tiny File Manager",
+"en": "Web based File Manager in PHP, simple, fast and small file manager with a single file."
+},
+{
+"id": "tiny-tiny-rss",
+"name": "Tiny Tiny RSS",
+"en": "Web-based news feed (RSS/Atom) reader and aggregator."
+},
+{
+"id": "tinyfeed",
+"name": "TinyFeed",
+"en": "Generate a static HTML page from a collection of feeds with a simple CLI."
+},
+{
+"id": "tinyproxy",
+"name": "Tinyproxy",
+"en": "Light-weight HTTP/HTTPS proxy daemon."
+},
+{
+"id": "tipi",
+"name": "Tipi",
+"en": "Homeserver manager. One command setup, one click installs for your favorites self-hosted apps."
+},
+{
+"id": "tiramisu",
+"name": "Tiramisu",
+"en": "BitTorrent engine with a FUSE virtual filesystem that streams torrents live to Plex/Jellyfin without downloading (alternative to Real-Debrid)."
+},
+{
+"id": "titra",
+"name": "Titra",
+"en": "Time-tracking solution for freelancers and small teams."
+},
+{
+"id": "tolgee",
+"name": "Tolgee",
+"en": "Developer & translator friendly web-based localization platform enabling users to translate directly in the app they develop."
+},
+{
+"id": "tooljet",
+"name": "ToolJet",
+"en": "Low-code framework to build & deploy internal tools with minimal engineering effort (alternative to Retool and Mendix)."
+},
+{
+"id": "tox",
+"name": "Tox",
+"en": "Distributed, secure messenger with audio and video chat capabilities."
+},
+{
+"id": "trac",
+"name": "Trac",
+"en": "Trac is an enhanced wiki and issue tracking system for software development projects."
+},
+{
+"id": "traccar",
+"name": "Traccar",
+"en": "Java application to track GPS positions. Supports loads of tracking devices and protocols, has an Android and iOS App. Has a web interface to view your trips."
+},
+{
+"id": "tracim",
+"name": "Tracim",
+"en": "Collaborative Platform for team collaboration: file,threads,notes,agenda,etc."
+},
+{
+"id": "tracks",
+"name": "Tracks",
+"en": "Web-based application to help you implement David Allen’s Getting Things Done™ methodology."
+},
+{
+"id": "trackwatch",
+"name": "TrackWatch",
+"en": "Automated music release tracker for Spotify with email notifications, discography generator, and ghost track cleaner (alternative to Release Radar)."
+},
+{
+"id": "traduora",
+"name": "Traduora",
+"en": "Translation management platform for teams."
+},
+{
+"id": "traefik",
+"name": "Traefik",
+"en": "HTTP reverse proxy and load balancer that makes deploying microservices easy."
+},
+{
+"id": "traggo",
+"name": "Traggo",
+"en": "Traggo is a tag-based time tracking tool. In Traggo there are no tasks, only tagged time spans."
+},
+{
+"id": "trailbase",
+"name": "TrailBase",
+"en": "Open, sub-millisecond, single-executable FireBase alternative with type-safe REST & realtime APIs, built-in JS/TS runtime, auth & admin UI."
+},
+{
+"id": "transfer-sh",
+"name": "transfer.sh",
+"en": "Easy file sharing from the command line."
+},
+{
+"id": "transmission",
+"name": "Transmission",
+"en": "Fast, easy, free Bittorrent client."
+},
+{
+"id": "transmute",
+"name": "Transmute",
+"en": "File converter for images, video, audio, json, excel and more. Supports over 2,000 conversions!."
+},
+{
+"id": "traq",
+"name": "Traq",
+"en": "Project management and issue tracking system written in PHP."
+},
+{
+"id": "trek",
+"name": "TREK",
+"en": "Collaborative trip planner with interactive maps, day-by-day itineraries, budgets, packing lists, reservations, journey journaling, and PWA support."
+},
+{
+"id": "triliumnext-notes",
+"name": "TriliumNext Notes",
+"en": "Cross-platform hierarchical note taking application with focus on building large personal knowledge bases (fork of Trilium Notes)."
+},
+{
+"id": "trip",
+"name": "TRIP",
+"en": "Minimalist POI Map tracker and Trip planner."
+},
+{
+"id": "trueconf",
+"name": "TrueConf",
+"en": "Platform for your corporate communications, based on the advanced architecture, with support for UltraHD video conferencing, built-in messenger with personal and group chats, and a free version for up to 1,000 users."
+},
+{
+"id": "tryton",
+"name": "Tryton",
+"en": "Free open source business solution."
+},
+{
+"id": "tube-archivist",
+"name": "Tube Archivist",
+"en": "Organize, search, and enjoy your YouTube collection. Subscribe, download, and track viewed content with metadata indexing and a user-friendly interface."
+},
+{
+"id": "tube",
+"name": "Tube",
+"en": "Youtube-like (without censorship and features you don't need!) video sharing app written in Go which also supports automatic transcoding to MP4 H.265 AAC, multiple collections and RSS feed."
+},
+{
+"id": "tubesync",
+"name": "tubesync",
+"en": "Syncs YouTube channels and playlists to a locally hosted media server."
+},
+{
+"id": "tududi",
+"name": "tududi",
+"en": "Task management tool with hierarchical structure, smart recurring tasks, and seamless Telegram integration."
+},
+{
+"id": "tuleap",
+"name": "Tuleap",
+"en": "Tuleap is a libre suite to plan, track, code and collaborate on software projects."
+},
+{
+"id": "turtl",
+"name": "Turtl",
+"en": "Totally private personal database and note taking app."
+},
+{
+"id": "tuwunel",
+"name": "Tuwunel",
+"en": "High-performance and feature-rich chat server for Matrix, and the successor to conduwuit (fork of Conduit)."
+},
+{
+"id": "twenty",
+"name": "Twenty",
+"en": "A modern CRM offering the flexibility of open source, advanced features, and a sleek design."
+},
+{
+"id": "tyk",
+"name": "Tyk",
+"en": "Fast and scalable open source API Gateway. Out of the box, Tyk offers an API Management Platform with an API Gateway, API Analytics, Developer Portal and API Management Dashboard."
+},
+{
+"id": "typebot",
+"name": "Typebot",
+"en": "Conversational app builder (alternative to Typeform and Landbot)."
+},
+{
+"id": "typemill",
+"name": "Typemill",
+"en": "Author-friendly flat-file-cms with a visual markdown editor based on vue.js."
+},
+{
+"id": "typesense",
+"name": "Typesense",
+"en": "Blazing fast, typo-tolerant open source search engine optimized for developer happiness and ease of use."
+},
+{
+"id": "typo3",
+"name": "TYPO3",
+"en": "Powerful and advanced CMS with a large community."
+},
+{
+"id": "ubooquity",
+"name": "Ubooquity",
+"en": "Free to use, versatile, lightweight, multi-platform, and secure home server for your comic and e-book library."
+},
+{
+"id": "ubos",
+"name": "UBOS",
+"en": "Linux distro that runs on indie boxes (personal servers and IoT devices). Single-command installation and management of apps - Jenkins, Mediawiki, Owncloud, WordPress, etc., and other features."
+},
+{
+"id": "uguu",
+"name": "Uguu",
+"en": "Stores files and deletes after X amount of time."
+},
+{
+"id": "ui-bakery",
+"name": "UI Bakery",
+"en": "Build internal tools, customer portals, and CRUD apps quickly. Configure scheduled jobs and webhooks. Create structure and manage data through a GUI."
+},
+{
+"id": "umami",
+"name": "Umami",
+"en": "Simple, fast, privacy-focused alternative to Google Analytics."
+},
+{
+"id": "umbraco",
+"name": "Umbraco",
+"en": "The friendly CMS. Free and open source with an amazing community."
+},
+{
+"id": "umbrel",
+"name": "Umbrel",
+"en": "A beautiful personal server OS for self-hosting. Install on a Raspberry Pi 4 or Ubuntu/Debian."
+},
+{
+"id": "unison",
+"name": "Unison",
+"en": "Unison is a file-synchronization tool for OSX, Unix, and Windows."
+},
+{
+"id": "unraid",
+"name": "Unraid",
+"en": "Linux-based operating system designed to run on home media server setups."
+},
+{
+"id": "unrealircd",
+"name": "UnrealIRCd",
+"en": "Modular, advanced and highly configurable IRC server written in C for Linux, BSD, Windows, and macOS."
+},
+{
+"id": "upsnap",
+"name": "Upsnap",
+"en": "A simple Wake on LAN (WOL) dashboard app. Wake up devices on your network and see current status."
+},
+{
+"id": "upvote-rss",
+"name": "Upvote RSS",
+"en": "Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin, and more."
+},
+{
+"id": "url-to-png",
+"name": "URL-to-PNG",
+"en": "URL to PNG utility featuring parallel rendering using Playwright for screenshots and with storage caching via Local, S3, or CouchDB."
+},
+{
+"id": "usertour",
+"name": "Usertour",
+"en": "User onboarding platform allowing you to create in-app product tours, checklists, and surveys in minutes effortlessly."
+},
+{
+"id": "uusec-waf",
+"name": "UUSEC WAF",
+"en": "Industry-leading high-performance, AI and semantic technology web application firewall and API security gateway (fork of nginx)."
+},
+{
+"id": "vane",
+"name": "Vane",
+"en": "AI-powered search engine (alternative to Perplexity AI)."
+},
+{
+"id": "vanilla-cookbook",
+"name": "Vanilla Cookbook",
+"en": "Recipe manager designed with complexity under the hood, keeping the user experience as uncluttered, simply vanilla as possible."
+},
+{
+"id": "vaultwarden",
+"name": "Vaultwarden",
+"en": "Lightweight Bitwarden server API implementation written in Rust."
+},
+{
+"id": "veloren",
+"name": "Veloren",
+"en": "Multiplayer RPG. Inspired by Cube World, Legend of Zelda, Dwarf Fortress and Minecraft."
+},
+{
+"id": "vendure",
+"name": "Vendure",
+"en": "A headless commerce framework."
+},
+{
+"id": "vikunja",
+"name": "Vikunja",
+"en": "The to-do app to organize your life."
+},
+{
+"id": "vinyl-cache",
+"name": "Vinyl Cache",
+"en": "Web application accelerator/caching HTTP reverse proxy (formerly Varnish)."
+},
+{
+"id": "virola-messenger",
+"name": "Virola Messenger",
+"en": "Instant messaging and collaboration tool with private and group chat rooms, continuous voice and video meetings, files sharing, issue tracking with integrated task board (alternative to Slack)."
+},
+{
+"id": "virtual-timeclock",
+"name": "Virtual TimeClock",
+"en": "Powerful, easy-to-use time tracking software."
+},
+{
+"id": "viseron",
+"name": "Viseron",
+"en": "Self-hosted, local-only NVR and AI Computer Vision software. With features such as object detection, motion detection, face recognition and more, it gives you the power to keep an eye on your home, office or any other place you want to monitor."
+},
+{
+"id": "vod2pod-rss",
+"name": "vod2pod-rss",
+"en": "Convert YouTube and Twitch channels to podcasts, no storage required. Transcodes VoDs to MP3 192k on the fly, generates an RSS feed to use in podcast clients."
+},
+{
+"id": "vouchervault",
+"name": "VoucherVault",
+"en": "Store and manage vouchers, coupons, loyalty and gift cards digitally. Supports expiry notifications, transaction histories, file uploads and OIDC SSO."
+},
+{
+"id": "vvveb-cms",
+"name": "Vvveb CMS",
+"en": "Powerful and easy to use CMS to build websites, blogs or e-commerce stores."
+},
+{
+"id": "v-in",
+"name": "Väinö",
+"en": "High-fidelity music server for Raspberry Pi with iOS and Android companion apps."
+},
+{
+"id": "w",
+"name": "W",
+"en": "Lightweight, mutli-user, flat-file-database Wiki engine. Create pages quickly and edit them in your Web browser using Mardown/HTML/CSS/JS. The main difference with other wiki is that you are encouraged to customize each page style individually."
+},
+{
+"id": "wackowiki",
+"name": "WackoWiki",
+"en": "WackoWiki is a light and easy to install multilingual Wiki-engine."
+},
+{
+"id": "wagtail",
+"name": "Wagtail",
+"en": "Django content management system focused on flexibility and user experience."
+},
+{
+"id": "wakapi",
+"name": "Wakapi",
+"en": "Tracking tool for coding statistics, compatible with WakaTime."
+},
+{
+"id": "wakupator",
+"name": "Wakupator",
+"en": "Wake On LAN Machine Manager based on network traffic."
+},
+{
+"id": "wallabag",
+"name": "Wallabag",
+"en": "Wallabag, formerly Poche, is a web application allowing you to save articles to read them later with improved readability."
+},
+{
+"id": "wallos",
+"name": "Wallos",
+"en": "Lightweight personal subscription tracker with statistics and optional notifications."
+},
+{
+"id": "wanderer",
+"name": "wanderer",
+"en": "Trail database where you can upload your recorded tracks or create new ones and add various metadata to build an easily searchable catalogue."
+},
+{
+"id": "warpgate",
+"name": "Warpgate",
+"en": "Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that doesn't need additional client-side software."
+},
+{
+"id": "warracker",
+"name": "Warracker",
+"en": "Warranty tracker that lets you monitor expiry dates, upload receipts/files, and get alerts before warranties expire."
+},
+{
+"id": "wastebin",
+"name": "Wastebin",
+"en": "Lightweight, minimal and fast pastebin with an SQLite backend."
+},
+{
+"id": "watcharr",
+"name": "Watcharr",
+"en": "Add and track all the shows and movies you are watching. Comes with user authentication, modern and clean UI and a very simple setup."
+},
+{
+"id": "wavelog",
+"name": "Wavelog",
+"en": "Webbased Logging Software for Radio Amateurs. Enhanced QSO logging, statistics and maps for your browser."
+},
+{
+"id": "wayback",
+"name": "Wayback",
+"en": "A self-hosted toolkit for archiving webpages to the Internet Archive, archive.today, IPFS, and local file systems."
+},
+{
+"id": "wazo",
+"name": "Wazo",
+"en": "Full-featured IPBX solution built atop Asterisk with integrated Web administration interface and REST-ful API."
+},
+{
+"id": "wbo",
+"name": "WBO",
+"en": "Web Whiteboard to collaborate in real-time on schemas, drawings, and notes."
+},
+{
+"id": "webhook-tester",
+"name": "WebHook Tester",
+"en": "Powerful tool for testing WebHooks and more."
+},
+{
+"id": "weblate",
+"name": "Weblate",
+"en": "Web-based translation tool with tight version control integration."
+},
+{
+"id": "websoft9",
+"name": "Websoft9",
+"en": "GitOps-driven, multi-application hosting for cloud servers and home servers, one-click deployment of 200+ open source apps."
+},
+{
+"id": "websurfx",
+"name": "Websurfx",
+"en": "Aggregate results from other search engines (metasearch engine) without ads while keeping privacy and security in mind. It is extremely fast and provides a high level of customization (alternative to SearX)."
+},
+{
+"id": "webthings-gateway",
+"name": "WebThings Gateway",
+"en": "WebThings is an open source implementation of the Web of Things, including the WebThings Gateway and the WebThings Framework."
+},
+{
+"id": "webtor",
+"name": "Webtor",
+"en": "Web-based torrent client with instant audio/video streaming."
+},
+{
+"id": "webtrees",
+"name": "webtrees",
+"en": "Webtrees is the web's leading online collaborative genealogy application."
+},
+{
+"id": "weechat",
+"name": "Weechat",
+"en": "Fast, light and extensible chat client."
+},
+{
+"id": "weewx",
+"name": "WeeWX",
+"en": "Open source software for your weather station."
+},
+{
+"id": "wekan",
+"name": "Wekan",
+"en": "Trello-like kanban."
+},
+{
+"id": "wetty",
+"name": "WeTTY",
+"en": "Terminal in browser over http/https."
+},
+{
+"id": "wger",
+"name": "wger",
+"en": "Web-based personal workout, fitness and weight logger/tracker. It can also be used as a simple gym management utility and offers a full REST API as well."
+},
+{
+"id": "what-to-cook",
+"name": "What To Cook?",
+"en": "Get a recipe to cook today, based on the ingredients you have at home."
+},
+{
+"id": "whois",
+"name": "whois",
+"en": "WHOIS/RDAP query API for domains, IP addresses, CIDR prefixes and ASNs, with unified JSON output, caching, API key authentication, batch queries and MCP support for AI assistants."
+},
+{
+"id": "wiki-go",
+"name": "Wiki-Go",
+"en": "A modern, feature-rich, databaseless flat-file wiki platform."
+},
+{
+"id": "wiki-js",
+"name": "Wiki.js",
+"en": "Modern, lightweight and powerful wiki app using Git and Markdown."
+},
+{
+"id": "wikidocs",
+"name": "WikiDocs",
+"en": "A databaseless markdown flat-file wiki engine."
+},
+{
+"id": "wikiss",
+"name": "WiKiss",
+"en": "Wiki, simple to use and install."
+},
+{
+"id": "wikisuite",
+"name": "WikiSuite",
+"en": "The most comprehensive and integrated Free / Libre / Open Source enterprise software suite."
+},
+{
+"id": "wildduck",
+"name": "wildduck",
+"en": "Scalable no-SPOF IMAP/POP3 mail server."
+},
+{
+"id": "will-be-done",
+"name": "Will Be Done",
+"en": "Offline-first task manager with weekly planning, project boards, real-time sync, Vim keybindings, desktop quick add, and import from popular task managers (alternative to TickTick, Todoist)."
+},
+{
+"id": "wintercms",
+"name": "WinterCMS",
+"en": "Speedy and secure content management system built on the Laravel PHP framework."
+},
+{
+"id": "wishlist",
+"name": "Wishlist",
+"en": "Wishlist application that you can share with your friends and family."
+},
+{
+"id": "wiznote",
+"name": "Wiznote",
+"en": "Manage your knowledge in documents with folders, markdown, full text search and webpage collection support."
+},
+{
+"id": "wondercms",
+"name": "WonderCMS",
+"en": "WonderCMS is the smallest flat file CMS since 2008."
+},
+{
+"id": "woocommerce",
+"name": "WooCommerce",
+"en": "WordPress based e-commerce solution."
+},
+{
+"id": "wordpress",
+"name": "WordPress",
+"en": "World's most-used blogging and CMS engine."
+},
+{
+"id": "workadventure",
+"name": "WorkAdventure",
+"en": "Virtual office / virtual conference application presented as a 16-bit RPG video game."
+},
+{
+"id": "writefreely",
+"name": "WriteFreely",
+"en": "Writing software for starting a minimalist, federated blog — or an entire community."
+},
+{
+"id": "writing",
+"name": "Writing",
+"en": "Lightweight distraction-free text editor, in the browser (Markdown and LaTeX supported). No lag when writing."
+},
+{
+"id": "wygiwyh",
+"name": "WYGIWYH",
+"en": "Simple and powerful finance tracker."
+},
+{
+"id": "xandikos",
+"name": "Xandikos",
+"en": "Open source CardDAV and CalDAV server with minimal administrative overhead, backed by a Git repository."
+},
+{
+"id": "xbackbone",
+"name": "XBackBone",
+"en": "Simple, fast and lightweight file manager with instant sharing tools integration, like ShareX."
+},
+{
+"id": "xsrv",
+"name": "xsrv",
+"en": "Install and manage self-hosted services/applications, on your own server(s)."
+},
+{
+"id": "xwiki",
+"name": "XWiki",
+"en": "Second generation wiki that allows the user to extend its functionalities with a powerful extension-based architecture."
+},
+{
+"id": "yacy",
+"name": "Yacy",
+"en": "Peer based, decentralized search engine server."
+},
+{
+"id": "yaffa",
+"name": "YAFFA",
+"en": "Personal finance web application, that can be used to keep track of your money, expenses, budgets, and investments. It also helps with long-term financial planning."
+},
+{
+"id": "yamtrack",
+"name": "Yamtrack",
+"en": "Media tracker for movies, tv shows, anime, manga, video games and books."
+},
+{
+"id": "yarn-social",
+"name": "yarn.social",
+"en": "Self-Hosted, Twitter™-like Decentralised micro-logging platform. No ads, no tracking, your content, your data."
+},
+{
+"id": "yarr",
+"name": "Yarr",
+"en": "Yarr (yet another rss reader) is a web-based feed aggregator which can be used both as a desktop application and a personal self-hosted server."
+},
+{
+"id": "ydl-api-ng",
+"name": "ydl_api_ng",
+"en": "Simple youtube-dl REST API to launch downloads on a distant server."
+},
+{
+"id": "yeti-switch",
+"name": "Yeti-Switch",
+"en": "Transit class4 softswitch(SBC) with integrated billing and routing engine and REST API."
+},
+{
+"id": "yetishare",
+"name": "Yetishare",
+"en": "Powerful file hosting script with support for Amazon S3, Wasabi, Backblaze, local, direct and SFTP storage."
+},
+{
+"id": "yopass",
+"name": "Yopass",
+"en": "Secure sharing of secrets, passwords and files."
+},
+{
+"id": "your-spotify",
+"name": "Your Spotify",
+"en": "Allows you to record your Spotify listening activity and have statistics about them served through a Web application."
+},
+{
+"id": "yourls",
+"name": "YOURLS",
+"en": "YOURLS is a set of PHP scripts that will allow you to run Your Own URL Shortener. Features include password protection, URL customization, bookmarklets, statistics, API, plugins, jsonp."
+},
+{
+"id": "youtarr",
+"name": "Youtarr",
+"en": "Download videos from YouTube channels on a schedule via yt-dlp, with a web UI to browse and selectively download videos. Integrates with Plex Media Server and generates NFO metadata for Jellyfin, Kodi, and Emby."
+},
+{
+"id": "youtube-dl-nas",
+"name": "youtube-dl-nas",
+"en": "Authenticated yt-dlp download queue for video, audio and subtitles, with history, mobile sharing and NAS file management (fork of youtube-dl-server)."
+},
+{
+"id": "youtubedl-server",
+"name": "YoutubeDL-Server",
+"en": "Web and REST interface to Youtube-DL for downloading videos onto a server."
+},
+{
+"id": "yunohost",
+"name": "YunoHost",
+"en": "Server operating system aiming to make self-hosting accessible to everyone."
+},
+{
+"id": "zammad",
+"name": "Zammad",
+"en": "Easy to use but powerful support and ticketing system."
+},
+{
+"id": "zenko-cloudserver",
+"name": "Zenko CloudServer",
+"en": "Implementation of the Amazon S3 protocol on the front-end and backend storage capabilities to multiple clouds, including Azure and Google."
+},
+{
+"id": "zenphoto",
+"name": "Zenphoto",
+"en": "Gallery and CMS project."
+},
+{
+"id": "zentao",
+"name": "ZenTao",
+"en": "An agile(scrum) project management system/tool."
+},
+{
+"id": "zero-k",
+"name": "Zero-K",
+"en": "Open Source on Springrts engine. Zero-K is a traditional real time strategy game with a focus on player creativity through terrain manipulation, physics, and a large roster of unique units - all while being balanced to support competitive play."
+},
+{
+"id": "zero-totp",
+"name": "Zero-TOTP",
+"en": "Complete, reliable, secure and zero-trust webapp based on zero-knowledge encryption to store your TOTP codes."
+},
+{
+"id": "ziit",
+"name": "Ziit",
+"en": "The Swiss army knife of code time tracking (alternative to WakaTime)."
+},
+{
+"id": "zim",
+"name": "Zim",
+"en": "Graphical text editor used to maintain a collection of wiki pages. Each page can contain links to other pages, simple formatting and images."
+},
+{
+"id": "zimbra-collaboration",
+"name": "Zimbra Collaboration",
+"en": "Email, calendar, collaboration server with Web interface and lots of integrations."
+},
+{
+"id": "zipline",
+"name": "Zipline",
+"en": "A lightweight, fast and reliable file sharing server that is commonly used with ShareX, offering a react-based Web UI and fast API."
+},
+{
+"id": "znc",
+"name": "ZNC",
+"en": "Advanced IRC bouncer."
+},
+{
+"id": "zoneminder",
+"name": "Zoneminder",
+"en": "Closed-circuit television (CCTV) software application which supports IP, USB and Analog cameras."
+},
+{
+"id": "zoraxy",
+"name": "Zoraxy",
+"en": "General purpose HTTP reverse proxy and forwarding tool."
+},
+{
+"id": "zot-oci-registry",
+"name": "ZOT OCI Registry",
+"en": "A production-ready vendor-neutral OCI-native container image registry."
+},
+{
+"id": "zulip",
+"name": "Zulip",
+"en": "Zulip is a powerful, open source group chat application."
+},
+{
+"id": "streamer",
+"name": "µStreamer",
+"en": "Lightweight and very quick server to stream MJPEG video from any V4L2 device to the net."
+},
+{
+"id": "task",
+"name": "µTask",
+"en": "Automation engine that models and executes business processes declared in yaml."
+},
+{
+"id": "wave",
+"name": "üWave",
+"en": "Self-hosted collaborative listening platform. Users take turns playing media—songs, talks, gameplay videos, or anything else—from a variety of media sources like YouTube and SoundCloud."
+},
+{
+"id": "clipflow",
+"name": "ClipFlow",
+"en": "Clipboard history manager for macOS with terminal-style navigation, image previews, and cursor-following popup."
+},
+{
+"id": "vpn-bypass",
+"name": "VPN Bypass",
+"en": "Route specific domains and services around your corporate VPN while keeping the rest of your traffic protected."
+},
+{
+"id": "blink-eye",
+"name": "Blink Eye",
+"en": "An Open-Source minimalist Eye Care reminder & Break Timer app for Windows, macOS, and Linux."
+},
+{
+"id": "rustcast",
+"name": "RustCast",
+"en": "Blazingly fast, customisable multi tool, application launcher"
+},
+{
+"id": "middledrag",
+"name": "MiddleDrag",
+"en": "Three-finger trackpad gestures for middle-click and middle-drag."
+},
+{
+"id": "xournal",
+"name": "Xournal++",
+"en": "Take handwritten notes with ease"
+},
+{
+"id": "mxmarkedit",
+"name": "mxMarkEdit",
+"en": "A visual editor of Markdown document, tasks and tables."
+},
+{
+"id": "plugnplaymac",
+"name": "PlugNPlayMac",
+"en": "A script to automate tasks when connect a device to your Mac"
+},
+{
+"id": "amazing-tic-tac-toe",
+"name": "Amazing Tic Tac Toe",
+"en": "Fun Tic Tac Toe game equipped with multiplayer (local and online) and leveled single player available on the App Store."
+},
+{
+"id": "quick-weather",
+"name": "Quick Weather",
+"en": "Simple and elegant menubar weather app on the App Store."
+},
+{
+"id": "easy-share-uploader",
+"name": "Easy Share Uploader",
+"en": "Allows users to easily host their local images to the internet through multiple services and available on App Store."
+},
+{
+"id": "bartranslate",
+"name": "BarTranslate",
+"en": "A handy (native) menu bar translator app that supports Google Translate."
+},
+{
+"id": "bye-appquit",
+"name": "Bye-AppQuit",
+"en": "A minimal native macOS app to quickly view and Bulk kill running processes."
+},
+{
+"id": "claudeusagebar",
+"name": "ClaudeUsageBar",
+"en": "See your Claude.ai and ChatGPT usage limits live in your macOS menu bar."
+},
+{
+"id": "keka",
+"name": "Keka",
+"en": "Keka is a full featured file archiver, as easy as it can be."
+},
+{
+"id": "peazip",
+"name": "PeaZip",
+"en": "Free file archiver utility and open source file compression and encryption tool supporting 200+ formats."
+},
+{
+"id": "opencore-legacy-patcher",
+"name": "OpenCore Legacy Patcher",
+"en": "OpenCore Legacy Patcher is a tool for installing new MacOS versions on legacy macs."
+},
+{
+"id": "app-fair",
+"name": "App Fair",
+"en": "Find and install macOS apps from Homebrew Cask and Fairground App catalogs."
+},
+{
+"id": "swiftcord",
+"name": "Swiftcord",
+"en": "Native Discord client built in Swift & SwiftUI. Light on your RAM and CPU."
+},
+{
+"id": "stringz",
+"name": "Stringz",
+"en": "A lightweight and powerful editor for localizing iOS, macOS, tvOS, and watchOS applications."
+},
+{
+"id": "min-browser",
+"name": "Min Browser",
+"en": "A fast and efficient minimal web browser."
+},
+{
+"id": "borgbase-vorta",
+"name": "BorgBase/Vorta",
+"en": "Simple and Secure Offsite Backups"
+},
+{
+"id": "market-bar",
+"name": "Market Bar",
+"en": "Tiny stocks watcher for the menu bar."
+},
+{
+"id": "apache-netbeans",
+"name": "Apache Netbeans",
+"en": "Apache NetBeans is an IDE, Tooling Platform and Application Framework suitable for development in Java, JavaScript, PHP, HTML5, CSS, and more."
+},
+{
+"id": "playstatus",
+"name": "PlayStatus",
+"en": "PlayStatus is a macOS app that allows the control of Spotify and iTunes music playback from the menu bar."
+},
+{
+"id": "ultra-tabsaver",
+"name": "Ultra TabSaver",
+"en": "Ultra TabSaver is an open-source Tab Manager for Safari"
+},
+{
+"id": "cloaker",
+"name": "Cloaker",
+"en": "simple drag-and-drop, password-based file encryption."
+},
+{
+"id": "minimalclock",
+"name": "MinimalClock",
+"en": "Simple and elegant screensaver that displays the time."
+},
+{
+"id": "flying-carpet",
+"name": "Flying Carpet",
+"en": "cross-platform file transfer over ad-hoc wifi, like AirDrop but for Mac/Windows/Linux."
+},
+{
+"id": "wechsel",
+"name": "wechsel",
+"en": "manage bluetooth connections with your keyboard."
+},
+{
+"id": "homebrew-cask",
+"name": "homebrew-cask",
+"en": "A CLI workflow for the administration of macOS applications distributed as binaries"
+},
+{
+"id": "auhost",
+"name": "AUHost",
+"en": "Application which hosts AudioUnits v3 using AVFoundation API."
+},
+{
+"id": "pulp",
+"name": "Pulp",
+"en": "Audio Sample manager."
+},
+{
+"id": "simplelocalize-cli",
+"name": "SimpleLocalize CLI",
+"en": "Open source tool for managing i18n keys in software projects."
+},
+{
+"id": "clementine",
+"name": "Clementine",
+"en": "Clementine is a modern music player and library organizer for Windows, Linux and macOS."
+},
+{
+"id": "aural-player",
+"name": "Aural Player",
+"en": "Aural Player is a audio player application for the macOS platform. Inspired by the classic Winamp player for Windows, it is designed to be to-the-point and easy to use."
+},
+{
+"id": "background-music",
+"name": "Background Music",
+"en": "Background Music, a macOS audio utility: automatically pause your music, set individual apps' volumes and record system audio."
+},
+{
+"id": "cam",
+"name": "CAM",
+"en": "macOS camera recording using ffmpeg"
+},
+{
+"id": "eqmac2",
+"name": "eqMac2",
+"en": "System-Wide Equalizer for the Mac."
+},
+{
+"id": "fre-ac",
+"name": "fre:ac",
+"en": "The fre:ac audio converter project."
+},
+{
+"id": "jmc",
+"name": "jmc",
+"en": "jmc is new macOS media organizer."
+},
+{
+"id": "itunes-volume-control",
+"name": "iTunes-Volume-Control",
+"en": "This app allows you to control the iTunes volume using volume up and volume down hotkeys."
+},
+{
+"id": "localradio",
+"name": "LocalRadio",
+"en": "LocalRadio is software for listening to \"Software-Defined Radio\" on your Mac and mobile devices."
+},
+{
+"id": "lyricism",
+"name": "Lyricism",
+"en": "macOS app to show you lyric what currently iTunes or Spotify is playing."
+},
+{
+"id": "lyricglow",
+"name": "LyricGlow",
+"en": "macOS application displaying synchronized lyrics with animated word-by-word glow effects for Spotify, Apple Music, and YouTube Music."
+},
+{
+"id": "macoslucidagrande",
+"name": "macOSLucidaGrande",
+"en": "A small utility to set Lucida Grande as your Mac's system UI font."
+},
+{
+"id": "lyricsx",
+"name": "LyricsX",
+"en": "Lyrics for iTunes, Spotify and Vox."
+},
+{
+"id": "mous-player",
+"name": "Mous Player",
+"en": "Simple yet powerful audio player for BSD/Linux/macOS."
+},
+{
+"id": "muse",
+"name": "Muse",
+"en": "Spotify controller with TouchBar support."
+},
+{
+"id": "shazamscrobbler",
+"name": "ShazamScrobbler",
+"en": "Scrobble vinyl, radios, movies to Last.fm."
+},
+{
+"id": "sonora",
+"name": "Sonora",
+"en": "Minimal, beautifully designed music player for macOS."
+},
+{
+"id": "spotmenu",
+"name": "SpotMenu",
+"en": "Spotify and iTunes in your menu bar."
+},
+{
+"id": "spotspot",
+"name": "SpotSpot",
+"en": "Spotify mini-player for macOS."
+},
+{
+"id": "suohai",
+"name": "Suohai",
+"en": "Audio input/output source lock for macOS."
+},
+{
+"id": "tickeys",
+"name": "Tickeys",
+"en": "Instant audio feedback for typing. macOS version."
+},
+{
+"id": "un-mutemic",
+"name": "[Un]MuteMic",
+"en": "macOS app to mute & unmute the input volume of your microphone. Perfect for podcasters."
+},
+{
+"id": "wavesdr",
+"name": "waveSDR",
+"en": "macOS native desktop Software Defined Radio application using the RTL-SDR USB device."
+},
+{
+"id": "shairport-sync",
+"name": "shairport-sync",
+"en": "macOS/Linux/FreeBSD/OpenBSD Airplay audio receiver."
+},
+{
+"id": "mackup",
+"name": "Mackup",
+"en": "Keep your application settings in sync (macOS/Linux)."
+},
+{
+"id": "syncalicious",
+"name": "Syncalicious",
+"en": "Keeping multiple macOS preferences in sync can be painful, but it shouldn't be."
+},
+{
+"id": "shallow-backup",
+"name": "shallow-backup",
+"en": "Easily create lightweight documentation of installed applications, dotfiles, and more."
+},
+{
+"id": "urbackup",
+"name": "UrBackup",
+"en": "UrBackup is Client/Server network backup for Windows, macOS and Linux."
+},
+{
+"id": "backy",
+"name": "backy",
+"en": "Tiny multiprocessing utility for file backups."
+},
+{
+"id": "beaker-browser",
+"name": "Beaker Browser",
+"en": "Beaker is an experimental peer-to-peer Web browser."
+},
+{
+"id": "browserosaurus",
+"name": "browserosaurus",
+"en": "macOS tool that prompts you to choose a browser when opening a link."
+},
+{
+"id": "helium-jadengeller",
+"name": "Helium",
+"en": "Floating browser window for macOS."
+},
+{
+"id": "finicky",
+"name": "Finicky",
+"en": "Always opens the right browser."
+},
+{
+"id": "firefox-mozilla-central",
+"name": "Firefox",
+"en": "Fast, privacy aware browser from a non-profit. Runs on Windows, macOS and Linux."
+},
+{
+"id": "otter-browser",
+"name": "otter-browser",
+"en": "Otter Browser aims to recreate the best aspects of the classic Opera (12.x) UI using Qt5."
+},
+{
+"id": "seb-mac",
+"name": "seb-mac",
+"en": "Safe Exam Browser for macOS and iOS."
+},
+{
+"id": "beagle-im",
+"name": "Beagle IM",
+"en": "Powerful XMPP client with support for file transfer, VoIP and end-to-end encryption."
+},
+{
+"id": "chitchat",
+"name": "ChitChat",
+"en": "Native Mac app wrapper for WhatsApp Web."
+},
+{
+"id": "electronic-wechat",
+"name": "Electronic WeChat",
+"en": "Better WeChat on macOS and Linux."
+},
+{
+"id": "stickynotes",
+"name": "StickyNotes",
+"en": "A Windows 10-esque Sticky Notes app implemented in AppKit."
+},
+{
+"id": "franz",
+"name": "Franz",
+"en": "Franz is messaging application for services like WhatsApp, Slack, Messenger and many more."
+},
+{
+"id": "google-allo-for-desktop",
+"name": "Google Allo for Desktop",
+"en": "Native macOS & Windows desktop app for Google Allo."
+},
+{
+"id": "groupme",
+"name": "GroupMe",
+"en": "Unofficial GroupMe App."
+},
+{
+"id": "element",
+"name": "Element",
+"en": "Element is a collaboration app (currently Electron) for the Matrix protocol."
+},
+{
+"id": "seaglass",
+"name": "Seaglass",
+"en": "A truly native Matrix client for macOS."
+},
+{
+"id": "telegram",
+"name": "Telegram",
+"en": "Source code of Telegram for macOS on Swift."
+},
+{
+"id": "telegram-desktop",
+"name": "Telegram Desktop",
+"en": "Telegram Desktop messaging app."
+},
+{
+"id": "textual",
+"name": "Textual",
+"en": "Textual is an IRC client for macOS."
+},
+{
+"id": "torchat-mac",
+"name": "Torchat-Mac",
+"en": "TorChat for Mac is a macOS native and unofficial port of torchat."
+},
+{
+"id": "whatsappbar",
+"name": "WhatsAppBar",
+"en": "Send WhatsApp message from menu bar."
+},
+{
+"id": "wire-desktop",
+"name": "Wire Desktop",
+"en": "Standalone Electron app for the chatapp Wire."
+},
+{
+"id": "bitcoin-core",
+"name": "Bitcoin Core",
+"en": "Official Bitcoin Core software for running a full Bitcoin node."
+},
+{
+"id": "coinbar",
+"name": "CoinBar",
+"en": "macOS menu bar application for tracking crypto coin prices."
+},
+{
+"id": "copay",
+"name": "Copay",
+"en": "A secure bitcoin wallet platform for both desktop and mobile devices."
+},
+{
+"id": "crypto-bar",
+"name": "Crypto Bar",
+"en": "macOS menu bar application built with Electron."
+},
+{
+"id": "float-coin",
+"name": "Float coin",
+"en": "Native menu bar app with floating window and support for many Exchanges."
+},
+{
+"id": "dbeaver",
+"name": "DBeaver",
+"en": "Universal database tool and SQL client."
+},
+{
+"id": "db-browser-for-sqlite",
+"name": "DB Browser for SQLite",
+"en": "SQLite database management GUI."
+},
+{
+"id": "mongodb-app",
+"name": "mongoDB.app",
+"en": "The easiest way to get started with mongoDB on the Mac."
+},
+{
+"id": "postbird",
+"name": "Postbird",
+"en": "PostgreSQL GUI client for macOS."
+},
+{
+"id": "postgres-app",
+"name": "Postgres.app",
+"en": "The easiest way to get started with PostgreSQL on the Mac."
+},
+{
+"id": "redis-app",
+"name": "Redis.app",
+"en": "The easiest way to get started with Redis on the Mac."
+},
+{
+"id": "sequel-pro",
+"name": "Sequel Pro",
+"en": "MySQL/MariaDB database management for macOS."
+},
+{
+"id": "sequel-ace",
+"name": "Sequel Ace",
+"en": "Sequel Ace is a fast, easy-to-use Mac database management application for working with MySQL & MariaDB databases."
+},
+{
+"id": "robo-3t",
+"name": "Robo 3T",
+"en": "Robo 3T (formerly Robomongo) is the free lightweight GUI for MongoDB enthusiasts."
+},
+{
+"id": "cashew",
+"name": "Cashew",
+"en": "Cashew macOS Github Issue Tracker."
+},
+{
+"id": "gitee",
+"name": "Gitee",
+"en": "Gitee, macOS status bar application for Github."
+},
+{
+"id": "github-contributions",
+"name": "Github contributions",
+"en": "GitHub contributions app, for iOS, WatchOS, and macOS."
+},
+{
+"id": "github-desktop",
+"name": "GitHub Desktop",
+"en": "Simple collaboration from your desktop."
+},
+{
+"id": "githublistener",
+"name": "GithubListener",
+"en": "Simple app that will notify about new commits to watched repositories."
+},
+{
+"id": "githubnotify",
+"name": "GithubNotify",
+"en": "Simple macOS app to alert you when you have unread GitHub notifications."
+},
+{
+"id": "gitsync",
+"name": "GitSync",
+"en": "Minimalistic Git client for Mac."
+},
+{
+"id": "gitup",
+"name": "GitUp",
+"en": "The Git interface you've been missing all your life has finally arrived."
+},
+{
+"id": "gitx",
+"name": "GitX",
+"en": "Graphical client for the git version control system."
+},
+{
+"id": "gpm",
+"name": "GPM",
+"en": "macOS application for easily operating GitHub Projects."
+},
+{
+"id": "messageshistorybrowser",
+"name": "MessagesHistoryBrowser",
+"en": "macOS application to comfortably browse and search through your Messages.app history."
+},
+{
+"id": "streaker",
+"name": "Streaker",
+"en": "GitHub contribution streak tracking menubar app."
+},
+{
+"id": "teamstatus-for-github",
+"name": "TeamStatus-for-GitHub",
+"en": "macOS status bar application for tracking code review process within the team."
+},
+{
+"id": "trailer",
+"name": "Trailer",
+"en": "Managing Pull Requests and Issues For GitHub & GitHub Enterprise."
+},
+{
+"id": "xit",
+"name": "Xit",
+"en": "Xit is a graphical tool for working with git repositories."
+},
+{
+"id": "git-interactive-rebase-tool",
+"name": "Git Interactive Rebase Tool",
+"en": "Full feature terminal based sequence editor for interactive rebase."
+},
+{
+"id": "appbox",
+"name": "AppBox",
+"en": "Tool for iOS developers to build and deploy Development, Ad-Hoc and In-house (Enterprise) applications directly to the devices from your Dropbox account."
+},
+{
+"id": "appicons",
+"name": "AppIcons",
+"en": "Tool for generating icons in all sizes as required by macOS and iOS apps."
+},
+{
+"id": "appstorereviewtimes",
+"name": "AppStoreReviewTimes",
+"en": "Gives you indication about the average iOS / macOS app stores review times."
+},
+{
+"id": "asset-catalog-tinkerer",
+"name": "Asset Catalog Tinkerer",
+"en": "App that lets you open .car files and browse/extract their images."
+},
+{
+"id": "assets-e7711bbear",
+"name": "Assets",
+"en": "Assets is a macOS app that manages assets for your development projects (Xcode, web, etc)."
+},
+{
+"id": "attabench",
+"name": "Attabench",
+"en": "Attabench is a microbenchmarking app for macOS, designed to measure and visualize the performance of Swift code."
+},
+{
+"id": "avxcassets-generator",
+"name": "AVXCAssets Generator",
+"en": "Takes path for your assets images and creates appiconset and imageset for you in just one click."
+},
+{
+"id": "board-for-github",
+"name": "Board For GitHub",
+"en": "Small application to monitor your GitHub project web page in a native macOS app :octocat:!"
+},
+{
+"id": "brisk",
+"name": "Brisk",
+"en": "macOS app for submitting radars."
+},
+{
+"id": "calabash-launcher",
+"name": "calabash-launcher",
+"en": "iOS Calabash Launcher is a macOS app that helps you run and manage Calabash tests on your Mac."
+},
+{
+"id": "cleaner-for-xcode",
+"name": "Cleaner for Xcode",
+"en": "Cleaner for Xcode.app built with react-native-macOS."
+},
+{
+"id": "cocoarestclient",
+"name": "CocoaRestClient",
+"en": "Native Apple macOS app for testing HTTP/REST endpoints."
+},
+{
+"id": "filtershop",
+"name": "FilterShop",
+"en": "macOS App to explore CoreImage Filters."
+},
+{
+"id": "icongenerator",
+"name": "IconGenerator",
+"en": "macOS app to generate app icons."
+},
+{
+"id": "iconizer",
+"name": "Iconizer",
+"en": "Create Xcode image catalogs (xcassets) on the fly."
+},
+{
+"id": "icons-app",
+"name": "Icons.app",
+"en": "App for macOS which is designed to generate consistent sized icons of an existing application in various states, jiggling (shaking) etc."
+},
+{
+"id": "injectioniii",
+"name": "InjectionIII",
+"en": "overdue Swift rewrite of Injection."
+},
+{
+"id": "ios-images-extractor",
+"name": "iOS Images Extractor",
+"en": "iOS Images Extractor is a Mac app to normalize, decode, and extract images from iOS apps."
+},
+{
+"id": "isimulator",
+"name": "iSimulator",
+"en": "iSimulator is a GUI utility to control the Simulator and manage the app installed on the simulator."
+},
+{
+"id": "knuff",
+"name": "Knuff",
+"en": "The debug application for Apple Push Notification Service (APNs)."
+},
+{
+"id": "layerx",
+"name": "LayerX",
+"en": "Intuitive app to display transparent images on screen."
+},
+{
+"id": "localizable-strings",
+"name": "Localizable.strings",
+"en": "Mac app to localize your iOS and macOS projects."
+},
+{
+"id": "localizations",
+"name": "Localizations",
+"en": "Localizations is an macOS app that manages your Xcode project localization files (.strings)."
+},
+{
+"id": "localization-editor",
+"name": "Localization Editor",
+"en": "Simple macOS editor app to help you manage iOS app localizations by allowing you to edit all the translations side by side."
+},
+{
+"id": "menubar-colors",
+"name": "Menubar Colors",
+"en": "macOS app for convenient access to the system color panel."
+},
+{
+"id": "mytouchbarmyrules",
+"name": "MyTouchbarMyRules",
+"en": "App to customize your Touch Bar as you want."
+},
+{
+"id": "podsupdater",
+"name": "PodsUpdater",
+"en": "macOS app which helps you manage dependency releases in your Podfile."
+},
+{
+"id": "profilesmanager",
+"name": "ProfilesManager",
+"en": "Apple iOS/macOS Provisioning Profiles management,.provisionprofile, .mobileprovision files manager tool for mac."
+},
+{
+"id": "pushnotifications",
+"name": "PushNotifications",
+"en": "macOS app to test push notifications on iOS and Android."
+},
+{
+"id": "resigntool",
+"name": "ResignTool",
+"en": "This is an app for macOS that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device."
+},
+{
+"id": "resizr",
+"name": "Resizr",
+"en": "MacOS application for creating AppIcon for iOS and Android apps."
+},
+{
+"id": "smartpush",
+"name": "SmartPush",
+"en": "iOS Push Notification Debug App."
+},
+{
+"id": "touch-bar-preview",
+"name": "Touch Bar Preview",
+"en": "Small application to display your designs on the Touch Bar of the new MacBook Pro."
+},
+{
+"id": "touch-bar-simulator",
+"name": "Touch Bar Simulator",
+"en": "Use the Touch Bar on any Mac."
+},
+{
+"id": "transporterpad",
+"name": "TransporterPad",
+"en": "iOS/Android app deployment tool for macOS."
+},
+{
+"id": "wwdc",
+"name": "WWDC",
+"en": "Unofficial WWDC app for macOS."
+},
+{
+"id": "wwdc-srt",
+"name": "WWDC.srt",
+"en": "Powerful app for downloading subtitle for each WWDC session video since 2013 in (srt) format."
+},
+{
+"id": "xib2storyboard",
+"name": "xib2Storyboard",
+"en": "Tool to convert Xcode .xib to .storyboard files."
+},
+{
+"id": "j2s",
+"name": "j2s",
+"en": "macOS app to convert JSON objects into Swift structs (currently targets Swift 4 and Codable)."
+},
+{
+"id": "json-mapper",
+"name": "JSON Mapper",
+"en": "Simple macOS app to generate Swift Object Mapper classes from JSON."
+},
+{
+"id": "jsonexport",
+"name": "JSONExport",
+"en": "Desktop application for macOS which enables you to export JSON objects as model classes with their associated constructors, utility methods, setters and getters in your favorite language."
+},
+{
+"id": "json-to-model-class",
+"name": "JSON to Model class",
+"en": "Template based highly customizable macOS app to generate classes from JSON string, supports many languages."
+},
+{
+"id": "aws-s3-uploader",
+"name": "aws-s3-uploader",
+"en": "Simple macOS app for uploading files to Amazon Web Services."
+},
+{
+"id": "corectl-app-for-macos",
+"name": "Corectl App for macOS",
+"en": "Corectl App is a macOS Status bar App which works like a wrapper around the corectl command line tool corectld to control the server runtime process."
+},
+{
+"id": "coreos-vm",
+"name": "CoreOS VM",
+"en": "CoreOS VM is macOS status bar app which allows in an easy way to control CoreOS VM on your Mac."
+},
+{
+"id": "http-toolkit",
+"name": "HTTP Toolkit",
+"en": "HTTP Toolkit is a cross-platform tool to intercept, debug & mock HTTP."
+},
+{
+"id": "requestly",
+"name": "Requestly",
+"en": "A lightweight open-source API Development, Testing & Mocking platform"
+},
+{
+"id": "insomnia",
+"name": "Insomnia",
+"en": "Insomnia is a cross-platform REST client, built on top of Electron."
+},
+{
+"id": "itunesconnect",
+"name": "iTunesConnect",
+"en": "macOS app to let you access iTunesConnect."
+},
+{
+"id": "kubemonitor",
+"name": "KubeMonitor",
+"en": "KubeMonitor is a macOS app that displays information about your active Kubernetes cluster in your menu bar."
+},
+{
+"id": "kubeswitch",
+"name": "KubeSwitch",
+"en": "KubeSwitch lists the available kubernetes cluster contexts on the mac, in Mac's Menu bar."
+},
+{
+"id": "lantern",
+"name": "Lantern",
+"en": "Dedicated Mac app for website auditing and crawling."
+},
+{
+"id": "localsites",
+"name": "LocalSites",
+"en": "Simple Menu Bar (Status Bar) App for macOS listing local Bonjour websites (as Safari 11 no longer has Bonjour Bookmarks)."
+},
+{
+"id": "nodescratchpad",
+"name": "nodeScratchpad",
+"en": "Evaluate Nodejs/JS code snippets from Menubar."
+},
+{
+"id": "stts",
+"name": "stts",
+"en": "macOS app for monitoring the status of cloud services."
+},
+{
+"id": "chefinspector",
+"name": "ChefInspector",
+"en": "Node and Attribute viewer for Chef"
+},
+{
+"id": "macho-browser",
+"name": "macho-browser",
+"en": "Browser for macOS Mach-O binaries."
+},
+{
+"id": "vegvisir",
+"name": "vegvisir",
+"en": "Browser based GUI for LLDB Debugger."
+},
+{
+"id": "app-downloader",
+"name": "App Downloader",
+"en": "Easily search and download macOS apps from the huge homebrew cask app catalog."
+},
+{
+"id": "get-it",
+"name": "Get It",
+"en": "Native macOS video/audio downloader. Think of it as a youtube downloader that works on many sites."
+},
+{
+"id": "motrix",
+"name": "Motrix",
+"en": "A full-featured download manager."
+},
+{
+"id": "pillager",
+"name": "Pillager",
+"en": "macOS Video Downloader written in Swift and Objective-C."
+},
+{
+"id": "udemy-downloader-gui",
+"name": "udemy-downloader-gui",
+"en": "desktop application for downloading Udemy Courses."
+},
+{
+"id": "youtube-downloader-for-macos",
+"name": "YouTube Downloader for macOS",
+"en": "Simple menu bar app to download YouTube movies on your Mac. I wrote this as a test project to learn more about app development on macOS."
+},
+{
+"id": "tabletool",
+"name": "TableTool",
+"en": "A simple CSV editor for macOS."
+},
+{
+"id": "json-splora",
+"name": "JSON-Splora",
+"en": "GUI for editing, visualizing, and manipulating JSON data."
+},
+{
+"id": "json-editor",
+"name": "JSON Editor",
+"en": "Dead simple JSON editor using josdejong/jsoneditor"
+},
+{
+"id": "gingko",
+"name": "Gingko",
+"en": "Tree-structured markdown editor for macOS, Windows, and Linux."
+},
+{
+"id": "macdown",
+"name": "MacDown",
+"en": "Markdown editor for macOS."
+},
+{
+"id": "mark-text",
+"name": "Mark Text",
+"en": "Realtime preview markdown editor for macOS Windows and Linux."
+},
+{
+"id": "pine",
+"name": "Pine",
+"en": "A modern MacOS markdown editor."
+},
+{
+"id": "obsidian-plugins-themes",
+"name": "Obsidian plugins & themes",
+"en": "Community plugins list, theme list, and releases of Obsidian."
+},
+{
+"id": "markedit",
+"name": "MarkEdit",
+"en": "MarkEdit is a free and open-source Markdown editor, for macOS. It's just like TextEdit on Mac but dedicated to Markdown."
+},
+{
+"id": "markout",
+"name": "Markout",
+"en": "Native Markdown editor with live preview, offline KaTeX math, Mermaid diagrams, and HTML/PDF export."
+},
+{
+"id": "qilin-editor",
+"name": "Qilin Editor",
+"en": "Text editor for exact sciences with built-in KaTeX/AsciiMath support."
+},
+{
+"id": "coteditor",
+"name": "CotEditor",
+"en": "Lightweight Plain-Text Editor for macOS."
+},
+{
+"id": "auroraeditor",
+"name": "AuroraEditor",
+"en": "Lightweight Code Editor (IDE) for macOS."
+},
+{
+"id": "macvim",
+"name": "MacVim",
+"en": "Text editor for macOS."
+},
+{
+"id": "micro",
+"name": "micro",
+"en": "A terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the capabilities of modern terminals."
+},
+{
+"id": "noto",
+"name": "Noto",
+"en": "Plain text editor for macOS with customizable themes."
+},
+{
+"id": "textmate",
+"name": "TextMate",
+"en": "TextMate is a graphical text editor for macOS."
+},
+{
+"id": "vimr",
+"name": "VimR",
+"en": "Refined Neovim experience for macOS."
+},
+{
+"id": "betterpip",
+"name": "BetterPiP",
+"en": "Use native picture-in-picture with browsers such as Google Chrome for HTML5 videos."
+},
+{
+"id": "pipifier",
+"name": "PiPifier",
+"en": "PiPifier is a native macOS 10.12 Safari extension that lets you use every HTML5 video in Picture in Picture mode."
+},
+{
+"id": "piptool",
+"name": "PiPTool",
+"en": "Add the Picture-in-Picture Functionality to YouTube, Netflix, Plex and other video broadcasting services in macOS."
+},
+{
+"id": "nef",
+"name": "nef",
+"en": "This Xcode extension enables you to make a code selection and export it to a snippets. Available on Mac AppStore."
+},
+{
+"id": "swimat",
+"name": "Swimat",
+"en": "Swimat is an Xcode plug-in to format your Swift code."
+},
+{
+"id": "clipy",
+"name": "Clipy",
+"en": "Clipy is a Clipboard extension app for macOS."
+},
+{
+"id": "copyq",
+"name": "CopyQ",
+"en": "Clipboard manager with advanced features"
+},
+{
+"id": "finder-go",
+"name": "Finder Go",
+"en": "macOS app and Finder Sync Extension to open Terminal, iTerm, Hyper from Finder."
+},
+{
+"id": "fiscript",
+"name": "FiScript",
+"en": "Execute custom scripts from the MacOS context menu (CTRL+click) in Finder."
+},
+{
+"id": "openincode",
+"name": "OpenInCode",
+"en": "Finder toolbar app to open current folder in Visual Studio Code."
+},
+{
+"id": "boxer",
+"name": "Boxer",
+"en": "The DOS game emulator that’s fit for your Mac."
+}
+]

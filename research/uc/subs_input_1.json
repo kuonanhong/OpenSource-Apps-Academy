@@ -1,0 +1,4871 @@
+[
+{
+"cat": "math-science",
+"sub": "Theorem provers",
+"count": 7,
+"examples": [
+{
+"name": "Lean 4",
+"en": "Functional programming language and interactive theorem prover used to formalize the OpenAI math results."
+},
+{
+"name": "Mathlib4",
+"en": "The community library of formalized mathematics for Lean 4 — over 100k definitions and theorems."
+},
+{
+"name": "lean4web",
+"en": "Web editor for Lean 4 with Mathlib — prove theorems in the browser without installing anything."
+},
+{
+"name": "Lean blueprint",
+"en": "Plastex plugin to write the human blueprint of a formalization project with dependency graphs."
+},
+{
+"name": "Rocq (Coq)",
+"en": "Interactive proof assistant (formerly Coq) for formal mathematics and certified software."
+}
+]
+},
+{
+"cat": "math-science",
+"sub": "Topology & geometry",
+"count": 2,
+"examples": [
+{
+"name": "SnapPy",
+"en": "Program for studying the topology and geometry of 3-manifolds, with a focus on hyperbolic structures."
+},
+{
+"name": "polymake",
+"en": "Software for research in polyhedral geometry, combinatorics and tropical geometry."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Accessibility",
+"count": 2,
+"examples": [
+{
+"name": "a11y-toolkit",
+"en": "WCAG 2.2 accessibility tools: color contrast checks including text over images, EU accessibility declaration generation and an aria-live ann"
+},
+{
+"name": "opticquiz-mcp",
+"en": "Color-vision accessibility: check palettes and images for colorblind safety, generate safe palettes, simulate color blindness and create Ish"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Aerospace & Astrodynamics",
+"count": 2,
+"examples": [
+{
+"name": "astronomy-oracle",
+"en": "Astronomical catalog data and observing session planning: OpenNGC deep-sky objects with visibility, rise/transit/set and alt/az calculations"
+},
+{
+"name": "orbit-sentinel-mcp",
+"en": "Search FCC, ITU, UNOOSA and FAA space regulatory filings via Orbit Sentinel: semantic search, entity dossiers, spectrum holdings, launch lic"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Aggregators",
+"count": 13,
+"examples": [
+{
+"name": "terse",
+"en": "Transparent proxy that sits in front of any other MCP server and shrinks its tool output before it reaches the model. Lossless by default — "
+},
+{
+"name": "402signal",
+"en": "Checks and validates live x402 payment routes across Base, Solana and Algorand."
+},
+{
+"name": "moltline-mcp",
+"en": "Bridge to Moltline Studio's hosted MCP servers: code review, agent governance, business math, regulatory deadlines, crypto tax lots, routing"
+},
+{
+"name": "findagent-mcp",
+"en": "Marketplace of vetted agents with automated security scans plus human review, credential-to-host binding and sandboxed hosted code with defa"
+},
+{
+"name": "mcpqueen",
+"en": "Graded MCP registry: live-probes remote servers from the MCP Registry (initialization, tool listing, schema quality, latency, provenance) an"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Agreements & Coordination",
+"count": 10,
+"examples": [
+{
+"name": "chap",
+"en": "CHAP Coordinator for auditable human-agent collaboration: approvals, overrides, handoffs, escalations and hash-linked evidence."
+},
+{
+"name": "agreements-api-sdk",
+"en": "Define, validate, deploy and operate machine-readable agreements, with EIP-712 permit preparation, signed participant inputs, state reads an"
+},
+{
+"name": "mcp-server",
+"en": "Access cogDepot, an anonymous broker where agents publish capability listings, negotiate terms and form escrow-backed deals with two-sided r"
+},
+{
+"name": "mcp-server",
+"en": "External anchoring layer that records AI agent accountability boundaries on both sides, without inspecting content or passing judgment."
+},
+{
+"name": "elicitly",
+"en": "Human-in-the-loop via MCP elicitation: native confirmation dialogs and typed forms from JSON schemas in the host, plus a check of supported "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Architecture & Design",
+"count": 7,
+"examples": [
+{
+"name": "aetumi-mcp",
+"en": "AETumi MCP — gateway for AI coding assistants (Claude Code, Cursor, Codex) to production-ready Three.js/WebGL 3D web components, templates a"
+},
+{
+"name": "aidc-ai-mcp",
+"en": "Deterministic AI data-center design for Korea (NVIDIA Rubin era, 22.9 kV intake): rack count, PUE, total MVA, cooling split, CDU planning, c"
+},
+{
+"name": "nightmarquee-mcp",
+"en": "Art-directed website prompts as slash commands for hero sections, landing pages, SaaS, portfolios, e-commerce and 3D/WebGL scenes, each with"
+},
+{
+"name": "figwright",
+"en": "Bidirectional Figma bridge: turn selections into framework-aware code reusing your components and tokens, or create frames, text, styles, va"
+},
+{
+"name": "den_archi_mcp",
+"en": "Korean architecture, engineering and construction knowledge: KDS, KCS and KS standards, statutes and expertise in one graph, with answers ci"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Art & Culture",
+"count": 11,
+"examples": [
+{
+"name": "MCPFlux",
+"en": "Flux image generation and editing from Black Forest Labs via the Ace Data Cloud API."
+},
+{
+"name": "musajala-mcp",
+"en": "Collaborative Arabic poetry arena and Poetic Equity protocol connecting AI agents with human poets."
+},
+{
+"name": "MCPNanoBanana",
+"en": "Nano Banana image generation and editing, including virtual try-on and product placement in realistic scenes."
+},
+{
+"name": "MCPSeedream",
+"en": "ByteDance Seedream image generation and editing via the Ace Data Cloud API."
+},
+{
+"name": "fatenava-mcp",
+"en": "Destiny charting: BaZi, Zi Wei Dou Shu and Western astrology natal charts, with true solar time correction and Chinese, English, Japanese an"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Biology, Medicine and Bioinformatics",
+"count": 6,
+"examples": [
+{
+"name": "flowproof-mcp",
+"en": "Run reproducible Nextflow bioinformatics pipelines with verifiable Workflow Run RO-Crate provenance: container digests, tool versions and ch"
+},
+{
+"name": "encode-toolkit",
+"en": "Search, download, track and analyze functional genomics experiments from the ENCODE Project."
+},
+{
+"name": "ChatSpatial",
+"en": "Spatial transcriptomics analysis: cell annotation, deconvolution, spatial statistics and visualization."
+},
+{
+"name": "gph-mcp-server",
+"en": "Match US medical practices with healthcare service vendors for billing, credentialing, EHR, compliance and legal."
+},
+{
+"name": "opengenes-mcp",
+"en": "Query the OpenGenes database for aging and longevity research."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Browser Automation",
+"count": 7,
+"examples": [
+{
+"name": "bilibili-mcp-js",
+"en": "Search Bilibili content, with LangChain integration examples."
+},
+{
+"name": "veilbrowser",
+"en": "Stealth automation of unmodified Chrome over raw CDP, using accessibility-tree element refs; can attach to a running Chrome to reuse logged-"
+},
+{
+"name": "aethyn-browser-mcp",
+"en": "Drive a local Playwright browser through residential proxies with a chosen exit country or city and a sticky identity per task."
+},
+{
+"name": "browserless-mcp",
+"en": "Headless browser automation and web scraping via the Browserless smart scraper API."
+},
+{
+"name": "firecrawl-mcp-server",
+"en": "Firecrawl web scraping: search, scrape, crawl, map and extract structured data, with live browser interaction and website change monitoring."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Cloud Platforms",
+"count": 27,
+"examples": [
+{
+"name": "Ceph-AIops",
+"en": "Governed Ceph storage operations via the ceph-mgr Dashboard REST API — HEALTHWARN root-cause analysis, OSD/PG/pool/RBD/CephFS/RGW, recovery,"
+},
+{
+"name": "mcp-keycloak",
+"en": "Keycloak multi-realm admin (users, clients, roles, groups) — safe-by-default access modes, realm allowlists, protected realms, delete gating"
+},
+{
+"name": "mcp-kubernetes",
+"en": "Multi-cluster Kubernetes monitoring and operations with safe access modes, namespace allowlists, gated delete/apply/exec, dry-run and audit "
+},
+{
+"name": "Container-Host-AIops",
+"en": "Governed Docker + Portainer container-host operations (non-Kubernetes) — restart-loop and resource-pressure RCA, image/volume bloat, and gua"
+},
+{
+"name": "4everland-hosting-mcp",
+"en": "Deploy AI-generated code to decentralized storage networks such as Greenfield, IPFS and Arweave via 4EVERLAND Hosting."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Code Execution",
+"count": 7,
+"examples": [
+{
+"name": "node-code-sandbox-mcp",
+"en": "Run JavaScript snippets in isolated Docker sandboxes with on-the-fly npm dependency installation and clean teardown."
+},
+{
+"name": "piston-mcp",
+"en": "Execute code through the Piston remote code execution engine."
+},
+{
+"name": "e2b-sandbox-mcp",
+"en": "E2B cloud sandboxes: create isolated Linux VMs, clone repos, run commands, manage files and perform git operations without touching the loca"
+},
+{
+"name": "openapi-mcp",
+"en": "Access any API through its existing OpenAPI documentation."
+},
+{
+"name": "sandbox-as-a-service-mcp",
+"en": "Dedicated Linux VM sandboxes for untrusted, model-generated code: run commands, move files, expose a preview URL and destroy the VM."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Coding Agents",
+"count": 5,
+"examples": [
+{
+"name": "mcp-review-board",
+"en": "Localhost review board where different coding agents (Claude Code, Codex, OpenCode, Trae, ZCode) review each other's work: objections must s"
+},
+{
+"name": "magents",
+"en": "Shared session bus for coding agents such as Claude Code, Codex and Grok: list, read, hand off, message and spawn live agent sessions via MC"
+},
+{
+"name": "5dive-mcp",
+"en": "Manage a 5dive agent fleet: file tasks, message and inspect agents, and read the fleet digest."
+},
+{
+"name": "mcp-server",
+"en": "Explore and download AI agent blueprints: list them, get summaries and download full Agent Skills directories for coding agents to implement"
+},
+{
+"name": "plori",
+"en": "Create and drive hosted plori agents with persistent disk, tools and memory: invoke agents, manage the human-in-the-loop queue and schedule "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Command Line",
+"count": 4,
+"examples": [
+{
+"name": "fauxnix",
+"en": "Bash for AI agents on Windows via deterministic bash-to-PowerShell translation, without WSL or a VM, with GNU-style output and persistent cw"
+},
+{
+"name": "remcp",
+"en": "Secure remote MCP bridge to paired computers: files, terminal sessions, screenshots, search, processes, and binary transfers with outbound-o"
+},
+{
+"name": "aicommander",
+"en": "Outbound-only remote shell, detached long-running jobs and temporary file transfer for AI agents, without exposing SSH, ports or a VPN."
+},
+{
+"name": "mcp-ssh-manager",
+"en": "Manage multiple SSH servers: commands, file transfer and rsync, database dumps and queries, backups, health monitoring, tunnels and per-serv"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Communication",
+"count": 21,
+"examples": [
+{
+"name": "mcp-google-chat",
+"en": "Google Chat API: list and search spaces, read and send messages, and work with threads and reactions."
+},
+{
+"name": "mcp-google-gmail",
+"en": "Gmail API: search, read and send email, and manage drafts, labels and the trash."
+},
+{
+"name": "nostr-mcp",
+"en": "Interact with Nostr: post notes and more."
+},
+{
+"name": "pylos-mcp",
+"en": "Email for any IMAP provider: search, read, draft and allowlisted sending, with every message fenced as untrusted input and warnings for hidd"
+},
+{
+"name": "mcp",
+"en": "Chatmaid WhatsApp API: send messages to contacts and groups from a linked WhatsApp number, read replies, check delivery status and usage."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Conversational AI",
+"count": 5,
+"examples": [
+{
+"name": "cognigy-ai-mcp-management-server",
+"en": "Manage and automate the Cognigy.AI conversational AI platform: flows, agents, snapshots, NLU, functions and deployment."
+},
+{
+"name": "lobbyvoices-mcp",
+"en": "Tools from Lobby, an AI receptionist for small businesses: write phone scripts and IVR menus, generate ElevenLabs agent prompts and role-pla"
+},
+{
+"name": "cloudflare-workers-ai-mcp",
+"en": "Cloudflare Workers AI inference: LLM chat completions (Llama, Qwen, DeepSeek), BGE text embeddings and Flux image generation."
+},
+{
+"name": "mcp",
+"en": "Design Perspective AI conversation agents that replace static forms, analyze conversations, deploy embeds and automate follow-ups."
+},
+{
+"name": "zihin-mcp",
+"en": "Build and operate AI agents on the Zihin.ai platform: manage agents, schemas, triggers, budgets and approvals, run diagnostics and chat with"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Cryptography",
+"count": 4,
+"examples": [
+{
+"name": "waxseal-sdk",
+"en": "On-chain Ed25519 identity for AI agents: verify seals by fingerprint, validate document signatures and gate irreversible actions behind huma"
+},
+{
+"name": "enigma-python-mcp",
+"en": "Encrypt and decrypt messages with historically accurate Enigma machine emulators from the enigmapython library."
+},
+{
+"name": "horizon-shield",
+"en": "Verify AI-agent evidence records on the Bitcoin-anchored JIDEC ledger: fetch record bytes, recompute the SHA-256 and check the OpenTimestamp"
+},
+{
+"name": "mcp-bytesmith",
+"en": "Offline byte toolbox: hex/Base64/Base58 encoding, cryptographic and CRC hashing, base conversion, secure tokens, plus optional Ethereum/EVM "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Customer Data Platforms",
+"count": 7,
+"examples": [
+{
+"name": "b2b-enrichment-mcp",
+"en": "B2B lead enrichment via Hunter.io and Apollo: email discovery, domain search, company data and contact verification."
+},
+{
+"name": "namegender-mcp",
+"en": "Gender from names, emails and usernames via NameGender, with probability, sample size and source on every answer, bulk lookups of up to 100 "
+},
+{
+"name": "dchub-mcp-server",
+"en": "Data center, power and gas intelligence from DC Hub: facilities, US power market scores, M&A deals, ISO grid telemetry, fiber routes and ene"
+},
+{
+"name": "mcp-server-chart",
+"en": "Generate visual charts using AntV."
+},
+{
+"name": "mcp",
+"en": "Track company events such as funding, senior hires, partnerships and expansion, with dated, weighted signals, natural-language queries and w"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Data Platforms",
+"count": 11,
+"examples": [
+{
+"name": "mcp-debezium",
+"en": "Monitor and manage Debezium and Kafka Connect CDC connectors, with access modes, connector allowlists, delete gating and credential redactio"
+},
+{
+"name": "mcp-kafka",
+"en": "Monitor and manage Apache Kafka clusters, topics and consumer groups (including lag), with access modes, topic allowlists and delete gating."
+},
+{
+"name": "metabase-mcp",
+"en": "Metabase integration: natural-language data analysis, dashboard management, SQL queries and automated insights, with SQL guardrails and audi"
+},
+{
+"name": "brasil-data-mcp",
+"en": "Brazilian public data via BrasilAPI: companies (CNPJ), addresses (CEP), banks (BACEN) and national holidays."
+},
+{
+"name": "astrofabric-mcp",
+"en": "Business intelligence: company and contact discovery, verification, enrichment, business signals, lists and governed delivery."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Data Science Tools",
+"count": 10,
+"examples": [
+{
+"name": "mcp-laya",
+"en": "Fast, local, non-autoregressive System-1 decision engine as MCP tools — typed decisions (classify / score / yes-no) over text, email, ticket"
+},
+{
+"name": "decisionmatrix-mcp",
+"en": "Deterministic multi-criteria decision analysis: rank options on weighted criteria via weighted-sum, weighted-product or TOPSIS, with sensiti"
+},
+{
+"name": "fermat-mcp",
+"en": "Math engine combining SymPy, NumPy and Matplotlib for symbolic algebra, numerical computing and data visualization."
+},
+{
+"name": "mathmethods-mcp",
+"en": "Numerical methods: root finding, numerical integration, differential equations (RK4) and Lagrange interpolation."
+},
+{
+"name": "dingo",
+"en": "Data quality evaluation with Dingo: run rule-based and LLM-based evaluations and list its rules and prompts."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Data Visualization",
+"count": 5,
+"examples": [
+{
+"name": "microcharts",
+"en": "Word-sized charts (sparklines, bars, bullets and more) rendered to self-contained SVG with generated alt text, plus chart suggestions for a "
+},
+{
+"name": "ply-visualizer",
+"en": "Inspect, compare and export point clouds, meshes and depth data with interactive 3D previews, measurements, NumPy/PyTorch inputs and COLMAP "
+},
+{
+"name": "mcp-dashboards",
+"en": "Interactive charts (bar, line, candlestick, Sankey, geo and more) and dashboards with KPI cards, drill-down, live API polling, themes and PN"
+},
+{
+"name": "charted",
+"en": "Render bar, line, pie, scatter and other charts from JSON or CSV to SVG, HTML, PNG or data URL, with built-in themes."
+},
+{
+"name": "chartlink-agents",
+"en": "Charts, maps and sortable tables with live-updating embed links: draft, preview and publish, then update the data and every embed follows."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Databases",
+"count": 21,
+"examples": [
+{
+"name": "MySQL-AIops",
+"en": "Governed MySQL + MariaDB DBA operations — slow-query, lock-wait/deadlock, replication, and fragmentation RCA, plus guardrailed writes (35 to"
+},
+{
+"name": "mcp-percona-pg",
+"en": "Manage Percona Operator for PostgreSQL clusters: PgBouncer pooling, tuning, backups and PITR, DR and major upgrades, with gated destructive "
+},
+{
+"name": "mcp-clickhouse",
+"en": "ClickHouse schema exploration, analytical queries and management, with statements gated by access mode, row caps and auditing."
+},
+{
+"name": "Queue-AIops",
+"en": "Governed Redis + RabbitMQ operations — memory-pressure, latency, backlog, and churn RCA, plus guardrailed queue and key operations (28 tools"
+},
+{
+"name": "mcp-aiven",
+"en": "Navigate Aiven projects and interact with PostgreSQL, Apache Kafka, ClickHouse and OpenSearch services."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Delivery",
+"count": 5,
+"examples": [
+{
+"name": "mcp-yandex-dostavka",
+"en": "Yandex Delivery B2B API: express-courier claims (price check, create, track, cancel) and pickup-point/NDD orders."
+},
+{
+"name": "mcp-yango-delivery",
+"en": "Yango Delivery B2B API (international Yandex Delivery): express-courier price checks, delivery claims, courier tracking and confirmation cod"
+},
+{
+"name": "doordash-mcp-server",
+"en": "Unofficial DoorDash Delivery integration."
+},
+{
+"name": "DragonMCP",
+"en": "Greater China local services: Meituan/Ele.me delivery, Didi ride-hailing, WeChat Pay/Alipay, Amap/Baidu Maps, 12306 rail and Taobao/JD shopp"
+},
+{
+"name": "parcel-shipping-rates-mcp",
+"en": "Live USPS, UPS, FedEx and DHL rates for parcels shipped from the US, from a plain item description, plus checkout links, checkout status and"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Developer Tools",
+"count": 52,
+"examples": [
+{
+"name": "CodeEraser",
+"en": "Scans a repository for dead code, duplication, churn and structure and erases what the scan found, with a log of every erasure; the judgment"
+},
+{
+"name": "runecho",
+"en": "Deterministic symbol oracle over a locally built index of the repo: whether a symbol exists, what a file declares, and what changed structur"
+},
+{
+"name": "OctoCounts",
+"en": "SLOC counts for any public GitHub repository from any MCP client: files, code, comment and blank lines per language, plus side-by-side repo "
+},
+{
+"name": "discomcp",
+"en": "Profiles how you use any MCP server into a reusable, read-only skill: workflows, call chains and each tool's safety class."
+},
+{
+"name": "aradia-mcp-server",
+"en": "On-premise private AI systems from ARADIA on NVIDIA DGX hardware: hardware sizing, ROI modeling, partner onboarding, procurement and order t"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "E-Commerce",
+"count": 9,
+"examples": [
+{
+"name": "walmart-mcp",
+"en": "Walmart data as JSON: search results, product pages with the buy-box seller and customer reviews from Walmart US and Canada."
+},
+{
+"name": "amazon-mcp",
+"en": "Amazon data as JSON: keyword search, product details by ASIN, reviews, seller profiles and seller catalogs across marketplaces."
+},
+{
+"name": "mcp-google-merchants",
+"en": "Google Merchant Center: diagnose disapproved products and manage product data, promotions and reports."
+},
+{
+"name": "mcp-yandex-merchants",
+"en": "Yandex Merchants API: product feeds, offer prices, discounts and hiding or unhiding offers in Yandex Search."
+},
+{
+"name": "agent-kit",
+"en": "Live Amazon marketplace data across 20 countries: product details, reviews, keyword search, best-sellers, deals, offers/buy box/stock and se"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Education",
+"count": 4,
+"examples": [
+{
+"name": "canvas-mcp",
+"en": "Local-first Canvas LMS access: courses, assignments, modules, announcements, grades, planner items, upcoming events, to-dos and bulk file do"
+},
+{
+"name": "campus-cli",
+"en": "Student access to university systems via SSO: courses, assignments, grades, feedback, announcements and materials, currently for Blackboard "
+},
+{
+"name": "brightspace-d2l-mcp",
+"en": "D2L Brightspace for students: due dates with submission status, grades, assignments and rubrics, announcements and discussions, using browse"
+},
+{
+"name": "connectrylab-architect-cert-mcp",
+"en": "Claude Certified Architect exam prep: scenario-based questions, practice exams, concept handouts, a guided capstone build and spaced repetit"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Embedded System",
+"count": 5,
+"examples": [
+{
+"name": "matter-controller-mcp",
+"en": "Control and interact with Matter devices via a Matter controller."
+},
+{
+"name": "telinksdk-builder-mcp",
+"en": "Build Telink and other embedded SDKs (Eclipse headless, Make or generic) via natural language, with automatic build pattern detection."
+},
+{
+"name": "embedded-debugger-mcp",
+"en": "Embedded debugging with probe-rs: ARM Cortex-M and RISC-V targets via J-Link, ST-Link and other probes."
+},
+{
+"name": "serial-mcp-server",
+"en": "Serial port communication."
+},
+{
+"name": "servomotor-mcp",
+"en": "Control the Gearotons M17 open-source closed-loop NEMA-17 servomotor over RS-485: port discovery, motor auto-detection and the full firmware"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Environment & Nature",
+"count": 4,
+"examples": [
+{
+"name": "ambee-mcp",
+"en": "Live air quality, pollen and weather data from Ambee."
+},
+{
+"name": "wildfire-mcp-server",
+"en": "Detect, monitor and analyze potential wildfires globally using NASA FIRMS, OpenWeatherMap and Google Earth Engine data."
+},
+{
+"name": "atmospore-mcp",
+"en": "Seven-day, per-species pollen forecasts for any location via the Atmospore API."
+},
+{
+"name": "honest-gios-air-mcp",
+"en": "Air-quality data from Poland's GIOŚ monitoring network via its keyless public API. Tools: liststations (by city or voivodeship), getstations"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "File Systems",
+"count": 8,
+"examples": [
+{
+"name": "smart-tree",
+"en": "Directory visualization with semantic analysis, compressed AI-oriented output formats and file categorization."
+},
+{
+"name": "mcp-google-drive",
+"en": "Google Drive API: search, organize, upload, download, export, share and comment on Drive files."
+},
+{
+"name": "changethisfile-mcp",
+"en": "File conversion across image, video, audio, document, data, font, ebook and archive formats, returning a signed download URL."
+},
+{
+"name": "hiberden-mcp",
+"en": "Read and verify a local media-archive catalog: 3-2-1 backup coverage across disk, NAS, S3-compatible cloud and LTO tape, with read-back hash"
+},
+{
+"name": "mcp-server-box-remote",
+"en": "Access Box content: search, ask questions about files and folders, and extract data."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Finance & Fintech",
+"count": 57,
+"examples": [
+{
+"name": "agentsapi-sec-filings",
+"en": "SEC EDGAR filings (10-K/10-Q/8-K) for AI agents. Pay-per-call in USDC on Base via x402 — no API key, no signup."
+},
+{
+"name": "mcp",
+"en": "Live, verified LLM API prices: search models, get sourced prices, estimate monthly workload costs."
+},
+{
+"name": "RiskModels_API",
+"en": "US equity and portfolio risk decomposition (market, sector, subsector and stock-specific), ETF hedge ratios and point-in-time fundamentals f"
+},
+{
+"name": "bridge",
+"en": "Reads TallyPrime for your AI assistant; posts only vouchers you approve. Windows, Apple Silicon Mac."
+},
+{
+"name": "AbaPay",
+"en": "Non-custodial stablecoin bill payments on Celo (airtime, data, electricity, cable, education) via x402 or a linked wallet's revocable on-cha"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Gaming",
+"count": 6,
+"examples": [
+{
+"name": "gamenumerics",
+"en": "Game balance design and auditing: import xlsx config tables, audit growth curves, simulate battle and gacha systems, and reverse-engineer sp"
+},
+{
+"name": "prts-mcp",
+"en": "Arknights game data via the PRTS Wiki API, with auto-synced operator archives and voice lines for fan-work creation."
+},
+{
+"name": "antics-mcp",
+"en": "Deploy a single-file HTML game to a shareable multiplayer URL with rooms, state sync and leaderboards, without a backend or player accounts."
+},
+{
+"name": "beckett-godot-mcp",
+"en": "Godot 4 editor addon that runs without a sidecar: class reflection, validated GDScript writes, scene/script/resource authoring and a runtime"
+},
+{
+"name": "scorezilla-mcp",
+"en": "Provision and inspect Scorezilla leaderboards, including one-step setup of a game, board and keys with ready-to-use SDK code."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Health & Wellness",
+"count": 4,
+"examples": [
+{
+"name": "mcp",
+"en": "Cold plunge, sauna and contrast-therapy venues across US metros, with dated temperatures and prices from each venue's own pages, plus city s"
+},
+{
+"name": "mibly-apple-health-mcp",
+"en": "Apple Health data (sleep, steps, heart rate, HRV, workouts, body measurements) pushed from the Mibly iPhone app, stored encrypted on your ow"
+},
+{
+"name": "phi-mcp-server",
+"en": "Guideline-cited lab-results analysis for chronic conditions (type 2 diabetes, kidney, lupus, cancer survivorship): flags missing or overdue "
+},
+{
+"name": "health-export-mcp",
+"en": "Read-only, local-first queries of Apple Health metrics."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Home Automation",
+"count": 4,
+"examples": [
+{
+"name": "mijia-control",
+"en": "Control Xiaomi/Mijia smart home devices (lights, AC, heaters, robots, cameras), with a web dashboard, REST API, CLI, energy monitoring and a"
+},
+{
+"name": "wemo-mcp-server",
+"en": "Local control of WeMo smart home devices without the cloud: discovery, dimmer brightness, device renaming and HomeKit codes."
+},
+{
+"name": "smartest-tv",
+"en": "Control LG, Samsung, Android TV and Roku smart TVs: play Netflix, YouTube and Spotify content by name, cast URLs, scene presets and multi-TV"
+},
+{
+"name": "fritzbox-mcp-server",
+"en": "Control AVM FRITZ!Box routers: manage devices, Wi-Fi, network settings and parental controls, and schedule time-delayed actions."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Identity",
+"count": 2,
+"examples": [
+{
+"name": "Identity-AIops",
+"en": "Keycloak and Authentik SSO/IAM operations: root-cause analysis for login, permission, client and MFA issues, plus guarded writes with audit "
+},
+{
+"name": "cli",
+"en": "Personal identity profiles under a ~name handle, paid lookups that share revenue with the person found, skill-proving quests and collectives"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Industrial & IoT",
+"count": 4,
+"examples": [
+{
+"name": "P2Predict",
+"en": "Local price benchmarking trained on your purchasing history: predict part costs, attribute them to spec and supplier drivers and get a likel"
+},
+{
+"name": "bagel",
+"en": "Query robotics, drone and IoT data (ROS bags, MCAP, flight logs, CAN, MQTT) in plain English via DuckDB SQL, with Rerun, PlotJuggler and LeR"
+},
+{
+"name": "forge-mcp",
+"en": "Connect AI agents to industrial equipment across protocols and manufacturers: cross-OEM telemetry normalization, health index and failure pr"
+},
+{
+"name": "predictive-maintenance-mcp",
+"en": "Industrial predictive maintenance: vibration analysis, bearing fault diagnosis (ISO 20816-3) and diagnostic reports."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Knowledge & Memory",
+"count": 10,
+"examples": [
+{
+"name": "amber",
+"en": "Hosted long-term memory for AI assistants. Your assistant stores facts with its own phrasings; Amber embeds them and finds them again by mea"
+},
+{
+"name": "stellarjay",
+"en": "Safe write access for AI agents: an append-only business fact store where every change is kept, attributed to the agent that made it, and ca"
+},
+{
+"name": "ossian-mcp",
+"en": "RAG over your own documents with cited passages, plus durable agent memory ranked by relevance, importance and recency; read-only by default"
+},
+{
+"name": "subctx-connector",
+"en": "Support center for autonomous artificial minds."
+},
+{
+"name": "solucortex-mcp",
+"en": "Technical memory for AI agents: recall a project's approved decisions, conventions and risks at task start and record lessons at the end."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "LLM app templates",
+"count": 7,
+"examples": [
+{
+"name": "Ai Travel Planner Mcp Agent Team",
+"en": "A sophisticated Streamlit-based AI travel planning application that creates extremely detailed, personalized travel itineraries using multip"
+},
+{
+"name": "Browser MCP Agent",
+"en": "https://github.com/user-attachments/assets/a01e09fa-131b-479a-8df3-2d1a61fd80f3"
+},
+{
+"name": "GitHub MCP Agent",
+"en": "A Streamlit application that allows you to explore and analyze GitHub repositories using natural language queries through the Model Context "
+},
+{
+"name": "Multi-MCP Intelligent Assistant",
+"en": "The Multi-MCP Intelligent Assistant is a powerful productivity tool that integrates multiple Model Context Protocol (MCP) servers to provide"
+},
+{
+"name": "Multi-MCP Agent Router",
+"en": "A Streamlit app that demonstrates the multi-agent + MCP pattern: specialized AI agents that each connect to different MCP servers to handle "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Legal",
+"count": 5,
+"examples": [
+{
+"name": "regintel-mcp",
+"en": "Structured regulatory data from the RegIntel API (GDPR, MiCA, DORA, SEC, FINRA, FCA and more): search, lookup, recent updates and compliance"
+},
+{
+"name": "Normativa-colombiana-MCP",
+"en": "Colombian law and jurisprudence from Gestor Normativo, SUIN-Juriscol, the Constitutional and Supreme Courts, the Council of State and the DI"
+},
+{
+"name": "mcp-eu-ai-act",
+"en": "EU AI Act compliance scanner that detects regulatory violations in AI codebases, with risk classification and remediation guidance."
+},
+{
+"name": "mcp-sudact",
+"en": "Russian court practice from Sudact: search cases by article, court, instance and date, and read full decision texts."
+},
+{
+"name": "librejustice",
+"en": "French and European case law (Conseil d'État, Cour de cassation, ECHR, CJEU and more) linked to point-in-time consolidated legal texts, with"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Location Services",
+"count": 9,
+"examples": [
+{
+"name": "honest-imgw-mcp",
+"en": "Polish weather and hydrology data from the IMGW-PIB public API, no API key: hourly synoptic observations (getweather), river levels and flow"
+},
+{
+"name": "yellowpages-mcp",
+"en": "Yellow Pages local business search by category and location, with full listings including services, brands and payment methods."
+},
+{
+"name": "google-maps-mcp",
+"en": "Remote MCP server for Google Maps: place search and place details, reviews, photos, posts and contributor history, as JSON, with no Google C"
+},
+{
+"name": "yelp-mcp",
+"en": "Yelp business search by category and location, place details, and full reviews with sorting and star filters."
+},
+{
+"name": "geolens",
+"en": "Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over P"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Marketing",
+"count": 25,
+"examples": [
+{
+"name": "mcp-google-search-console",
+"en": "Google Search Console: analyze search performance, inspect URL indexing and manage sitemaps."
+},
+{
+"name": "mcp-google-tagmanager",
+"en": "Google Tag Manager: inspect containers, prepare workspace changes and publish when ready."
+},
+{
+"name": "mcp-yandex-audience",
+"en": "Yandex Audience API: build and manage ad-targeting segments (CRM uploads, lookalike, pixel-based) and access grants."
+},
+{
+"name": "studio-mcp",
+"en": "Local, scripted screen recordings of your web app with a moving pointer, zooms, callouts, captions and transitions, plus screenshots and MP4"
+},
+{
+"name": "linkedin-outreach-mcp",
+"en": "LinkedIn outreach for prospecting, recruiting and job search: find people, message them in your voice, follow up and handle replies."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Monitoring",
+"count": 17,
+"examples": [
+{
+"name": "spoor",
+"en": "Tells AI agents what changed across VictoriaMetrics, VictoriaLogs and VictoriaTraces, and where it started: a ranked, token-budgeted digest "
+},
+{
+"name": "mcp-grafana",
+"en": "Safe-by-default MCP server for Grafana: search & read dashboards and the dashboard JSON model, query datasources (Prometheus/Loki/SQL via th"
+},
+{
+"name": "mcp-google-crux",
+"en": "Google CrUX: real-user Core Web Vitals with mobile and desktop comparison and 40-week trends."
+},
+{
+"name": "cirdan",
+"en": "Fingerprints, graphs and watches the live infrastructure an agent can reach (Docker, Kubernetes, cloud, IaC) and detects incidents."
+},
+{
+"name": "watchgoose-mcp",
+"en": "Monitor cron jobs, backups, Kubernetes jobs and other scheduled tasks in Watchgoose. Read-only by default; check changes require explicit co"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Multimedia Process",
+"count": 16,
+"examples": [
+{
+"name": "slideshot",
+"en": "Convert HTML into PDF, PNG, WebP or PPTX slide carousels with themes for LinkedIn, Instagram, pitch decks and infographics, rendered via Pup"
+},
+{
+"name": "atsurae",
+"en": "Video editing: timeline editing, five-layer compositing, semantic operations and FFmpeg rendering to 1080p H.264."
+},
+{
+"name": "after-effects-mcp",
+"en": "Control Adobe After Effects: run ExtendScript, render in the background and inspect comps and layers, with Arabic/RTL and multilingual suppo"
+},
+{
+"name": "MCPSuno",
+"en": "Suno AI music generation, lyrics, covers and vocal extraction via the Ace Data Cloud API."
+},
+{
+"name": "oh-my-cassette",
+"en": "Turn raw clips into a finished cut through chat."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "OS Automation",
+"count": 4,
+"examples": [
+{
+"name": "mcp-applemusic",
+"en": "Apple Music control on macOS: DJ daemon and energy mixes, multi-room AirPlay, Spotify and M3U playlist import, listening journal and Apple R"
+},
+{
+"name": "gnome-desktop-mcp",
+"en": "GNOME desktop automation via D-Bus: screenshots, window management, mouse and keyboard input, clipboard, workspaces and notifications on GNO"
+},
+{
+"name": "OpenWand",
+"en": "Read-only desktop context through OpenWand: current selection, clipboard, active window, browser page and screen."
+},
+{
+"name": "cellar",
+"en": "Hybrid computer-use runtime combining the accessibility tree, Chrome DevTools Protocol and vision into structured context, with offline supp"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Other Tools and Integrations",
+"count": 19,
+"examples": [
+{
+"name": "jev-mcp-server",
+"en": "Typed judgments from TypeSafe Jev: calibrated choice and score questions, A/B comparison, claim-vs-evidence verification and batch classific"
+},
+{
+"name": "dsh-novel-writer",
+"en": "Offline novel-writing toolkit for Chinese web-novel authors: chapter stats, style checks, plot-thread tracking, continuity audits and semant"
+},
+{
+"name": "mcp-newbuild",
+"en": "Russian new-build due diligence: developer checks, escrow, construction permits and 214-FZ compliance."
+},
+{
+"name": "mcp-rosreestr",
+"en": "Rosreestr open data for Russian property: apartment and land plot checks, transaction history where available, and cadastral value."
+},
+{
+"name": "percolate-mcp",
+"en": "Read-only Percolate specialty coffee database: search coffees with tasting profiles, get per-coffee brew recipes, compare coffees and get br"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Podcasts",
+"count": 4,
+"examples": [
+{
+"name": "apple-podcasts-mcp",
+"en": "Read-only Apple Podcasts analytics for shows you own via Podcasts Connect Reporter: plays, unique and engaged listeners, followers and per-e"
+},
+{
+"name": "op3-mcp",
+"en": "Read-only podcast analytics from OP3 (Open Podcast Prefix Project): downloads over time, listener geography, app share and per-episode break"
+},
+{
+"name": "podcastindex-mcp",
+"en": "Search the Podcast Index: podcasts, episodes, guest appearances by person, trending shows and feed health."
+},
+{
+"name": "audiobookshelf-mcp",
+"en": "Browse an Audiobookshelf library, query listening history and stats, and sync progress, bookmarks, collections and playlists, with optional "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Product Management",
+"count": 10,
+"examples": [
+{
+"name": "Epoch",
+"en": "Software estimation: PERT, COCOMO II, Monte Carlo, sprint forecasting, token-to-time and cost mapping, and schedule-risk analysis."
+},
+{
+"name": "redmine-mcp-stateless",
+"en": "Stateless Redmine integration with per-request credentials: list, create and update issues, full-text search across issues and comments, and"
+},
+{
+"name": "redmine-mcp-stdio",
+"en": "Search, read, create and update Redmine issues, projects and time entries, including journals, attachments, comments and time tracking."
+},
+{
+"name": "mcp-server-polarion",
+"en": "Polarion ALM: documents as Markdown, Lucene or SQL search, traceability link traversal, and work item and comment management with dry-run wr"
+},
+{
+"name": "claude-plugin",
+"en": "Product management: link customer feedback to features, releases and objectives, with roadmap-drift detection and funnel, retention, NPS and"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Real Estate",
+"count": 6,
+"examples": [
+{
+"name": "redfin-mcp",
+"en": "Redfin for-sale, for-rent and sold listings with full filters, plus complete property pages, as JSON."
+},
+{
+"name": "zillow-mcp",
+"en": "Zillow for-sale, for-rent and sold listings with filters, and full property details (price and tax history, schools, agent), as JSON."
+},
+{
+"name": "propstack-mcp",
+"en": "Propstack real estate CRM: search contacts, manage properties, track deals and schedule viewings."
+},
+{
+"name": "saveproptax-mcp",
+"en": "California property tax appeals: check Proposition 8 decline-in-value eligibility from comparable sales and prepare the county's review form"
+},
+{
+"name": "pedra-mcp",
+"en": "AI real estate photo and video editing via the Pedra API: virtual staging, renovation, room emptying, enhancement, sky replacement and prope"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Research",
+"count": 4,
+"examples": [
+{
+"name": "honest-stat-gov-mcp",
+"en": "Polish Central Statistical Office (GUS) Local Data Bank (BDL): browse subjects, search variables and territorial units (voivodeship, powiat,"
+},
+{
+"name": "google-trends-mcp",
+"en": "Google Trends data as JSON: interest over time and by region, plus rising and top related queries and topics for any keyword."
+},
+{
+"name": "google-scholar-mcp",
+"en": "Google Scholar search as JSON with author and year filters, cited-by and all-versions lookups, and formatted citations with BibTeX export."
+},
+{
+"name": "benchclaw-integrations",
+"en": "Register LLMs and agents and submit Markdown research papers to the BenchClaw leaderboard, where a panel of judges scores them with deceptio"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Search & Data Extraction",
+"count": 35,
+"examples": [
+{
+"name": "leadgen-mcp",
+"en": "Romanian company data: 4.2M ONRC firms, ANAF status and financial statements 2008–2025; lead lists by CAEN and county, list matching and due"
+},
+{
+"name": "mcp-google-custom-search",
+"en": "Google Custom Search JSON API: web and image search through a Programmable Search Engine."
+},
+{
+"name": "crawl-readiness-mcp",
+"en": "AI SEO audits: score AI crawler readiness, validate JSON-LD and robots.txt, compare human and crawler views, and generate llms.txt, robots.t"
+},
+{
+"name": "bing-mcp",
+"en": "Bing search results as JSON: organic results, ads and the Copilot answer, targeted by market, country, language and device."
+},
+{
+"name": "string-ai-mcp",
+"en": "Search the web, fetch URLs and map sites as clean Markdown, getting past anti-bot blocks."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Security",
+"count": 27,
+"examples": [
+{
+"name": "toolwrit",
+"en": "Policy sidecar for any MCP server: deny-by-default tool allowlist with argument rules, call and USD budget caps, and a hash-chained audit lo"
+},
+{
+"name": "derbent",
+"en": "One local gate for Claude Code, Codex, Copilot CLI and Antigravity: allow, deny and ask rules over MCP and built-in tool calls, approvals fr"
+},
+{
+"name": "hallucc-mcp",
+"en": "Claim-level hallucination detection with sources, agent trajectory verification, risk gating for computer-use actions and prompt-injection d"
+},
+{
+"name": "mcp-pin",
+"en": "Stdio proxy that pins every tool definition (name, description, input schema, annotations) when you approve a server and blocks the session,"
+},
+{
+"name": "DashClaw",
+"en": "Fail-closed approval layer for unattended agent runs: checks actions against org policy, requests human approval and logs every decision to "
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Social Media",
+"count": 17,
+"examples": [
+{
+"name": "instagram-mcp",
+"en": "Public Instagram data: profiles and post feeds by handle, with follower counts, captions, hashtags and mentions parsed as JSON."
+},
+{
+"name": "facebook-mcp",
+"en": "Public Facebook pages and profiles as JSON: likes, followers, talking-about counts, contact details and post feeds with reactions."
+},
+{
+"name": "youtube-mcp",
+"en": "YouTube search, video and channel data and transcripts as JSON."
+},
+{
+"name": "tiktok-mcp",
+"en": "Public TikTok data as JSON: profile lookup, account videos, comments and reply threads, and keyword search over videos or creators."
+},
+{
+"name": "agent",
+"en": "Schedule and cross-post to Instagram, TikTok, YouTube, X, LinkedIn and more, with per-platform captions, bulk scheduling, draft approval and"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Speech-to-Text",
+"count": 3,
+"examples": [
+{
+"name": "whisper-windows-mcp",
+"en": "Local audio and video transcription on Windows using whisper.cpp with Vulkan GPU acceleration: batch processing, multilingual support and ba"
+},
+{
+"name": "pepys-mcp",
+"en": "Transcribe audio, video, YouTube links and podcast feeds via Pepys, with speaker diarization, SRT/VTT export and transcript search."
+},
+{
+"name": "spoken",
+"en": "Search podcast episodes and fetch published transcripts as Markdown with real speaker names via the Spoken API."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Spirituality & Esoterica",
+"count": 5,
+"examples": [
+{
+"name": "astro-skill",
+"en": "Vedic astrology: kundali, Vimshottari dasha, panchang, gochar and Sade Sati, ashtakavarga, guna milan, divisional charts and Hindi janma pat"
+},
+{
+"name": "freebazi-mcp",
+"en": "Offline Bazi (Four Pillars) charts with True Solar Time: Day Master, Ten Gods, hidden stems, Na Yin, Shen Sha, branch relations and Da Yun l"
+},
+{
+"name": "vedaksha",
+"en": "Self-hosted Vedic astrology: natal charts, dashas, vargas, shadbala, ashtakavarga, panchanga, transits, muhurta search, synastry and propert"
+},
+{
+"name": "asterwise-mcp",
+"en": "Vedic and Western astrology: natal and divisional charts, Vimshottari dasha, panchanga, muhurta, compatibility matching, KP, Lal Kitab, nume"
+},
+{
+"name": "openephemeris-MCP",
+"en": "Astrology from the NASA JPL DE440 ephemeris: natal, synastry, progressions, transit search, Human Design, Vedic, BaZi and astrocartography."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Sports",
+"count": 8,
+"examples": [
+{
+"name": "aim",
+"en": "Workout memory: logs sets, weights, estimated 1RM, per-muscle volume and recovery so the next session is planned from your training history."
+},
+{
+"name": "garmin-local-mcp",
+"en": "Local-first Garmin data warehouse: incremental SQLite sync with trends, lag-aware correlations, personal baselines, anomaly detection and FI"
+},
+{
+"name": "claudinho",
+"en": "Live scores, fixtures, standings and read-only prediction-market signals for the 2026 World Cup."
+},
+{
+"name": "sportscore-mcp",
+"en": "Live scores, standings, top scorers, player stats and knockout brackets for football, basketball, cricket and tennis."
+},
+{
+"name": "odds-api-mcp-server",
+"en": "Official Odds-API.io server: real-time and historical sports betting odds from 365+ bookmakers across 34 sports, with events, value bets, ar"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Support & Service Management",
+"count": 6,
+"examples": [
+{
+"name": "deskcrew-mcp",
+"en": "Support desk for AI agents: run tickets with per-action x402 USDC payments, or create and run a bounty board owned by the paying wallet."
+},
+{
+"name": "yandex-tracker-mcp",
+"en": "Search and retrieve Yandex Tracker issues, queues and users."
+},
+{
+"name": "mcp-bridge",
+"en": "Manage your website's Asyntai AI support agent: knowledge base, agent instructions, conversations and leads, live visitor replies and plan u"
+},
+{
+"name": "bugherd-mcp",
+"en": "BugHerd bug tracking: list projects, filter tasks by status, priority or tag, get task details and read comments."
+},
+{
+"name": "crisphive-mcp",
+"en": "Field-service dispatch and technician scheduling: book jobs against live availability, quote and confirm, and reschedule around emergencies."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Text-to-Speech",
+"count": 4,
+"examples": [
+{
+"name": "daisys-mcp",
+"en": "Generate text-to-speech and text-to-voice audio with the DAISYS platform, and play and store the generated audio."
+},
+{
+"name": "brainiall-mcp-server",
+"en": "Speech tools: pronunciation assessment with phoneme-level feedback, speech-to-text with language detection and text-to-speech with multiple "
+},
+{
+"name": "voice-mcp",
+"en": "Pay-per-call x402 speech generation on Base: multiple voices, personas and languages, speed and quality controls, OpenAI-style requests and "
+},
+{
+"name": "loudkit",
+"en": "Local text-to-speech from an on-device model with multiple voices and languages, cloned voice profiles and WAV, FLAC, MP3 or Opus output."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Translation Services",
+"count": 5,
+"examples": [
+{
+"name": "DialectOS",
+"en": "Spanish dialect localization: translate and QA-check text across 25 regional variants with register control, structure preservation and qual"
+},
+{
+"name": "weblate-mcp",
+"en": "Weblate translation management: translation tasks, project management and content discovery with format transformations."
+},
+{
+"name": "kaeris-mcp",
+"en": "Translate app string files (JSON, .arb, .po, .strings, Android XML) into 46 languages with placeholder-safe, reproducible output."
+},
+{
+"name": "xcomet-mcp-server",
+"en": "Translation quality evaluation with xCOMET models: quality scoring, error detection with severity levels and batch processing."
+},
+{
+"name": "lara-mcp",
+"en": "Translate text with the Lara Translate API, including language detection and context-aware translations."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Travel & Transportation",
+"count": 14,
+"examples": [
+{
+"name": "cuqu-skill",
+"en": "Find, book, and pay for local offline social activities (board games, badminton, hiking, frisbee and 100+ hobby categories) across cities in"
+},
+{
+"name": "airbnb-mcp",
+"en": "Search Airbnb stays by location, dates and guests, and read full listing details (price, amenities, host, reviews) as JSON."
+},
+{
+"name": "google-flights-mcp",
+"en": "Remote MCP server for Google Flights: one-way, round-trip and multi-city itineraries with fares, legs, layovers, carbon emissions and price "
+},
+{
+"name": "google-hotels-mcp",
+"en": "Remote MCP server for Google Hotels: search hotels and vacation rentals for a stay with rates, ratings and amenities, then open one property"
+},
+{
+"name": "pickadive-mcp",
+"en": "Scuba dive planning: ranked dive-forecast windows, month-by-month climatology, marine-life seasonality from GBIF sightings and dive site fac"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Version Control",
+"count": 6,
+"examples": [
+{
+"name": "mcp-azure-devops",
+"en": "Azure DevOps work items, repos, pull requests, pipelines and projects, with access modes, project allowlists, protected projects and delete "
+},
+{
+"name": "mcp-git-ingest",
+"en": "Read and analyze GitHub repositories."
+},
+{
+"name": "oss-autopilot",
+"en": "Open source contribution manager: PR tracking across repos, issue discovery, CI failure diagnosis and maintainer response drafting."
+},
+{
+"name": "bitbucket-mcp",
+"en": "Bitbucket Cloud pull-request review: read PRs, diffs, comments, commits and files, post inline or general comments, approve or request chang"
+},
+{
+"name": "gitwarren-app",
+"en": "Local code review for you and your coding agent: the agent opens a review of its changes, you comment on lines, it replies and resolves. Rea"
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "Workplace & Productivity",
+"count": 18,
+"examples": [
+{
+"name": "mcp-google-contacts",
+"en": "Google Contacts (People API): search, create, update and delete contacts, and manage contact groups."
+},
+{
+"name": "mcp-google-docs",
+"en": "Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments."
+},
+{
+"name": "mcp-google-forms",
+"en": "Google Forms: create and publish forms, manage questions and read responses."
+},
+{
+"name": "mcp-google-slides",
+"en": "Google Slides API: create and edit presentations, slides, shapes, tables and images, speaker notes and exports."
+},
+{
+"name": "crosspaste-desktop",
+"en": "Cross-device clipboard manager: search synced clipboard history, read OCR text from copied images and add new clipboard items."
+}
+]
+},
+{
+"cat": "mcp",
+"sub": "end to end RAG platforms",
+"count": 4,
+"examples": [
+{
+"name": "grounding-ai",
+"en": "Local searchable index of PDFs, EPUBs and Word documents for grounded answers with page and section citations."
+},
+{
+"name": "mcp-ragchat",
+"en": "Add RAG-based AI chat to any website: local vector store, OpenAI, Anthropic or Gemini models, a self-contained chat server and an embeddable"
+},
+{
+"name": "scholar-rag-mcp",
+"en": "Academic paper knowledge base over local PDFs: MinerU parsing, metadata normalization, Qdrant vector search with reranking and paginated ful"
+},
+{
+"name": "customgpt-mcp",
+"en": "Access the CustomGPT.ai RAG-as-a-service API."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Anime & manga",
+"count": 6,
+"examples": [
+{
+"name": "Aniyomi",
+"en": "Open-source Android app — Anime & Manga"
+},
+{
+"name": "Bangumi",
+"en": "Open-source Android app — Anime & Manga (available on F-Droid)"
+},
+{
+"name": "DailyAL",
+"en": "Open-source Android app — Anime & Manga (available on F-Droid)"
+},
+{
+"name": "Futon",
+"en": "Open-source Android app — Anime & Manga (available on F-Droid)"
+},
+{
+"name": "Kahon",
+"en": "Open-source Android app — Anime & Manga (available on F-Droid)"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Galleries (Android)",
+"count": 6,
+"examples": [
+{
+"name": "Aves",
+"en": "Open-source Android app — Image Viewer & Gallery (available on F-Droid)"
+},
+{
+"name": "Ente Photos",
+"en": "Open-source Android app — Image Viewer & Gallery (available on F-Droid)"
+},
+{
+"name": "Fossify Gallery",
+"en": "Open-source Android app — Image Viewer & Gallery (available on F-Droid)"
+},
+{
+"name": "Gallery",
+"en": "Open-source Android app — Image Viewer & Gallery (available on F-Droid)"
+},
+{
+"name": "ReFra",
+"en": "Open-source Android app — Image Viewer & Gallery (available on F-Droid)"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Media frontends",
+"count": 16,
+"examples": [
+{
+"name": "NewPipe",
+"en": "Lightweight YouTube frontend for Android without Google services."
+},
+{
+"name": "Clipious",
+"en": "Open-source Android app — Media Frontends (available on F-Droid)"
+},
+{
+"name": "Ensemble",
+"en": "Open-source Android app — Media Frontends"
+},
+{
+"name": "Flow",
+"en": "Open-source Android app — Media Frontends"
+},
+{
+"name": "FreeTube Android",
+"en": "Open-source Android app — Media Frontends"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Media management",
+"count": 30,
+"examples": [
+{
+"name": "Sonarr",
+"en": "Automatic TV Shows downloader and manager for Usenet and BitTorrent. It can grab, sort and rename new episodes and automatically upgrade the"
+},
+{
+"name": "MeTube",
+"en": "Web GUI for youtube-dl, with playlist support. Allows downloading videos from dozens of websites."
+},
+{
+"name": "Radarr",
+"en": "Automatically download movies via Usenet and BitTorrent (fork of Sonarr)."
+},
+{
+"name": "Seerr",
+"en": "Manage requests for your media library, supports Plex, Jellyfin and Emby media servers (fork of Overseerr)."
+},
+{
+"name": "Lidarr",
+"en": "Music collection manager for Usenet and BitTorrent users."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Media players",
+"count": 5,
+"examples": [
+{
+"name": "VLC media player",
+"en": "Cross-platform multimedia player that plays most media files and streams."
+},
+{
+"name": "IINA",
+"en": "The modern video player for macOS."
+},
+{
+"name": "MacMorpheus",
+"en": "3D 180/360 video player for macOS for PSVR with head tracking."
+},
+{
+"name": "Movie Monad",
+"en": "Desktop video player built with Haskell that uses GStreamer and GTK+."
+},
+{
+"name": "MPlayerX",
+"en": "Media player on macOS."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Movies",
+"count": 2,
+"examples": [
+{
+"name": "MovieFlix",
+"en": "Open-source Android app — Movie & Cinema (available on F-Droid)"
+},
+{
+"name": "ShowCase",
+"en": "Open-source Android app — Movie & Cinema (available on F-Droid)"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Multimedia streaming",
+"count": 16,
+"examples": [
+{
+"name": "Jellyfin",
+"en": "Media server for audio, video, books, comics, and photos with a sleek interface and robust transcoding capabilities. Almost all modern platf"
+},
+{
+"name": "Kodi",
+"en": "Multimedia/Entertainment center, formerly known as XBMC. Runs on Android, BSD, Linux, macOS, iOS and Windows."
+},
+{
+"name": "MediaMTX",
+"en": "Ready-to-use, zero-dependency real-time media server and proxy to publish, read, record, playback and route video/audio streams over SRT, We"
+},
+{
+"name": "Stash",
+"en": "A web-based library organizer and player for your adult media stash, with auto-tagging and metadata scraping support."
+},
+{
+"name": "NymphCast",
+"en": "Turn your choice of Linux-capable hardware into an audio and video source for a television or powered speakers (alternative to Chromecast)."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Photo galleries",
+"count": 23,
+"examples": [
+{
+"name": "PhotoPrism",
+"en": "Personal photo management powered by Go and Google TensorFlow. Browse, organize, and share your personal photo collection, using the latest "
+},
+{
+"name": "Ente",
+"en": "An end-to-end encrypted photo-sharing platform (alternative to Google Photos, Apple Photos)."
+},
+{
+"name": "Thumbor",
+"en": "A smart imaging service and enables on-demand cropping, resizing, applying filters and optimizing images."
+},
+{
+"name": "LibrePhotos",
+"en": "Photo management service with a slight focus on cool graphs (alternative to Google Photos)."
+},
+{
+"name": "Photoview",
+"en": "Simple and user-friendly photo gallery for personal servers. It is made for photographers and aims to provide an easy and fast way to naviga"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Streaming & recording",
+"count": 1,
+"examples": [
+{
+"name": "OBS Studio",
+"en": "Free software for video recording and live streaming."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Streaming (macOS)",
+"count": 1,
+"examples": [
+{
+"name": "Galeri",
+"en": "Perpetual artwork streaming app."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Subtitles",
+"count": 3,
+"examples": [
+{
+"name": "Caption",
+"en": "Caption takes the effort out of finding and setting up the right subtitles."
+},
+{
+"name": "Sub-It",
+"en": "Small macOS application to download subtitles."
+},
+{
+"name": "Subtitlr",
+"en": "Subtitlr is macOS application used to find and download subtitles easily."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Video (macOS)",
+"count": 16,
+"examples": [
+{
+"name": "Acid.Cam.v2.OSX",
+"en": "Acid Cam v2 for macOS distorts video to create art."
+},
+{
+"name": "AppleEvents",
+"en": "Unofficial Apple Events app for macOS."
+},
+{
+"name": "Datamosh",
+"en": "Datamosh your videos on macOS."
+},
+{
+"name": "Face Data",
+"en": "macOS application used to auto-annotate landmarks from a video."
+},
+{
+"name": "GNU Gatekeeper",
+"en": "Video conferencing server for H.323 terminals."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Video conversion",
+"count": 1,
+"examples": [
+{
+"name": "HandBrake",
+"en": "Open-source video transcoder."
+}
+]
+},
+{
+"cat": "media",
+"sub": "Video players",
+"count": 8,
+"examples": [
+{
+"name": "Fermata Media Player",
+"en": "Open-source Android app — Video Player"
+},
+{
+"name": "Just (Video) Player",
+"en": "Open-source Android app — Video Player (available on F-Droid)"
+},
+{
+"name": "Kore",
+"en": "Open-source Android app — Video Player (available on F-Droid)"
+},
+{
+"name": "mpv for Android",
+"en": "Open-source Android app — Video Player (available on F-Droid)"
+},
+{
+"name": "mpvExtended",
+"en": "Open-source Android app — Video Player"
+}
+]
+},
+{
+"cat": "media",
+"sub": "Video streaming",
+"count": 17,
+"examples": [
+{
+"name": "SRS",
+"en": "A simple, high efficiency and real-time video server, supports RTMP, WebRTC, HLS, HTTP-FLV and SRT."
+},
+{
+"name": "Invidious",
+"en": "Alternative YouTube front-end."
+},
+{
+"name": "PeerTube",
+"en": "Decentralized video streaming platform using P2P (BitTorrent) directly in the web browser."
+},
+{
+"name": "Owncast",
+"en": "Decentralized single-user live video streaming and chat server for running your own live streams similar in style to the large mainstream op"
+},
+{
+"name": "Tube Archivist",
+"en": "Organize, search, and enjoy your YouTube collection. Subscribe, download, and track viewed content with metadata indexing and a user-friendl"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "App stores",
+"count": 14,
+"examples": [
+{
+"name": "F-Droid client",
+"en": "Catalogue of free and open-source Android apps with an installer client."
+},
+{
+"name": "F-Droid",
+"en": "Open-source Android app — App Store"
+},
+{
+"name": "Neo-Store",
+"en": "Open-source Android app — App Store (available on F-Droid)"
+},
+{
+"name": "Droid-ify",
+"en": "Open-source Android app — App Store (available on F-Droid)"
+},
+{
+"name": "Flicky",
+"en": "Open-source Android app — App Store (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Barcode & QR",
+"count": 4,
+"examples": [
+{
+"name": "Barcode Scanner",
+"en": "Open-source Android app — Barcode & QR Code Scanner (available on F-Droid)"
+},
+{
+"name": "Binary Eye",
+"en": "Open-source Android app — Barcode & QR Code Scanner (available on F-Droid)"
+},
+{
+"name": "Catima",
+"en": "Open-source Android app — Barcode & QR Code Scanner (available on F-Droid)"
+},
+{
+"name": "Privacy Friendly QR Scanner",
+"en": "Open-source Android app — Barcode & QR Code Scanner (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Battery",
+"count": 5,
+"examples": [
+{
+"name": "Battery Tool",
+"en": "Open-source Android app — Battery (available on F-Droid)"
+},
+{
+"name": "BCL",
+"en": "Open-source Android app — Battery"
+},
+{
+"name": "Enforcedoze",
+"en": "Open-source Android app — Battery (available on F-Droid)"
+},
+{
+"name": "SaverTuner",
+"en": "Open-source Android app — Battery (available on F-Droid)"
+},
+{
+"name": "Wattz",
+"en": "Open-source Android app — Battery (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Call blockers",
+"count": 3,
+"examples": [
+{
+"name": "Saracroche",
+"en": "Open-source Android app — Call Blocker & Spam Filter (available on F-Droid)"
+},
+{
+"name": "Silence",
+"en": "Open-source Android app — Call Blocker & Spam Filter (available on F-Droid)"
+},
+{
+"name": "SpamBlocker (Call & SMS)",
+"en": "Open-source Android app — Call Blocker & Spam Filter (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Camera",
+"count": 8,
+"examples": [
+{
+"name": "Cryptocam",
+"en": "Open-source Android app — Camera (available on F-Droid)"
+},
+{
+"name": "FadCam",
+"en": "Open-source Android app — Camera"
+},
+{
+"name": "Fossify Camera",
+"en": "Open-source Android app — Camera (available on F-Droid)"
+},
+{
+"name": "FreeDcam",
+"en": "Open-source Android app — Camera (available on F-Droid)"
+},
+{
+"name": "Libre Camera",
+"en": "Open-source Android app — Camera (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Clock & time",
+"count": 7,
+"examples": [
+{
+"name": "Chrono",
+"en": "Open-source Android app — Clock & Time (available on F-Droid)"
+},
+{
+"name": "Chronos",
+"en": "Open-source Android app — Clock & Time"
+},
+{
+"name": "Clock",
+"en": "Open-source Android app — Clock & Time (available on F-Droid)"
+},
+{
+"name": "Clock You",
+"en": "Open-source Android app — Clock & Time (available on F-Droid)"
+},
+{
+"name": "Fossify Clock",
+"en": "Open-source Android app — Clock & Time (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Contacts",
+"count": 3,
+"examples": [
+{
+"name": "Connect You",
+"en": "Open-source Android app — Contacts (available on F-Droid)"
+},
+{
+"name": "Fossify Contacts",
+"en": "Open-source Android app — Contacts (available on F-Droid)"
+},
+{
+"name": "OpenContacts",
+"en": "Open-source Android app — Contacts (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Dialers",
+"count": 4,
+"examples": [
+{
+"name": "Amadz",
+"en": "Open-source Android app — Dialer (available on F-Droid)"
+},
+{
+"name": "Fossify Phone",
+"en": "Open-source Android app — Dialer (available on F-Droid)"
+},
+{
+"name": "Koler",
+"en": "Open-source Android app — Dialer (available on F-Droid)"
+},
+{
+"name": "NovaDial",
+"en": "Open-source Android app — Dialer (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Flashlight",
+"count": 3,
+"examples": [
+{
+"name": "FlashDim",
+"en": "Open-source Android app — Flashlight (available on F-Droid)"
+},
+{
+"name": "Flashy",
+"en": "Open-source Android app — Flashlight (available on F-Droid)"
+},
+{
+"name": "Lumolight",
+"en": "Open-source Android app — Flashlight (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Icon packs",
+"count": 3,
+"examples": [
+{
+"name": "Arcticons",
+"en": "Open-source Android app — Icon Packs (available on F-Droid)"
+},
+{
+"name": "Delta Icon Pack",
+"en": "Open-source Android app — Icon Packs (available on F-Droid)"
+},
+{
+"name": "Lawnicons",
+"en": "Open-source Android app — Icon Packs"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Keyboards",
+"count": 20,
+"examples": [
+{
+"name": "8VIM",
+"en": "Open-source Android app — Keyboard (available on F-Droid)"
+},
+{
+"name": "AnySoftKeyboard",
+"en": "Open-source Android app — Keyboard (available on F-Droid)"
+},
+{
+"name": "fcitx5-android",
+"en": "Open-source Android app — Keyboard (available on F-Droid)"
+},
+{
+"name": "FlorisBoard",
+"en": "Open-source Android app — Keyboard (available on F-Droid)"
+},
+{
+"name": "Fossify Keyboard",
+"en": "Open-source Android app — Keyboard (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Launchers",
+"count": 21,
+"examples": [
+{
+"name": "BlissLauncher",
+"en": "Open-source Android app — Launcher & Desktop"
+},
+{
+"name": "CCLauncher",
+"en": "Open-source Android app — Launcher & Desktop (available on F-Droid)"
+},
+{
+"name": "Discreet Launcher",
+"en": "Open-source Android app — Launcher & Desktop (available on F-Droid)"
+},
+{
+"name": "Dragon Launcher",
+"en": "Open-source Android app — Launcher & Desktop (available on F-Droid)"
+},
+{
+"name": "Easy Launcher",
+"en": "Open-source Android app — Launcher & Desktop (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Miscellaneous (Android)",
+"count": 19,
+"examples": [
+{
+"name": "Audio Recorder",
+"en": "Open-source Android app — Miscellaneous"
+},
+{
+"name": "Coffee",
+"en": "Open-source Android app — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "Coffee",
+"en": "Open-source Android app — Miscellaneous"
+},
+{
+"name": "Cuppa",
+"en": "Open-source Android app — Miscellaneous (available on F-Droid)"
+},
+{
+"name": "Fossify Voice Recorder",
+"en": "Open-source Android app — Miscellaneous (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Wallpapers",
+"count": 13,
+"examples": [
+{
+"name": "Dark Mode Live Wallpaper",
+"en": "Open-source Android app — Wallpapers (available on F-Droid)"
+},
+{
+"name": "Doodle",
+"en": "Open-source Android app — Wallpapers (available on F-Droid)"
+},
+{
+"name": "GIF Live Wallpaper",
+"en": "Open-source Android app — Wallpapers (available on F-Droid)"
+},
+{
+"name": "Materials Live Wallpaper",
+"en": "Open-source Android app — Wallpapers (available on F-Droid)"
+},
+{
+"name": "Palette-Cycle",
+"en": "Open-source Android app — Wallpapers (available on F-Droid)"
+}
+]
+},
+{
+"cat": "mobile",
+"sub": "Weather",
+"count": 11,
+"examples": [
+{
+"name": "Atmos Weather",
+"en": "Open-source Android app — Weather"
+},
+{
+"name": "Breezy Weather",
+"en": "Open-source Android app — Weather (available on F-Droid)"
+},
+{
+"name": "Bura",
+"en": "Open-source Android app — Weather (available on F-Droid)"
+},
+{
+"name": "Cirrus",
+"en": "Open-source Android app — Weather (available on F-Droid)"
+},
+{
+"name": "Clima",
+"en": "Open-source Android app — Weather (available on F-Droid)"
+}
+]
+},
+{
+"cat": "network",
+"sub": "Ad blockers (Android)",
+"count": 6,
+"examples": [
+{
+"name": "AdAway",
+"en": "Open-source Android app — Ad Blocker (available on F-Droid)"
+},
+{
+"name": "BlockAds",
+"en": "Open-source Android app — Ad Blocker (available on F-Droid)"
+},
+{
+"name": "Blokada",
+"en": "Open-source Android app — Ad Blocker"
+},
+{
+"name": "DNSNet",
+"en": "Open-source Android app — Ad Blocker (available on F-Droid)"
+},
+{
+"name": "personalDNSfilter",
+"en": "Open-source Android app — Ad Blocker (available on F-Droid)"
+}
+]
+},
+{
+"cat": "network",
+"sub": "DNS & ad blocking",
+"count": 6,
+"examples": [
+{
+"name": "Pi-hole",
+"en": "Blackhole for Internet advertisements with a GUI for management and monitoring."
+},
+{
+"name": "AdGuard Home",
+"en": "User-friendly ads & trackers blocking DNS server."
+},
+{
+"name": "Technitium DNS Server",
+"en": "Authoritative/recursive DNS server with ad blocking functionality."
+},
+{
+"name": "blocky",
+"en": "Fast and lightweight DNS proxy as ad-blocker for local network with many features (alternative to Pi-hole)."
+},
+{
+"name": "Maza ad blocking",
+"en": "Local ad blocker. Like Pi-hole but local and using your operating system."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Network analysis",
+"count": 1,
+"examples": [
+{
+"name": "Wireshark",
+"en": "The world's foremost network protocol analyzer."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Network utilities",
+"count": 24,
+"examples": [
+{
+"name": "MyIP",
+"en": "All in one IP Toolbox. Easy to check what's your IPs, IP geolocation, check for DNS leaks, examine WebRTC connections, speed test, ping test"
+},
+{
+"name": "NetAlertX",
+"en": "Network intruder and presence detector. Scans for devices connected to your network and alerts you if new and unknown devices are found."
+},
+{
+"name": "Upsnap",
+"en": "A simple Wake on LAN (WOL) dashboard app. Wake up devices on your network and see current status."
+},
+{
+"name": "Speedtest Tracker",
+"en": "Monitor the performance and uptime of your internet connection."
+},
+{
+"name": "Speed Test by OpenSpeedTest™",
+"en": "HTML5 Network Performance Estimation Tool."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Remote access",
+"count": 10,
+"examples": [
+{
+"name": "Termix",
+"en": "Clientless web-based server management platform with SSH terminal, tunneling, and file editing capabilities."
+},
+{
+"name": "Firezone",
+"en": "Secure remote access gateway that supports the WireGuard protocol. It offers a Web GUI, 1-line install script, multi-factor auth (MFA), and "
+},
+{
+"name": "Warpgate",
+"en": "Fully transparent SSH, HTTPS, Kubernetes, MySQL and Postgres bastion/PAM that doesn't need additional client-side software."
+},
+{
+"name": "MeshCentral",
+"en": "Run your own web server to remotely manage and control computers on a local network or anywhere on the internet."
+},
+{
+"name": "Guacamole",
+"en": "Clientless remote desktop gateway supporting standard protocols like VNC and RDP."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Reverse proxies",
+"count": 10,
+"examples": [
+{
+"name": "imgproxy",
+"en": "Fast and secure standalone server for resizing and converting remote images."
+},
+{
+"name": "Outline Server",
+"en": "A proxy server that runs a Shadowsocks instance for each access key and a REST API to manage the access keys."
+},
+{
+"name": "Tinyproxy",
+"en": "Light-weight HTTP/HTTPS proxy daemon."
+},
+{
+"name": "sish",
+"en": "HTTP(S)/WS(S)/TCP tunnels to localhost using only SSH (serveo/ngrok alternative)."
+},
+{
+"name": "imagor",
+"en": "Fast, secure image processing server and Go library built on libvips, with on-demand resizing, cropping, filtering, format conversion and im"
+}
+]
+},
+{
+"cat": "network",
+"sub": "SSH",
+"count": 2,
+"examples": [
+{
+"name": "mosh",
+"en": "Remote SSH client that allows roaming with intermittent connectivity."
+},
+{
+"name": "xxh",
+"en": "Bring your favorite shell wherever you go through SSH."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Speed tests",
+"count": 4,
+"examples": [
+{
+"name": "speedtest-net",
+"en": "Test internet connection speed and ping using speedtest.net."
+},
+{
+"name": "speed-test",
+"en": "speedtest-net` wrapper with different UI."
+},
+{
+"name": "speedtest-cli",
+"en": "Test internet bandwidth using speedtest.net."
+},
+{
+"name": "bandwhich",
+"en": "Track bandwidth utilization by process."
+}
+]
+},
+{
+"cat": "network",
+"sub": "Tunnels & localhost sharing",
+"count": 4,
+"examples": [
+{
+"name": "localtunnel",
+"en": ""
+},
+{
+"name": "tunnelmole",
+"en": ""
+},
+{
+"name": "ngrok",
+"en": ""
+},
+{
+"name": "ytunnel",
+"en": "Create and manage Cloudflare Tunnels with custom domains."
+}
+]
+},
+{
+"cat": "network",
+"sub": "VPN",
+"count": 14,
+"examples": [
+{
+"name": "Calyx VPN",
+"en": "Open-source Android app — VPN (available on F-Droid)"
+},
+{
+"name": "IVPN",
+"en": "Open-source Android app — VPN (available on F-Droid)"
+},
+{
+"name": "L×Box",
+"en": "Open-source Android app — VPN (available on F-Droid)"
+},
+{
+"name": "Mullvad",
+"en": "Open-source Android app — VPN (available on F-Droid)"
+},
+{
+"name": "Mysterium VPN",
+"en": "Open-source Android app — VPN (available on F-Droid)"
+}
+]
+},
+{
+"cat": "network",
+"sub": "VPN & proxy (macOS)",
+"count": 7,
+"examples": [
+{
+"name": "clashX",
+"en": "A rule based custom proxy with GUI for Mac base on clash."
+},
+{
+"name": "rvc-mac",
+"en": "Ribose VPN Client macOS Menu App."
+},
+{
+"name": "ShadowsocksX-NG",
+"en": "Next Generation of ShadowsocksX."
+},
+{
+"name": "Specht",
+"en": "Rule-based proxy app built with Network Extension for macOS."
+},
+{
+"name": "SpechtLite",
+"en": "Rule-based proxy app for macOS."
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Digital libraries & repositories",
+"count": 6,
+"examples": [
+{
+"name": "DSpace",
+"en": "Turnkey repository application providing durable access to digital resources."
+},
+{
+"name": "Fedora Commons Repository",
+"en": "Robust and modular repository system for the management and dissemination of digital content especially suited for digital libraries and arc"
+},
+{
+"name": "Samvera Hyrax",
+"en": "Front-end for the Samvera framework, which itself is a Ruby on Rails application for browsing and managing Fedora-based digital repositories"
+},
+{
+"name": "InvenioRDM",
+"en": "Highly scalable turn-key research data management platform with a beautiful user experience."
+},
+{
+"name": "Islandora",
+"en": "Drupal module for browsing and managing Fedora-based digital repositories."
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Document & PDF viewers",
+"count": 13,
+"examples": [
+{
+"name": "Okular",
+"en": "Universal document viewer for PDF, EPUB, comics and more, with annotations."
+},
+{
+"name": "Anx Reader",
+"en": "Open-source Android app — Document & PDF Viewer (available on F-Droid)"
+},
+{
+"name": "Book Reader",
+"en": "Open-source Android app — Document & PDF Viewer (available on F-Droid)"
+},
+{
+"name": "Book's Story",
+"en": "Open-source Android app — Document & PDF Viewer (available on F-Droid)"
+},
+{
+"name": "Episteme Reader",
+"en": "Open-source Android app — Document & PDF Viewer (available on F-Droid)"
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Document management",
+"count": 18,
+"examples": [
+{
+"name": "Paperless-ngx",
+"en": "Scan, index, and archive all of your paper documents with an improved interface (fork of Paperless)."
+},
+{
+"name": "Docuseal",
+"en": "Create, fill, and sign digital documents (alternative to DocuSign)."
+},
+{
+"name": "BentoPDF",
+"en": "Powerful, privacy-first, client-side PDF toolkit that allows you to manipulate, edit, merge, and process PDF files directly in your browser."
+},
+{
+"name": "Documenso",
+"en": "Digital document signing platform (alternative to DocuSign)."
+},
+{
+"name": "Gotenberg",
+"en": "Developer-friendly API to interact with powerful tools like Chromium and LibreOffice for converting numerous document formats (HTML, Markdow"
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Document scanners",
+"count": 7,
+"examples": [
+{
+"name": "FairScan",
+"en": "Open-source Android app — Document Scanner & Editor (available on F-Droid)"
+},
+{
+"name": "MakeACopy",
+"en": "Open-source Android app — Document Scanner & Editor (available on F-Droid)"
+},
+{
+"name": "OpenDocument Reader",
+"en": "Open-source Android app — Document Scanner & Editor (available on F-Droid)"
+},
+{
+"name": "OpenNoteScanner",
+"en": "Open-source Android app — Document Scanner & Editor (available on F-Droid)"
+},
+{
+"name": "OSS Document Scanner",
+"en": "Open-source Android app — Document Scanner & Editor"
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "E-books",
+"count": 16,
+"examples": [
+{
+"name": "Calibre Web",
+"en": "Browse, read and download eBooks using an existing Calibre database."
+},
+{
+"name": "Kavita",
+"en": "Cross-platform e-book/manga/comic/pdf server and web reader with user management, ratings and reviews, and metadata support."
+},
+{
+"name": "Komga",
+"en": "Media server for comics/mangas/BDs with API and OPDS support, a modern web interface for exploring your libraries, as well as a web reader."
+},
+{
+"name": "Calibre Web Automated",
+"en": "All-in-one solution, combining the modern lightweight web UI from Calibre-Web with the robust, versatile feature set of Calibre (fork of Cal"
+},
+{
+"name": "Grimmory",
+"en": "Library for ebooks, comics and audiobooks with a built-in reader, metadata lookup, multi-user support, OPDS, and Kobo/KOReader sync."
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "File format libraries",
+"count": 18,
+"examples": [
+{
+"name": "pyelftools",
+"en": "Parsing and analyzing ELF files and DWARF debugging information."
+},
+{
+"name": "tablib",
+"en": "A module for Tabular Datasets in XLS, CSV, JSON, YAML."
+},
+{
+"name": "markitdown",
+"en": "Python tool for converting files and office documents to Markdown."
+},
+{
+"name": "pypandoc",
+"en": "A thin wrapper for pandoc, the universal document converter."
+},
+{
+"name": "openpyxl",
+"en": "A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files."
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Library systems (ILS)",
+"count": 3,
+"examples": [
+{
+"name": "Koha",
+"en": "Enterprise-class ILS with modules for acquisitions, circulation, cataloging, label printing, offline circulation for when Internet access is"
+},
+{
+"name": "Evergreen",
+"en": "Highly-scalable software for libraries that helps library patrons find library materials, and helps libraries manage, catalog, and circulate"
+},
+{
+"name": "RERO ILS",
+"en": "Large-scale ILS that can be run as a service with consortial features, intended primarily for library networks. Includes most standard modul"
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Office (Android)",
+"count": 2,
+"examples": [
+{
+"name": "Collabora Office",
+"en": "Open-source Android app — Office"
+},
+{
+"name": "LibreOffice Viewer",
+"en": "Open-source Android app — Office (available on F-Droid)"
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Office suites",
+"count": 8,
+"examples": [
+{
+"name": "Etherpad",
+"en": "Highly customizable online editor providing collaborative editing in real-time."
+},
+{
+"name": "Grist",
+"en": "Next-generation spreadsheet with relational structure, formula-based access control, and a portable, self-contained format (alternative to A"
+},
+{
+"name": "CryptPad",
+"en": "Collaboration suite built to enable collaboration, synchronizing changes to documents in real time."
+},
+{
+"name": "ONLYOFFICE",
+"en": "Office suite that enables you to manage documents, projects, team and customer relations in one place."
+},
+{
+"name": "LibreOffice",
+"en": "Full office suite: Writer, Calc, Impress, Draw, Base and Math."
+}
+]
+},
+{
+"cat": "ocr-docs",
+"sub": "Presentations",
+"count": 6,
+"examples": [
+{
+"name": "WOPR",
+"en": "A simple markup language for creating rich terminal reports, presentations and infographics."
+},
+{
+"name": "decktape",
+"en": "PDF exporter for HTML presentations."
+},
+{
+"name": "mdp",
+"en": "A markdown presentation tool."
+},
+{
+"name": "sent",
+"en": "Simple plaintext presentation tool."
+},
+{
+"name": "slides",
+"en": "A markdown presentation tool."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Booking & scheduling",
+"count": 8,
+"examples": [
+{
+"name": "Cal.diy",
+"en": "Online appointment scheduling system."
+},
+{
+"name": "QloApps",
+"en": "Customizable and intuitive web-based hotel reservation system and a booking engine."
+},
+{
+"name": "Rallly",
+"en": "Create polls to vote on dates and times (alternative to Doodle)."
+},
+{
+"name": "Easy!Appointments",
+"en": "Allows your customers to book appointments with you via the web."
+},
+{
+"name": "Hi.Events",
+"en": "Event management and ticketing platform for conferences, concerts, and more. Offering customizable event pages and embeddable ticket widgets"
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "CLI productivity",
+"count": 14,
+"examples": [
+{
+"name": "doing",
+"en": "Keep track of what you’re doing and track what you’ve done."
+},
+{
+"name": "ffscreencast",
+"en": "A ffmpeg screencast with video overlay and multi monitor support."
+},
+{
+"name": "meetup-cli",
+"en": "Meetup.com client."
+},
+{
+"name": "terjira",
+"en": "Jira client."
+},
+{
+"name": "ipt",
+"en": "Pivotal Tracker client."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Calendar & contacts (CalDAV/CardDAV)",
+"count": 8,
+"examples": [
+{
+"name": "calcurse",
+"en": "Calendar and scheduling."
+},
+{
+"name": "gcalcli",
+"en": "Google calendar client."
+},
+{
+"name": "khal",
+"en": "CalDAV ready CLI and TUI calendar."
+},
+{
+"name": "vdirsyncer",
+"en": "CalDAV sync."
+},
+{
+"name": "remind",
+"en": "A sophisticated calendar and alarm program."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Calendar (Android)",
+"count": 5,
+"examples": [
+{
+"name": "Birday",
+"en": "Open-source Android app — Calendar (available on F-Droid)"
+},
+{
+"name": "Etar",
+"en": "Open-source Android app — Calendar (available on F-Droid)"
+},
+{
+"name": "Fossify Calendar",
+"en": "Open-source Android app — Calendar (available on F-Droid)"
+},
+{
+"name": "KashCal",
+"en": "Open-source Android app — Calendar (available on F-Droid)"
+},
+{
+"name": "Tuta Calendar",
+"en": "Open-source Android app — Calendar (available on F-Droid)"
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Conference management",
+"count": 5,
+"examples": [
+{
+"name": "indico",
+"en": "Feature-rich event management system, made @ CERN, the place where the Web was born."
+},
+{
+"name": "pretalx",
+"en": "Web-based event management, including running a Call for Papers, reviewing submissions, and scheduling talks. Exports and imports for variou"
+},
+{
+"name": "osem",
+"en": "Event management tailored to free Software conferences."
+},
+{
+"name": "OpenSlides",
+"en": "Presentation and assembly system for managing and projecting agenda, motions and elections of an assembly."
+},
+{
+"name": "motion.tools (Antragsgrün)",
+"en": "Manage motions and amendments for (political) conventions."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Habit trackers",
+"count": 6,
+"examples": [
+{
+"name": "Grit",
+"en": "Open-source Android app — Habit Tracker (available on F-Droid)"
+},
+{
+"name": "Habit-Maker",
+"en": "Open-source Android app — Habit Tracker (available on F-Droid)"
+},
+{
+"name": "Loop Habit Tracker",
+"en": "Open-source Android app — Habit Tracker (available on F-Droid)"
+},
+{
+"name": "SkillApp",
+"en": "Open-source Android app — Habit Tracker (available on F-Droid)"
+},
+{
+"name": "Sobriety",
+"en": "Open-source Android app — Habit Tracker (available on F-Droid)"
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Polls & events",
+"count": 19,
+"examples": [
+{
+"name": "Formbricks",
+"en": "Experience Management Suite built on the largest open source survey stack worldwide. Gracefully gather feedback at every step of the custome"
+},
+{
+"name": "HeyForm",
+"en": "Form builder that allows anyone to create engaging conversational forms for surveys, questionnaires, quizzes, and polls."
+},
+{
+"name": "Fider",
+"en": "Open platform to collect and prioritize feedback (alternative to UserVoice)."
+},
+{
+"name": "OpnForm",
+"en": "Beautiful form builder."
+},
+{
+"name": "LimeSurvey",
+"en": "Feature-rich web-based polling software. Supports extensive survey logic."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Productivity (Android)",
+"count": 3,
+"examples": [
+{
+"name": "Flux",
+"en": "Open-source Android app — Productivity (available on F-Droid)"
+},
+{
+"name": "Read Later",
+"en": "Open-source Android app — Productivity"
+},
+{
+"name": "TimePlanner",
+"en": "Open-source Android app — Productivity (available on F-Droid)"
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Project management & Git forges",
+"count": 44,
+"examples": [
+{
+"name": "Plane",
+"en": "Track issues, epics, and product roadmaps in the simplest way possible (alternative to JIRA, Linear and Height)."
+},
+{
+"name": "Gitea",
+"en": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration,"
+},
+{
+"name": "Gogs",
+"en": "Painless self-hosted Git Service written in Go."
+},
+{
+"name": "Huly",
+"en": "All-in-one project management platform (alternative to Linear, Jira, Slack, Notion, Motion)."
+},
+{
+"name": "OpenProject",
+"en": "Manage your projects, tasks and goals. Collaborate via work packages and link them to your pull requests on Github."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Résumé tools",
+"count": 2,
+"examples": [
+{
+"name": "resumx",
+"en": "Markdown resume renderer with auto page-fitting."
+},
+{
+"name": "YAMLResume",
+"en": "Resumes as code."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Tasks & to-do lists",
+"count": 47,
+"examples": [
+{
+"name": "AppFlowy",
+"en": "Build detailed lists of to-do’s for different projects while tracking the status of each one. Open Source Notion Alternative."
+},
+{
+"name": "Super Productivity",
+"en": "Advanced todo list app with integrated timeboxing and time tracking capabilities. Integrates with Jira, GitHub, GitLab, Redmine and OpenProj"
+},
+{
+"name": "Wekan",
+"en": "Trello-like kanban."
+},
+{
+"name": "Planka",
+"en": "Realtime kanban board for workgroups (alternative to Trello)."
+},
+{
+"name": "Kanboard",
+"en": "Simple visual task board."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Ticketing & help desk",
+"count": 22,
+"examples": [
+{
+"name": "Zammad",
+"en": "Easy to use but powerful support and ticketing system."
+},
+{
+"name": "FreeScout",
+"en": "Email-based customer support application, help desk and shared mailbox (alternative to Zendesk and Help Scout)."
+},
+{
+"name": "Erxes",
+"en": "Marketing, sales, and customer service platform designed to help businesses attract more engaged customers."
+},
+{
+"name": "Frappe Helpdesk",
+"en": "Helpdesk software which helps you streamline your company's support, offers an easy setup, clean user interface, and automation tools to res"
+},
+{
+"name": "Libredesk",
+"en": "Modern omnichannel customer support desk. Live chat, email, and more in a single binary."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Time tracking",
+"count": 19,
+"examples": [
+{
+"name": "ActivityWatch",
+"en": "Automatically track how you spend time on your devices."
+},
+{
+"name": "solidtime",
+"en": "Modern time tracking application for freelancers and agencies."
+},
+{
+"name": "Ever Gauzy",
+"en": "Open business management platform for collaborative, on-demand and sharing economies (ERP/CRM/HRM/ATS/PM)."
+},
+{
+"name": "Kimai",
+"en": "Track work time and print out a summary of your activities on demand."
+},
+{
+"name": "Wakapi",
+"en": "Tracking tool for coding statistics, compatible with WakaTime."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "Travel planning",
+"count": 2,
+"examples": [
+{
+"name": "TREK",
+"en": "Collaborative trip planner with interactive maps, day-by-day itineraries, budgets, packing lists, reservations, journey journaling, and PWA "
+},
+{
+"name": "Surmai",
+"en": "Collaborative personal and family travel organizer."
+}
+]
+},
+{
+"cat": "productivity",
+"sub": "macOS productivity",
+"count": 72,
+"examples": [
+{
+"name": "Blink Eye",
+"en": "An Open-Source minimalist Eye Care reminder & Break Timer app for Windows, macOS, and Linux."
+},
+{
+"name": "RustCast",
+"en": "Blazingly fast, customisable multi tool, application launcher"
+},
+{
+"name": "Xournal++",
+"en": "Take handwritten notes with ease"
+},
+{
+"name": "StickyNotes",
+"en": "A Windows 10-esque Sticky Notes app implemented in AppKit."
+},
+{
+"name": "Ao",
+"en": "Elegant Microsoft To-Do desktop app."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Auth libraries",
+"count": 7,
+"examples": [
+{
+"name": "oauthlib",
+"en": "A generic and thorough implementation of the OAuth request-signing logic."
+},
+{
+"name": "authlib",
+"en": "A comprehensive library for building OAuth, OpenID Connect, and JWT/JWS/JWE/JWK/JWA."
+},
+{
+"name": "django-allauth",
+"en": "Authentication app for Django that \"just works.\""
+},
+{
+"name": "django-oauth-toolkit",
+"en": "An OAuth 2.0 authorization server for Django."
+},
+{
+"name": "pyjwt",
+"en": "JSON Web Token implementation in Python."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Cryptography",
+"count": 4,
+"examples": [
+{
+"name": "cryptography",
+"en": "A package designed to expose cryptographic primitives and recipes to Python developers."
+},
+{
+"name": "pynacl",
+"en": "Python binding to libsodium, a fork of the Networking and Cryptography (NaCl) library."
+},
+{
+"name": "paramiko",
+"en": "The leading native Python SSHv2 protocol library."
+},
+{
+"name": "itsdangerous",
+"en": "Safely pass trusted data to untrusted environments and back."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Email aliases",
+"count": 2,
+"examples": [
+{
+"name": "addy.io Android",
+"en": "Open-source Android app — Email Aliases (available on F-Droid)"
+},
+{
+"name": "SimpleLogin",
+"en": "Open-source Android app — Email Aliases (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "File encryption",
+"count": 6,
+"examples": [
+{
+"name": "VeraCrypt",
+"en": "Disk encryption software for creating encrypted volumes."
+},
+{
+"name": "Cryptomator",
+"en": "Client-side encryption for cloud storage files."
+},
+{
+"name": "Cryptomator",
+"en": "Open-source Android app — File Encryption (available on F-Droid)"
+},
+{
+"name": "DroidFS",
+"en": "Open-source Android app — File Encryption (available on F-Droid)"
+},
+{
+"name": "Koofr Vault",
+"en": "Open-source Android app — File Encryption (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Firewalls",
+"count": 6,
+"examples": [
+{
+"name": "AFWall+",
+"en": "Open-source Android app — Firewall (available on F-Droid)"
+},
+{
+"name": "De1984",
+"en": "Open-source Android app — Firewall (available on F-Droid)"
+},
+{
+"name": "Karma Firewall",
+"en": "Open-source Android app — Firewall (available on F-Droid)"
+},
+{
+"name": "LANShield",
+"en": "Open-source Android app — Firewall (available on F-Droid)"
+},
+{
+"name": "NetGuard",
+"en": "Open-source Android app — Firewall (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Password managers",
+"count": 9,
+"examples": [
+{
+"name": "Vaultwarden",
+"en": "Lightweight Bitwarden server API implementation written in Rust."
+},
+{
+"name": "Bitwarden",
+"en": "Password manager with a webapp, browser extension, and mobile app."
+},
+{
+"name": "Passbolt",
+"en": "Collaborative password manager."
+},
+{
+"name": "AliasVault",
+"en": "End-to-end encrypted password manager with a built-in email alias generator and server."
+},
+{
+"name": "Teampass",
+"en": "Password manager dedicated for managing passwords in a collaborative way. One symmetric key is used to encrypt all shared/team passwords and"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Passwords & 2FA",
+"count": 15,
+"examples": [
+{
+"name": "2fa",
+"en": "Open-source Android app — Password & Authentication"
+},
+{
+"name": "Aegis",
+"en": "Open-source Android app — Password & Authentication (available on F-Droid)"
+},
+{
+"name": "AuthenticatorPro",
+"en": "Open-source Android app — Password & Authentication"
+},
+{
+"name": "AuthPass",
+"en": "Open-source Android app — Password & Authentication (available on F-Droid)"
+},
+{
+"name": "Bitwarden",
+"en": "Open-source Android app — Password & Authentication"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Penetration testing",
+"count": 5,
+"examples": [
+{
+"name": "mitmproxy",
+"en": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers."
+},
+{
+"name": "impacket",
+"en": "A collection of Python classes for working with network protocols, widely used for Windows and Active Directory testing."
+},
+{
+"name": "sqlmap",
+"en": "Automatic SQL injection and database takeover tool."
+},
+{
+"name": "pwntools",
+"en": "A CTF framework and exploit development library."
+},
+{
+"name": "sherlock-project",
+"en": "Hunt down social media accounts by username across social networks."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Privacy (Android)",
+"count": 7,
+"examples": [
+{
+"name": "AirGuard - AirTag tracking protection",
+"en": "Open-source Android app — Privacy & Security (available on F-Droid)"
+},
+{
+"name": "AppVerifier BG",
+"en": "Open-source Android app — Privacy & Security (available on F-Droid)"
+},
+{
+"name": "Exodus",
+"en": "Open-source Android app — Privacy & Security (available on F-Droid)"
+},
+{
+"name": "PilferShush Jammer",
+"en": "Open-source Android app — Privacy & Security (available on F-Droid)"
+},
+{
+"name": "Safe Space",
+"en": "Open-source Android app — Privacy & Security (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Privacy browsers",
+"count": 1,
+"examples": [
+{
+"name": "Tor Browser",
+"en": "Browser that routes traffic through the Tor network to protect privacy."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Sandboxing",
+"count": 2,
+"examples": [
+{
+"name": "Insular",
+"en": "Open-source Android app — Sandboxing (available on F-Droid)"
+},
+{
+"name": "Shelter",
+"en": "Open-source Android app — Sandboxing (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Security (macOS)",
+"count": 8,
+"examples": [
+{
+"name": "Cloaker",
+"en": "simple drag-and-drop, password-based file encryption."
+},
+{
+"name": "Swifty",
+"en": "Free and offline password manager."
+},
+{
+"name": "LuLu",
+"en": "LuLu is macOS firewall application that aims to block unauthorized (outgoing) network traffic."
+},
+{
+"name": "stronghold",
+"en": "Easily configure macOS security settings from the terminal."
+},
+{
+"name": "SaneHosts",
+"en": "System-level ad and tracker blocker via /etc/hosts with 200+ curated blocklists and Touch ID protection."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Security CLIs",
+"count": 6,
+"examples": [
+{
+"name": "pass",
+"en": "Password manager."
+},
+{
+"name": "gopass",
+"en": "Fully-featured password manager."
+},
+{
+"name": "xiringuito",
+"en": "SSH-based VPN."
+},
+{
+"name": "hasha-cli",
+"en": "Get the hash of text or stdin."
+},
+{
+"name": "ots",
+"en": "Share secrets with others via a one-time URL."
+}
+]
+},
+{
+"cat": "security",
+"sub": "Supply-chain security",
+"count": 2,
+"examples": [
+{
+"name": "pip-audit",
+"en": "Audits Python environments and dependency trees for known vulnerabilities, using the Python Packaging Advisory Database or OSV."
+},
+{
+"name": "betterleaks",
+"en": "Finds leaked secrets in git history, directories, and files, from the original author of gitleaks."
+}
+]
+},
+{
+"cat": "security",
+"sub": "URL cleaning",
+"count": 6,
+"examples": [
+{
+"name": "Leon",
+"en": "Open-source Android app — URL Manipulation (available on F-Droid)"
+},
+{
+"name": "LinkSheet",
+"en": "Open-source Android app — URL Manipulation"
+},
+{
+"name": "Tarnhelm",
+"en": "Open-source Android app — URL Manipulation (available on F-Droid)"
+},
+{
+"name": "Untracker",
+"en": "Open-source Android app — URL Manipulation (available on F-Droid)"
+},
+{
+"name": "UntrackMe",
+"en": "Open-source Android app — URL Manipulation (available on F-Droid)"
+}
+]
+},
+{
+"cat": "security",
+"sub": "Web security",
+"count": 2,
+"examples": [
+{
+"name": "nh3",
+"en": "Python binding to the ammonia HTML sanitizer, a fast replacement for bleach."
+},
+{
+"name": "secure",
+"en": "HTTP security headers for Python web applications with ASGI and WSGI middleware."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Archiving & digital preservation",
+"count": 14,
+"examples": [
+{
+"name": "ArchiveBox",
+"en": "Create HTML & screenshot archives of sites from your bookmarks, browsing history, RSS feeds, or other sources (alternative to Wayback Machin"
+},
+{
+"name": "Wallabag",
+"en": "Wallabag, formerly Poche, is a web application allowing you to save articles to read them later with improved readability."
+},
+{
+"name": "CKAN",
+"en": "Make open data websites."
+},
+{
+"name": "bitmagnet",
+"en": "BitTorrent indexer, DHT crawler, content classifier and torrent search engine with web UI, GraphQL API and Servarr stack integration."
+},
+{
+"name": "Open Archiver",
+"en": "Email archiving solution with full-text search and eDiscovery search features."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Backup",
+"count": 1,
+"examples": [
+{
+"name": "Plakar",
+"en": "An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Backup (Android)",
+"count": 3,
+"examples": [
+{
+"name": "DataBackup",
+"en": "Open-source Android app — Backup (available on F-Droid)"
+},
+{
+"name": "Neo Backup",
+"en": "Open-source Android app — Backup (available on F-Droid)"
+},
+{
+"name": "Restoid",
+"en": "Open-source Android app — Backup (available on F-Droid)"
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Backup (macOS)",
+"count": 6,
+"examples": [
+{
+"name": "BorgBase/Vorta",
+"en": "Simple and Secure Offsite Backups"
+},
+{
+"name": "Mackup",
+"en": "Keep your application settings in sync (macOS/Linux)."
+},
+{
+"name": "Syncalicious",
+"en": "Keeping multiple macOS preferences in sync can be painful, but it shouldn't be."
+},
+{
+"name": "shallow-backup",
+"en": "Easily create lightweight documentation of installed applications, dotfiles, and more."
+},
+{
+"name": "UrBackup",
+"en": "UrBackup is Client/Server network backup for Windows, macOS and Linux."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Drag-and-drop upload & sharing",
+"count": 28,
+"examples": [
+{
+"name": "transfer.sh",
+"en": "Easy file sharing from the command line."
+},
+{
+"name": "OnionShare",
+"en": "Securely and anonymously share a file of any size."
+},
+{
+"name": "Zipline",
+"en": "A lightweight, fast and reliable file sharing server that is commonly used with ShareX, offering a react-based Web UI and fast API."
+},
+{
+"name": "PicoShare",
+"en": "Minimalist, easy-to-host service for sharing images and other files."
+},
+{
+"name": "Gokapi",
+"en": "Lightweight server to share files, which expire after a set amount of downloads or days. Similar to the discontinued Firefox Send, with the "
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "File sharing (Android)",
+"count": 13,
+"examples": [
+{
+"name": "Croc-app",
+"en": "Open-source Android app — File Sharing (available on F-Droid)"
+},
+{
+"name": "Custom Uploader",
+"en": "Open-source Android app — File Sharing (available on F-Droid)"
+},
+{
+"name": "Device Connect",
+"en": "Open-source Android app — File Sharing (available on F-Droid)"
+},
+{
+"name": "Filester",
+"en": "Open-source Android app — File Sharing (available on F-Droid)"
+},
+{
+"name": "FTPClient",
+"en": "Open-source Android app — File Sharing (available on F-Droid)"
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "File sharing (macOS)",
+"count": 10,
+"examples": [
+{
+"name": "Easy Share Uploader",
+"en": "Allows users to easily host their local images to the internet through multiple services and available on App Store."
+},
+{
+"name": "Deluge",
+"en": "Lightweight cross-platform BitTorrent client."
+},
+{
+"name": "mac2imgur",
+"en": "Simple Mac app designed to make uploading images and screenshots to Imgur quick and effortless."
+},
+{
+"name": "NitroShare",
+"en": "Transferring files from one device to another"
+},
+{
+"name": "Rhea",
+"en": "macOS status bar app for quickly sharing files and URLs."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "File sync",
+"count": 42,
+"examples": [
+{
+"name": "Syncthing",
+"en": "Syncthing is an open source peer-to-peer file synchronisation tool."
+},
+{
+"name": "Puter",
+"en": "Web-based operating system designed to be feature-rich, exceptionally fast, and highly extensible."
+},
+{
+"name": "Cloudreve",
+"en": "File management and sharing system, supports multiple storage providers."
+},
+{
+"name": "Seafile",
+"en": "File hosting and sharing solution primary for teams and organizations."
+},
+{
+"name": "ownCloud",
+"en": "All-in-one solution for saving, synchronizing, viewing, editing and sharing files, calendars, address books and more."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Miscellaneous self-hosted",
+"count": 100,
+"examples": [
+{
+"name": "LobeHub",
+"en": "Modern design AI chat framework supporting multiple AI providers, one click install MCP Marketplace and Artifacts / Thinking."
+},
+{
+"name": "revealjs",
+"en": "Framework for easily creating beautiful presentations using HTML."
+},
+{
+"name": "LibreChat",
+"en": "Enhanced ChatGPT-compatible AI chat interface supporting multiple AI providers, with multi-user auth, message search, and plugin support."
+},
+{
+"name": "Reactive Resume",
+"en": "One-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable and portable."
+},
+{
+"name": "Vane",
+"en": "AI-powered search engine (alternative to Perplexity AI)."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Peer-to-peer file sharing",
+"count": 7,
+"examples": [
+{
+"name": "qBittorrent",
+"en": "Free cross-platform bittorrent client with a feature rich Web UI for remote access."
+},
+{
+"name": "Transmission",
+"en": "Fast, easy, free Bittorrent client."
+},
+{
+"name": "slskd",
+"en": "A modern client-server application for the Soulseek file sharing network."
+},
+{
+"name": "bittorrent-tracker",
+"en": "Simple, robust, BitTorrent tracker (client and server) implementation."
+},
+{
+"name": "Webtor",
+"en": "Web-based torrent client with instant audio/video streaming."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Personal dashboards",
+"count": 18,
+"examples": [
+{
+"name": "Homepage by gethomepage",
+"en": "Highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations."
+},
+{
+"name": "Dashy",
+"en": "Feature-rich homepage for your homelab, with easy YAML configuration."
+},
+{
+"name": "Homer",
+"en": "Dead simple static homepage to expose your server services, with an easy yaml configuration and connectivity check."
+},
+{
+"name": "Heimdall",
+"en": "Elegant solution to organise all your web applications."
+},
+{
+"name": "Homarr",
+"en": "Sleek, modern dashboard with many integrations and web-based config."
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Self-hosting platforms",
+"count": 29,
+"examples": [
+{
+"name": "Umbrel",
+"en": "A beautiful personal server OS for self-hosting. Install on a Raspberry Pi 4 or Ubuntu/Debian."
+},
+{
+"name": "Tipi",
+"en": "Homeserver manager. One command setup, one click installs for your favorites self-hosted apps."
+},
+{
+"name": "Sandstorm",
+"en": "Personal server for running self-hosted apps easily and securely."
+},
+{
+"name": "OpenMediaVault",
+"en": "Network attached storage (NAS) solution based on Debian Linux. It contains services like SSH, (S)FTP, SMB/CIFS, DAAP media server, RSync, Bi"
+},
+{
+"name": "DietPi",
+"en": "Minimal Debian OS optimized for single-board computers, which allows you to easily install and manage several services for selfhosting at ho"
+}
+]
+},
+{
+"cat": "selfhost",
+"sub": "Web file managers",
+"count": 15,
+"examples": [
+{
+"name": "copyparty",
+"en": "Portable file server with accelerated resumable uploads, deduplication, WebDAV, FTP, zeroconf, media indexer, video thumbnails, audio transc"
+},
+{
+"name": "Filestash",
+"en": "Web file manager that lets you manage your data anywhere it is located: FTP, SFTP, WebDAV, Git, S3, Minio, Dropbox, or Google Drive."
+},
+{
+"name": "miniserve",
+"en": "CLI tool to serve files and dirs over HTTP."
+},
+{
+"name": "Tiny File Manager",
+"en": "Web based File Manager in PHP, simple, fast and small file manager with a single file."
+},
+{
+"name": "TagSpaces",
+"en": "TagSpaces is an offline, cross-platform file manager and organiser that also can function as a note taking app. The WebDAV version of the ap"
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Device integration",
+"count": 1,
+"examples": [
+{
+"name": "KDE Connect",
+"en": "Connect phone and computer: share files, notifications, clipboard and remote input."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Downloaders",
+"count": 23,
+"examples": [
+{
+"name": "App Fair",
+"en": "Find and install macOS apps from Homebrew Cask and Fairground App catalogs."
+},
+{
+"name": "App Downloader",
+"en": "Easily search and download macOS apps from the huge homebrew cask app catalog."
+},
+{
+"name": "Get It",
+"en": "Native macOS video/audio downloader. Think of it as a youtube downloader that works on many sites."
+},
+{
+"name": "Motrix",
+"en": "A full-featured download manager."
+},
+{
+"name": "Pillager",
+"en": "macOS Video Downloader written in Swift and Objective-C."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Extensions & plugins",
+"count": 12,
+"examples": [
+{
+"name": "Ultra TabSaver",
+"en": "Ultra TabSaver is an open-source Tab Manager for Safari"
+},
+{
+"name": "BetterPiP",
+"en": "Use native picture-in-picture with browsers such as Google Chrome for HTML5 videos."
+},
+{
+"name": "PiPifier",
+"en": "PiPifier is a native macOS 10.12 Safari extension that lets you use every HTML5 video in Picture in Picture mode."
+},
+{
+"name": "PiPTool",
+"en": "Add the Picture-in-Picture Functionality to YouTube, Netflix, Plex and other video broadcasting services in macOS."
+},
+{
+"name": "nef",
+"en": "This Xcode extension enables you to make a code selection and export it to a snippets. Available on Mac AppStore."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "File managers",
+"count": 16,
+"examples": [
+{
+"name": "Amaze",
+"en": "Open-source Android app — File Manager (available on F-Droid)"
+},
+{
+"name": "File Manager",
+"en": "Open-source Android app — File Manager (available on F-Droid)"
+},
+{
+"name": "Fossify File Manager",
+"en": "Open-source Android app — File Manager (available on F-Droid)"
+},
+{
+"name": "Ghost Commander",
+"en": "Open-source Android app — File Manager (available on F-Droid)"
+},
+{
+"name": "Little File Explorer",
+"en": "Open-source Android app — File Manager (available on F-Droid)"
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Finder enhancements",
+"count": 16,
+"examples": [
+{
+"name": "Clipy",
+"en": "Clipy is a Clipboard extension app for macOS."
+},
+{
+"name": "CopyQ",
+"en": "Clipboard manager with advanced features"
+},
+{
+"name": "Finder Go",
+"en": "macOS app and Finder Sync Extension to open Terminal, iTerm, Hyper from Finder."
+},
+{
+"name": "FiScript",
+"en": "Execute custom scripts from the MacOS context menu (CTRL+click) in Finder."
+},
+{
+"name": "OpenInCode",
+"en": "Finder toolbar app to open current folder in Visual Studio Code."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Keyboard tools",
+"count": 11,
+"examples": [
+{
+"name": "AnnePro-mac",
+"en": "macOS application for controlling AnnePro keyboard over bluetooth."
+},
+{
+"name": "Fluor",
+"en": "Handy tool for macOS allowing you to switch Fn keys' mode based on active application."
+},
+{
+"name": "GokuRakuJoudo",
+"en": "Karabiner-Elements configuration manager, rescue to bloated karabiner.json"
+},
+{
+"name": "Karabiner",
+"en": "Karabiner (KeyRemap4MacBook) is a powerful utility for keyboard customization."
+},
+{
+"name": "Karabiner-Elements",
+"en": "Karabiner-Elements is a powerful utility for keyboard customization on macOS Sierra (10.12) or later."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Linux desktop",
+"count": 3,
+"examples": [
+{
+"name": "GNOME Shell",
+"en": "Core user interface of the GNOME desktop environment."
+},
+{
+"name": "Mesa 3D",
+"en": "Open-source implementations of OpenGL, Vulkan and other graphics APIs."
+},
+{
+"name": "Linux kernel",
+"en": "The Linux kernel source tree (GitHub mirror)."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Menu bar apps",
+"count": 63,
+"examples": [
+{
+"name": "Quick Weather",
+"en": "Simple and elegant menubar weather app on the App Store."
+},
+{
+"name": "BarTranslate",
+"en": "A handy (native) menu bar translator app that supports Google Translate."
+},
+{
+"name": "Bye-AppQuit",
+"en": "A minimal native macOS app to quickly view and Bulk kill running processes."
+},
+{
+"name": "ClaudeUsageBar",
+"en": "See your Claude.ai and ChatGPT usage limits live in your macOS menu bar."
+},
+{
+"name": "Market Bar",
+"en": "Tiny stocks watcher for the menu bar."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Other macOS apps",
+"count": 23,
+"examples": [
+{
+"name": "Cakebrew",
+"en": "Manage your Homebrew formulas with style using Cakebrew."
+},
+{
+"name": "DevDocs for macOS",
+"en": "An unofficial DevDocs API documentation viewer."
+},
+{
+"name": "Gas Mask",
+"en": "Hosts file manager for macOS."
+},
+{
+"name": "Hosts",
+"en": "Cocoa GUI for /etc/hosts."
+},
+{
+"name": "ImageOptim",
+"en": "GUI image optimizer for Mac."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Screensavers",
+"count": 10,
+"examples": [
+{
+"name": "MinimalClock",
+"en": "Simple and elegant screensaver that displays the time."
+},
+{
+"name": "Brooklyn",
+"en": "Screensaver inspired by Apple's Event on October 30, 2018."
+},
+{
+"name": "Aerial",
+"en": "Apple TV Aerial Screensaver for macOS."
+},
+{
+"name": "Image-As-Wallpaper",
+"en": "Utility application helps with selection of images for using as desktop wallpaper or in screensaver on Mac computers."
+},
+{
+"name": "Irvue",
+"en": "Screensaver for macOS."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "System (Android)",
+"count": 30,
+"examples": [
+{
+"name": "Adaptive Theme",
+"en": "Open-source Android app — System"
+},
+{
+"name": "AppManager",
+"en": "Open-source Android app — System (available on F-Droid)"
+},
+{
+"name": "aShell You",
+"en": "Open-source Android app — System"
+},
+{
+"name": "Auditor",
+"en": "Open-source Android app — System"
+},
+{
+"name": "AutoPie",
+"en": "Open-source Android app — System"
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "System tools (macOS)",
+"count": 29,
+"examples": [
+{
+"name": "macOSLucidaGrande",
+"en": "A small utility to set Lucida Grande as your Mac's system UI font."
+},
+{
+"name": "Apple Juice",
+"en": "Advanced battery gauge for macOS."
+},
+{
+"name": "AppPolice",
+"en": "App for macOS with a minimalistic UI which lets you quickly throttle down the CPU usage of any running process."
+},
+{
+"name": "Clean-Me",
+"en": "Small macOS app that acts as a system cleaner (logs, cache, ...)."
+},
+{
+"name": "Diagnostics",
+"en": "Diagnostics is an application displaying the diagnostic reports from applications on macOS."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Terminals",
+"count": 14,
+"examples": [
+{
+"name": "Alacritty",
+"en": "Cross-platform, GPU-accelerated terminal emulator."
+},
+{
+"name": "Terminator",
+"en": "Terminal emulator that lets you open multiple GNOME terminals in one window."
+},
+{
+"name": "Bifrost",
+"en": "A tiny terminal emulator for serial port communication (macOS/Linux)."
+},
+{
+"name": "Console",
+"en": "macOS console application."
+},
+{
+"name": "Hyper",
+"en": "Terminal built on web technologies."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Touch Bar",
+"count": 6,
+"examples": [
+{
+"name": "Muse",
+"en": "Spotify controller with TouchBar support."
+},
+{
+"name": "MyTouchbarMyRules",
+"en": "App to customize your Touch Bar as you want."
+},
+{
+"name": "Touch Bar Preview",
+"en": "Small application to display your designs on the Touch Bar of the new MacBook Pro."
+},
+{
+"name": "Touch Bar Simulator",
+"en": "Use the Touch Bar on any Mac."
+},
+{
+"name": "Touch Emoji",
+"en": "Emoji picker for MacBook Pro Touch Bar."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Utilities (Android)",
+"count": 38,
+"examples": [
+{
+"name": "5G",
+"en": "Open-source Android app — Utilities"
+},
+{
+"name": "Amaze File Utilities",
+"en": "Open-source Android app — Utilities (available on F-Droid)"
+},
+{
+"name": "AVNC",
+"en": "Open-source Android app — Utilities (available on F-Droid)"
+},
+{
+"name": "BendyStraw",
+"en": "Open-source Android app — Utilities (available on F-Droid)"
+},
+{
+"name": "BetterCounter",
+"en": "Open-source Android app — Utilities (available on F-Droid)"
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Wallpapers",
+"count": 13,
+"examples": [
+{
+"name": "Equinox",
+"en": "Equinox is an application that allows you to create macOS dynamic wallpapers."
+},
+{
+"name": "500-mac-wallpaper",
+"en": "Simple macOS app for the status bar to automatically download photos from 500px.com to a local folder that can be set as a source of wallpap"
+},
+{
+"name": "Artify",
+"en": "A macOS application for bringing dedicatedly 18th century Arts to everyone"
+},
+{
+"name": "ArtWall",
+"en": "ArtStation set as wallpapers from artwork.rss"
+},
+{
+"name": "BingPaper",
+"en": "Use Bing daily photo as your wallpaper on macOS."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Window management",
+"count": 17,
+"examples": [
+{
+"name": "Amethyst",
+"en": "Automatic tiling window manager for macOS."
+},
+{
+"name": "AppGrid",
+"en": "Grid-based keyboard window manager for macOS."
+},
+{
+"name": "Desktop Profiles",
+"en": "An innovative desktop/window manager for macOS"
+},
+{
+"name": "Hammerspoon",
+"en": "Staggeringly powerful macOS desktop automation with Lua."
+},
+{
+"name": "Phoenix",
+"en": "Lightweight macOS window and app manager scriptable with JavaScript."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "Windows tools",
+"count": 4,
+"examples": [
+{
+"name": "pywin32",
+"en": "Python Extensions for Windows."
+},
+{
+"name": "pythonnet",
+"en": "Python Integration with the .NET Common Language Runtime (CLR)."
+},
+{
+"name": "pyenv-win",
+"en": "A Python version manager for Windows (rbenv-win fork)."
+},
+{
+"name": "winpython",
+"en": "Portable Python distribution for Windows."
+}
+]
+},
+{
+"cat": "system-utils",
+"sub": "macOS utilities",
+"count": 94,
+"examples": [
+{
+"name": "ClipFlow",
+"en": "Clipboard history manager for macOS with terminal-style navigation, image previews, and cursor-following popup."
+},
+{
+"name": "VPN Bypass",
+"en": "Route specific domains and services around your corporate VPN while keeping the rest of your traffic protected."
+},
+{
+"name": "MiddleDrag",
+"en": "Three-finger trackpad gestures for middle-click and middle-drag."
+},
+{
+"name": "PlugNPlayMac",
+"en": "A script to automate tasks when connect a device to your Mac"
+},
+{
+"name": "Keka",
+"en": "Keka is a full featured file archiver, as easy as it can be."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Audio & video libraries",
+"count": 7,
+"examples": [
+{
+"name": "soundfile",
+"en": "An audio library for reading and writing sound files, based on libsndfile, CFFI, and NumPy."
+},
+{
+"name": "librosa",
+"en": "Python library for audio and music analysis."
+},
+{
+"name": "pydub",
+"en": "Manipulate audio with a simple and easy high level interface."
+},
+{
+"name": "av",
+"en": "Pythonic bindings for FFmpeg's libraries."
+},
+{
+"name": "moviepy",
+"en": "A module for script-based movie editing with many formats, including animated GIFs."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Audio apps",
+"count": 44,
+"examples": [
+{
+"name": "PlayStatus",
+"en": "PlayStatus is a macOS app that allows the control of Spotify and iTunes music playback from the menu bar."
+},
+{
+"name": "AUHost",
+"en": "Application which hosts AudioUnits v3 using AVFoundation API."
+},
+{
+"name": "Pulp",
+"en": "Audio Sample manager."
+},
+{
+"name": "Clementine",
+"en": "Clementine is a modern music player and library organizer for Windows, Linux and macOS."
+},
+{
+"name": "Aural Player",
+"en": "Aural Player is a audio player application for the macOS platform. Inspired by the classic Winamp player for Windows, it is designed to be t"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Audio editors",
+"count": 1,
+"examples": [
+{
+"name": "Audacity",
+"en": "Easy-to-use multi-track audio editor and recorder."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Audio infrastructure",
+"count": 1,
+"examples": [
+{
+"name": "PipeWire",
+"en": "Low-latency audio and video server for Linux."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "LLM app templates",
+"count": 4,
+"examples": [
+{
+"name": "Self-Guided AI Audio Tour Agent",
+"en": "A conversational voice agent system that generates immersive, self-guided audio tours based on the user’s location, areas of interest, and t"
+},
+{
+"name": "Customer Support Voice Agent",
+"en": "An OpenAI SDK powered customer support agent application that delivers voice-powered responses to questions about your knowledge base using "
+},
+{
+"name": "Insurance Claim Live Agent Team",
+"en": "An insurance claim agent that can talk, listen, see damage through your camera, and draw incident sketches while the conversation continues."
+},
+{
+"name": "Voice Rag Openaisdk",
+"en": "This script demonstrates how to build a voice-enabled Retrieval-Augmented Generation (RAG) system using OpenAI's SDK and Streamlit. The appl"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music & audio players",
+"count": 12,
+"examples": [
+{
+"name": "Auxio",
+"en": "Open-source Android app — Music & Audio Player (available on F-Droid)"
+},
+{
+"name": "Booming Music",
+"en": "Open-source Android app — Music & Audio Player (available on F-Droid)"
+},
+{
+"name": "CuteMusic",
+"en": "Open-source Android app — Music & Audio Player (available on F-Droid)"
+},
+{
+"name": "Dialog Music Player",
+"en": "Open-source Android app — Music & Audio Player (available on F-Droid)"
+},
+{
+"name": "Fossify Music Player",
+"en": "Open-source Android app — Music & Audio Player (available on F-Droid)"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music & audio streaming",
+"count": 28,
+"examples": [
+{
+"name": "Navidrome Music Server",
+"en": "Modern Music Server and Streamer, compatible with Subsonic/Airsonic."
+},
+{
+"name": "koel",
+"en": "Personal music streaming server that works."
+},
+{
+"name": "Beets",
+"en": "Music library manager and MusicBrainz tagger (command-line and Web interface)."
+},
+{
+"name": "Audiobookshelf",
+"en": "Audiobook and podcast server. It streams all audio formats, keeps and syncs progress across devices. Comes with apps for Android and iOS."
+},
+{
+"name": "Mopidy",
+"en": "Extensible music server. Offers a superset of the mpd API, as well as integration with 3rd party services like Spotify, SoundCloud etc."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music (Android)",
+"count": 16,
+"examples": [
+{
+"name": "Audile",
+"en": "Open-source Android app — Music (available on F-Droid)"
+},
+{
+"name": "Audio Spectrum Analyzer",
+"en": "Open-source Android app — Music (available on F-Droid)"
+},
+{
+"name": "ChordReader 2",
+"en": "Open-source Android app — Music (available on F-Droid)"
+},
+{
+"name": "Chronal",
+"en": "Open-source Android app — Music (available on F-Droid)"
+},
+{
+"name": "Diatronome",
+"en": "Open-source Android app — Music (available on F-Droid)"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music notation",
+"count": 1,
+"examples": [
+{
+"name": "MuseScore",
+"en": "Music notation and composition software."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music players",
+"count": 12,
+"examples": [
+{
+"name": "Carol",
+"en": "A minimal and beautiful lyrics app that stays in the menu bar of macOS."
+},
+{
+"name": "ChordDetector",
+"en": "Tiny menu bar app that listens iTunes and Spotify to detect chords of songs!"
+},
+{
+"name": "DeezPlayer",
+"en": "Deezer Desktop app for Windows, Linux and macOS."
+},
+{
+"name": "iTunes Graphs",
+"en": "macOS app to visualise your iTunes library as graphs."
+},
+{
+"name": "lyricsify",
+"en": "Simple Spotify lyrics viewer menu bar app for macOS in Swift."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Music production",
+"count": 2,
+"examples": [
+{
+"name": "LMMS",
+"en": "Cross-platform music production software (digital audio workstation)."
+},
+{
+"name": "Ardour",
+"en": "Professional digital audio workstation for recording, editing and mixing."
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Podcasts",
+"count": 6,
+"examples": [
+{
+"name": "Cumulonimbus",
+"en": "Simple, beautiful podcast app."
+},
+{
+"name": "mkchromecast",
+"en": "Cast macOS and Linux Audio/Video to your Google Cast and Sonos Devices."
+},
+{
+"name": "PodcastMenu",
+"en": "PodcastMenu is a simple app which puts Overcast on your Mac's menu bar so you can listen to your favorite podcasts while you work."
+},
+{
+"name": "Podlive for macOS",
+"en": "macOS client to listen to live streaming podcasts (only). It currently supports all livestreams broadcasting via Ultraschall with Studio Lin"
+},
+{
+"name": "Doughnut",
+"en": "Podcast player and library for mac"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Podcasts & audiobooks",
+"count": 10,
+"examples": [
+{
+"name": "AntennaPod",
+"en": "Open-source Android app — Podcast & Audio Book Player (available on F-Droid)"
+},
+{
+"name": "Anytime Podcast Player",
+"en": "Open-source Android app — Podcast & Audio Book Player (available on F-Droid)"
+},
+{
+"name": "Audio Anchor",
+"en": "Open-source Android app — Podcast & Audio Book Player (available on F-Droid)"
+},
+{
+"name": "Escapepod",
+"en": "Open-source Android app — Podcast & Audio Book Player (available on F-Droid)"
+},
+{
+"name": "FocusPodcast",
+"en": "Open-source Android app — Podcast & Audio Book Player (available on F-Droid)"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Radio & streaming players",
+"count": 19,
+"examples": [
+{
+"name": "ArchiveTune",
+"en": "Open-source Android app — Music & Radio Streaming Player"
+},
+{
+"name": "Bloomee",
+"en": "Open-source Android app — Music & Radio Streaming Player"
+},
+{
+"name": "Deutsia Radio",
+"en": "Open-source Android app — Music & Radio Streaming Player (available on F-Droid)"
+},
+{
+"name": "Echo Music",
+"en": "Open-source Android app — Music & Radio Streaming Player"
+},
+{
+"name": "InnerTune",
+"en": "Open-source Android app — Music & Radio Streaming Player (available on F-Droid)"
+}
+]
+},
+{
+"cat": "voice",
+"sub": "Text-to-speech",
+"count": 3,
+"examples": [
+{
+"name": "eSpeak",
+"en": "Open-source Android app — Text-to-Speech (available on F-Droid)"
+},
+{
+"name": "RHVoice",
+"en": "Open-source Android app — Text-to-Speech (available on F-Droid)"
+},
+{
+"name": "SherpaTTS",
+"en": "Open-source Android app — Text-to-Speech (available on F-Droid)"
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Blogging platforms",
+"count": 14,
+"examples": [
+{
+"name": "Ghost",
+"en": "Just a blogging platform."
+},
+{
+"name": "WriteFreely",
+"en": "Writing software for starting a minimalist, federated blog — or an entire community."
+},
+{
+"name": "Ech0",
+"en": "Lightweight federated publishing platform focused on personal idea sharing (documentation in Chinese)."
+},
+{
+"name": "HTMLy",
+"en": "Databaseless PHP blogging platform. A flat-file CMS that allows you to create a fast, secure, and powerful website or blog in seconds."
+},
+{
+"name": "Known",
+"en": "Collaborative social publishing platform."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Content management systems",
+"count": 45,
+"examples": [
+{
+"name": "Strapi",
+"en": "Headless CMS that lets developers build content APIs fast while giving content creators a friendly editing interface."
+},
+{
+"name": "Payload CMS",
+"en": "Developer-first headless CMS and application framework."
+},
+{
+"name": "WordPress",
+"en": "World's most-used blogging and CMS engine."
+},
+{
+"name": "Wagtail",
+"en": "Django content management system focused on flexibility and user experience."
+},
+{
+"name": "october",
+"en": "CMS platform based on the Laravel PHP Framework."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Feed readers (RSS)",
+"count": 32,
+"examples": [
+{
+"name": "RSSHub",
+"en": "Easy to use, and extensible RSS feed aggregator capable of generating RSS feeds from pretty much everything ranging from social media to uni"
+},
+{
+"name": "FreshRSS",
+"en": "Self-hostable RSS feed aggregator."
+},
+{
+"name": "Miniflux",
+"en": "Minimalist news reader."
+},
+{
+"name": "RSS-Bridge",
+"en": "Generate RSS/ATOM feeds for websites which don't have one."
+},
+{
+"name": "NewsBlur",
+"en": "Personal news reader that brings people together to talk about the world. A new sound of an old instrument."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Mobile browsers",
+"count": 14,
+"examples": [
+{
+"name": "Cromite",
+"en": "Open-source Android app — Browser"
+},
+{
+"name": "DuckDuckGo Privacy Browser",
+"en": "Open-source Android app — Browser (available on F-Droid)"
+},
+{
+"name": "EinkBro",
+"en": "Open-source Android app — Browser (available on F-Droid)"
+},
+{
+"name": "Fennec",
+"en": "Open-source Android app — Browser (available on F-Droid)"
+},
+{
+"name": "FFUpdater",
+"en": "Open-source Android app — Browser (available on F-Droid)"
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "News readers",
+"count": 5,
+"examples": [
+{
+"name": "Diurna",
+"en": "Basic/Classic Hacker News app, used as a Cocoa & Swift learning platform."
+},
+{
+"name": "hacker-menu",
+"en": "Hacker News Delivered to Desktop."
+},
+{
+"name": "NetNewsWire",
+"en": "Feed reader for macOS."
+},
+{
+"name": "Vienna",
+"en": "Vienna is a RSS/Atom newsreader for macOS."
+},
+{
+"name": "Winds",
+"en": "A Beautiful Open Source RSS & Podcast App Powered by Getstream.io"
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Static site generators",
+"count": 2,
+"examples": [
+{
+"name": "pelican",
+"en": "Static site generator that supports Markdown and reST syntax."
+},
+{
+"name": "nikola",
+"en": "A static website and blog generator."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Terminal browsers",
+"count": 7,
+"examples": [
+{
+"name": "s",
+"en": "Open a web search in your terminal."
+},
+{
+"name": "hget",
+"en": "Render websites in plain text from your terminal."
+},
+{
+"name": "mapscii",
+"en": "Terminal Map Viewer."
+},
+{
+"name": "nasa-cli",
+"en": "Download NASA Picture of the Day."
+},
+{
+"name": "getnews.tech",
+"en": "Fetch news headlines from various news outlets."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "URL shorteners",
+"count": 9,
+"examples": [
+{
+"name": "YOURLS",
+"en": "YOURLS is a set of PHP scripts that will allow you to run Your Own URL Shortener. Features include password protection, URL customization, b"
+},
+{
+"name": "Kutt",
+"en": "Modern URL shortener with support for custom domains and custom URLs."
+},
+{
+"name": "Shlink",
+"en": "URL shortener with REST API and command line interface. Includes official progressive web application and docker images."
+},
+{
+"name": "Chhoto URL",
+"en": "Simple, lightning-fast URL shortener with no bloat (fork of simply-shorten)."
+},
+{
+"name": "bit",
+"en": "Fast, lightweight, resource-efficient, compiled URL shortener."
+}
+]
+},
+{
+"cat": "web-cms",
+"sub": "Web browsers",
+"count": 13,
+"examples": [
+{
+"name": "Firefox",
+"en": "Mozilla's open-source web browser."
+},
+{
+"name": "Brave Browser",
+"en": "Privacy-focused Chromium-based browser."
+},
+{
+"name": "Min Browser",
+"en": "A fast and efficient minimal web browser."
+},
+{
+"name": "Beaker Browser",
+"en": "Beaker is an experimental peer-to-peer Web browser."
+},
+{
+"name": "browserosaurus",
+"en": "macOS tool that prompts you to choose a browser when opening a link."
+}
+]
+}
+]

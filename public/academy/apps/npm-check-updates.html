@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>npm-check-updates · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="Find newer versions of package dependencies than what your package.json allows.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">npm-check-updates</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>npm-check-updates</h1><p class="sub">找出比 package.json 所允許版本更新的套件相依版本。</p><p class="sub">Find newer versions of package dependencies than what your package.json allows.</p><p><a href="https://github.com/tjunnone/npm-check-updates" rel="noopener">https://github.com/tjunnone/npm-check-updates</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"npm-check-updates","name":"npm-check-updates","repo":"https://github.com/tjunnone/npm-check-updates","homepage":null,"forge":"github","cat":"devtools","catIcon":"🛠️","sub":"Package tooling","subIdx":226,"subN":["套件工具","包管理工具"],"s":{"en":"Find newer versions of package dependencies than what your package.json allows.","zh":"找出比 package.json 所允許版本更新的套件相依版本。","cn":"找出比 package.json 所允许版本更新的包依赖版本。"},"platforms":["cli"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["npm-deprecated-check","npm-deprecated-check"],["npm-home","npm-home"],["npm-name-cli","npm-name-cli"],["npm-user-cli","npm-user-cli"],["pkg-dir-cli","pkg-dir-cli"],["updates","updates"],["wipe-modules","wipe-modules"]],"otherCats":["wasm-browser","free-ai","cli"],"flags":64,"tags":["Npm"],"howT":[["readme"],["cli"],["cliRun"],["ask"]],"uc":[["發布前確認套件名稱","開源作者在命名新套件前用 npm-name 檢查名稱是否已被使用，避免發布時才發現撞名。","Check package name availability","Before naming a new package, an open-source author checks availability with npm-name, avoiding a clash at publish time.","发布前确认包名称","开源作者在命名新包前用 npm-name 检查名称是否已被占用，避免发布时才发现重名。"],["快速開啟套件頁面","前端工程師在專案目錄輸入一行指令就開啟套件的 npm 頁面與原始碼庫，查文件更快。","Open a package's page quickly","A frontend developer runs one command in the project folder to open the package's npm page and repository, finding docs faster.","快速打开包页面","前端工程师在项目目录输入一条命令就打开包的 npm 页面与源代码仓库，查文档更快。"],["檢視維護者資訊","技術主管在引入新相依套件前查詢維護者資料與其他套件，評估專案是否長期有人維護。","Review maintainer info","Before adding a dependency, a tech lead looks up the maintainer and their other packages to judge whether the project is maintained long term.","查看维护者信息","技术主管在引入新依赖包前查询维护者资料与其他包，评估项目是否长期有人维护。"]],"ucFrom":true,"srcList":["awesome-cli-apps","https://github.com/agarrharr/awesome-cli-apps"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

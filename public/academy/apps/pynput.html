@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#153c35">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>pynput · 開源應用學院 Open-Source Apps Academy</title>
+<meta name="description" content="A library to control and monitor input devices.">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body data-page="app">
+<a href="#main" class="skip" data-t="skip">Skip to content</a>
+<aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><img src="../assets/brand/logo.svg" alt="" width="42" height="42"><span><b data-t="brand">開源應用學院</b><small>OSS APPS ACADEMY</small></span></a><div class="side-label" data-t="side.label">學徒工作室</div><nav class="main"><a href="../index.html#home"><span>⌂</span><b data-t="nav.home">探索應用</b></a><a href="../index.html#cats"><span>◫</span><b data-t="nav.categories">分類目錄</b></a><a href="../index.html#scenarios"><span>💡</span><b data-t="nav.scenarios">應用情境</b></a><a href="../math722/index.html"><span>∑</span><b data-t="nav.math">OpenAI 數學 722</b></a><a href="../index.html#docs"><span>📎</span><b data-t="nav.docs">我的教材</b></a><a href="../index.html#ai"><span>✳</span><b data-t="nav.ai">AI 師傅設定</b></a><a href="../index.html#progress"><span>◷</span><b data-t="nav.progress">我的進度</b></a><a href="../index.html#publish"><span>🚀</span><b data-t="nav.publish">上傳 GitHub.io</b></a><a href="../index.html#settings"><span>⚙</span><b data-t="nav.settings">設定</b></a></nav><div class="side-note"><span class="eyebrow">LEARN BY RUNNING</span><h3 data-t="side.title">真的跑起來，才算學會。</h3><p data-t="side.desc">每個應用都連到真實的開源碼、官方線上版或你自己的服務。</p></div></aside>
+<div class="shell">
+<header class="topbar"><button class="mobile-menu" id="menu" aria-label="Menu">☰</button><div class="breadcrumb"><a href="../index.html" data-t="academy">開源應用學院</a><span class="sep">/</span><strong id="pageTitle">pynput</strong></div><div class="top-actions"><button id="mentorButton" class="button" data-t="btn.tutor">✳ AI 師傅</button><select id="language" class="lang" aria-label="Language"></select><button id="themeButton" class="icon-btn hide-m" aria-label="Theme">◐</button></div></header>
+<main id="main" tabindex="-1"><div class="page-head"><h1>pynput</h1><p class="sub">控制與監控輸入裝置的函式庫。</p><p class="sub">A library to control and monitor input devices.</p><p><a href="https://github.com/moses-palmer/pynput" rel="noopener">https://github.com/moses-palmer/pynput</a></p></div></main>
+<footer><span>OPEN-SOURCE APPS ACADEMY</span><a href="../index.html#sources" data-t="nav.sources">來源與授權</a><a href="../index.html#publish" data-t="nav.publish">上傳 GitHub.io</a></footer>
+</div>
+<nav class="bottom-nav"><a href="../index.html#home"><span>⌂</span><em data-t="nav.homeShort">首頁</em></a><a href="../index.html#cats"><span>◫</span><em data-t="nav.catsShort">分類</em></a><a href="#tutor" id="bottomTutor"><span>✳</span><em data-t="nav.tutor">AI 師傅</em></a><a href="../index.html#progress"><span>◷</span><em data-t="nav.progressShort">進度</em></a><a href="../index.html#settings"><span>⚙</span><em data-t="nav.settingsShort">設定</em></a></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="dialog"><div class="dialog-head"><h2 id="dialogTitle"></h2><button id="closeDialog" class="icon-btn" aria-label="Close">×</button></div><div class="dialog-body" id="dialogBody"></div></dialog>
+<div id="tutorHost"></div>
+<script type="application/json" id="app-data">{"id":"pynput","name":"pynput","repo":"https://github.com/moses-palmer/pynput","homepage":null,"forge":"github","cat":"home-iot","catIcon":"💡","sub":"Hardware & embedded","subIdx":381,"subN":["硬體與嵌入式","硬件与嵌入式"],"s":{"en":"A library to control and monitor input devices.","zh":"控制與監控輸入裝置的函式庫。","cn":"控制和监控输入设备的库。"},"platforms":["library","python"],"license":null,"stars":null,"updated":null,"release":null,"rich":false,"nonfree":false,"related":[["bleak","bleak"],["jumpstarter","jumpstarter"],["pyserial","pyserial"],["tasmota","Tasmota"],["node-red","Node RED"],["thingsboard","Thingsboard"]],"otherCats":["devops","finance","devtools"],"flags":128,"tags":["Hardware"],"howT":[["readme"],["pip",{"name":"pynput"}],["import"],["ask"]],"uc":[["讀取序列埠資料","創客用 pyserial 從 Arduino 讀取溫度感測器資料，在電腦上即時畫圖並存成 CSV。","Read data from a serial port","A maker reads temperature sensor data from an Arduino with pyserial, plotting it live on the computer and saving it as CSV.","读取串口数据","创客用 pyserial 从 Arduino 读取温度传感器数据，在电脑上实时画图并保存为 CSV。"],["連接藍牙健康裝置","研究助理用 bleak 撰寫程式連接藍牙心率帶，收集受試者運動時的心率資料。","Connect Bluetooth devices","A research assistant writes code with bleak to connect a Bluetooth heart-rate strap and collect participants' data during exercise.","连接蓝牙健康设备","研究助理用 bleak 编写程序连接蓝牙心率带，收集受试者运动时的心率数据。"],["自動化重複操作","測試工程師用 pynput 錄製並重播滑鼠與鍵盤操作，自動執行重複的桌面軟體測試步驟。","Automate repetitive input","A test engineer records and replays mouse and keyboard actions with pynput to automate repetitive desktop software test steps.","自动化重复操作","测试工程师用 pynput 录制并重放鼠标与键盘操作，自动执行重复的桌面软件测试步骤。"]],"ucFrom":true,"srcList":["awesome-python","https://github.com/vinta/awesome-python"]}</script>
+<script src="../bootstrap.js"></script>
+</body>
+</html>

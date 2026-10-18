@@ -1,0 +1,2307 @@
+{
+"ui": {
+"skip": {
+"en": "Skip to content",
+"zh-TW": "跳至主要內容"
+},
+"brand": {
+"en": "Open-Source Apps Academy",
+"zh-TW": "開源應用學院"
+},
+"academy": {
+"en": "OSS Apps Academy",
+"zh-TW": "開源應用學院"
+},
+"side.label": {
+"en": "APPRENTICE STUDIO",
+"zh-TW": "學徒工作室"
+},
+"side.title": {
+"en": "You've learned it when it actually runs.",
+"zh-TW": "真的跑起來，才算學會。"
+},
+"side.desc": {
+"en": "Every app links to real open-source code, the official hosted version or your own running service.",
+"zh-TW": "每個應用都連到真實的開源碼、官方線上版或你自己的服務。"
+},
+"nav.home": {
+"en": "Explore apps",
+"zh-TW": "探索應用"
+},
+"nav.homeShort": {
+"en": "Home",
+"zh-TW": "首頁"
+},
+"nav.categories": {
+"en": "Categories",
+"zh-TW": "分類目錄"
+},
+"nav.catsShort": {
+"en": "Browse",
+"zh-TW": "分類"
+},
+"nav.scenarios": {
+"en": "Use cases",
+"zh-TW": "應用情境"
+},
+"nav.math": {
+"en": "OpenAI Math 722",
+"zh-TW": "OpenAI 數學 722"
+},
+"nav.docs": {
+"en": "My documents",
+"zh-TW": "我的教材"
+},
+"nav.ai": {
+"en": "AI tutor setup",
+"zh-TW": "AI 師傅設定"
+},
+"nav.progress": {
+"en": "My progress",
+"zh-TW": "我的進度"
+},
+"nav.progressShort": {
+"en": "Progress",
+"zh-TW": "進度"
+},
+"nav.publish": {
+"en": "Publish to GitHub.io",
+"zh-TW": "上傳 GitHub.io"
+},
+"nav.settings": {
+"en": "Settings",
+"zh-TW": "設定"
+},
+"nav.settingsShort": {
+"en": "Settings",
+"zh-TW": "設定"
+},
+"nav.sources": {
+"en": "Sources & licenses",
+"zh-TW": "來源與授權"
+},
+"nav.guide": {
+"en": "How to use ↗",
+"zh-TW": "操作指南 ↗"
+},
+"nav.tutor": {
+"en": "AI tutor",
+"zh-TW": "AI 師傅"
+},
+"btn.tutor": {
+"en": "✳ AI tutor",
+"zh-TW": "✳ AI 師傅"
+},
+"footer": {
+"en": "Public knowledge · real open-source code · keep exploring",
+"zh-TW": "公開知識 · 真實引用開源碼 · 持續探索"
+},
+"lang.auto": {
+"en": "Auto (browser language)",
+"zh-TW": "自動（依瀏覽器語言）"
+},
+"hero.title": {
+"en": "The most useful free open-source apps from GitHub, GitLab and Codeberg — organized, explained, one click away.",
+"zh-TW": "GitHub、GitLab、Codeberg 上最有用的免費開源應用，分門別類、一鍵上手。"
+},
+"hero.desc": {
+"en": "One page per app: what it is, who it helps, how to install and use it, plus one-click services — run the real open-source code in your browser, download the right build for your device, open the official demo or a cloud dev environment. Double-click index.html to start; works on phone, tablet, laptop and desktop, and the AI tutor answers any time.",
+"zh-TW": "每個應用一個專頁：是什麼、適合誰、怎麼裝、怎麼用，以及一鍵服務——在瀏覽器直接跑真正的開源碼、下載適合你裝置的最新版、開啟官方線上 Demo 或雲端開發環境。雙擊 index.html 即可使用；手機、平板、筆電、桌機都適用，AI 師傅隨時解答。"
+},
+"stats.apps": {
+"en": "open-source apps",
+"zh-TW": "個開源應用"
+},
+"stats.categories": {
+"en": "categories",
+"zh-TW": "大分類"
+},
+"stats.subs": {
+"en": "subcategories",
+"zh-TW": "個子分類"
+},
+"stats.rich": {
+"en": "in-depth guides",
+"zh-TW": "個精選詳解"
+},
+"stats.browser": {
+"en": "run in the browser",
+"zh-TW": "個可在瀏覽器直接執行"
+},
+"home.fileMode": {
+"en": "You opened the site by double-click (file://): browsing, search, lessons and the AI tutor (own key or local Ollama) all work; a few demos that need background workers (large browser models, video conversion) work best from the GitHub Pages address.",
+"zh-TW": "你正以雙擊（file://）方式開啟：瀏覽、搜尋、教學、AI 師傅（自備金鑰或本機 Ollama）都能用；少數需要背景執行緒的示範（大型瀏覽器模型、影片轉檔）建議改用 GitHub Pages 網址開啟。"
+},
+"math.card": {
+"en": "Guide to 722 AI-generated math papers + applications, learning paths and browser labs",
+"zh-TW": "722 篇 AI 數學論文導讀＋應用、學習路徑與瀏覽器實驗"
+},
+"scen.card": {
+"en": "2,100+ real scenarios: who, what problem, which kind of tool",
+"zh-TW": "2,100+ 個真實情境：誰、遇到什麼問題、用哪類工具解決"
+},
+"ai.card": {
+"en": "Your own key, a local model or an in-browser model — no server needed",
+"zh-TW": "自備金鑰、本機模型或瀏覽器模型——不需要伺服器"
+},
+"pub.card": {
+"en": "Publish the whole academy as your own website, step by step",
+"zh-TW": "一步一步把整個學院發布成你自己的網站"
+},
+"search.placeholder": {
+"en": "Search apps, purposes, categories, tags… (e.g. password, PDF, photos, notes, Docker)",
+"zh-TW": "搜尋應用、用途、分類、標籤…（例：密碼、PDF、相簿、筆記、Docker）"
+},
+"sort.stars": {
+"en": "By stars",
+"zh-TW": "依星數"
+},
+"sort.rich": {
+"en": "Guides first",
+"zh-TW": "精選優先"
+},
+"sort.name": {
+"en": "By name",
+"zh-TW": "依名稱"
+},
+"filter.all": {
+"en": "All",
+"zh-TW": "全部"
+},
+"filter.rich": {
+"en": "In-depth guides",
+"zh-TW": "精選詳解"
+},
+"filter.browser": {
+"en": "Runs in browser",
+"zh-TW": "瀏覽器直接跑"
+},
+"filter.selfhost": {
+"en": "Self-hosted",
+"zh-TW": "自架服務"
+},
+"filter.desktop": {
+"en": "Desktop apps",
+"zh-TW": "桌面 App"
+},
+"filter.macos": {
+"en": "macOS",
+"zh-TW": "macOS"
+},
+"filter.android": {
+"en": "Android",
+"zh-TW": "Android"
+},
+"filter.cli": {
+"en": "Command line",
+"zh-TW": "命令列"
+},
+"filter.mcp": {
+"en": "MCP",
+"zh-TW": "MCP"
+},
+"filter.library": {
+"en": "Libraries",
+"zh-TW": "程式庫"
+},
+"filter.gitlab": {
+"en": "GitLab / Codeberg",
+"zh-TW": "GitLab／Codeberg"
+},
+"filter.demo": {
+"en": "Live demo",
+"zh-TW": "有線上 Demo"
+},
+"home.results": {
+"en": "Results",
+"zh-TW": "搜尋結果"
+},
+"home.all": {
+"en": "All apps",
+"zh-TW": "全部應用"
+},
+"home.none": {
+"en": "No matching apps — try another keyword.",
+"zh-TW": "找不到符合的應用，換個關鍵字試試。"
+},
+"home.count": {
+"en": "{n} of {total}",
+"zh-TW": "{n} / {total} 個"
+},
+"home.more": {
+"en": "Show {n} more",
+"zh-TW": "再顯示 {n} 個"
+},
+"categories.desc": {
+"en": "{n} categories and {s} subcategories. Open a subcategory to see its typical use cases too.",
+"zh-TW": "{n} 個大分類、{s} 個子分類。點子分類可同時看到該類的應用情境。"
+},
+"categories.open": {
+"en": "All categories",
+"zh-TW": "看全部分類"
+},
+"card.open": {
+"en": "Open",
+"zh-TW": "開啟"
+},
+"badge.browser": {
+"en": "Browser",
+"zh-TW": "瀏覽器"
+},
+"badge.selfhost": {
+"en": "Self-host",
+"zh-TW": "自架"
+},
+"badge.rich": {
+"en": "Guide",
+"zh-TW": "精選"
+},
+"badge.demo": {
+"en": "Demo",
+"zh-TW": "Demo"
+},
+"scen.desc": {
+"en": "Browse typical real-world scenarios for each kind of open-source software — find your problem first, then the tool.",
+"zh-TW": "依分類瀏覽每一類開源軟體的典型使用情境——先找到你的問題，再找到工具。"
+},
+"scen.search": {
+"en": "Search scenarios, e.g. teacher, budgeting, family photos, small shop…",
+"zh-TW": "搜尋情境，例如：老師、記帳、家庭相簿、小店…"
+},
+"scen.title": {
+"en": "Use cases for “{sub}”",
+"zh-TW": "「{sub}」的應用情境"
+},
+"page.what": {
+"en": "What it is",
+"zh-TW": "這是什麼"
+},
+"page.oss": {
+"en": "Open-source facts (live)",
+"zh-TW": "開源資訊（即時查詢）"
+},
+"page.cases": {
+"en": "Use cases",
+"zh-TW": "應用情境"
+},
+"page.casesSub": {
+"en": "These are typical scenarios for “{sub}” software.",
+"zh-TW": "以上為「{sub}」類軟體的典型情境。"
+},
+"page.how": {
+"en": "How to use",
+"zh-TW": "怎麼用"
+},
+"page.oneclick": {
+"en": "One-click services",
+"zh-TW": "一鍵服務"
+},
+"page.readme": {
+"en": "Official README (live)",
+"zh-TW": "官方 README（即時載入）"
+},
+"page.video": {
+"en": "Featured in",
+"zh-TW": "短片出處"
+},
+"page.related": {
+"en": "Similar apps",
+"zh-TW": "同類應用"
+},
+"page.notes": {
+"en": "My notes",
+"zh-TW": "我的筆記"
+},
+"page.notesPh": {
+"en": "Write down install tips and problems… (saved on this device only)",
+"zh-TW": "寫下安裝心得、遇到的問題…（只存在這台裝置）"
+},
+"page.quiz": {
+"en": "Quick quiz (all correct = marked done)",
+"zh-TW": "小測驗（全對自動標記完成）"
+},
+"page.sources": {
+"en": "Sources",
+"zh-TW": "來源"
+},
+"page.listedIn": {
+"en": "Listed in",
+"zh-TW": "收錄於"
+},
+"page.nonfree": {
+"en": "Some features of this project depend on third-party non-free services.",
+"zh-TW": "此專案的部分功能依賴第三方非自由服務。"
+},
+"tab.demo": {
+"en": "Browser demo",
+"zh-TW": "瀏覽器示範"
+},
+"tab.oneclick": {
+"en": "One-click panel",
+"zh-TW": "一鍵面板"
+},
+"tab.cli": {
+"en": "Command line",
+"zh-TW": "命令列"
+},
+"oneclick.hint": {
+"en": "One-click services really use the project's open-source code, official releases, official hosted version or the service you started; AI appears only where it is labelled “generated”.",
+"zh-TW": "一鍵服務真正使用該專案的開源碼、官方發行檔、官方線上版或你自己啟動的服務；AI 只在標示「生成式」的地方出現。"
+},
+"btn.speak": {
+"en": "Tutor narration",
+"zh-TW": "師傅講解"
+},
+"btn.stop": {
+"en": "Stop",
+"zh-TW": "停止"
+},
+"btn.ask": {
+"en": "Ask the AI tutor",
+"zh-TW": "問 AI 師傅"
+},
+"btn.fav": {
+"en": "Save",
+"zh-TW": "收藏"
+},
+"btn.done": {
+"en": "Mark done",
+"zh-TW": "標記完成"
+},
+"btn.undone": {
+"en": "Unmark",
+"zh-TW": "取消完成"
+},
+"btn.copy": {
+"en": "Copy",
+"zh-TW": "複製"
+},
+"btn.copyall": {
+"en": "Copy all",
+"zh-TW": "全部複製"
+},
+"btn.load": {
+"en": "Load here",
+"zh-TW": "在此載入"
+},
+"btn.open": {
+"en": "Open in new tab",
+"zh-TW": "另開視窗"
+},
+"btn.run": {
+"en": "Run",
+"zh-TW": "執行"
+},
+"btn.send": {
+"en": "Send",
+"zh-TW": "送出"
+},
+"btn.clear": {
+"en": "Clear",
+"zh-TW": "清除"
+},
+"btn.probe": {
+"en": "Check",
+"zh-TW": "檢查"
+},
+"oc.android": {
+"en": "Install on your phone",
+"zh-TW": "手機一鍵安裝"
+},
+"oc.android.d": {
+"en": "Install from an open-source app store that also notifies you of updates.",
+"zh-TW": "從開源 App 商店安裝，更新也會自動通知。"
+},
+"oc.release": {
+"en": "Download the latest version",
+"zh-TW": "下載最新版"
+},
+"oc.release.d": {
+"en": "The installer that fits this {os} is picked automatically (⭐).",
+"zh-TW": "自動挑出適合你這台 {os} 裝置的安裝檔（⭐）。"
+},
+"oc.allReleases": {
+"en": "All releases",
+"zh-TW": "所有版本"
+},
+"oc.noAssets": {
+"en": "This release has no installers attached — follow the README or use a package manager.",
+"zh-TW": "這個版本沒有附安裝檔，請依 README 安裝或用套件管理器。"
+},
+"oc.noRelease": {
+"en": "No release found (it may install via a package manager or from source).",
+"zh-TW": "沒有找到發行版（可能用套件管理器或原始碼安裝）。"
+},
+"oc.demo": {
+"en": "Official live demo",
+"zh-TW": "官方線上 Demo"
+},
+"oc.demo.d": {
+"en": "Try it online before installing anything.",
+"zh-TW": "不必安裝，先在線上試用。"
+},
+"oc.cloud": {
+"en": "Cloud dev environment",
+"zh-TW": "雲端開發環境"
+},
+"oc.cloud.d": {
+"en": "Nothing to install: read, run and modify the source code in your browser.",
+"zh-TW": "不用安裝任何東西：在瀏覽器裡閱讀、執行、修改原始碼。"
+},
+"oc.template.d": {
+"en": "This is a runnable LLM app template — open it in a cloud environment and follow its README.",
+"zh-TW": "這是一個可直接執行的 LLM 應用範本，在雲端環境開啟即可依 README 執行。"
+},
+"oc.selfhost": {
+"en": "Self-host it",
+"zh-TW": "自架部署"
+},
+"oc.selfhost.d": {
+"en": "Deploy with Docker as described in the README; once it runs, enter its address below to check and embed it.",
+"zh-TW": "依 README 用 Docker 部署；啟動後在下方輸入網址即可檢查並嵌入你的服務。"
+},
+"oc.mcp": {
+"en": "Connect it to your AI assistant",
+"zh-TW": "接到你的 AI 助理"
+},
+"oc.mcp.d": {
+"en": "Add this MCP server to the config of Claude Desktop, Cursor or another MCP client.",
+"zh-TW": "把這個 MCP 伺服器加到 Claude Desktop、Cursor 等 MCP 用戶端的設定檔。"
+},
+"oc.mcp.hint": {
+"en": "Take the exact command/args from the README — usually npx, uvx or docker.",
+"zh-TW": "實際的 command／args 請依 README；多數為 npx、uvx 或 docker。"
+},
+"oc.clone": {
+"en": "Get the source code",
+"zh-TW": "取得原始碼"
+},
+"oc.aiGuide": {
+"en": "AI install wizard (generated)",
+"zh-TW": "AI 安裝精靈（生成式）"
+},
+"oc.aiGuide.d": {
+"en": "Reads the official README and writes step-by-step install and first-use instructions for your {os}.",
+"zh-TW": "讀取官方 README，為你的 {os} 寫出一步步安裝與第一次使用指南。"
+},
+"oc.aiGuide.btn": {
+"en": "Write install steps",
+"zh-TW": "產生安裝步驟"
+},
+"os.mac": {
+"en": "Mac",
+"zh-TW": "Mac"
+},
+"os.windows": {
+"en": "Windows",
+"zh-TW": "Windows"
+},
+"os.linux": {
+"en": "Linux",
+"zh-TW": "Linux"
+},
+"os.android": {
+"en": "Android",
+"zh-TW": "Android"
+},
+"os.ios": {
+"en": "iPhone / iPad",
+"zh-TW": "iPhone／iPad"
+},
+"os.other": {
+"en": "device",
+"zh-TW": "裝置"
+},
+"plat.selfhost": {
+"en": "Self-hosted",
+"zh-TW": "自架"
+},
+"plat.docker": {
+"en": "Docker",
+"zh-TW": "Docker"
+},
+"plat.macos": {
+"en": "macOS",
+"zh-TW": "macOS"
+},
+"plat.desktop": {
+"en": "Desktop",
+"zh-TW": "桌面"
+},
+"plat.android": {
+"en": "Android",
+"zh-TW": "Android"
+},
+"plat.mobile": {
+"en": "Mobile",
+"zh-TW": "手機"
+},
+"plat.cli": {
+"en": "CLI",
+"zh-TW": "命令列"
+},
+"plat.library": {
+"en": "Library",
+"zh-TW": "程式庫"
+},
+"plat.mcp": {
+"en": "MCP",
+"zh-TW": "MCP"
+},
+"plat.cloud": {
+"en": "Cloud service",
+"zh-TW": "雲端服務"
+},
+"plat.local": {
+"en": "Runs locally",
+"zh-TW": "本機執行"
+},
+"plat.web": {
+"en": "Web",
+"zh-TW": "網頁版"
+},
+"plat.browser": {
+"en": "Browser",
+"zh-TW": "瀏覽器"
+},
+"plat.template": {
+"en": "Template",
+"zh-TW": "範本"
+},
+"plat.windows": {
+"en": "Windows",
+"zh-TW": "Windows"
+},
+"plat.linux": {
+"en": "Linux",
+"zh-TW": "Linux"
+},
+"how.readme": {
+"en": "Open the source repository and read the README (the “Official README” section on this page loads it).",
+"zh-TW": "開啟原始碼倉庫，閱讀 README（本頁「官方 README」可直接載入）。"
+},
+"how.clone": {
+"en": "Get the source: git clone {repo}",
+"zh-TW": "取得原始碼：git clone {repo}"
+},
+"how.docker": {
+"en": "Deploy with Docker / docker compose on your computer, NAS or cloud server as the README describes.",
+"zh-TW": "依 README 的 Docker／docker compose 說明部署到你的電腦、NAS 或雲端主機。"
+},
+"how.selfhost": {
+"en": "Install it on your server, NAS or computer as the README describes (Linux is most common).",
+"zh-TW": "依 README 安裝到你的伺服器、NAS 或電腦（Linux 最常見）。"
+},
+"how.selfhostOpen": {
+"en": "Once running, open the service address in a browser, create the admin account and finish setup.",
+"zh-TW": "啟動後用瀏覽器開啟服務網址，建立管理員帳號並完成設定。"
+},
+"how.mac": {
+"en": "Download the .dmg or .zip from Releases (“Download the latest version” picks it for you) and drag it into Applications.",
+"zh-TW": "到 Releases 下載 .dmg 或 .zip（本頁「下載最新版」會自動挑選），拖進「應用程式」資料夾。"
+},
+"how.macBrew": {
+"en": "Or install with Homebrew if the README gives a brew command.",
+"zh-TW": "或用 Homebrew 安裝（若 README 提供 brew 指令）。"
+},
+"how.macOpen": {
+"en": "If macOS blocks the first launch: System Settings → Privacy & Security → “Open Anyway”.",
+"zh-TW": "第一次開啟若被擋：系統設定 → 隱私權與安全性 →「仍要開啟」。"
+},
+"how.android": {
+"en": "Install with F-Droid in one tap (“Install on your phone”).",
+"zh-TW": "用 F-Droid 一鍵安裝（本頁「手機一鍵安裝」）。"
+},
+"how.androidAlt": {
+"en": "Or download the APK from IzzyOnDroid / GitHub Releases.",
+"zh-TW": "或到 IzzyOnDroid／GitHub Releases 下載 APK 安裝。"
+},
+"how.androidSource": {
+"en": "The app's source code is at {repo}.",
+"zh-TW": "此 App 的原始碼在 {repo}。"
+},
+"how.cli": {
+"en": "Install with a package manager as the README describes (brew, apt, cargo, go install, npm, pipx…).",
+"zh-TW": "依 README 用套件管理器安裝（brew、apt、cargo、go install、npm、pipx…）。"
+},
+"how.cliRun": {
+"en": "Run it in a terminal and read --help.",
+"zh-TW": "在終端機執行並用 --help 查看用法。"
+},
+"how.pip": {
+"en": "Create a virtual environment and install with pip (usually pip install {name}; check the README).",
+"zh-TW": "建立虛擬環境後用 pip 安裝（多數為 pip install {name}，以 README 為準）。"
+},
+"how.import": {
+"en": "Import it in Python and run the official example — or experiment in Pyodide / Jupyter.",
+"zh-TW": "在 Python 中 import 並照官方範例試跑；也可在 Pyodide／Jupyter 中實驗。"
+},
+"how.mcp": {
+"en": "Add this server to an MCP client such as Claude Desktop, Cursor or VS Code (command in the README).",
+"zh-TW": "在 Claude Desktop、Cursor、VS Code 等 MCP 用戶端的設定加入這個伺服器（指令見 README）。"
+},
+"how.mcpKey": {
+"en": "Set any API keys or environment variables the README requires, then restart the client.",
+"zh-TW": "依 README 設定需要的 API 金鑰或環境變數，重新啟動用戶端即可使用。"
+},
+"how.template": {
+"en": "Download awesome-llm-apps, enter this template's folder and run pip install -r requirements.txt.",
+"zh-TW": "下載 awesome-llm-apps 後進入這個範本資料夾，pip install -r requirements.txt。"
+},
+"how.templateRun": {
+"en": "Set the API key per the README and run it (usually streamlit run …), or open it in a cloud environment.",
+"zh-TW": "依 README 設定 API 金鑰後執行（多為 streamlit run …），或用雲端開發環境直接開啟。"
+},
+"how.agent": {
+"en": "Install as the README describes; most need an LLM API key or a local model (e.g. Ollama).",
+"zh-TW": "依 README 安裝；多數需要 LLM API 金鑰或本機模型（例如 Ollama）。"
+},
+"how.desktop": {
+"en": "Download the installer for your system from the website or Releases (this page picks it).",
+"zh-TW": "到官方網站或 Releases 下載適合你系統的安裝檔（本頁會自動挑選）。"
+},
+"how.web": {
+"en": "Use the official web version, or self-host it following the README.",
+"zh-TW": "直接使用官方網頁版，或依 README 自行架設。"
+},
+"how.ask": {
+"en": "Stuck? Press “Ask the AI tutor” — it reads the README to answer.",
+"zh-TW": "卡關時按「問 AI 師傅」，它會讀取 README 回答你的問題。"
+},
+"gh.stars": {
+"en": "Stars",
+"zh-TW": "星標"
+},
+"gh.forks": {
+"en": "Forks",
+"zh-TW": "分支"
+},
+"gh.issues": {
+"en": "Open issues",
+"zh-TW": "開放議題"
+},
+"gh.license": {
+"en": "License",
+"zh-TW": "授權"
+},
+"gh.pushed": {
+"en": "Last update",
+"zh-TW": "最近更新"
+},
+"gh.language": {
+"en": "Language",
+"zh-TW": "主要語言"
+},
+"gh.release": {
+"en": "Latest release",
+"zh-TW": "最新版本"
+},
+"gh.archived": {
+"en": "This repository is archived",
+"zh-TW": "此倉庫已封存"
+},
+"gh.unavailable": {
+"en": "Live data unavailable right now (offline or restricted network)",
+"zh-TW": "暫時無法取得即時資料（離線或網路受限）"
+},
+"gh.ratelimit": {
+"en": "GitHub's request limit was reached — try later or add a GitHub token in AI tutor setup.",
+"zh-TW": "GitHub 查詢次數已達上限，請稍後再試，或在「AI 師傅設定」填入 GitHub token。"
+},
+"gh.otherForge": {
+"en": "This forge has no public API — open the repository directly.",
+"zh-TW": "此平台不提供公開 API，請直接開啟倉庫。"
+},
+"status.online": {
+"en": "service online",
+"zh-TW": "服務可用"
+},
+"status.offline": {
+"en": "not running",
+"zh-TW": "尚未啟動"
+},
+"status.checking": {
+"en": "checking…",
+"zh-TW": "檢查中…"
+},
+"status.loading": {
+"en": "loading…",
+"zh-TW": "載入中…"
+},
+"status.ready": {
+"en": "ready",
+"zh-TW": "就緒"
+},
+"status.nocors": {
+"en": "For a local service, make sure it is running and allows the browser origin (CORS).",
+"zh-TW": "若是本機服務，請確認已啟動並允許瀏覽器來源（CORS）。"
+},
+"tutor.title": {
+"en": "AI tutor",
+"zh-TW": "AI 師傅"
+},
+"tutor.placeholder": {
+"en": "Ask how to install or use this app, or how to fix an error… (Ctrl/⌘+Enter)",
+"zh-TW": "問這個應用怎麼裝、怎麼用、出錯怎麼辦…（Ctrl/⌘+Enter 送出）"
+},
+"tutor.route": {
+"en": "Answer route",
+"zh-TW": "回答路線"
+},
+"tutor.setup": {
+"en": "Setup",
+"zh-TW": "設定"
+},
+"tutor.image": {
+"en": "Attach image",
+"zh-TW": "附圖片"
+},
+"tutor.route.auto": {
+"en": "Auto",
+"zh-TW": "自動選擇"
+},
+"tutor.route.proxy": {
+"en": "Site owner's AI",
+"zh-TW": "站長提供的 AI"
+},
+"tutor.route.byok": {
+"en": "My API key (cloud AI)",
+"zh-TW": "我的 API 金鑰（雲端 AI）"
+},
+"tutor.route.chrome": {
+"en": "Chrome built-in AI",
+"zh-TW": "Chrome 內建 AI"
+},
+"tutor.route.webgpu": {
+"en": "Browser model (WebGPU)",
+"zh-TW": "瀏覽器模型（WebGPU）"
+},
+"tutor.route.cpu": {
+"en": "Browser model (CPU)",
+"zh-TW": "瀏覽器模型（CPU）"
+},
+"tutor.route.server": {
+"en": "Self-hosted backend",
+"zh-TW": "自架後端"
+},
+"tutor.route.extract": {
+"en": "Lesson extract (not generated)",
+"zh-TW": "教材摘錄（非生成）"
+},
+"tutor.consent": {
+"en": "Sending shares your question, this page's app info and matching document passages with the AI route you chose. Keys stay in your browser. AI can be wrong — check the official docs.",
+"zh-TW": "送出代表同意把問題、本頁應用資訊與相關教材段落交給你選的 AI 路線。金鑰只存在你的瀏覽器。AI 可能出錯，請以官方文件為準。"
+},
+"tutor.download": {
+"en": "Download model",
+"zh-TW": "下載模型"
+},
+"tutor.thinking": {
+"en": "Thinking…",
+"zh-TW": "思考中…"
+},
+"tutor.you": {
+"en": "Your question",
+"zh-TW": "你的問題"
+},
+"tutor.kind.extract": {
+"en": "Lesson extract · not generated",
+"zh-TW": "教材摘錄 · 非生成"
+},
+"tutor.kind.generated": {
+"en": "Generated answer",
+"zh-TW": "生成式回答"
+},
+"tutor.failed": {
+"en": "AI route error",
+"zh-TW": "AI 路線出錯"
+},
+"tutor.empty": {
+"en": "Ask about principles, compare tools or request step-by-step installation. Until an AI route is set up you get lesson extracts.",
+"zh-TW": "問原理、比較工具、要逐步安裝說明都可以。尚未設定 AI 時，會先顯示教材摘錄。"
+},
+"tutor.nokey": {
+"en": "No API key yet: paste one in AI tutor setup (Gemini has a free tier).",
+"zh-TW": "尚未設定 API 金鑰：到「AI 師傅設定」貼上金鑰（Gemini 有免費額度）。"
+},
+"tutor.noroute": {
+"en": "No AI route is available right now.",
+"zh-TW": "目前沒有可用的 AI 路線。"
+},
+"tutor.setupHint": {
+"en": "Want generated answers? In AI tutor setup pick one: paste your own key (Gemini / OpenRouter / Groq have free tiers), run Ollama on this computer, or download a browser model. Lesson extract for now:",
+"zh-TW": "想要生成式回答？到「AI 師傅設定」選一種：貼上自己的金鑰（Gemini／OpenRouter／Groq 有免費額度）、開啟本機 Ollama，或下載瀏覽器模型。以下先提供教材摘錄："
+},
+"tutor.noserver": {
+"en": "No self-hosted backend URL set.",
+"zh-TW": "沒有設定自架後端網址。"
+},
+"tutor.nowebgpu": {
+"en": "This browser has no WebGPU — use the CPU model or a cloud key.",
+"zh-TW": "此瀏覽器不支援 WebGPU，請改用 CPU 模型或雲端金鑰。"
+},
+"tutor.cancelled": {
+"en": "Cancelled",
+"zh-TW": "已取消"
+},
+"tutor.extract.home": {
+"en": "Open any app page and ask — I will answer from that app's lesson.",
+"zh-TW": "打開任一應用專頁後提問，我會依該應用的教材回答。"
+},
+"tutor.extract.note": {
+"en": "The text above is quoted from this site's lesson, not generated.",
+"zh-TW": "以上為本站教材原文，不是 AI 生成。"
+},
+"tutor.ask.howto": {
+"en": "Teach me step by step how to install and start using {name} on my device, and how to use this page's one-click services.",
+"zh-TW": "請一步一步教我在我的裝置上安裝並開始使用 {name}，並說明本頁的一鍵服務怎麼用。"
+},
+"tutor.ask.explain": {
+"en": "Explain line by line what these {name} commands do and how to fix common errors.",
+"zh-TW": "請逐行解釋 {name} 這些命令在做什麼，以及常見錯誤怎麼排除。"
+},
+"tutor.ask.summarize": {
+"en": "Summarize the following document in 5 key points:",
+"zh-TW": "請用 5 個重點摘要下列文件："
+},
+"ai.desc": {
+"en": "The AI tutor needs no server. Pick a route: your own API key (called straight from the browser), Ollama on this computer, Chrome's built-in AI, or an open model downloaded into the browser. Site owners can also deploy a free Cloudflare Worker so every visitor can ask without setup.",
+"zh-TW": "AI 師傅不需要任何伺服器。選一條路線：自己的 API 金鑰（直接從瀏覽器呼叫）、這台電腦上的 Ollama、Chrome 內建 AI、或下載到瀏覽器的開源模型。站長也可以部署免費的 Cloudflare Worker，讓所有訪客共用。"
+},
+"ai.route": {
+"en": "Answer route",
+"zh-TW": "回答路線"
+},
+"ai.routeHelp": {
+"en": "“Auto” tries: site owner's AI → self-hosted backend → your key → Chrome built-in AI, and falls back to lesson extracts. Browser models must be chosen explicitly (they download hundreds of MB).",
+"zh-TW": "「自動選擇」會依序嘗試：站長 AI → 自架後端 → 你的金鑰 → Chrome 內建 AI，都沒有就顯示教材摘錄。瀏覽器模型需手動選擇（會下載數百 MB）。"
+},
+"ai.byok": {
+"en": "Use your own API key",
+"zh-TW": "使用自己的 API 金鑰"
+},
+"ai.byokHelp": {
+"en": "The key is kept only in this browser (by default until the tab closes) and sent by the browser directly to the AI provider — never to this site.",
+"zh-TW": "金鑰只保存在這個瀏覽器（預設只到關閉分頁為止），由瀏覽器直接送到 AI 供應商，不經過本站。"
+},
+"ai.provider": {
+"en": "AI provider",
+"zh-TW": "AI 供應商"
+},
+"ai.freeTier": {
+"en": "free tier",
+"zh-TW": "有免費額度"
+},
+"ai.keyPh": {
+"en": "Paste your API key",
+"zh-TW": "貼上 API 金鑰"
+},
+"ai.getKey": {
+"en": "Get a key:",
+"zh-TW": "取得金鑰："
+},
+"ai.ollamaNote": {
+"en": "Ollama needs no key; start Ollama on this computer first.",
+"zh-TW": "Ollama 不需要金鑰；請先在這台電腦啟動 Ollama。"
+},
+"ai.remember": {
+"en": "Remember the key on this device (don't tick on shared computers)",
+"zh-TW": "在這台裝置記住金鑰（共用電腦請勿勾選）"
+},
+"ai.model": {
+"en": "Model",
+"zh-TW": "模型名稱"
+},
+"ai.base": {
+"en": "API endpoint (OpenAI-compatible)",
+"zh-TW": "API 端點（OpenAI 相容）"
+},
+"ai.test": {
+"en": "Test",
+"zh-TW": "測試"
+},
+"ai.local": {
+"en": "Local and in-browser models (free, offline)",
+"zh-TW": "本機與瀏覽器模型（免費、離線）"
+},
+"ai.localHelp": {
+"en": "Install Ollama (ollama.com) on this computer, start it with the commands below so web pages may call it, then choose Ollama as the provider:",
+"zh-TW": "在這台電腦安裝 Ollama（ollama.com），用下列指令啟動並允許網頁呼叫，再把供應商選成 Ollama："
+},
+"ai.browserModels": {
+"en": "Or choose a “Browser model”: the first use downloads weights into the browser cache (WebGPU ≈ 0.4–1 GB; CPU ≈ 0.5–0.6 GB).",
+"zh-TW": "或選「瀏覽器模型」：第一次使用會下載模型權重到瀏覽器快取（WebGPU 約 0.4–1 GB；CPU 約 0.5–0.6 GB）。"
+},
+"ai.localModel": {
+"en": "Browser model",
+"zh-TW": "瀏覽器模型"
+},
+"ai.chromeNo": {
+"en": "not offered by this browser",
+"zh-TW": "此瀏覽器未提供"
+},
+"ai.owner": {
+"en": "Site owner: let every visitor ask without setup",
+"zh-TW": "站長：讓所有訪客免設定就能問"
+},
+"ai.ownerHelp": {
+"en": "Deploy the included Cloudflare Worker (free plan is enough), store your key as a Worker secret, then put the Worker URL in config.js → aiProxyUrl. The key never appears in the web page.",
+"zh-TW": "部署附帶的 Cloudflare Worker（免費方案即可），把金鑰存成 Worker secret，再把網址寫進 config.js 的 aiProxyUrl。金鑰不會出現在網頁中。"
+},
+"ai.proxyOn": {
+"en": "Site owner's AI is on: {url}",
+"zh-TW": "已啟用站長 AI：{url}"
+},
+"ai.proxyOff": {
+"en": "Site owner's AI is not configured (config.js aiProxyUrl is empty).",
+"zh-TW": "尚未設定站長 AI（config.js 的 aiProxyUrl 為空）。"
+},
+"ai.ghToken": {
+"en": "optional, raises the GitHub request limit",
+"zh-TW": "可選，提高 GitHub 查詢上限"
+},
+"settings.backend": {
+"en": "Self-hosted backend URL (optional)",
+"zh-TW": "自架後端網址（可選）"
+},
+"docs.desc": {
+"en": "Add your handouts, notes, PDFs, Word files and slides; the AI tutor searches them first and cites the file. Files stay in this browser (IndexedDB) and are never uploaded.",
+"zh-TW": "把你的講義、筆記、PDF、Word、簡報加進來，AI 師傅回答時會先搜尋這些內容並標示出處。檔案只存在這個瀏覽器（IndexedDB），不會上傳。"
+},
+"docs.mine": {
+"en": "My documents (this device only)",
+"zh-TW": "我的教材（只在這台裝置）"
+},
+"docs.drop": {
+"en": "Drop files here, or click to choose",
+"zh-TW": "拖曳檔案到這裡，或點一下選擇"
+},
+"docs.types": {
+"en": "txt, md, csv, json, html, pdf, docx, pptx, xlsx and code files",
+"zh-TW": "支援 txt、md、csv、json、html、pdf、docx、pptx、xlsx、程式碼"
+},
+"docs.none": {
+"en": "No documents added yet.",
+"zh-TW": "還沒有加入教材。"
+},
+"docs.chunks": {
+"en": "passages",
+"zh-TW": "段"
+},
+"docs.empty": {
+"en": "{f} has no readable text (scanned files need OCR first).",
+"zh-TW": "{f} 沒有可讀取的文字（掃描檔需先 OCR）。"
+},
+"docs.owner": {
+"en": "Documents provided by the site owner",
+"zh-TW": "站長提供的教材"
+},
+"docs.ownerCount": {
+"en": "{n} owner passages are built in.",
+"zh-TW": "目前內建 {n} 段站長教材。"
+},
+"docs.ownerHow": {
+"en": "The site owner puts files in the documents/ folder and runs:",
+"zh-TW": "站長把檔案放進 documents/ 資料夾後執行下列指令，就會編進網站並上傳："
+},
+"docs.test": {
+"en": "Test the search",
+"zh-TW": "測試搜尋"
+},
+"docs.testPh": {
+"en": "Type a question to see which passages are found",
+"zh-TW": "輸入問題，看看會找到哪些段落"
+},
+"progress.title": {
+"en": "My progress",
+"zh-TW": "我的進度"
+},
+"progress.done": {
+"en": "Done",
+"zh-TW": "已完成"
+},
+"progress.favs": {
+"en": "Saved apps",
+"zh-TW": "我的收藏"
+},
+"progress.nofavs": {
+"en": "Nothing saved yet — press “♡ Save” on an app page.",
+"zh-TW": "還沒有收藏；在應用專頁按「♡ 收藏」。"
+},
+"progress.doneList": {
+"en": "Completed apps",
+"zh-TW": "已完成的應用"
+},
+"progress.empty": {
+"en": "No apps completed yet — start exploring!",
+"zh-TW": "還沒有完成任何應用，從探索開始吧！"
+},
+"progress.bycat": {
+"en": "Completion by category",
+"zh-TW": "各分類完成度"
+},
+"progress.export": {
+"en": "Export backup JSON",
+"zh-TW": "匯出備份 JSON"
+},
+"progress.import": {
+"en": "Import backup",
+"zh-TW": "匯入備份"
+},
+"progress.reset": {
+"en": "Reset progress",
+"zh-TW": "重設進度"
+},
+"settings.title": {
+"en": "Settings",
+"zh-TW": "設定"
+},
+"settings.language": {
+"en": "Interface language",
+"zh-TW": "介面語言"
+},
+"settings.langNote": {
+"en": "{n} languages; chosen automatically from your browser language unless you pick one.",
+"zh-TW": "共 {n} 種語言，預設依你的瀏覽器語言自動選擇。"
+},
+"settings.theme": {
+"en": "Theme",
+"zh-TW": "主題"
+},
+"settings.theme.auto": {
+"en": "Follow system",
+"zh-TW": "跟隨系統"
+},
+"settings.theme.light": {
+"en": "Light",
+"zh-TW": "淺色"
+},
+"settings.theme.dark": {
+"en": "Dark",
+"zh-TW": "深色"
+},
+"settings.voice": {
+"en": "Narration voice",
+"zh-TW": "講解語音"
+},
+"settings.rate": {
+"en": "Speed",
+"zh-TW": "語速"
+},
+"settings.translator": {
+"en": "Live translation of app descriptions (built into the browser)",
+"zh-TW": "應用介紹的即時翻譯（瀏覽器內建）"
+},
+"settings.clearCache": {
+"en": "Clear cache",
+"zh-TW": "清除快取"
+},
+"settings.save": {
+"en": "Save",
+"zh-TW": "儲存"
+},
+"tr.supported": {
+"en": "available",
+"zh-TW": "可用"
+},
+"tr.unsupported": {
+"en": "This browser has no built-in translator; app descriptions show in English for now (the interface is already in your language). Use Chrome, or set up the AI tutor and ask it to translate.",
+"zh-TW": "此瀏覽器沒有內建翻譯；應用介紹先以英文顯示（介面已是你的語言）。可改用 Chrome，或在 AI 師傅設定金鑰後請師傅翻譯。"
+},
+"tr.button": {
+"en": "Translate into {lang} with the browser",
+"zh-TW": "用瀏覽器內建翻譯成 {lang}"
+},
+"toast.novoice": {
+"en": "No voice for this language on this device — please read the text.",
+"zh-TW": "此裝置沒有這個語言的語音，請閱讀文字。"
+},
+"toast.saved": {
+"en": "Saved",
+"zh-TW": "已儲存"
+},
+"toast.copied": {
+"en": "Copied",
+"zh-TW": "已複製"
+},
+"pub.desc": {
+"en": "The whole academy is static web pages, so it can live on GitHub Pages for free. Follow these 8 steps to get your own address; afterwards, whenever you add documents or models, just run upload-all.sh again.",
+"zh-TW": "整個學院都是靜態網頁，可以免費放在 GitHub Pages。照下面 8 步，你就會有自己的網址，之後每次新增教材或模型，只要再跑一次 upload-all.sh。"
+},
+"pub.result": {
+"en": "Your address when done:",
+"zh-TW": "完成後的網址："
+},
+"pub.s1": {
+"en": "Prepare Git and a GitHub account",
+"zh-TW": "準備 Git 與 GitHub 帳號"
+},
+"pub.s1d": {
+"en": "macOS includes Git (the first run offers to install the command-line tools); on Windows install Git for Windows (with Git Bash). upload-all.sh handles sign-in automatically: GitHub CLI signs you in through the browser, an SSH key is used if you have one, otherwise paste a personal access token (not your password).",
+"zh-TW": "Mac 已內建 Git（第一次執行會提示安裝命令列工具）；Windows 請裝 Git for Windows（含 Git Bash）。登入由 upload-all.sh 自動處理：有 GitHub CLI 就用瀏覽器登入，有 SSH 金鑰就用金鑰，都沒有就貼上個人存取權杖（Personal access token，不是密碼）。"
+},
+"pub.s2": {
+"en": "Create a new repository on GitHub",
+"zh-TW": "在 GitHub 建立新倉庫"
+},
+"pub.s2d": {
+"en": "Suggested name OpenSource-Apps-Academy, choose Public (free GitHub Pages needs a public repo), don't add a README.",
+"zh-TW": "名稱建議 OpenSource-Apps-Academy，選 Public（GitHub Pages 免費方案需公開倉庫），不要勾選 README。"
+},
+"pub.s3": {
+"en": "Set the upload target",
+"zh-TW": "設定上傳目標"
+},
+"pub.s3d": {
+"en": "Open a terminal in the extracted folder (the one with upload-all.sh) and type owner/repository, e.g. kuonanhong/OpenSource-Apps-Academy; a full URL also works, and stray spaces or arrow-key codes are cleaned up automatically. No Python needed.",
+"zh-TW": "在解壓後的資料夾（有 upload-all.sh 的那層）開終端機，輸入「帳號/倉庫名」即可，例如 kuonanhong/OpenSource-Apps-Academy；貼完整網址也可以，多打的空白或方向鍵會自動清掉。不需要 Python。"
+},
+"pub.s4": {
+"en": "Upload in one step",
+"zh-TW": "一鍵上傳"
+},
+"pub.s4d": {
+"en": "upload-all.sh prepares your documents, checks that the repository exists, signs you in and uploads all local files (except models/, .env and documents/private/); afterwards only changed files are sent.",
+"zh-TW": "upload-all.sh 會整理教材、檢查倉庫是否存在、自動登入，並上傳所有本地檔案（models/、.env、documents/private/ 除外）；之後每次只傳有變更的檔案。"
+},
+"pub.s5": {
+"en": "Turn on GitHub Pages",
+"zh-TW": "開啟 GitHub Pages"
+},
+"pub.s5d": {
+"en": "Repository Settings → Pages → Source: “Deploy from a branch” → Branch: main, folder / (root) → Save. The main branch appears in the menu only after the first successful upload; if GitHub CLI is signed in, upload-all.sh does this step for you.",
+"zh-TW": "倉庫 Settings → Pages → Source 選「Deploy from a branch」→ Branch 選 main、資料夾 / (root) → Save。上傳成功後選單才會出現 main；已登入 GitHub CLI 時 upload-all.sh 會自動完成這一步。"
+},
+"pub.s6": {
+"en": "Wait for the deployment",
+"zh-TW": "等待發布完成"
+},
+"pub.s6d": {
+"en": "After 1–3 minutes (when “pages build and deployment” shows a green check in the Actions tab), open the address above — phones and tablets work too.",
+"zh-TW": "約 1–3 分鐘後（Actions 分頁的 pages build and deployment 出現綠色勾勾），用上方網址開啟；手機、平板也能用。"
+},
+"pub.s7": {
+"en": "(Optional) upload model weights",
+"zh-TW": "（可選）上傳模型權重"
+},
+"pub.s7d": {
+"en": "GitHub Pages limits files to 100 MB, so upload models to Hugging Face (browsers can load them directly) or back them up in chunks to a private repo; the site points to them automatically.",
+"zh-TW": "GitHub Pages 單檔上限 100 MB，模型請上傳到 Hugging Face（瀏覽器可直接載入）或私人倉庫分片備份，網站會自動指向它。"
+},
+"pub.s8": {
+"en": "Every update afterwards",
+"zh-TW": "之後每次更新"
+},
+"pub.s8d": {
+"en": "Put new documents in documents/, change settings or add models, then run upload-all.sh again — only the differences are uploaded.",
+"zh-TW": "把新教材放進 documents/、改好設定或新增模型後，再執行一次 upload-all.sh，只會上傳差異。"
+},
+"pub.faq": {
+"en": "FAQ",
+"zh-TW": "常見問題"
+},
+"pub.f1": {
+"en": "Getting 404? Wait 1–3 minutes and check that Pages is set to Deploy from a branch → main → / (root); the address is case-sensitive like the repository name.",
+"zh-TW": "網址打開是 404？等 1–3 分鐘，並確認 Pages 設定是 Deploy from a branch → main → / (root)；網址大小寫要和倉庫名稱一致。"
+},
+"pub.f2": {
+"en": "Own domain? Set a Custom domain in Pages and add a DNS CNAME pointing to YOU.github.io.",
+"zh-TW": "想用自己的網域？在 Pages 設定 Custom domain，並到 DNS 加 CNAME 指向 你的帳號.github.io。"
+},
+"pub.f3": {
+"en": "Never write API keys into any file; use AI tutor setup (visitors bring their own) or the Cloudflare Worker (shared by the owner).",
+"zh-TW": "API 金鑰不要寫進任何檔案；用 AI 師傅設定（訪客自備）或 Cloudflare Worker（站長共用）。"
+},
+"pub.f4": {
+"en": "Private material? Don't put it in documents/; add it under “My documents”, which stays in your browser.",
+"zh-TW": "私人教材不想公開？不要放進 documents/，改在「我的教材」上傳，只存在你的瀏覽器。"
+},
+"pub.f5": {
+"en": "Keep the repository under about 1 GB; never put model weights in the website repository.",
+"zh-TW": "倉庫大小建議 1 GB 以內；模型權重請勿放進網站倉庫。"
+},
+"sources.desc": {
+"en": "The app list merges the open-source lists and YouTube Shorts below, translated, categorized and enriched with scenarios by this site; every page links live to the original repository.",
+"zh-TW": "應用清單整合自以下開源清單與 YouTube 短片，並由本站翻譯、分類與補充情境；每個專頁都即時連回原始倉庫。"
+},
+"sources.lists": {
+"en": "Source lists",
+"zh-TW": "應用來源清單"
+},
+"sources.list": {
+"en": "List",
+"zh-TW": "清單"
+},
+"sources.apps": {
+"en": "Apps",
+"zh-TW": "收錄"
+},
+"sources.channels": {
+"en": "Shorts channels and the apps they mention",
+"zh-TW": "短片頻道與提到的應用"
+},
+"sources.license": {
+"en": "Licenses",
+"zh-TW": "授權"
+},
+"sources.license.text": {
+"en": "This site's interface and scripts are original; each app's code, names, trademarks, icons and docs belong to their authors and are used under their licenses. Source lists are used under their licenses (mostly CC0 / CC-BY-SA / MIT). One-click demos fetch content only when you press them — from official CDNs, official releases or your own service.",
+"zh-TW": "本站介面與腳本為原創；各應用的程式碼、名稱、商標、圖示與文件屬原作者，依其授權使用。來源清單依其授權（多為 CC0／CC-BY-SA／MIT）引用。一鍵示範只在你按下時，從官方 CDN、官方發行檔或你的服務取得內容。"
+},
+"sources.scope": {
+"en": "Scope",
+"zh-TW": "範圍說明"
+},
+"sources.scope.text": {
+"en": "Star counts are from collection time; pages update them live. Lists are community-maintained and may include unmaintained projects — check the repository status. Security and reverse-engineering tools may only be used on targets you are authorized to test.",
+"zh-TW": "星數為整理當時的數值，專頁會即時更新。清單由社群維護，可能包含停止維護的專案；請以倉庫狀態為準。資安與逆向工具只能用在你有授權的目標。"
+},
+"guide.1": {
+"en": "Search on the home page or open a category, then open an app page.",
+"zh-TW": "首頁搜尋或點分類，找到應用後開啟專頁。"
+},
+"guide.2": {
+"en": "Read “What it is” and “Use cases”; press “Tutor narration” to listen.",
+"zh-TW": "專頁上先看「這是什麼」「應用情境」，按「師傅講解」可語音朗讀。"
+},
+"guide.3": {
+"en": "“One-click services”: browser demo, latest download for your device, phone install, live demo, cloud dev environment, AI install wizard.",
+"zh-TW": "「一鍵服務」：瀏覽器示範、下載最新版（自動配合你的裝置）、手機安裝、線上 Demo、雲端開發環境、AI 安裝精靈。"
+},
+"guide.4": {
+"en": "In “AI tutor setup” pick an AI route (own key, local Ollama, browser model); then press ✳ on any page to ask.",
+"zh-TW": "到「AI 師傅設定」選一條 AI 路線（自備金鑰、本機 Ollama、瀏覽器模型），之後在任何頁面按 ✳ 提問。"
+},
+"guide.5": {
+"en": "“My documents” lets you add your own files for the AI tutor to cite.",
+"zh-TW": "「我的教材」可加入自己的檔案，AI 師傅回答時會引用。"
+},
+"guide.6": {
+"en": "Saved apps, notes and progress stay on this device (export a JSON backup); to share the whole site, see “Publish to GitHub.io”.",
+"zh-TW": "收藏、筆記、進度都存在這台裝置，可匯出 JSON 備份；想分享整站，請看「上傳 GitHub.io」。"
+},
+"quiz.q1": {
+"en": "Which category does this app belong to?",
+"zh-TW": "這個應用屬於哪一個分類？"
+},
+"quiz.q2": {
+"en": "How does it mainly run?",
+"zh-TW": "它主要用哪種方式執行？"
+},
+"quiz.check": {
+"en": "Check answers",
+"zh-TW": "檢查答案"
+},
+"quiz.correct": {
+"en": "All correct! Marked as done.",
+"zh-TW": "全部答對！已標記完成。"
+},
+"quiz.wrong": {
+"en": "Not quite — check the sections above.",
+"zh-TW": "再想想，看看上面的說明。"
+},
+"demo.httpsHint": {
+"en": "Note: this demo uses background workers that may be restricted when the page is opened by double-click (file://); use the GitHub Pages address instead.",
+"zh-TW": "提示：此示範會用到瀏覽器背景執行緒，雙擊開啟（file://）時可能受限，請改用 GitHub Pages 網址。"
+},
+"demo.githubbook": {
+"en": "Loads the official README live and lets you search inside it.",
+"zh-TW": "即時載入官方 README，並可在內容中搜尋。"
+},
+"demo.cli": {
+"en": "Run in order in a terminal; use “Copy” per line.",
+"zh-TW": "依序在終端機執行；按「複製」逐條複製。"
+},
+"demo.skills": {
+"en": "Agent skill install: copy into ~/.claude/skills/, then call it with a / command in Claude Code / Codex.",
+"zh-TW": "Agent Skill 安裝：複製到 ~/.claude/skills/ 後，在 Claude Code／Codex 用 / 指令呼叫。"
+},
+"demo.skills.list": {
+"en": "List the skill folders in the repository",
+"zh-TW": "列出倉庫中的 Skill 資料夾"
+},
+"demo.docker": {
+"en": "Once it runs, this page can check the service and embed it.",
+"zh-TW": "啟動後，本頁可檢查服務並直接嵌入。"
+},
+"demo.hosted": {
+"en": "Official hosted version: “Load here” embeds it (open a new tab if the site forbids embedding).",
+"zh-TW": "官方線上版：按「在此載入」嵌入（若網站禁止嵌入請另開視窗）。"
+},
+"demo.selfhost": {
+"en": "Self-hosted instance:",
+"zh-TW": "自架版本："
+},
+"demo.link": {
+"en": "This app is installed on your device — visit the official page.",
+"zh-TW": "此應用需在裝置上安裝，請前往官方頁面。"
+},
+"demo.openai": {
+"en": "Enter an endpoint and model to chat directly; the key stays in this tab.",
+"zh-TW": "填入端點與模型即可直接對話；金鑰只留在此分頁。"
+},
+"demo.keynote.long": {
+"en": "The key lives only in this tab's memory and is sent only to the endpoint you entered.",
+"zh-TW": "金鑰只存在此分頁記憶體，只會送到你填的端點。"
+},
+"demo.listmodels": {
+"en": "List models",
+"zh-TW": "列出模型"
+},
+"demo.ollama": {
+"en": "Calls Ollama on this computer (/api/chat); allow the page origin with OLLAMA_ORIGINS.",
+"zh-TW": "直接呼叫這台電腦的 Ollama（/api/chat）；請用 OLLAMA_ORIGINS 允許網頁來源。"
+},
+"demo.wllama": {
+"en": "wllama (llama.cpp in WebAssembly) runs a GGUF model on your CPU in the browser; weights download only when you press download.",
+"zh-TW": "wllama（llama.cpp WebAssembly）在瀏覽器 CPU 執行 GGUF 模型；按下載後才取得權重。"
+},
+"demo.webllm": {
+"en": "WebLLM runs on WebGPU in the browser; weights come from Hugging Face and are cached.",
+"zh-TW": "WebLLM 以 WebGPU 在瀏覽器執行；權重從 Hugging Face 下載並快取。"
+},
+"demo.transformers": {
+"en": "The model runs on your device (WebGPU or WASM); data never leaves the browser.",
+"zh-TW": "模型在你的裝置上執行（WebGPU 或 WASM），資料不離開瀏覽器。"
+},
+"demo.record": {
+"en": "Record",
+"zh-TW": "錄音"
+},
+"demo.text": {
+"en": "Type text…",
+"zh-TW": "輸入文字…"
+},
+"demo.kokoro": {
+"en": "Kokoro 82M open text-to-speech, generated in the browser and downloadable.",
+"zh-TW": "Kokoro 82M 開源語音合成，在瀏覽器產生並可下載。"
+},
+"demo.kokoro.note": {
+"en": "First run downloads ≈90 MB; voices are mostly English for now.",
+"zh-TW": "第一次約下載 90 MB；目前以英文聲音為主。"
+},
+"demo.tesseract": {
+"en": "Upload an image to OCR it in the browser (language packs download automatically).",
+"zh-TW": "上傳圖片即在瀏覽器內 OCR（語言包自動下載）。"
+},
+"demo.ffmpeg": {
+"en": "Upload audio/video to convert or extract in the browser with ffmpeg.wasm.",
+"zh-TW": "上傳影音檔，在瀏覽器用 ffmpeg.wasm 轉檔與擷取。"
+},
+"demo.pickfile": {
+"en": "Choose a file first",
+"zh-TW": "請先選擇檔案"
+},
+"demo.pyodide": {
+"en": "Real CPython (WebAssembly) running in your browser.",
+"zh-TW": "在瀏覽器執行真正的 CPython（WebAssembly）。"
+},
+"demo.sqljs": {
+"en": "SQLite in the browser; upload a .sqlite or use the sample table.",
+"zh-TW": "SQLite 在瀏覽器執行；可上傳 .sqlite 或用內建示範表。"
+},
+"demo.pdfjs": {
+"en": "Renders the PDF in the browser and extracts text from the first 8 pages.",
+"zh-TW": "在瀏覽器渲染 PDF 並擷取前 8 頁文字。"
+},
+"demo.summarize": {
+"en": "Ask the tutor to summarize",
+"zh-TW": "請 AI 師傅摘要"
+},
+"demo.genskill": {
+"en": "Generate SKILL.md",
+"zh-TW": "產生 SKILL.md"
+},
+"demo.mermaid": {
+"en": "Type Mermaid source to render live, or describe the diagram and let the AI draw it.",
+"zh-TW": "輸入 Mermaid 原始碼即時渲染；也可描述需求請 AI 畫。"
+},
+"demo.render": {
+"en": "Render",
+"zh-TW": "渲染"
+},
+"demo.describe": {
+"en": "Describe the diagram you want…",
+"zh-TW": "描述你想畫的圖…"
+},
+"demo.aidraw": {
+"en": "AI draws it",
+"zh-TW": "AI 畫圖"
+},
+"demo.katex": {
+"en": "Type LaTeX math and see it typeset instantly.",
+"zh-TW": "輸入 LaTeX 數學式即時排版。"
+},
+"demo.math722": {
+"en": "Enter this academy's OpenAI Math 722 module: bilingual guide, applications, learning paths and browser labs.",
+"zh-TW": "進入本站的 OpenAI 數學 722 導讀模組：中英對照、應用、學習路徑與瀏覽器實驗。"
+},
+"demo.threejs": {
+"en": "Live three.js 3D viewer; upload GLB / STL / OBJ.",
+"zh-TW": "three.js 即時 3D 檢視器，可上傳 GLB／STL／OBJ。"
+},
+"demo.earth": {
+"en": "Live Earth observation from public feeds (earthquakes and the space station).",
+"zh-TW": "用公開資料做的即時地球觀測（地震與太空站）。"
+},
+"demo.stock": {
+"en": "Apache ECharts candlestick chart (sample data).",
+"zh-TW": "Apache ECharts K 線圖（示範資料）。"
+},
+"demo.sample": {
+"en": "sample data (not real quotes)",
+"zh-TW": "示範資料（非真實行情）"
+},
+"demo.iptv": {
+"en": "Loads iptv-org public channel lists and plays them.",
+"zh-TW": "載入 iptv-org 公開頻道清單並播放。"
+},
+"demo.univer": {
+"en": "Embeds the real Univer spreadsheet (with formulas).",
+"zh-TW": "在網頁內嵌真正的 Univer 試算表（支援公式）。"
+},
+"demo.shaders": {
+"en": "Live WebGL shader effects.",
+"zh-TW": "即時 WebGL 著色器效果。"
+},
+"demo.pptx": {
+"en": "Type an outline (# title, - bullet) or let the AI write it, then download a native .pptx.",
+"zh-TW": "輸入大綱（# 標題、- 重點）或請 AI 產生，再下載原生 .pptx。"
+},
+"demo.aioutline": {
+"en": "AI outline",
+"zh-TW": "AI 產生大綱"
+},
+"demo.html2video": {
+"en": "Record an HTML/CSS animation frame by frame into a WebM video.",
+"zh-TW": "HTML／CSS 動畫逐格錄成 WebM 影片。"
+},
+"demo.comfy": {
+"en": "Sends the workflow to ComfyUI on this computer (/prompt) and fetches the image when done.",
+"zh-TW": "把工作流送到這台電腦的 ComfyUI（/prompt），完成後取回圖片。"
+},
+"demo.generate": {
+"en": "Generate",
+"zh-TW": "產生"
+},
+"demo.s2c": {
+"en": "Upload a screenshot; the vision AI you configured writes HTML and previews it.",
+"zh-TW": "上傳截圖，由你設定的視覺 AI 生成 HTML 並即時預覽。"
+},
+"demo.aitask": {
+"en": "This tool is essentially a prompt / skill; this page gives the AI tutor the same rules to do the task for you.",
+"zh-TW": "這個工具的核心是一份提示／Skill；本頁用同樣的規則請 AI 師傅幫你完成。"
+},
+"demo.aitask.ph.resume": {
+"en": "Paste the job posting and your résumé section…",
+"zh-TW": "貼上職缺內容與你的履歷段落…"
+},
+"demo.aitask.ph.designmd": {
+"en": "Describe your brand (colours, fonts, tone)…",
+"zh-TW": "描述你的品牌（顏色、字體、語氣）…"
+},
+"demo.aitask.ph.uireview": {
+"en": "Paste HTML / CSS…",
+"zh-TW": "貼上 HTML／CSS…"
+},
+"demo.aitask.ph.codereview": {
+"en": "Paste code…",
+"zh-TW": "貼上程式碼…"
+},
+"demo.aitask.ph.secaudit": {
+"en": "Paste code or an agent config (only content you are authorized to review)…",
+"zh-TW": "貼上程式碼或 Agent 設定（僅限你有權審查的內容）…"
+},
+"demo.aitask.ph.terse": {
+"en": "Just ask…",
+"zh-TW": "直接問…"
+},
+"demo.aitask.ph.cadquery": {
+"en": "Describe a part, e.g. a 40×30×5 mm L-bracket with an M6 hole…",
+"zh-TW": "描述零件，例如：40×30×5 mm 的 L 型支架，中間 M6 孔…"
+},
+"demo.aitask.ph.x": {
+"en": "Type here…",
+"zh-TW": "輸入內容…"
+},
+"demo.openscad": {
+"en": "The OpenSCAD compiler runs in the browser via WASM; paste .scad to render and export STL.",
+"zh-TW": "OpenSCAD 編譯器以 WASM 在瀏覽器執行，貼上 .scad 即可渲染並匯出 STL。"
+},
+"demo.hf": {
+"en": "Reads dataset rows straight from Hugging Face (with video / image previews).",
+"zh-TW": "直接讀取 Hugging Face 資料集的資料列（含影片／圖片預覽）。"
+},
+"demo.markdown": {
+"en": "Live Markdown editing and preview (saved in this browser).",
+"zh-TW": "即時 Markdown 編輯與預覽（存在此瀏覽器）。"
+},
+"demo.mediapipe": {
+"en": "Open the camera and detect hand landmarks on-device in real time.",
+"zh-TW": "開啟相機，在裝置上即時偵測手部關鍵點。"
+},
+"demo.camera": {
+"en": "Open camera",
+"zh-TW": "開啟相機"
+},
+"demo.monaco": {
+"en": "The editor core of VS Code.",
+"zh-TW": "VS Code 同款編輯器核心。"
+},
+"demo.excalidraw": {
+"en": "The full Excalidraw whiteboard.",
+"zh-TW": "完整的 Excalidraw 白板。"
+},
+"demo.tldraw": {
+"en": "The full tldraw whiteboard.",
+"zh-TW": "完整的 tldraw 白板。"
+},
+"demo.whispercpp": {
+"en": "Uploads audio to the whisper.cpp server on this computer (/inference).",
+"zh-TW": "上傳音訊到這台電腦的 whisper.cpp server（/inference）。"
+},
+"demo.browseralt": {
+"en": "No local service? Here is the in-browser version:",
+"zh-TW": "沒有本機服務？下面是瀏覽器版："
+},
+"demo.sdwebui": {
+"en": "Calls the txt2img API of AUTOMATIC1111 / Forge on this computer.",
+"zh-TW": "呼叫這台電腦 AUTOMATIC1111／Forge 的 txt2img API。"
+},
+"demo.stirling": {
+"en": "Calls Stirling-PDF on this computer to merge PDFs.",
+"zh-TW": "呼叫這台電腦 Stirling-PDF 的 API 合併 PDF。"
+},
+"demo.opencv": {
+"en": "OpenCV.js processes images in the browser.",
+"zh-TW": "OpenCV.js 在瀏覽器處理影像。"
+},
+"demo.jspdf": {
+"en": "Generates a PDF in the browser.",
+"zh-TW": "在瀏覽器產生 PDF。"
+},
+"demo.jspdf.note": {
+"en": "CJK text needs an extra font; this demo outputs Latin text with the built-in font.",
+"zh-TW": "中文字需另外載入字型；此示範以內建字型輸出英文字。"
+},
+"demo.apitester": {
+"en": "API tester: send requests to the local service.",
+"zh-TW": "API 測試器：對本機服務送出請求。"
+},
+"math.title": {
+"en": "OpenAI Math 722 · Applications & extensions",
+"zh-TW": "OpenAI 數學 722 · 應用與延伸"
+},
+"math.back": {
+"en": "← Academy",
+"zh-TW": "← 回學院"
+},
+"math.ext": {
+"en": "Applications & extensions",
+"zh-TW": "應用與延伸"
+},
+"math.real": {
+"en": "Real-world connections",
+"zh-TW": "真實世界的連結"
+},
+"math.pre": {
+"en": "Prerequisites",
+"zh-TW": "先修知識"
+},
+"math.next": {
+"en": "Explore next",
+"zh-TW": "延伸探索"
+},
+"math.think": {
+"en": "Think about it",
+"zh-TW": "想一想"
+},
+"math.tools": {
+"en": "Open-source tools",
+"zh-TW": "開源工具"
+},
+"math.lab": {
+"en": "Hands-on (Python in your browser)",
+"zh-TW": "動手做（瀏覽器內執行 Python）"
+},
+"math.run": {
+"en": "▶ Run",
+"zh-TW": "▶ 執行"
+},
+"math.copy": {
+"en": "Copy code",
+"zh-TW": "複製程式"
+},
+"math.note": {
+"en": "“Applications & extensions” are compiled by this academy: they describe where the area and its techniques are used, not that this new result has already been applied.",
+"zh-TW": "「應用與延伸」由本學院整理：說明此領域與技巧在其他地方的用途，不代表這篇新結果已被實際應用。"
+},
+"math.labsAll": {
+"en": "All labs",
+"zh-TW": "全部實驗"
+},
+"math.discApps": {
+"en": "Where this field is useful",
+"zh-TW": "這個領域在哪裡有用"
+},
+"pub.f6": {
+"en": "Upload failed? The password must be a token, not your GitHub password (create one at github.com/settings/tokens with the repo scope); or install GitHub CLI (brew install gh) and run upload-all.sh again — it signs you in through the browser.",
+"zh-TW": "上傳失敗？Password 要貼「權杖」而不是 GitHub 密碼（github.com/settings/tokens 建立，勾選 repo）；或安裝 GitHub CLI（brew install gh）後再執行一次 upload-all.sh，它會用瀏覽器登入。"
+},
+"cat.ai-chat": {
+"en": "Local LLMs & AI chat",
+"zh-TW": "本地大模型與 AI 對話"
+},
+"cat.ai-chat.desc": {
+"en": "Ollama, llama.cpp, Open WebUI… run LLMs on your own machine or in the browser.",
+"zh-TW": "Ollama、llama.cpp、Open WebUI…在自己的電腦或瀏覽器跑大模型。"
+},
+"cat.coding-agent": {
+"en": "AI coding agents",
+"zh-TW": "AI 編程代理"
+},
+"cat.coding-agent.desc": {
+"en": "Claude Code, Codex, Kimi, Aider… agents that edit code and run tests.",
+"zh-TW": "Claude Code、Codex、Kimi、Aider…會改程式、跑測試的代理。"
+},
+"cat.agent-framework": {
+"en": "Agent frameworks, memory & teamwork",
+"zh-TW": "Agent 框架、記憶與協作"
+},
+"cat.agent-framework.desc": {
+"en": "LangGraph, CrewAI, Dify, Hindsight… build and manage multi-agent systems.",
+"zh-TW": "LangGraph、CrewAI、Dify、Hindsight…搭建與管理多 Agent。"
+},
+"cat.mcp": {
+"en": "MCP servers & agent tools",
+"zh-TW": "MCP 伺服器與 Agent 工具"
+},
+"cat.mcp.desc": {
+"en": "MCP servers that connect Claude, ChatGPT, Cursor and other AIs to databases, clouds, design and every kind of tool.",
+"zh-TW": "讓 Claude、ChatGPT、Cursor 等 AI 連接資料庫、雲端、設計與各種工具的 MCP 伺服器。"
+},
+"cat.knowledge": {
+"en": "Knowledge bases, notes & wikis",
+"zh-TW": "知識庫、筆記與 Wiki"
+},
+"cat.knowledge.desc": {
+"en": "Notes, wikis, bookmarks and RAG knowledge bases — make information findable and AI-readable.",
+"zh-TW": "筆記、Wiki、書籤、RAG 知識庫：讓資訊被找到、被 AI 讀懂。"
+},
+"cat.image-video": {
+"en": "Image, video & generative media",
+"zh-TW": "圖像、影片與生成式媒體"
+},
+"cat.image-video.desc": {
+"en": "ComfyUI, OpenCut, Kdenlive… generation, editing and computer vision.",
+"zh-TW": "ComfyUI、OpenCut、Kdenlive…生成、剪輯與電腦視覺。"
+},
+"cat.media": {
+"en": "Streaming, photos & media libraries",
+"zh-TW": "影音串流、照片與媒體管理"
+},
+"cat.media.desc": {
+"en": "Jellyfin, Immich, OBS… streaming, photo libraries, players and recording.",
+"zh-TW": "Jellyfin、Immich、OBS…影音串流、相簿、播放器與錄影。"
+},
+"cat.voice": {
+"en": "Speech, music & audio",
+"zh-TW": "語音、音樂與音訊"
+},
+"cat.voice.desc": {
+"en": "Whisper, Kokoro, Audacity, Navidrome… speech, music and podcasts.",
+"zh-TW": "Whisper、Kokoro、Audacity、Navidrome…語音、音樂與 Podcast。"
+},
+"cat.ocr-docs": {
+"en": "Documents, PDF, e-books & office",
+"zh-TW": "文件、PDF、電子書與 Office"
+},
+"cat.ocr-docs.desc": {
+"en": "OCR, PDF, e-books, document management and office suites.",
+"zh-TW": "OCR、PDF、電子書、文件管理與 Office 套件。"
+},
+"cat.design": {
+"en": "Design, graphics & diagrams",
+"zh-TW": "設計、繪圖與圖表"
+},
+"cat.design.desc": {
+"en": "Inkscape, GIMP, Krita, Excalidraw… drawing, photo editing and diagrams.",
+"zh-TW": "Inkscape、GIMP、Krita、Excalidraw…繪圖、修圖與圖表。"
+},
+"cat.data-dashboard": {
+"en": "Data analysis, visualization & dashboards",
+"zh-TW": "資料分析、視覺化與儀表板"
+},
+"cat.data-dashboard.desc": {
+"en": "Analytics, visualization, maps, machine learning and dashboards.",
+"zh-TW": "分析、視覺化、地圖、機器學習與儀表板。"
+},
+"cat.finance": {
+"en": "Finance, budgeting, e-commerce & business",
+"zh-TW": "財務、記帳、電商與企業"
+},
+"cat.finance.desc": {
+"en": "Budgeting, e-commerce, CRM, ERP, inventory and HR.",
+"zh-TW": "記帳、預算、電商、CRM、ERP、庫存與人資。"
+},
+"cat.automation": {
+"en": "Automation, workflows & browser agents",
+"zh-TW": "自動化、工作流與瀏覽器代理"
+},
+"cat.automation.desc": {
+"en": "n8n, Huginn, browser-use… let repetitive work run itself.",
+"zh-TW": "n8n、Huginn、browser-use…讓重複工作自動完成。"
+},
+"cat.communication": {
+"en": "Messaging, email, social & meetings",
+"zh-TW": "通訊、郵件、社群與會議"
+},
+"cat.communication.desc": {
+"en": "Matrix, Mastodon, Jitsi, mail servers… communication and community.",
+"zh-TW": "Matrix、Mastodon、Jitsi、郵件伺服器…溝通與社群。"
+},
+"cat.productivity": {
+"en": "Productivity, tasks & time",
+"zh-TW": "生產力、任務與時間管理"
+},
+"cat.productivity.desc": {
+"en": "Tasks, calendars, projects, time tracking and booking.",
+"zh-TW": "任務、行事曆、專案、時間追蹤與預約。"
+},
+"cat.devtools": {
+"en": "Developer tools & libraries",
+"zh-TW": "開發者工具與程式庫"
+},
+"cat.devtools.desc": {
+"en": "Editors, Git, testing, APIs, languages and Python libraries.",
+"zh-TW": "編輯器、Git、測試、API、程式語言與 Python 函式庫。"
+},
+"cat.devops": {
+"en": "Cloud, DevOps & monitoring",
+"zh-TW": "雲端、DevOps 與監控"
+},
+"cat.devops.desc": {
+"en": "Containers, CI/CD, monitoring, web servers and distributed computing.",
+"zh-TW": "容器、CI/CD、監控、Web 伺服器與分散式運算。"
+},
+"cat.database": {
+"en": "Databases, search & storage",
+"zh-TW": "資料庫、搜尋與儲存"
+},
+"cat.database.desc": {
+"en": "Databases, search engines, object storage and caching.",
+"zh-TW": "資料庫、搜尋引擎、物件儲存與快取。"
+},
+"cat.network": {
+"en": "Networking, DNS, VPN & proxies",
+"zh-TW": "網路、DNS、VPN 與代理"
+},
+"cat.network.desc": {
+"en": "DNS ad blocking, VPN, reverse proxies, remote access and network analysis.",
+"zh-TW": "DNS 廣告阻擋、VPN、反向代理、遠端連線與網路分析。"
+},
+"cat.security": {
+"en": "Security, privacy, passwords & identity",
+"zh-TW": "資安、隱私、密碼與身分"
+},
+"cat.security.desc": {
+"en": "Password managers, SSO, encryption, privacy and authorized security testing.",
+"zh-TW": "密碼管理、SSO、加密、隱私與授權的資安測試。"
+},
+"cat.selfhost": {
+"en": "Self-hosted cloud, files & backup",
+"zh-TW": "自架雲端、檔案與備份"
+},
+"cat.selfhost.desc": {
+"en": "Nextcloud, Syncthing, backup, file sharing and personal dashboards.",
+"zh-TW": "Nextcloud、Syncthing、備份、檔案分享與個人儀表板。"
+},
+"cat.web-cms": {
+"en": "Websites, blogs, CMS & reading",
+"zh-TW": "網站、部落格、CMS 與閱讀"
+},
+"cat.web-cms.desc": {
+"en": "CMS, blogs, static sites, RSS readers and browsers.",
+"zh-TW": "CMS、部落格、靜態網站、RSS 閱讀與瀏覽器。"
+},
+"cat.system-utils": {
+"en": "System utilities & desktop efficiency",
+"zh-TW": "系統工具與桌面效率"
+},
+"cat.system-utils.desc": {
+"en": "Desktop efficiency for macOS / Windows / Linux: windows, menu bar, terminals, files.",
+"zh-TW": "macOS／Windows／Linux 桌面效率：視窗、選單列、終端機、檔案管理。"
+},
+"cat.cli": {
+"en": "Command-line tools",
+"zh-TW": "命令列工具"
+},
+"cat.cli.desc": {
+"en": "Great terminal tools: text, files, search, fun and shell theming.",
+"zh-TW": "終端機裡的好用工具：文字、檔案、搜尋、娛樂與殼層美化。"
+},
+"cat.education": {
+"en": "Education, learning & open courseware",
+"zh-TW": "教育、學習與開源教材"
+},
+"cat.education.desc": {
+"en": "Learning platforms, flashcards, dictionaries, open books and courses.",
+"zh-TW": "學習平台、單字卡、字典、開源書與課程。"
+},
+"cat.math-science": {
+"en": "Math, scientific computing & theorem proving",
+"zh-TW": "數學、科學計算與定理證明"
+},
+"cat.math-science.desc": {
+"en": "SageMath, PARI/GP, Lean, SymPy… computation, theorem proving and OpenAI Math 722.",
+"zh-TW": "SageMath、PARI/GP、Lean、SymPy…計算、定理證明與 OpenAI 數學 722。"
+},
+"cat.cad-3d": {
+"en": "CAD, engineering, 3D & manufacturing",
+"zh-TW": "CAD、工程、3D 與製造"
+},
+"cat.cad-3d.desc": {
+"en": "FreeCAD, KiCad, Blender, OpenSCAD… design, electronics and manufacturing.",
+"zh-TW": "FreeCAD、KiCad、Blender、OpenSCAD…設計、電路與製造。"
+},
+"cat.health": {
+"en": "Health, medicine, fitness & lifestyle",
+"zh-TW": "健康、醫療、運動與生活"
+},
+"cat.health.desc": {
+"en": "Fitness, recipes, medical records and healthy living.",
+"zh-TW": "健身、食譜、醫療紀錄與生活健康。"
+},
+"cat.home-iot": {
+"en": "Smart home & IoT",
+"zh-TW": "智慧家庭與物聯網"
+},
+"cat.home-iot.desc": {
+"en": "Home Assistant, surveillance cameras, hardware and IoT.",
+"zh-TW": "Home Assistant、監控攝影、硬體與物聯網。"
+},
+"cat.games": {
+"en": "Games, emulators & fun",
+"zh-TW": "遊戲、模擬器與娛樂"
+},
+"cat.games.desc": {
+"en": "Open-source games, emulators, engines and server panels.",
+"zh-TW": "開源遊戲、模擬器、遊戲引擎與伺服器管理。"
+},
+"cat.mobile": {
+"en": "Mobile apps (Android / iOS)",
+"zh-TW": "手機 App（Android／iOS）"
+},
+"cat.mobile.desc": {
+"en": "Android launchers, keyboards, cameras, contacts and other phone essentials.",
+"zh-TW": "Android 啟動器、鍵盤、相機、通訊錄等手機必備 App。"
+},
+"cat.wasm-browser": {
+"en": "Runs in the browser (WASM / JS)",
+"zh-TW": "瀏覽器內直接執行（WASM／JS）"
+},
+"cat.wasm-browser.desc": {
+"en": "transformers.js, ffmpeg.wasm, Pyodide, sql.js… zero-install, runs in the browser.",
+"zh-TW": "transformers.js、ffmpeg.wasm、Pyodide、sql.js…零安裝直接在瀏覽器跑。"
+},
+"cat.free-ai": {
+"en": "Free AI services, gateways & resources",
+"zh-TW": "免費 AI 服務、網關與資源"
+},
+"cat.free-ai.desc": {
+"en": "Free AI quotas, gateways and developer resources.",
+"zh-TW": "免費 AI 額度、網關與開發者資源。"
+}
+},
+"subs": {
+"s.3d-modeling-animation": "3D modeling & animation",
+"s.academic-tools": "Academic tools",
+"s.accessibility": "Accessibility",
+"s.ad-blockers-android": "Ad blockers (Android)",
+"s.aerospace-astrodynamics": "Aerospace & Astrodynamics",
+"s.aggregators": "Aggregators",
+"s.agreements-coordination": "Agreements & Coordination",
+"s.ai-theorem-proving": "AI theorem proving",
+"s.algorithms": "Algorithms",
+"s.android-tools": "Android tools",
+"s.anime-manga": "Anime & manga",
+"s.api-management": "API management",
+"s.app-stores": "App stores",
+"s.architecture-design": "Architecture & Design",
+"s.archiving-digital-preservation": "Archiving & digital preservation",
+"s.art-culture": "Art & Culture",
+"s.audio-apps": "Audio apps",
+"s.audio-editors": "Audio editors",
+"s.audio-infrastructure": "Audio infrastructure",
+"s.audio-video-libraries": "Audio & video libraries",
+"s.auth-libraries": "Auth libraries",
+"s.automation": "Automation",
+"s.automation-android": "Automation (Android)",
+"s.autonomous-agents": "Autonomous agents",
+"s.backup": "Backup",
+"s.backup-android": "Backup (Android)",
+"s.backup-macos": "Backup (macOS)",
+"s.barcode-qr": "Barcode & QR",
+"s.battery": "Battery",
+"s.biology-medicine-and-bioinformatics": "Biology, Medicine and Bioinformatics",
+"s.blogging-platforms": "Blogging platforms",
+"s.board-games": "Board games",
+"s.booking-scheduling": "Booking & scheduling",
+"s.bookmarks-link-sharing": "Bookmarks & link sharing",
+"s.books": "Books",
+"s.browser-automation": "Browser Automation",
+"s.budgeting-personal-finance": "Budgeting & personal finance",
+"s.build-packaging": "Build & packaging",
+"s.build-your-own-agents": "Build-your-own agents",
+"s.caching": "Caching",
+"s.calculators": "Calculators",
+"s.calendar-android": "Calendar (Android)",
+"s.calendar-contacts-caldav-carddav": "Calendar & contacts (CalDAV/CardDAV)",
+"s.call-blockers": "Call blockers",
+"s.camera": "Camera",
+"s.card-games": "Card games",
+"s.casual-games": "Casual games",
+"s.chat-clients-macos": "Chat clients (macOS)",
+"s.cli-developer-tools": "CLI developer tools",
+"s.cli-frameworks": "CLI frameworks",
+"s.cli-productivity": "CLI productivity",
+"s.clock-time": "Clock & time",
+"s.cloud-platforms": "Cloud Platforms",
+"s.code-execution": "Code Execution",
+"s.code-quality": "Code quality",
+"s.code-text-editors": "Code & text editors",
+"s.coding-agents": "Coding agents",
+"s.command-line": "Command Line",
+"s.command-line-learning": "Command-line learning",
+"s.communication": "Communication",
+"s.community-clients": "Community clients",
+"s.community-supported-agriculture": "Community-supported agriculture",
+"s.computer-algebra-systems": "Computer algebra systems",
+"s.computer-vision-libraries": "Computer vision libraries",
+"s.conference-management": "Conference management",
+"s.contacts": "Contacts",
+"s.container-orchestration": "Container orchestration",
+"s.containers": "Containers",
+"s.content-management-systems": "Content management systems",
+"s.conversational-ai": "Conversational AI",
+"s.crm": "CRM",
+"s.cryptocurrency": "Cryptocurrency",
+"s.cryptography": "Cryptography",
+"s.customer-data-platforms": "Customer Data Platforms",
+"s.data-analysis-python": "Data analysis (Python)",
+"s.data-platforms": "Data Platforms",
+"s.data-science-tools": "Data Science Tools",
+"s.data-validation": "Data validation",
+"s.data-visualization": "Data Visualization",
+"s.data-wrangling": "Data wrangling",
+"s.database-clients": "Database clients",
+"s.database-clis": "Database CLIs",
+"s.database-management": "Database management",
+"s.databases": "Databases",
+"s.debugging": "Debugging",
+"s.deep-learning-frameworks": "Deep learning frameworks",
+"s.delivery": "Delivery",
+"s.desktop-publishing": "Desktop publishing",
+"s.developer-apps-macos": "Developer apps (macOS)",
+"s.developer-tools": "Developer Tools",
+"s.device-integration": "Device integration",
+"s.devops-clis": "DevOps CLIs",
+"s.diagrams": "Diagrams",
+"s.dialers": "Dialers",
+"s.diaries-journals": "Diaries & journals",
+"s.dictionaries": "Dictionaries",
+"s.digital-libraries-repositories": "Digital libraries & repositories",
+"s.digital-painting": "Digital painting",
+"s.disk-usage": "Disk usage",
+"s.distributed-computing": "Distributed computing",
+"s.dns-ad-blocking": "DNS & ad blocking",
+"s.document-management": "Document management",
+"s.document-pdf-viewers": "Document & PDF viewers",
+"s.document-scanners": "Document scanners",
+"s.documentation-tools": "Documentation tools",
+"s.downloaders": "Downloaders",
+"s.drag-and-drop-upload-sharing": "Drag-and-drop upload & sharing",
+"s.e-books": "E-books",
+"s.e-commerce": "E-Commerce",
+"s.education": "Education",
+"s.educational-games": "Educational games",
+"s.electronics-design-eda": "Electronics design (EDA)",
+"s.email-aliases": "Email aliases",
+"s.email-libraries": "Email libraries",
+"s.email-servers-complete": "Email servers (complete)",
+"s.embedded-databases": "Embedded databases",
+"s.embedded-system": "Embedded System",
+"s.emulators": "Emulators",
+"s.end-to-end-rag-platforms": "end to end RAG platforms",
+"s.entertainment": "Entertainment",
+"s.environment-nature": "Environment & Nature",
+"s.erp-resource-planning": "ERP & resource planning",
+"s.etl-pipelines": "ETL & pipelines",
+"s.extensions-plugins": "Extensions & plugins",
+"s.feature-flags": "Feature flags",
+"s.featured-picks": "Featured picks",
+"s.feed-readers-rss": "Feed readers (RSS)",
+"s.file-encryption": "File encryption",
+"s.file-format-libraries": "File format libraries",
+"s.file-managers": "File managers",
+"s.file-sharing-android": "File sharing (Android)",
+"s.file-sharing-macos": "File sharing (macOS)",
+"s.file-sync": "File sync",
+"s.file-systems": "File Systems",
+"s.files-directories": "Files & directories",
+"s.finance-android": "Finance (Android)",
+"s.finance-clis": "Finance CLIs",
+"s.finance-fintech": "Finance & Fintech",
+"s.finder-enhancements": "Finder enhancements",
+"s.firewalls": "Firewalls",
+"s.flashcards": "Flashcards",
+"s.flashlight": "Flashlight",
+"s.galleries-android": "Galleries (Android)",
+"s.game-engines": "Game engines",
+"s.game-server-panels": "Game server panels",
+"s.games-macos": "Games (macOS)",
+"s.gaming": "Gaming",
+"s.genealogy": "Genealogy",
+"s.git-clients": "Git clients",
+"s.git-tools": "Git tools",
+"s.graph-theory": "Graph theory",
+"s.graphics-android": "Graphics (Android)",
+"s.graphics-macos": "Graphics (macOS)",
+"s.groupware": "Groupware",
+"s.gui-toolkits": "GUI toolkits",
+"s.habit-trackers": "Habit trackers",
+"s.hardware-embedded": "Hardware & embedded",
+"s.health-fitness": "Health & fitness",
+"s.health-wellness": "Health & Wellness",
+"s.home-automation": "Home Automation",
+"s.home-automation-iot": "Home automation & IoT",
+"s.hr-management": "HR management",
+"s.http-clients": "HTTP clients",
+"s.icon-packs": "Icon packs",
+"s.identity": "Identity",
+"s.ides": "IDEs",
+"s.ides-dev-tools": "IDEs & dev tools",
+"s.image-editing-android": "Image editing (Android)",
+"s.image-processing-libraries": "Image processing libraries",
+"s.image-tools": "Image tools",
+"s.industrial-iot": "Industrial & IoT",
+"s.inventory-management": "Inventory management",
+"s.ios-macos-development": "iOS / macOS development",
+"s.irc": "IRC",
+"s.json-tools": "JSON tools",
+"s.just-for-fun": "Just for fun",
+"s.keyboard-tools": "Keyboard tools",
+"s.keyboards": "Keyboards",
+"s.knowledge-management": "Knowledge management",
+"s.knowledge-memory": "Knowledge & Memory",
+"s.launchers": "Launchers",
+"s.learning-platforms-courses": "Learning platforms & courses",
+"s.legal": "Legal",
+"s.library-systems-ils": "Library systems (ILS)",
+"s.linux-desktop": "Linux desktop",
+"s.llm-app-templates": "LLM app templates",
+"s.localization": "Localization",
+"s.location-services": "Location Services",
+"s.logging": "Logging",
+"s.low-code-platforms": "Low-code platforms",
+"s.machine-learning-python": "Machine learning (Python)",
+"s.macos-productivity": "macOS productivity",
+"s.macos-utilities": "macOS utilities",
+"s.mail-clients": "Mail clients",
+"s.mail-delivery-agents": "Mail delivery agents",
+"s.mail-transfer-agents": "Mail transfer agents",
+"s.mailing-lists-newsletters": "Mailing lists & newsletters",
+"s.manufacturing-3d-printing": "Manufacturing & 3D printing",
+"s.maps-gps": "Maps & GPS",
+"s.maps-navigation": "Maps & navigation",
+"s.markdown-editors": "Markdown editors",
+"s.markdown-tools": "Markdown tools",
+"s.marketing": "Marketing",
+"s.math-clis": "Math CLIs",
+"s.math-typesetting": "Math typesetting",
+"s.math-visualization": "Math visualization",
+"s.media-frontends": "Media frontends",
+"s.media-management": "Media management",
+"s.media-players": "Media players",
+"s.medical": "Medical",
+"s.menu-bar-apps": "Menu bar apps",
+"s.message-brokers": "Message brokers",
+"s.messaging-android": "Messaging (Android)",
+"s.miscellaneous-android": "Miscellaneous (Android)",
+"s.miscellaneous-self-hosted": "Miscellaneous self-hosted",
+"s.mobile-browsers": "Mobile browsers",
+"s.mobile-development": "Mobile development",
+"s.monitoring": "Monitoring",
+"s.movies": "Movies",
+"s.multi-agent-frameworks": "Multi-agent frameworks",
+"s.multimedia-process": "Multimedia Process",
+"s.multimedia-streaming": "Multimedia streaming",
+"s.music": "Music",
+"s.music-android": "Music (Android)",
+"s.music-audio-players": "Music & audio players",
+"s.music-audio-streaming": "Music & audio streaming",
+"s.music-games": "Music games",
+"s.music-notation": "Music notation",
+"s.music-players": "Music players",
+"s.music-production": "Music production",
+"s.network-analysis": "Network analysis",
+"s.network-utilities": "Network utilities",
+"s.news-readers": "News readers",
+"s.nlp-libraries": "NLP libraries",
+"s.note-taking-editors": "Note-taking & editors",
+"s.notebooks-repls": "Notebooks & REPLs",
+"s.notes": "Notes",
+"s.notes-android": "Notes (Android)",
+"s.number-theory-libraries": "Number theory libraries",
+"s.numerical-computing": "Numerical computing",
+"s.object-storage-file-servers": "Object storage & file servers",
+"s.office-android": "Office (Android)",
+"s.office-suites": "Office suites",
+"s.optimization": "Optimization",
+"s.orms-drivers": "ORMs & drivers",
+"s.os-automation": "OS Automation",
+"s.other-macos-apps": "Other macOS apps",
+"s.other-tools-and-integrations": "Other Tools and Integrations",
+"s.package-tooling": "Package tooling",
+"s.password-managers": "Password managers",
+"s.passwords-2fa": "Passwords & 2FA",
+"s.pastebins": "Pastebins",
+"s.pde-simulation": "PDE & simulation",
+"s.peer-to-peer-file-sharing": "Peer-to-peer file sharing",
+"s.penetration-testing": "Penetration testing",
+"s.personal-dashboards": "Personal dashboards",
+"s.photo-galleries": "Photo galleries",
+"s.podcasts": "Podcasts",
+"s.podcasts-audiobooks": "Podcasts & audiobooks",
+"s.polls-events": "Polls & events",
+"s.presentations": "Presentations",
+"s.privacy-android": "Privacy (Android)",
+"s.privacy-browsers": "Privacy browsers",
+"s.product-management": "Product Management",
+"s.productivity-android": "Productivity (Android)",
+"s.programming-languages": "Programming languages",
+"s.project-management-git-forges": "Project management & Git forges",
+"s.public-transport": "Public transport",
+"s.puzzle-games": "Puzzle games",
+"s.python-ai-agent-libraries": "Python AI & agent libraries",
+"s.python-implementations": "Python implementations",
+"s.python-language-tools": "Python language tools",
+"s.python-libraries": "Python libraries",
+"s.python-web-frameworks": "Python web frameworks",
+"s.quantum-computing": "Quantum computing",
+"s.r-sum-tools": "Résumé tools",
+"s.racing-games": "Racing games",
+"s.radio-streaming-players": "Radio & streaming players",
+"s.raster-graphics-photo-editing": "Raster graphics & photo editing",
+"s.real-estate": "Real Estate",
+"s.recipes-cooking": "Recipes & cooking",
+"s.release-tools": "Release tools",
+"s.religion": "Religion",
+"s.remote-access": "Remote access",
+"s.research": "Research",
+"s.research-citations": "Research & citations",
+"s.retro-games": "Retro games",
+"s.reverse-proxies": "Reverse proxies",
+"s.sandboxing": "Sandboxing",
+"s.sat-smt-solvers": "SAT / SMT solvers",
+"s.scaffolding": "Scaffolding",
+"s.schedulers": "Schedulers",
+"s.science-clis": "Science CLIs",
+"s.science-education-android": "Science & education (Android)",
+"s.scientific-python": "Scientific Python",
+"s.screensavers": "Screensavers",
+"s.search": "Search",
+"s.search-data-extraction": "Search & Data Extraction",
+"s.search-engines": "Search engines",
+"s.secure-messaging": "Secure messaging",
+"s.security": "Security",
+"s.security-clis": "Security CLIs",
+"s.security-macos": "Security (macOS)",
+"s.self-hosted-games": "Self-hosted games",
+"s.self-hosting-platforms": "Self-hosting platforms",
+"s.serialization": "Serialization",
+"s.shell-theming": "Shell theming",
+"s.shell-utilities": "Shell utilities",
+"s.sms": "SMS",
+"s.social-media": "Social Media",
+"s.social-networking": "Social networking",
+"s.social-networks-forums": "Social networks & forums",
+"s.speech-to-text": "Speech-to-Text",
+"s.speed-tests": "Speed tests",
+"s.spirituality-esoterica": "Spirituality & Esoterica",
+"s.sports": "Sports",
+"s.sports-health-android": "Sports & health (Android)",
+"s.ssh": "SSH",
+"s.static-site-generators": "Static site generators",
+"s.statistics": "Statistics",
+"s.strategy-games": "Strategy games",
+"s.streaming-macos": "Streaming (macOS)",
+"s.streaming-recording": "Streaming & recording",
+"s.subtitles": "Subtitles",
+"s.supply-chain-security": "Supply-chain security",
+"s.support-service-management": "Support & Service Management",
+"s.system-android": "System (Android)",
+"s.system-interaction": "System interaction",
+"s.system-tools-macos": "System tools (macOS)",
+"s.task-queues": "Task queues",
+"s.tasks-to-do-lists": "Tasks & to-do lists",
+"s.team-chat-custom-messaging": "Team chat & custom messaging",
+"s.terminal-ai": "Terminal AI",
+"s.terminal-browsers": "Terminal browsers",
+"s.terminal-chat": "Terminal chat",
+"s.terminal-games": "Terminal games",
+"s.terminal-llm-clients": "Terminal LLM clients",
+"s.terminal-sharing": "Terminal sharing",
+"s.terminals": "Terminals",
+"s.testing": "Testing",
+"s.tex-latex": "TeX / LaTeX",
+"s.text-processing": "Text processing",
+"s.text-processing-libraries": "Text processing libraries",
+"s.text-to-speech": "Text-to-Speech",
+"s.text-tools": "Text tools",
+"s.theorem-provers": "Theorem provers",
+"s.ticketing-help-desk": "Ticketing & help desk",
+"s.time-tracking": "Time tracking",
+"s.topology-geometry": "Topology & geometry",
+"s.touch-bar": "Touch Bar",
+"s.translation": "Translation",
+"s.translation-services": "Translation Services",
+"s.travel-planning": "Travel planning",
+"s.travel-transportation": "Travel & Transportation",
+"s.tunnels-localhost-sharing": "Tunnels & localhost sharing",
+"s.url-cleaning": "URL cleaning",
+"s.url-shorteners": "URL shorteners",
+"s.utilities": "Utilities",
+"s.utilities-android": "Utilities (Android)",
+"s.vector-graphics": "Vector graphics",
+"s.version-control": "Version Control",
+"s.video": "Video",
+"s.video-conferencing": "Video conferencing",
+"s.video-conversion": "Video conversion",
+"s.video-editors": "Video editors",
+"s.video-macos": "Video (macOS)",
+"s.video-players": "Video players",
+"s.video-streaming": "Video streaming",
+"s.visualization-libraries": "Visualization libraries",
+"s.voip-sip": "VoIP / SIP",
+"s.vpn": "VPN",
+"s.vpn-proxy-macos": "VPN & proxy (macOS)",
+"s.wallpapers": "Wallpapers",
+"s.weather": "Weather",
+"s.web-analytics": "Web analytics",
+"s.web-browsers": "Web browsers",
+"s.web-development": "Web development",
+"s.web-file-managers": "Web file managers",
+"s.web-scraping": "Web scraping",
+"s.web-security": "Web security",
+"s.web-servers": "Web servers",
+"s.webmail-clients": "Webmail clients",
+"s.wikis": "Wikis",
+"s.window-management": "Window management",
+"s.windows-tools": "Windows tools",
+"s.word-games": "Word games",
+"s.workplace-productivity": "Workplace & Productivity",
+"s.xmpp-servers": "XMPP servers",
+"s.xmpp-web-clients": "XMPP web clients"
+}
+}
